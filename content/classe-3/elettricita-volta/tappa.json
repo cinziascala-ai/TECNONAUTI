@@ -1,0 +1,145 @@
+// Tappa: L'elettricità – Como e Pavia, 1800 (classe terza, teoria)
+{
+  "id": "elettricita-volta",
+  "titolo": "L'elettricità",
+  "sottotitolo": "Alessandro Volta e la prima pila",
+  "descrizione": "Nello studio di Alessandro Volta scopri che cos'è la corrente elettrica, quali materiali la conducono e come si costruiscono circuiti in serie e in parallelo.",
+  "classe": 3,
+  "area": "teoria",
+  "ordine": 20,
+  "luogo": { "nome": "Como", "citta": "tra Como e Pavia", "paese": "Italia", "lat": 45.8081, "lon": 9.0852 },
+  "epoca": { "etichetta": "1800, l'invenzione della pila", "anno": 1800 },
+  "outfit": "ottocento",
+  "guida": {
+    "nome": "Alessandro Volta",
+    "ruolo": "Professore di fisica all'Università di Pavia",
+    "immagine": "guida-volta.png",
+    "storico": true,
+    "aspetto": { "pelle": "#eebd9a", "capelliForma": "ricci", "capelliColore": "#9a9a9a" }
+  },
+  "visibileStudenti": true,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Como, all'inizio del 1800. Nel suo studio, Alessandro Volta impila con cura dischi di metallo e pezzetti di cartone bagnato in acqua salata." },
+      { "chi": "guida", "testo": "Ciao {nome}! Sono Alessandro Volta, professore di fisica all'Università di Pavia. Guarda questa colonna di dischi: produce elettricità senza fermarsi!" },
+      { "chi": "avatar", "testo": "Elettricità? Senza un fulmine e senza strofinare niente?" },
+      { "chi": "guida", "testo": "Proprio così: una corrente che continua a scorrere finché la colonna funziona. L'ho chiamata «organo elettrico artificiale», ma tutti la chiameranno pila." },
+      { "chi": "narratore", "testo": "Esplora il laboratorio, poi costruisci i tuoi circuiti!" }
+    ]
+  },
+  "esplorazione": [
+    { "x": 28, "y": 42, "etichetta": "La pila", "sezione": "volta-e-la-prima-pila" },
+    { "x": 42, "y": 50, "etichetta": "La bottiglia di Leida", "sezione": "che-cos-e-l-elettricita" },
+    { "x": 36, "y": 30, "etichetta": "Il filo di rame", "sezione": "conduttori-e-isolanti" },
+    { "x": 72, "y": 30, "etichetta": "La finestra sul lago", "sezione": "le-grandezze-elettriche" }
+  ],
+  "attivita": [
+    {
+      "tipo": "circuito-elettrico",
+      "ruolo": "esperimento",
+      "titolo": "Il banco dei circuiti",
+      "consegna": "Collega i componenti con i fili e supera le sfide. Puoi sempre provare liberamente: la tensione è bassa e qui niente si brucia!",
+      "componenti": [
+        { "id": "P", "tipo": "pila" },
+        { "id": "L1", "tipo": "lampadina" },
+        { "id": "L2", "tipo": "lampadina" },
+        { "id": "S", "tipo": "interruttore" },
+        { "id": "T", "tipo": "prova", "etichetta": "Pinze di prova" }
+      ],
+      "materialiProva": [
+        { "nome": "Chiodo di ferro", "conduce": true, "icona": "🔩" },
+        { "nome": "Gomma per cancellare", "conduce": false },
+        { "nome": "Foglio di alluminio", "conduce": true },
+        { "nome": "Tappo di plastica", "conduce": false },
+        { "nome": "Mina di grafite", "conduce": true, "icona": "✏️" },
+        { "nome": "Stuzzicadenti di legno", "conduce": false },
+        { "nome": "Moneta", "conduce": true, "icona": "🪙" }
+      ],
+      "sfide": [
+        {
+          "testo": "Accendi la lampadina L1 usando la pila e due fili.",
+          "accese": ["L1"],
+          "soluzione": [["P.+", "L1.a"], ["L1.b", "P.-"]],
+          "spiegazione": "Il circuito è chiuso: la corrente esce dal polo +, attraversa la lampadina e torna al polo −."
+        },
+        {
+          "testo": "Aggiungi l'interruttore S: deve accendere e spegnere L1. Ricordati di chiuderlo!",
+          "accese": ["L1"],
+          "interruttoreSpegne": ["L1"],
+          "soluzione": [["P.+", "S.a"], ["S.b", "L1.a"], ["L1.b", "P.-"]],
+          "spiegazione": "Aprendo l'interruttore il circuito si interrompe e la corrente non passa più."
+        },
+        {
+          "testo": "Collega L1 e L2 in serie, una dopo l'altra. Come brillano?",
+          "accese": ["L1", "L2"],
+          "collegamento": "serie",
+          "soluzione": [["P.+", "L1.a"], ["L1.b", "L2.a"], ["L2.b", "P.-"]],
+          "spiegazione": "In serie la tensione della pila si divide tra le due lampadine: brillano meno."
+        },
+        {
+          "testo": "Ora collega L1 e L2 in parallelo, ognuna su un suo ramo.",
+          "accese": ["L1", "L2"],
+          "collegamento": "parallelo",
+          "soluzione": [["P.+", "L1.a"], ["P.+", "L2.a"], ["L1.b", "P.-"], ["L2.b", "P.-"]],
+          "spiegazione": "In parallelo ogni lampadina riceve tutta la tensione della pila e brilla di più. Le prese di casa sono collegate così."
+        },
+        {
+          "testo": "Conduttore o isolante? Metti le pinze di prova T in serie con L1 e scegli un materiale che faccia accendere la lampadina.",
+          "accese": ["L1"],
+          "soluzione": [["P.+", "T.a"], ["T.b", "L1.a"], ["L1.b", "P.-"]],
+          "spiegazione": "I materiali che fanno accendere la lampadina sono conduttori; gli altri sono isolanti."
+        }
+      ]
+    },
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Conduttore o isolante?",
+      "consegna": "Smista i materiali: lasciano passare la corrente elettrica (conduttori) oppure no (isolanti)?",
+      "categorie": [
+        { "id": "conduttori", "nome": "Conduttori", "colore": "arancione", "descrizione": "La corrente passa" },
+        { "id": "isolanti", "nome": "Isolanti", "colore": "azzurro", "descrizione": "La corrente non passa" }
+      ],
+      "oggetti": [
+        { "nome": "Filo di rame", "categoria": "conduttori", "spiegazione": "Il rame è il metallo più usato nei cavi elettrici." },
+        { "nome": "Chiodo di ferro", "icona": "🔩", "categoria": "conduttori" },
+        { "nome": "Foglio di alluminio", "categoria": "conduttori" },
+        { "nome": "Mina di grafite", "icona": "✏️", "categoria": "conduttori", "spiegazione": "La grafite non è un metallo, ma conduce l'elettricità." },
+        { "nome": "Acqua salata", "icona": "🌊", "categoria": "conduttori", "spiegazione": "L'acqua con sali disciolti conduce: per questo acqua ed elettricità insieme sono pericolose." },
+        { "nome": "Moneta", "icona": "🪙", "categoria": "conduttori" },
+        { "nome": "Guaina di plastica del cavo", "categoria": "isolanti", "spiegazione": "La plastica avvolge il rame dei cavi proprio per isolarlo." },
+        { "nome": "Gomma", "categoria": "isolanti" },
+        { "nome": "Bicchiere di vetro", "categoria": "isolanti" },
+        { "nome": "Legno secco", "icona": "🪵", "categoria": "isolanti" },
+        { "nome": "Piatto di ceramica", "icona": "🍽️", "categoria": "isolanti", "spiegazione": "Gli isolatori dei tralicci dell'alta tensione sono spesso di ceramica o di vetro." },
+        { "nome": "Cartone asciutto", "icona": "📦", "categoria": "isolanti" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "L'unità di misura della tensione elettrica, il **volt** (V), si chiama così in onore di Alessandro Volta.",
+    "Volta si ispirò anche al pesce torpedine, che produce scosse elettriche con un organo fatto di tante cellule impilate: per questo chiamò la sua pila «organo elettrico artificiale».",
+    "Prima di inventare la pila, Volta aveva scoperto il **metano**, studiando le bollicine di gas che salivano dal fondo fangoso del Lago Maggiore."
+  ],
+  "ponti": [
+    { "materia": "storia", "testo": "Volta presentò la pila a Napoleone a Parigi, nel 1801. Napoleone lo premiò e in seguito lo nominò conte e senatore del Regno d'Italia." },
+    { "materia": "scienze", "testo": "La materia è fatta di atomi, con protoni (carica positiva) ed elettroni (carica negativa). La corrente elettrica nei metalli è un movimento ordinato di elettroni." },
+    { "materia": "matematica", "testo": "Nella legge di Ohm (V = R × I) tensione e corrente sono direttamente proporzionali: se raddoppia la tensione, raddoppia la corrente." },
+    { "materia": "educazione-civica", "testo": "Le pile esauste contengono sostanze inquinanti: vanno portate negli appositi contenitori. Agenda 2030, obiettivo 7: energia pulita e accessibile per tutti." },
+    { "materia": "geografia", "testo": "Como si trova sulla punta sud-occidentale del lago di Como, in Lombardia; Pavia è sul fiume Ticino, a sud di Milano." }
+  ],
+  "glossario": [
+    { "it": "elettricità", "en": "electricity" },
+    { "it": "corrente elettrica", "en": "electric current" },
+    { "it": "tensione", "en": "voltage" },
+    { "it": "pila", "en": "battery / cell" },
+    { "it": "circuito", "en": "circuit" },
+    { "it": "interruttore", "en": "switch" },
+    { "it": "lampadina", "en": "light bulb" },
+    { "it": "filo", "en": "wire" },
+    { "it": "conduttore", "en": "conductor" },
+    { "it": "isolante", "en": "insulator" },
+    { "it": "in serie / in parallelo", "en": "in series / in parallel" }
+  ],
+  "timbro": { "simbolo": "fulmine" }
+}

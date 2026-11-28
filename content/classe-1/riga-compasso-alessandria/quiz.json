@@ -1,0 +1,85 @@
+// Prova finale: Costruzioni con riga e compasso
+{
+  "titolo": "Prova finale: riga e compasso",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "In un esagono regolare inscritto in una circonferenza, il lato è uguale…",
+      "opzioni": ["al diametro", "al raggio", "alla metà del raggio", "al doppio del raggio"],
+      "corretta": 1,
+      "spiegazione": "Per questo l'esagono si costruisce riportando il raggio sei volte sulla circonferenza."
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Euclide visse ad Alessandria d'Egitto intorno al 300 a.C.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Per costruire l'asse del segmento AB, l'apertura del compasso deve essere…",
+      "opzioni": ["minore della metà di AB", "maggiore della metà di AB", "uguale a zero", "uguale al doppio di AB"],
+      "corretta": 1,
+      "spiegazione": "Se fosse minore della metà, gli archi tracciati da A e da B non si incontrerebbero."
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni strumento al suo uso.",
+      "coppie": [
+        { "sinistra": "Compasso", "destra": "Tracciare circonferenze e archi" },
+        { "sinistra": "Goniometro", "destra": "Misurare gli angoli" },
+        { "sinistra": "Squadre", "destra": "Tracciare parallele e perpendicolari" },
+        { "sinistra": "Matita H", "destra": "Linee sottili di costruzione" }
+      ]
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine i passi per costruire il triangolo equilatero di lato AB.",
+      "elementi": [
+        "Disegno il segmento AB",
+        "Punto il compasso in A con apertura AB e traccio un arco",
+        "Con la stessa apertura punto in B e traccio un altro arco",
+        "Chiamo C il punto in cui si incontrano gli archi",
+        "Unisco C con A e con B"
+      ]
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "La [[bisettrice]] divide un angolo in due angoli [[uguali]].",
+      "banca": true,
+      "distrattori": ["mediana", "diversi", "retti"]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Le matite H hanno la mina più morbida delle matite B.",
+      "corretta": false,
+      "spiegazione": "H sta per «hard», dura: le matite H hanno la mina dura e fanno un segno chiaro."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quanto misura ciascun angolo di un triangolo equilatero?",
+      "opzioni": ["45°", "60°", "90°", "120°"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quanto misura la somma degli angoli interni di un esagono?",
+      "opzioni": ["360°", "540°", "720°", "1080°"],
+      "corretta": 2,
+      "spiegazione": "(6 − 2) × 180° = 720°."
+    },
+    {
+      "tipo": "trascina-immagine",
+      "domanda": "Indica le parti del compasso.",
+      "figura": "compasso",
+      "etichette": [
+        { "testo": "Testina", "x": 50, "y": 7 },
+        { "testo": "Gamba", "x": 40, "y": 54 },
+        { "testo": "Punta d'acciaio", "x": 29, "y": 95 },
+        { "testo": "Mina", "x": 71, "y": 95 }
+      ]
+    }
+  ]
+}

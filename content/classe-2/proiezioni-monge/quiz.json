@@ -1,0 +1,82 @@
+// Prova finale: Le proiezioni ortogonali
+{
+  "titolo": "Prova finale: le proiezioni ortogonali",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Chi è considerato il padre della geometria descrittiva?",
+      "opzioni": ["Euclide", "Gaspard Monge", "Leonardo da Vinci", "Galileo Galilei"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Nelle proiezioni ortogonali le rette proiettanti sono perpendicolari al piano di proiezione.",
+      "corretta": true,
+      "spiegazione": "«Ortogonale» significa proprio «perpendicolare»."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Nel metodo europeo, dopo il ribaltamento dei piani, dove si trova la pianta (vista dall'alto)?",
+      "opzioni": ["Sopra il prospetto", "Sotto il prospetto", "A sinistra del prospetto", "Non si disegna"],
+      "corretta": 1
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni vista al piano su cui si disegna.",
+      "coppie": [
+        { "sinistra": "Vista di fronte (prospetto)", "destra": "PV – piano verticale" },
+        { "sinistra": "Vista dall'alto (pianta)", "destra": "PO – piano orizzontale" },
+        { "sinistra": "Vista laterale (fianco)", "destra": "PL – piano laterale" },
+        { "sinistra": "Linea di terra", "destra": "Incontro tra PV e PO" }
+      ]
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine i passi per disegnare le proiezioni di un solido.",
+      "elementi": [
+        "Osservo il solido e scelgo la vista frontale",
+        "Disegno la vista frontale sul PV",
+        "Con le linee di richiamo verticali ricavo la pianta sul PO",
+        "Con la linea a 45° ricavo la vista laterale sul PL",
+        "Ripasso gli spigoli in vista e tratteggio quelli nascosti"
+      ]
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Gli spigoli nascosti si disegnano con una linea [[tratteggiata]]; gli assi di simmetria con una linea mista [[tratto-punto|tratto punto]].",
+      "banca": true,
+      "distrattori": ["ondulata", "doppia"]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Un quadrato parallelo al PV si proietta sul PV in vera grandezza.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Un cilindro è appoggiato in piedi sul PO. Come appare la sua vista dall'alto?",
+      "opzioni": ["Un rettangolo", "Un cerchio", "Un triangolo", "Un'ellisse"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa significa scala 1:5?",
+      "opzioni": ["Il disegno è 5 volte più grande del vero", "Il disegno è 5 volte più piccolo del vero", "Ogni centimetro vale 5 metri", "Il disegno è al vero"],
+      "corretta": 1
+    },
+    {
+      "tipo": "trascina-immagine",
+      "domanda": "Indica i piani del triedro e la linea di terra.",
+      "figura": "triedro",
+      "etichette": [
+        { "testo": "PV", "x": 50, "y": 28 },
+        { "testo": "PO", "x": 30, "y": 80 },
+        { "testo": "PL", "x": 66, "y": 48 },
+        { "testo": "LT", "x": 28, "y": 57 }
+      ]
+    }
+  ]
+}

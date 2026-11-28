@@ -1,0 +1,87 @@
+// Tappa: Costruzioni con riga e compasso – Alessandria d'Egitto, circa 300 a.C. (classe prima, disegno)
+{
+  "id": "riga-compasso-alessandria",
+  "titolo": "Costruzioni con riga e compasso",
+  "sottotitolo": "Alla scuola di Euclide",
+  "descrizione": "Ad Alessandria d'Egitto, con Euclide, impari a usare gli strumenti del disegno e a costruire figure esatte senza misurare: asse, bisettrice, triangolo equilatero, esagono regolare.",
+  "classe": 1,
+  "area": "disegno",
+  "ordine": 20,
+  "luogo": { "nome": "Alessandria d'Egitto", "paese": "Egitto", "lat": 31.2001, "lon": 29.9187 },
+  "epoca": { "etichetta": "Età ellenistica, circa 300 a.C.", "anno": -300 },
+  "outfit": "grecia-antica",
+  "guida": {
+    "nome": "Euclide",
+    "ruolo": "Matematico di Alessandria",
+    "immagine": "guida-euclide.png",
+    "storico": true,
+    "aspetto": { "pelle": "#d9a077", "capelliForma": "ricci", "capelliColore": "#8c8c8c" }
+  },
+  "visibileStudenti": true,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Alessandria d'Egitto, circa trecento anni prima di Cristo. La città, fondata da Alessandro Magno sul delta del Nilo, è uno dei più grandi centri di studio del mondo antico." },
+      { "chi": "guida", "testo": "Salve, {nome}. Mi chiamo Euclide e insegno geometria. In un'opera che chiamo «Elementi» sto raccogliendo, con ordine, tutto ciò che sappiamo sulle figure." },
+      { "chi": "avatar", "testo": "Ma per disegnare figure perfette non servono strumenti complicati?" },
+      { "chi": "guida", "testo": "Bastano una riga senza tacche e un compasso. Con questi due strumenti costruiremo perpendicolari, triangoli ed esagoni esatti, senza misurare nulla." },
+      { "chi": "narratore", "testo": "Esplora il luogo, poi prendi riga e compasso: tocca a te!" }
+    ]
+  },
+  "esplorazione": [
+    { "x": 40, "y": 48, "etichetta": "La Biblioteca", "sezione": "euclide-e-gli-elementi" },
+    { "x": 15, "y": 72, "etichetta": "Il tavolo del geometra", "sezione": "gli-strumenti-del-disegno" },
+    { "x": 58, "y": 82, "etichetta": "Figure nella sabbia", "sezione": "le-costruzioni-fondamentali" },
+    { "x": 83, "y": 36, "etichetta": "Il Faro", "sezione": "i-poligoni-regolari" }
+  ],
+  "attivita": [
+    {
+      "tipo": "costruzione-geometrica",
+      "ruolo": "esperimento",
+      "titolo": "Riga e compasso",
+      "consegna": "Guarda la costruzione passo passo, poi scegli «Prova tu» e rifalla con il compasso e la riga virtuali.",
+      "costruzioni": ["esagono-regolare", "triangolo-equilatero", "asse-segmento", "bisettrice-angolo"],
+      "provaTu": true
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "gioco",
+      "titolo": "Il memory del disegnatore",
+      "consegna": "Gira le carte due alla volta e trova le coppie: strumento o parola da una parte, significato dall'altra.",
+      "coppie": [
+        { "a": "Compasso", "b": "Traccia circonferenze e archi" },
+        { "a": "Squadra a 45°", "b": "Ha un angolo retto e due angoli di 45°" },
+        { "a": "Squadra a 30° e 60°", "b": "Ha angoli di 30°, 60° e 90°" },
+        { "a": "Goniometro", "b": "Misura gli angoli in gradi" },
+        { "a": "Matita H", "b": "Mina dura: segno chiaro e sottile" },
+        { "a": "Matita B", "b": "Mina morbida: segno scuro" },
+        { "a": "Asse di un segmento", "b": "Perpendicolare passante per il punto medio" },
+        { "a": "Bisettrice", "b": "Divide un angolo in due angoli uguali" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Gli «Elementi» di Euclide sono uno dei libri più copiati, tradotti e studiati della storia: per più di duemila anni si è imparata la geometria su quelle pagine.",
+    "Nell'antichità si disegnava spesso su tavolette coperte di sabbia o di polvere: bastava un bastoncino per tracciare le figure e una mano per cancellarle.",
+    "Con riga e compasso si possono costruire esattamente il triangolo equilatero, il quadrato, il pentagono e l'esagono regolari, ma non l'ettagono (7 lati): lo si è dimostrato solo duemila anni dopo, grazie agli studi di Carl Friedrich Gauss e Pierre Wantzel."
+  ],
+  "ponti": [
+    { "materia": "storia", "testo": "Alessandria fu fondata da Alessandro Magno nel 331 a.C. Con i re Tolomei divenne famosa per la sua grande Biblioteca e per il Faro, una delle sette meraviglie del mondo antico." },
+    { "materia": "matematica", "testo": "Le costruzioni con riga e compasso sono vere dimostrazioni: dicono perché una figura ha certe proprietà, non solo come disegnarla." },
+    { "materia": "arte", "testo": "Rosoni delle chiese, pavimenti a mosaico e decorazioni geometriche nascono spesso da cerchi e archi tracciati con il compasso." },
+    { "materia": "geografia", "testo": "Alessandria si trova sulla costa del Mar Mediterraneo, a ovest del delta del Nilo, nell'odierno Egitto." },
+    { "materia": "educazione-fisica", "testo": "Le linee dei campi sportivi (il cerchio di centrocampo, le aree) si tracciano con le stesse regole della geometria: un centro, un raggio, linee perpendicolari." }
+  ],
+  "glossario": [
+    { "it": "riga", "en": "ruler / straightedge" },
+    { "it": "compasso", "en": "compass" },
+    { "it": "squadra", "en": "set square" },
+    { "it": "goniometro", "en": "protractor" },
+    { "it": "matita", "en": "pencil" },
+    { "it": "circonferenza", "en": "circle / circumference" },
+    { "it": "raggio", "en": "radius" },
+    { "it": "segmento", "en": "line segment" },
+    { "it": "perpendicolare", "en": "perpendicular" },
+    { "it": "esagono", "en": "hexagon" }
+  ],
+  "timbro": { "simbolo": "compasso" }
+}

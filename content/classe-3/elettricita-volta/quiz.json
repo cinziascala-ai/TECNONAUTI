@@ -1,0 +1,83 @@
+// Prova finale: L'elettricità
+{
+  "titolo": "Prova finale: l'elettricità",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "In che anno Alessandro Volta annunciò l'invenzione della pila?",
+      "opzioni": ["1492", "1800", "1861", "1946"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Nei metalli la corrente elettrica è un movimento ordinato di elettroni.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Qual è l'unità di misura della tensione elettrica?",
+      "opzioni": ["L'ampere", "Il volt", "L'ohm", "Il watt"],
+      "corretta": 1
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni grandezza alla sua unità di misura.",
+      "coppie": [
+        { "sinistra": "Tensione", "destra": "volt (V)" },
+        { "sinistra": "Intensità di corrente", "destra": "ampere (A)" },
+        { "sinistra": "Resistenza", "destra": "ohm (Ω)" },
+        { "sinistra": "Potenza", "destra": "watt (W)" }
+      ]
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine i passi per costruire un circuito con interruttore.",
+      "elementi": [
+        "Preparo la pila, la lampadina, l'interruttore e i fili",
+        "Collego il polo + della pila all'interruttore",
+        "Collego l'interruttore alla lampadina",
+        "Collego la lampadina al polo − della pila",
+        "Chiudo l'interruttore: la lampadina si accende"
+      ]
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "In un circuito in [[serie]] la corrente ha una sola strada; in un circuito in [[parallelo]] ci sono più rami.",
+      "banca": true,
+      "distrattori": ["cortocircuito", "alternata"]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Se in un circuito in serie si svita una lampadina, le altre restano accese.",
+      "corretta": false,
+      "spiegazione": "In serie la corrente ha una sola strada: se si interrompe, si spengono tutte."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di questi materiali è un isolante?",
+      "opzioni": ["Rame", "Alluminio", "Gomma", "Grafite"],
+      "corretta": 2
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Una lampadina con resistenza 4 Ω è collegata a una tensione di 12 V. Quanta corrente passa?",
+      "opzioni": ["48 A", "3 A", "8 A", "16 A"],
+      "corretta": 1,
+      "spiegazione": "Per la legge di Ohm: I = V : R = 12 : 4 = 3 A."
+    },
+    {
+      "tipo": "trascina-immagine",
+      "domanda": "Indica i componenti del circuito.",
+      "figura": "circuito-semplice",
+      "etichette": [
+        { "testo": "Pila", "x": 15, "y": 53 },
+        { "testo": "Lampadina", "x": 50, "y": 14 },
+        { "testo": "Interruttore", "x": 48, "y": 86 },
+        { "testo": "Resistore", "x": 88, "y": 52 }
+      ]
+    }
+  ]
+}

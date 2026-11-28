@@ -128,8 +128,11 @@ export function ScenaDiRiserva({ simbolo }: { simbolo: string }) {
               </g>
             ))}
             <path d="M455 300 Q560 250 640 330" fill="none" stroke="#b5532d" strokeWidth="5" />
-            <circle cx="660" cy="470" r="40" fill="#fff3c4" />
-            <path d="M640 510 H680 V530 H640Z" fill="#9a9a9a" />
+            {/* bottiglia di Leida */}
+            <path d="M630 520 V430 Q630 410 650 410 H690 Q710 410 710 430 V520 Z" fill="#cfe2ee" opacity="0.9" />
+            <path d="M630 520 V470 H710 V520 Z" fill="#b0b7bf" />
+            <path d="M670 410 V370" fill="none" />
+            <circle cx="670" cy="362" r="10" fill="#b0b7bf" />
           </g>
           <defs>
             <filter id="scena-acq">

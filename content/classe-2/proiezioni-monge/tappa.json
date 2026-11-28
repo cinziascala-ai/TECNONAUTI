@@ -1,0 +1,86 @@
+// Tappa: Le proiezioni ortogonali – Parigi, fine Settecento (classe seconda, disegno)
+{
+  "id": "proiezioni-monge",
+  "titolo": "Le proiezioni ortogonali",
+  "sottotitolo": "Il metodo di Gaspard Monge",
+  "descrizione": "A Parigi, con Gaspard Monge, scopri come disegnare un oggetto a tre dimensioni su un foglio piatto: il triedro, le tre viste, il ribaltamento dei piani.",
+  "classe": 2,
+  "area": "disegno",
+  "ordine": 10,
+  "luogo": { "nome": "Parigi", "paese": "Francia", "lat": 48.8566, "lon": 2.3522 },
+  "epoca": { "etichetta": "Fine del Settecento", "anno": 1795 },
+  "outfit": "settecento",
+  "guida": {
+    "nome": "Gaspard Monge",
+    "ruolo": "Matematico e ingegnere",
+    "immagine": "guida-monge.png",
+    "storico": true,
+    "aspetto": { "pelle": "#eebd9a", "capelliForma": "corti", "capelliColore": "#d8d2c4" }
+  },
+  "visibileStudenti": true,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Parigi, 1795. Dopo la Rivoluzione si aprono nuove scuole: la Francia ha bisogno di ingegneri, costruttori e insegnanti." },
+      { "chi": "guida", "testo": "Bonjour, {nome}! Sono Gaspard Monge. Ho messo a punto un metodo per disegnare qualunque oggetto in modo esatto, così che chiunque possa costruirlo leggendo il disegno." },
+      { "chi": "avatar", "testo": "Disegnare un oggetto a tre dimensioni su un foglio piatto? Come si fa?" },
+      { "chi": "guida", "testo": "Immagina di metterlo nell'angolo di una stanza: la parete di fronte, il pavimento e la parete di lato. Su ognuna disegniamo la sua «ombra» perfettamente dritta: sono le proiezioni ortogonali." },
+      { "chi": "narratore", "testo": "Esplora la città, poi entra nel laboratorio 3D e fai ruotare i solidi." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 18, "y": 55, "etichetta": "Il cantiere", "sezione": "perche-servono-le-proiezioni" },
+    { "x": 50, "y": 36, "etichetta": "La scuola di Monge", "sezione": "gaspard-monge-e-la-geometria-descrittiva" },
+    { "x": 85, "y": 52, "etichetta": "L'angolo del palazzo", "sezione": "il-triedro-pv-po-pl" },
+    { "x": 50, "y": 82, "etichetta": "La Senna", "sezione": "il-ribaltamento-dei-piani" }
+  ],
+  "attivita": [
+    {
+      "tipo": "solido-3d",
+      "ruolo": "esperimento",
+      "titolo": "Il laboratorio 3D di Monge",
+      "consegna": "Scegli un solido e fallo ruotare: guarda come cambiano le sue proiezioni sui tre piani. Poi ribalta i piani e confronta con le tre viste sul foglio.",
+      "solidi": ["cubo", "parallelepipedo", "prisma-triangolare", "prisma-esagonale", "piramide-quadrata", "cilindro", "cono", "casetta"],
+      "ribaltamento": true
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "gioco",
+      "titolo": "Il memory delle proiezioni",
+      "consegna": "Trova le coppie: sigla o simbolo da una parte, significato dall'altra.",
+      "coppie": [
+        { "a": "PV", "b": "Piano verticale: vista di fronte" },
+        { "a": "PO", "b": "Piano orizzontale: vista dall'alto" },
+        { "a": "PL", "b": "Piano laterale: vista da sinistra" },
+        { "a": "LT", "b": "Linea di terra: dove si incontrano PV e PO" },
+        { "a": "Linea tratteggiata", "b": "Spigolo nascosto" },
+        { "a": "Linea tratto-punto", "b": "Asse di simmetria" },
+        { "a": "Scala 1:2", "b": "Disegno grande la metà del vero" },
+        { "a": "Scala 2:1", "b": "Disegno grande il doppio del vero" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Il metodo di Monge nacque per un problema militare: progettare le fortificazioni in modo che i soldati all'interno fossero al riparo dai tiri nemici. Per alcuni anni fu tenuto segreto.",
+    "Ancora oggi i programmi di disegno al computer (CAD) mostrano gli oggetti con le stesse viste ortogonali inventate da Monge: fronte, alto, lato.",
+    "In Europa la vista dall'alto si disegna sotto la vista di fronte (metodo europeo); negli Stati Uniti si usa spesso la disposizione opposta (metodo americano). Sui disegni tecnici un piccolo simbolo indica quale metodo è stato usato."
+  ],
+  "ponti": [
+    { "materia": "storia", "testo": "Monge visse gli anni della Rivoluzione francese e di Napoleone. Contribuì alla fondazione dell'École polytechnique di Parigi (1794), una scuola per ingegneri ancora oggi famosa." },
+    { "materia": "matematica", "testo": "Proiettare significa tracciare rette perpendicolari a un piano: le proprietà di perpendicolari e parallele studiate in geometria sono il cuore del metodo." },
+    { "materia": "arte", "testo": "Architetti e artisti usano pianta, prospetto e sezione per progettare edifici; la prospettiva, invece, mostra gli oggetti come li vede l'occhio." },
+    { "materia": "geografia", "testo": "Anche le carte geografiche sono «proiezioni»: rappresentano la superficie curva della Terra su un foglio piano." }
+  ],
+  "glossario": [
+    { "it": "proiezione", "en": "projection" },
+    { "it": "vista frontale (prospetto)", "en": "front view" },
+    { "it": "vista dall'alto (pianta)", "en": "top view" },
+    { "it": "vista laterale", "en": "side view" },
+    { "it": "piano", "en": "plane" },
+    { "it": "spigolo", "en": "edge" },
+    { "it": "linea nascosta", "en": "hidden line" },
+    { "it": "scala", "en": "scale" },
+    { "it": "quota", "en": "dimension" },
+    { "it": "solido", "en": "solid" }
+  ],
+  "timbro": { "simbolo": "cubo" }
+}
