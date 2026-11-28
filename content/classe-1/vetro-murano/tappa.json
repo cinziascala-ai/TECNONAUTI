@@ -1,0 +1,104 @@
+// Tappa: Il vetro – Murano, Rinascimento (classe prima, teoria)
+{
+  "id": "vetro-murano",
+  "titolo": "Il vetro",
+  "sottotitolo": "Dalla sabbia al cristallo",
+  "descrizione": "Nelle fornaci di Murano scopri come la sabbia diventa vetro, quali proprietà lo rendono speciale e perché si può riciclare all'infinito.",
+  "classe": 1,
+  "area": "teoria",
+  "ordine": 10,
+  "luogo": { "nome": "Murano", "citta": "Venezia", "paese": "Italia", "lat": 45.4586, "lon": 12.3522 },
+  "epoca": { "etichetta": "Rinascimento, metà del Quattrocento", "anno": 1455 },
+  "outfit": "rinascimento",
+  "guida": {
+    "nome": "Angelo Barovier",
+    "ruolo": "Maestro vetraio di Murano",
+    "immagine": "guida-barovier.png",
+    "storico": true,
+    "aspetto": { "pelle": "#e9c2a0", "capelliForma": "corti", "capelliColore": "#5a3a26" }
+  },
+  "visibileStudenti": true,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Murano, metà del Quattrocento. L'aria è calda e profuma di legna bruciata: qui, in mezzo alla laguna di Venezia, le fornaci non si spengono quasi mai." },
+      { "chi": "guida", "testo": "Benvenuto nella mia bottega, {nome}! Sono Angelo Barovier, maestro vetraio. Attento al calore: dentro la fornace il vetro diventa morbido come il miele." },
+      { "chi": "avatar", "testo": "Ma come fa la sabbia a diventare così trasparente?" },
+      { "chi": "guida", "testo": "Ci vogliono fuoco, pazienza e qualche segreto del mestiere. Io ho cercato a lungo il vetro più limpido di tutti: noi lo chiamiamo «cristallo». Vieni, ti mostro come lavoriamo." },
+      { "chi": "narratore", "testo": "Esplora la bottega: tocca i punti luminosi per scoprire i segreti del vetro." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 35, "y": 52, "etichetta": "La fornace", "sezione": "come-si-fa-il-vetro" },
+    { "x": 18, "y": 72, "etichetta": "Le materie prime", "sezione": "le-materie-prime" },
+    { "x": 67, "y": 44, "etichetta": "Il banco del vetraio", "sezione": "le-lavorazioni" },
+    { "x": 86, "y": 72, "etichetta": "La laguna", "sezione": "murano-l-isola-dei-vetrai" }
+  ],
+  "attivita": [
+    {
+      "tipo": "laboratorio-materiali",
+      "ruolo": "esperimento",
+      "titolo": "Il laboratorio dei materiali",
+      "consegna": "Confronta il vetro con altri materiali. Per ogni prova fai prima una previsione, poi verifica: galleggia? Conduce l'elettricità? È attratto dalla calamita?",
+      "prove": ["galleggia", "conduce", "magnetico"],
+      "materiali": [
+        { "id": "vetro", "nome": "Vetro", "colore": "#bfe0e6", "galleggia": false, "conduce": false, "magnetico": false, "spiegazione": "Il vetro è più denso dell'acqua, quindi affonda. È un ottimo isolante elettrico e la calamita non lo attira." },
+        { "id": "sughero", "nome": "Sughero", "colore": "#c9a77d", "galleggia": true, "conduce": false, "magnetico": false, "spiegazione": "Il sughero è pieno di minuscole cellette d'aria: è leggerissimo e galleggia." },
+        { "id": "ferro", "nome": "Chiodo di ferro", "colore": "#8f9399", "galleggia": false, "conduce": true, "magnetico": true, "spiegazione": "Il ferro è un metallo: conduce l'elettricità ed è attratto dalla calamita." },
+        { "id": "rame", "nome": "Filo di rame", "colore": "#c8743b", "galleggia": false, "conduce": true, "magnetico": false, "spiegazione": "Il rame conduce benissimo l'elettricità (per questo si usa nei cavi), ma la calamita non lo attira." },
+        { "id": "plastica", "nome": "Tappo di plastica", "colore": "#5b9bc0", "galleggia": true, "conduce": false, "magnetico": false, "spiegazione": "Molti tappi sono di polipropilene, una plastica più leggera dell'acqua. Le plastiche sono isolanti." },
+        { "id": "moneta", "nome": "Moneta da 1 centesimo", "colore": "#b8733f", "galleggia": false, "conduce": true, "magnetico": true, "spiegazione": "Sorpresa! Sembra di rame, ma dentro è di acciaio ricoperto di rame: per questo la calamita la attira." }
+      ]
+    },
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Dove lo butto?",
+      "consegna": "Metti ogni rifiuto nel contenitore giusto della raccolta differenziata. Attenzione: non tutto quello che sembra vetro va nella campana del vetro! Le regole e i colori possono cambiare da comune a comune.",
+      "categorie": [
+        { "id": "vetro", "nome": "Vetro", "colore": "verde" },
+        { "id": "carta", "nome": "Carta e cartone", "colore": "blu" },
+        { "id": "plastica", "nome": "Plastica e metalli", "colore": "giallo" },
+        { "id": "organico", "nome": "Organico", "colore": "marrone" },
+        { "id": "secco", "nome": "Indifferenziato", "colore": "grigio" }
+      ],
+      "oggetti": [
+        { "nome": "Bottiglia di vetro", "icona": "🍾", "categoria": "vetro", "spiegazione": "Le bottiglie di vetro si riciclano all'infinito." },
+        { "nome": "Vasetto della marmellata", "icona": "🫙", "categoria": "vetro", "spiegazione": "Vuoto e senza tappo: il tappo di metallo va con plastica e metalli." },
+        { "nome": "Tazza di ceramica rotta", "icona": "☕", "categoria": "secco", "spiegazione": "La ceramica fonde a temperature diverse dal vetro e rovina il vetro riciclato." },
+        { "nome": "Specchio rotto", "icona": "🪞", "categoria": "secco", "spiegazione": "Lo specchio ha uno strato di metallo sul retro: non va nel vetro." },
+        { "nome": "Pirofila da forno in vetro", "icona": "🥘", "categoria": "secco", "spiegazione": "Il vetro resistente al calore ha una composizione diversa e non si ricicla con le bottiglie." },
+        { "nome": "Giornale", "icona": "📰", "categoria": "carta" },
+        { "nome": "Scatola di cartone", "icona": "📦", "categoria": "carta" },
+        { "nome": "Lattina di alluminio", "icona": "🥫", "categoria": "plastica" },
+        { "nome": "Bottiglia di plastica", "icona": "🧴", "categoria": "plastica" },
+        { "nome": "Buccia di banana", "icona": "🍌", "categoria": "organico" },
+        { "nome": "Torsolo di mela", "icona": "🍎", "categoria": "organico" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Il vetro esiste anche in natura: l'**ossidiana** è un vetro vulcanico, nato dalla lava raffreddata molto in fretta. Gli uomini preistorici la usavano per fare punte di freccia taglienti.",
+    "Un pezzo di vetro può essere fuso e rifatto infinite volte senza perdere qualità: la bottiglia che butti oggi potrebbe tornare sulla tua tavola come un vasetto nuovo.",
+    "Le fibre ottiche, sottili come un capello, sono fatte di vetro purissimo: portano internet sotto gli oceani con impulsi di luce."
+  ],
+  "ponti": [
+    { "materia": "storia", "testo": "La Repubblica di Venezia (la «Serenissima») proteggeva i segreti dei suoi vetrai: era vietato portare l'arte del vetro fuori dalla Repubblica." },
+    { "materia": "scienze", "testo": "Il vetro è un solido **amorfo**: le sue particelle sono disordinate come in un liquido, ma ferme come in un solido." },
+    { "materia": "arte", "testo": "Le grandi vetrate colorate delle cattedrali gotiche e le tessere dei mosaici sono fatte di vetro colorato con ossidi di metalli." },
+    { "materia": "educazione-civica", "testo": "Agenda 2030, obiettivo 12 «Consumo e produzione responsabili»: riciclare il vetro fa risparmiare materie prime ed energia." },
+    { "materia": "geografia", "testo": "Murano è un gruppo di piccole isole della laguna di Venezia, collegate da ponti, a nord del centro storico." }
+  ],
+  "glossario": [
+    { "it": "vetro", "en": "glass" },
+    { "it": "sabbia", "en": "sand" },
+    { "it": "fornace", "en": "furnace" },
+    { "it": "soffiare", "en": "to blow" },
+    { "it": "fondere", "en": "to melt" },
+    { "it": "trasparente", "en": "transparent" },
+    { "it": "fragile", "en": "brittle / fragile" },
+    { "it": "bottiglia", "en": "bottle" },
+    { "it": "riciclare", "en": "to recycle", "definizione": "trasformare un rifiuto in nuova materia prima" },
+    { "it": "specchio", "en": "mirror" }
+  ],
+  "timbro": { "simbolo": "vetro" }
+}

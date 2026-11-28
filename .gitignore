@@ -10,3 +10,4 @@ src/generato/
 Thumbs.db
 .vscode/
 .claude/settings.local.json
+*.tsbuildinfo

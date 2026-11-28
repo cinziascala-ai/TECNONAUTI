@@ -1,0 +1,83 @@
+// Prova finale: Il vetro
+{
+  "titolo": "Prova finale: il vetro",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Qual è la materia prima principale del vetro?",
+      "opzioni": ["L'argilla", "La sabbia silicea", "Il legno", "Il petrolio"],
+      "corretta": 1,
+      "spiegazione": "La sabbia silicea (silice) è circa il 70% della miscela del vetro comune."
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Il vetro si può riciclare infinite volte senza perdere qualità.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché nel 1291 le fornaci di Venezia furono trasferite a Murano?",
+      "opzioni": ["Per il rischio di incendi in città", "Perché a Murano c'era più sabbia", "Per avvicinarle alle montagne", "Perché a Venezia era vietato lavorare"],
+      "corretta": 0,
+      "spiegazione": "Le fornaci erano sempre accese e Venezia aveva molte costruzioni in legno."
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni lavorazione al prodotto che si ottiene.",
+      "coppie": [
+        { "sinistra": "Soffiatura", "destra": "Bicchieri e vasi" },
+        { "sinistra": "Vetro float", "destra": "Lastre per finestre" },
+        { "sinistra": "Filatura", "destra": "Fibre ottiche e lana di vetro" },
+        { "sinistra": "Pressatura", "destra": "Piatti e blocchi stampati" }
+      ]
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine le fasi della produzione del vetro.",
+      "elementi": [
+        "Preparazione della miscela di materie prime",
+        "Fusione nel forno a circa 1500 °C",
+        "Formatura dell'oggetto",
+        "Ricottura: raffreddamento lento"
+      ]
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Il vetro è un solido [[amorfo]]: le sue particelle non sono ordinate come in un [[cristallo]].",
+      "banca": true,
+      "distrattori": ["metallo", "liquido", "magnetico"]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Una tazza di ceramica rotta si può gettare nella raccolta del vetro.",
+      "corretta": false,
+      "spiegazione": "La ceramica fonde a una temperatura diversa e rovina il vetro riciclato."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di queste proprietà NON appartiene al vetro comune?",
+      "opzioni": ["Trasparenza", "Durezza", "Fragilità", "Buona conducibilità elettrica"],
+      "corretta": 3,
+      "spiegazione": "Il vetro è un isolante elettrico."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché il vetro dei parabrezza delle auto, se si rompe, non si sparge in schegge?",
+      "opzioni": ["Perché è di plastica", "Perché è stratificato: due lastre incollate a un foglio di plastica", "Perché è molto sottile", "Perché è colorato"],
+      "corretta": 1
+    },
+    {
+      "tipo": "trascina-immagine",
+      "domanda": "Indica le parti della fornace del vetraio.",
+      "figura": "fornace",
+      "etichette": [
+        { "testo": "Cupola in mattoni", "x": 30, "y": 52 },
+        { "testo": "Bocca con il vetro fuso", "x": 50, "y": 80 },
+        { "testo": "Canna da soffio", "x": 86, "y": 28 }
+      ]
+    }
+  ]
+}
