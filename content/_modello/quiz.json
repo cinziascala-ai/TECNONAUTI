@@ -1,0 +1,65 @@
+// =====================================================================
+//  PROVA FINALE MODELLO – un esempio per ogni tipo di domanda
+//  "punti" (facoltativo, predefinito 1) e "spiegazione" (facoltativa) valgono per tutte.
+// =====================================================================
+{
+  "titolo": "Prova finale",
+  // Percentuale minima per superare la prova e ottenere il timbro
+  "soglia": 60,
+  // true = le domande compaiono in ordine casuale
+  "mescola": true,
+  "domande": [
+    {
+      // SCELTA MULTIPLA: "corretta" è il numero dell'opzione giusta, contando da 0
+      // (la prima opzione è 0, la seconda è 1, la terza è 2…)
+      "tipo": "scelta-multipla",
+      "domanda": "Testo della domanda?",
+      "opzioni": ["Risposta A", "Risposta B (giusta)", "Risposta C"],
+      "corretta": 1,
+      "spiegazione": "Perché la risposta B è giusta."
+    },
+    {
+      // VERO O FALSO: "corretta" è true (vero) oppure false (falso), senza virgolette
+      "tipo": "vero-falso",
+      "domanda": "Un'affermazione da giudicare.",
+      "corretta": true
+    },
+    {
+      // ABBINAMENTO: scrivete le coppie giuste; l'app mescola la colonna di destra
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni elemento al suo significato.",
+      "coppie": [
+        { "sinistra": "Primo", "destra": "Significato del primo" },
+        { "sinistra": "Secondo", "destra": "Significato del secondo" }
+      ]
+    },
+    {
+      // ORDINAMENTO: scrivete gli elementi NELL'ORDINE GIUSTO; l'app li mescola
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine le fasi.",
+      "elementi": ["Prima fase", "Seconda fase", "Terza fase"]
+    },
+    {
+      // COMPLETAMENTO: le parole da indovinare vanno tra [[doppie parentesi quadre]].
+      // Più risposte accettate: [[vetro|cristallo]]. "banca": true mostra le parole tra cui scegliere;
+      // "distrattori" sono parole sbagliate aggiunte alla banca.
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Il [[legno]] si ricava dagli [[alberi]].",
+      "banca": true,
+      "distrattori": ["sassi", "metalli"]
+    },
+    {
+      // TRASCINA SULL'IMMAGINE: x e y sono la posizione giusta di ogni etichetta, in percentuale.
+      // Usate "immagine": "nome-file.png" (nella cartella immagini/) oppure uno schema pronto con
+      // "figura": triedro, pila-volta, circuito-semplice, fornace, compasso
+      "tipo": "trascina-immagine",
+      "domanda": "Indica le parti del compasso.",
+      "figura": "compasso",
+      "etichette": [
+        { "testo": "Testina", "x": 50, "y": 7 },
+        { "testo": "Mina", "x": 71, "y": 95 }
+      ]
+    }
+  ]
+}

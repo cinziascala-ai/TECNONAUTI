@@ -1,0 +1,129 @@
+// =====================================================================
+//  TAPPA MODELLO – da copiare per crearne una nuova
+//  1. Copia tutta la cartella "_modello" dentro "classe-1", "classe-2" o "classe-3"
+//  2. Rinomina la cartella con l'id della tappa (minuscole e trattini, es. "legno-cadore")
+//  3. Modifica i campi qui sotto. Le righe che iniziano con // sono commenti: puoi lasciarle o cancellarle.
+//  Regole: i testi vanno tra virgolette dritte "…", tra un campo e l'altro ci vuole la virgola,
+//  true/false e i numeri si scrivono SENZA virgolette.
+// =====================================================================
+{
+  // Deve essere uguale al nome della cartella
+  "id": "modello",
+  "titolo": "Titolo della tappa",
+  // Facoltativo: compare sotto il titolo
+  "sottotitolo": "Un sottotitolo breve",
+  // Una o due frasi per la scheda sulla mappa
+  "descrizione": "Breve descrizione di che cosa si impara in questa tappa.",
+  // 1, 2 oppure 3 (deve corrispondere alla cartella classe-1, classe-2, classe-3)
+  "classe": 1,
+  // "teoria" oppure "disegno"
+  "area": "teoria",
+  // Ordine nella mappa e negli elenchi (numeri più piccoli prima)
+  "ordine": 100,
+
+  // Il luogo: latitudine e longitudine si trovano su qualunque atlante (Nord e Est positivi)
+  "luogo": {
+    "nome": "Nome del luogo",
+    "citta": "Città (facoltativo)",
+    "paese": "Italia",
+    "lat": 41.9,
+    "lon": 12.5
+    // Facoltativo, solo se usate un'immagine della mappa disegnata a mano:
+    // "mappa": { "x": 52, "y": 30 }   (posizione in percentuale da sinistra e dall'alto)
+  },
+
+  // L'epoca: "anno" è un numero; per gli anni avanti Cristo usate il meno, es. -300
+  "epoca": { "etichetta": "Rinascimento, XV secolo", "anno": 1450 },
+
+  // Il costume dell'avatar. Disponibili: contemporaneo-laboratorio, rinascimento,
+  // grecia-antica, settecento, ottocento
+  "outfit": "contemporaneo-laboratorio",
+
+  // Personaggio guida (facoltativo: se non serve, cancellate tutto il blocco "guida")
+  "guida": {
+    "nome": "Nome Cognome",
+    "ruolo": "Inventore",
+    // Immagine nella cartella immagini/ (se manca, l'app disegna il personaggio da sola)
+    "immagine": "guida-cognome.png",
+    // true = personaggio storico reale; false = personaggio inventato
+    "storico": true,
+    // Aspetto del personaggio disegnato dall'app (tutto facoltativo)
+    "aspetto": { "pelle": "#eebd9a", "capelliForma": "corti", "capelliColore": "#8c8c8c", "barba": false }
+  },
+
+  // true = gli studenti vedono la tappa; false = è nascosta (il docente la vede sempre)
+  "visibileStudenti": false,
+  // Facoltativo: con "visibileStudenti": false, la tappa compare da questa data (anno-mese-giorno)
+  "dataSblocco": "2027-01-31",
+
+  // Dialogo all'arrivo. "chi" può essere: "narratore", "guida", "avatar".
+  // {nome} viene sostituito con il nome dell'avatar dello studente.
+  // Audio registrato facoltativo: mettete i file audio/dialogo-1.mp3, dialogo-2.mp3… (uno per battuta)
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Dove siamo e in che anno." },
+      { "chi": "guida", "testo": "Benvenuto, {nome}! Io sono…" },
+      { "chi": "avatar", "testo": "Una domanda curiosa dello studente." },
+      { "chi": "guida", "testo": "La risposta che introduce l'argomento." }
+    ]
+  },
+
+  // Punti da toccare nella scena. x e y sono percentuali (0 = sinistra/alto, 100 = destra/basso).
+  // "sezione" è il titolo di un capitolo di teoria.md (quello che inizia con ##) scritto
+  // in minuscolo, senza accenti, con i trattini al posto di spazi e apostrofi.
+  // Esempio: "## Le proprietà del legno" → "le-proprieta-del-legno"
+  "esplorazione": [
+    { "x": 30, "y": 50, "etichetta": "Un oggetto della scena", "sezione": "primo-capitolo" },
+    { "x": 70, "y": 40, "etichetta": "Un altro oggetto", "sezione": "secondo-capitolo" }
+  ],
+
+  // Esperimenti e giochi. "ruolo": "esperimento" oppure "gioco".
+  // Tipi disponibili: smista, memory, laboratorio-materiali, circuito-elettrico,
+  // costruzione-geometrica, solido-3d (vedi la guida COME-AGGIUNGERE-CONTENUTI.md)
+  "attivita": [
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Classifica i materiali",
+      "consegna": "Metti ogni oggetto nella categoria giusta.",
+      // colori possibili: verde, blu, giallo, grigio, marrone, rosso, bianco, viola, arancione, azzurro
+      "categorie": [
+        { "id": "naturali", "nome": "Materiali naturali", "colore": "verde" },
+        { "id": "artificiali", "nome": "Materiali artificiali", "colore": "blu" }
+      ],
+      "oggetti": [
+        { "nome": "Legno", "icona": "🪵", "categoria": "naturali", "spiegazione": "Si ricava dagli alberi." },
+        { "nome": "Plastica", "categoria": "artificiali" }
+      ]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "esperimento",
+      "titolo": "Il memory",
+      "consegna": "Trova le coppie.",
+      "coppie": [
+        { "a": "Parola", "b": "Significato" },
+        { "a": "Altra parola", "b": "Altro significato" }
+      ]
+    }
+  ],
+
+  // Box "Lo sapevi?" (si può usare il **grassetto**)
+  "curiosita": [
+    "Una curiosità sorprendente."
+  ],
+
+  // Ponti con le altre materie. Materie: storia, geografia, scienze, matematica, arte,
+  // italiano, inglese, musica, educazione-civica, educazione-fisica
+  "ponti": [
+    { "materia": "storia", "testo": "Il collegamento con la storia." }
+  ],
+
+  // Glossario italiano-inglese (CLIL). "definizione" è facoltativa.
+  "glossario": [
+    { "it": "legno", "en": "wood", "definizione": "materiale che si ricava dal fusto degli alberi" }
+  ],
+
+  // Timbro del passaporto. Simboli: vetro, compasso, cubo, fulmine, ingranaggio, foglia, casa, stella
+  "timbro": { "simbolo": "stella" }
+}
