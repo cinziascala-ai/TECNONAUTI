@@ -35,6 +35,17 @@ const guida = z
     ruolo: testo.optional(),
     immagine: nomeFile.optional(), // es. "guida-volta.png" nella cartella immagini
     storico: z.boolean().default(true), // true = personaggio storico reale
+    // aspetto del personaggio disegnato dall'app (se manca l'immagine)
+    aspetto: z
+      .object({
+        pelle: testo.optional(),
+        capelliForma: z.enum(['corti', 'ricci', 'lunghi', 'raccolti', 'caschetto', 'rasati']).optional(),
+        capelliColore: testo.optional(),
+        occhiali: z.enum(['nessuno', 'tondi', 'rettangolari']).optional(),
+        taglio: z.enum(['pantaloni', 'veste']).optional(),
+      })
+      .strict()
+      .optional(),
   })
   .strict();
 

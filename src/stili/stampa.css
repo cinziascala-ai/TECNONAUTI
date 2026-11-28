@@ -1,0 +1,25 @@
+/* Stampa e "Salva come PDF" delle schede di teoria (completa e versione studio). */
+@media print {
+  @page { size: A4; margin: 16mm 14mm 18mm; }
+  html { font-size: 11pt !important; }
+  body { background: #fff !important; color: #000; }
+  .testata, .nav-mobile, .piede, .passi, .tappa-piede, .non-stampare, .leggi-pulsante, .toast-contenitore, .tappa-testa, .salta-link, .mappa-testo summary { display: none !important; }
+  main { padding: 0 !important; }
+  .contenitore { max-width: none; padding: 0; }
+  .scheda, .foglio { box-shadow: none !important; border: none !important; padding: 0 !important; background: none !important; max-width: none; }
+  .intestazione-stampa { display: block; border-bottom: 2px solid #000; margin-bottom: 8mm; padding-bottom: 2mm; }
+  .intestazione-stampa p { margin: 0; font-size: 9pt; text-transform: uppercase; letter-spacing: 0.08em; color: #444; }
+  .intestazione-stampa h1 { margin: 1mm 0 0; font-size: 20pt; }
+  h2 { font-size: 15pt; break-after: avoid; }
+  h3 { font-size: 12.5pt; break-after: avoid; }
+  p, li { orphans: 3; widows: 3; }
+  .box { break-inside: avoid; border-width: 1.2pt; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .mappa-concettuale-scorri { overflow: visible; }
+  .mappa-concettuale svg { max-width: 100% !important; width: 100% !important; }
+  .figura-teoria { break-inside: avoid; }
+  .figura-teoria img { max-height: 90mm; object-fit: contain; }
+  table { break-inside: auto; }
+  tr { break-inside: avoid; }
+  a { color: #000; text-decoration: none; }
+  ::highlight(lettura) { background: none; }
+}
