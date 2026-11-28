@@ -1,0 +1,17 @@
+{
+  "nomeApp": "Tecnonauti",
+  "nomeBreve": "Tecnonauti",
+  "sottotitolo": "Viaggi nello spazio e nel tempo della Tecnologia",
+  "descrizione": "App didattica di Tecnologia per la scuola secondaria di primo grado.",
+  "pinDocente": "2468",
+  "urlScriptRisultati": "",
+  "chiaveControllo": "cambia-questa-frase-segreta",
+  "mappaImmagine": {
+    "lonMin": -180,
+    "lonMax": 180,
+    "latMin": -60,
+    "latMax": 80
+  },
+  "coloreTema": "#c8643b",
+  "coloreSfondo": "#f6efe2"
+}

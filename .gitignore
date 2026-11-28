@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dev-dist/
+# File generati automaticamente dallo script delle immagini
+public/generato/
+public/icone/
+src/generato/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.claude/settings.local.json
