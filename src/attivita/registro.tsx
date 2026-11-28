@@ -1,0 +1,76 @@
+// Registro dei giochi e degli esperimenti: ogni "tipo" di tappa.json corrisponde a un componente.
+// Per aggiungere un nuovo tipo: schema in src/contenuti/schemi.ts + componente qui.
+import { lazy, Suspense, useRef, type ComponentType, type LazyExoticComponent } from 'react';
+import type { Attivita } from '../contenuti/schemi';
+import { T, fmt } from '../config';
+import { premi } from '../contenuti/carica';
+import { PulsanteLeggi } from '../componenti/PulsanteLeggi';
+import { BarrieraErrori } from '../componenti/BarrieraErrori';
+import { Icona } from '../componenti/Icone';
+import { segnaAttivita, useProgressi } from '../stato/progressi';
+import { useLim } from '../stato/usi';
+import { mostraAvviso } from '../componenti/Avvisi';
+
+export interface PropsAttivita<A extends Attivita = Attivita> {
+  attivita: A;
+  /** da chiamare quando l'attività è stata svolta */
+  onCompletata: () => void;
+  lim: boolean;
+  chiaveTappa: string;
+}
+
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+const COMPONENTI: Record<Attivita['tipo'], LazyExoticComponent<ComponentType<PropsAttivita<any>>>> = {
+  smista: lazy(() => import('./Smista')),
+  memory: lazy(() => import('./Memory')),
+  'laboratorio-materiali': lazy(() => import('./LaboratorioMateriali')),
+  'circuito-elettrico': lazy(() => import('./circuito/CircuitoElettrico')),
+  'costruzione-geometrica': lazy(() => import('./costruzione/CostruzioneGeometrica')),
+  'solido-3d': lazy(() => import('./solido/Solido3D')),
+};
+
+export function VistaAttivita({ attivita, indice, chiaveTappa }: { attivita: Attivita; indice: number; chiaveTappa: string }) {
+  const Componente = COMPONENTI[attivita.tipo];
+  const lim = useLim();
+  const completata = useProgressi((s) => s.tappe[chiaveTappa]?.attivita.includes(indice) ?? false);
+  const refConsegna = useRef<HTMLDivElement>(null);
+  const completa = () => {
+    if (!completata) mostraAvviso(fmt(T.attivita.completata, { xp: premi.punti.attivita }), 'stella');
+    segnaAttivita(chiaveTappa, indice);
+  };
+  return (
+    <section className="attivita scheda" aria-labelledby={`att-${indice}`}>
+      <header className="attivita-testa">
+        <div className="riga-spazio">
+          <h2 id={`att-${indice}`}>{attivita.titolo}</h2>
+          {completata && (
+            <span className="chip chip-ok">
+              <Icona nome="check" dimensione={14} /> {T.attivita.fatto}
+            </span>
+          )}
+        </div>
+        <div className="riga attivita-consegna">
+          <div ref={refConsegna} className="leggibile-contenitore">
+            <p className="leggibile">{attivita.consegna}</p>
+          </div>
+          <PulsanteLeggi bersaglio={refConsegna} piccolo id={`consegna-${indice}`} />
+        </div>
+      </header>
+      <BarrieraErrori compatta>
+        <Suspense fallback={<p className="tenue">{attivita.tipo === 'solido-3d' ? T.attivita.caricamento3d : T.generale.caricamento}</p>}>
+          <Componente attivita={attivita} onCompletata={completa} lim={lim} chiaveTappa={chiaveTappa} />
+        </Suspense>
+      </BarrieraErrori>
+    </section>
+  );
+}
+
+/** Mescola un elenco (copia). */
+export function mescola<T>(elenco: T[]): T[] {
+  const a = [...elenco];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
