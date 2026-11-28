@@ -1,0 +1,314 @@
+# Come aggiungere e modificare i contenuti
+
+Questa guida è per docenti che **non programmano**. Tutti i contenuti dell'app stanno nella cartella `content`: per cambiarli non serve toccare il codice. Si può lavorare **direttamente dal sito di GitHub**, dal browser.
+
+---
+
+## 1. Come è fatta una tappa
+
+Ogni tappa è una cartella dentro `content/classe-1`, `content/classe-2` o `content/classe-3`:
+
+```
+content/classe-1/vetro-murano/
+├── tappa.json      informazioni della tappa, dialogo, attività, curiosità, ponti, glossario
+├── teoria.md       la scheda di teoria
+├── quiz.json       la prova finale
+├── immagini/       sfondo.png, guida-….png, illustrazioni della teoria
+└── audio/          (facoltativo) letture registrate
+```
+
+Il nome della cartella è l'**id** della tappa: solo lettere minuscole, numeri e trattini (es. `legno-cadore`).
+
+La cartella `content/_modello` contiene una tappa di esempio con **tutti i campi spiegati**: è il punto di partenza.
+
+### Le regole dei file .json
+
+I file `.json` hanno regole precise. L'app vi avvisa se qualcosa non va, ma è utile conoscerle:
+
+- i testi vanno tra **virgolette dritte** `"…"` (attenzione: copiando da Word spesso arrivano quelle curve `“…”`, che non vanno bene);
+- tra un campo e l'altro, e tra un elemento e l'altro di un elenco, ci vuole la **virgola**;
+- `true`, `false` e i numeri si scrivono **senza virgolette**;
+- i numeri decimali usano il **punto**: `45.43`;
+- le righe che iniziano con `//` sono **commenti**: l'app li ignora.
+
+---
+
+## 2. Lavorare dal sito di GitHub
+
+1. Entrate nel repository su [github.com](https://github.com) con il vostro account.
+2. Aprite le cartelle cliccandoci sopra (per esempio `content` → `classe-1` → `vetro-murano`).
+3. **Per modificare un file**: apritelo e cliccate sulla **matita** (✏️ «Edit this file») in alto a destra.
+4. Fate le modifiche nel riquadro.
+5. Cliccate il pulsante verde **«Commit changes…»**, scrivete una breve descrizione (es. «Aggiunta curiosità sul vetro») e confermate con **«Commit changes»**.
+6. Dopo circa **2 minuti** il sito pubblicato si aggiorna da solo. Per vedere lo stato andate nella scheda **Actions**: un pallino verde ✓ vuol dire che è tutto a posto.
+
+> Se l'app è installata su un telefono, per vedere le novità può essere necessario chiuderla e riaprirla.
+
+---
+
+## 3. Creare una tappa nuova
+
+Dal sito di GitHub non si può copiare una cartella intera, ma si possono creare i file uno alla volta:
+
+1. Aprite `content/_modello/tappa.json`, cliccate sull'icona **«Copy raw file»** (due quadratini) per copiare tutto il testo.
+2. Andate nella cartella della classe (es. `content/classe-1`) e scegliete **«Add file» → «Create new file»**.
+3. Nel nome del file scrivete `nome-della-tappa/tappa.json`: scrivendo la barra `/` GitHub crea la cartella.
+4. Incollate il testo e modificatelo: **cambiate `"id"`** mettendo lo stesso nome della cartella, e la `"classe"`.
+5. Fate **Commit changes**.
+6. Ripetete con `teoria.md` e `quiz.json` (copiandoli da `_modello`).
+
+Consiglio: tenete `"visibileStudenti": false` finché la tappa non è pronta. Voi la vedrete comunque in modalità docente.
+
+### I campi principali di tappa.json
+
+| Campo | Che cosa è |
+|---|---|
+| `titolo`, `sottotitolo`, `descrizione` | i testi della scheda sulla mappa |
+| `classe` | 1, 2 o 3 |
+| `area` | `"teoria"` oppure `"disegno"` |
+| `luogo` | nome, paese, latitudine (`lat`) e longitudine (`lon`) per il segnaposto sulla mappa |
+| `epoca` | `etichetta` (testo) e `anno` (numero; avanti Cristo con il meno, es. `-300`) |
+| `outfit` | il costume dell'avatar: `contemporaneo-laboratorio`, `rinascimento`, `grecia-antica`, `settecento`, `ottocento` |
+| `guida` | il personaggio guida (facoltativo); `storico: true` mostra la nota «il dialogo è una ricostruzione» |
+| `arrivo.dialogo` | le battute del dialogo; `chi` è `narratore`, `guida` o `avatar`; `{nome}` diventa il nome dell'avatar |
+| `esplorazione` | i punti da toccare nella scena (vedi sotto) |
+| `attivita` | esperimenti e giochi (vedi il paragrafo 6) |
+| `curiosita` | i box «Lo sapevi?» |
+| `ponti` | collegamenti con le altre materie |
+| `glossario` | le parole italiano–inglese |
+| `timbro` | il simbolo del timbro: `vetro`, `compasso`, `cubo`, `fulmine`, `ingranaggio`, `foglia`, `casa`, `stella` |
+
+### I punti da esplorare
+
+Ogni punto ha una posizione `x` e `y` in **percentuale** sulla scena (`x`: 0 = bordo sinistro, 100 = bordo destro; `y`: 0 = in alto, 100 = in basso) e apre un **capitolo** della teoria.
+
+Il capitolo si indica con il suo titolo (quello con `##` in teoria.md) scritto **in minuscolo, senza accenti, con i trattini** al posto di spazi e apostrofi:
+
+- `## Le proprietà del vetro` → `"le-proprieta-del-vetro"`
+- `## Murano: l'isola dei vetrai` → `"murano-l-isola-dei-vetrai"`
+
+Se sbagliate, l'area docente vi indica quali capitoli esistono.
+
+Quando inserirete il vostro `sfondo.png`, sistemate `x` e `y` dei punti sugli oggetti del disegno.
+
+---
+
+## 4. Scrivere la teoria (teoria.md)
+
+`teoria.md` è un testo semplice con poche regole (Markdown):
+
+| Scrivo | Ottengo |
+|---|---|
+| `# Titolo` | il titolo della scheda |
+| `## Capitolo` | un nuovo capitolo |
+| `### Paragrafo` | un sottotitolo |
+| `**parola**` | **parola** in grassetto |
+| `*parola*` | *parola* in corsivo |
+| `- punto` | un elenco puntato |
+| `1. punto` | un elenco numerato |
+| `![descrizione](foto.png)` | un'immagine della cartella `immagini/` |
+
+### I blocchi speciali
+
+Si aprono con `:::nome` e si chiudono con una riga che contiene **solo** `:::`.
+
+```
+:::chiave
+Il vetro è un solido amorfo.
+:::
+```
+
+| Blocco | Che cosa diventa |
+|---|---|
+| `:::chiave` | box «Punto chiave» (entra nella versione studio) |
+| `:::definizione Parola` | definizione della parola (entra nella versione studio) |
+| `:::mappa` | mappa concettuale disegnata dall'app (entra nella versione studio) |
+| `:::sapevi` | box «Lo sapevi?» |
+| `:::ponte storia` | box di collegamento con una materia |
+| `:::attenzione` | avvertenza (sicurezza) |
+| `:::esempio` | esempio pratico |
+
+Materie per i ponti: `storia`, `geografia`, `scienze`, `matematica`, `arte`, `italiano`, `inglese`, `musica`, `educazione-civica`, `educazione-fisica`.
+
+### La mappa concettuale
+
+Si scrive come un elenco in cui i sotto-argomenti sono **rientrati di due spazi**. In cima ci deve essere **un solo** argomento principale:
+
+```
+:::mappa
+- Il legno
+  - Proprietà
+    - Leggero
+    - Isolante
+  - Lavorazioni
+:::
+```
+
+### La versione studio
+
+Il pulsante «Versione studio» costruisce da solo la sintesi: elenco dei capitoli, tutti i **punti chiave**, tutte le **definizioni**, le **mappe** e il **glossario**. Per avere una buona versione studio basta usare bene i blocchi `:::chiave`, `:::definizione` e `:::mappa`.
+
+---
+
+## 5. Scrivere la prova finale (quiz.json)
+
+In `content/_modello/quiz.json` c'è un esempio di ogni tipo di domanda. In sintesi:
+
+| Tipo | Campi |
+|---|---|
+| `scelta-multipla` | `opzioni` (elenco) e `corretta` = numero dell'opzione giusta **contando da 0** |
+| `vero-falso` | `corretta`: `true` o `false` |
+| `abbinamento` | `coppie`: elenco di `{ "sinistra": "…", "destra": "…" }` scritte giuste (l'app le mescola) |
+| `ordinamento` | `elementi`: scritti **nell'ordine giusto** (l'app li mescola) |
+| `completamento` | `testo` con le parole da indovinare tra `[[…]]`; `[[vetro\|cristallo]]` accetta due risposte; `banca: true` mostra le parole da scegliere; `distrattori` aggiunge parole sbagliate |
+| `trascina-immagine` | `immagine` (un file) oppure `figura`; `etichette` con `testo`, `x`, `y` (posizione giusta in percentuale) |
+
+Per tutte le domande: `domanda` (obbligatoria), `spiegazione` (mostrata dopo la risposta), `punti` (predefinito 1), `immagine`.
+
+In cima al file: `soglia` (percentuale minima per avere il timbro, es. 60) e `mescola` (`true` per mescolare l'ordine delle domande).
+
+### Le figure pronte per «trascina sull'immagine»
+
+| `figura` | Che cosa mostra |
+|---|---|
+| `triedro` | i tre piani delle proiezioni |
+| `pila-volta` | la pila di Volta |
+| `circuito-semplice` | pila, lampadina, interruttore, resistore |
+| `fornace` | la fornace del vetraio |
+| `compasso` | il compasso |
+
+---
+
+## 6. Esperimenti e giochi
+
+Ogni attività è un componente riutilizzabile: **cambiando solo il testo nel file** si ottiene un gioco nuovo. Ogni attività ha sempre `tipo`, `ruolo` (`"esperimento"` o `"gioco"`), `titolo` e `consegna`.
+
+| Tipo | Campi propri | Esempio d'uso |
+|---|---|---|
+| `smista` | `categorie` (id, nome, colore) e `oggetti` (nome, categoria, icona, spiegazione) | raccolta differenziata, materiali naturali/artificiali, fonti rinnovabili/non rinnovabili |
+| `memory` | `coppie` (`a`, `b`), da 2 a 12 | termine–definizione, strumento–uso |
+| `laboratorio-materiali` | `prove` (`galleggia`, `conduce`, `magnetico`) e `materiali` con `true`/`false` per ogni prova | confronto tra materiali |
+| `circuito-elettrico` | `componenti` (pila, lampadina, interruttore, prova), `materialiProva`, `sfide` | serie, parallelo, conduttori |
+| `costruzione-geometrica` | `costruzioni`: `esagono-regolare`, `triangolo-equilatero`, `asse-segmento`, `bisettrice-angolo`; `provaTu` | disegno geometrico |
+| `solido-3d` | `solidi`: `cubo`, `parallelepipedo`, `prisma-triangolare`, `prisma-esagonale`, `piramide-quadrata`, `cilindro`, `cono`, `casetta`; `ribaltamento` | proiezioni ortogonali |
+
+Colori per `smista`: `verde`, `blu`, `giallo`, `grigio`, `marrone`, `rosso`, `bianco`, `viola`, `arancione`, `azzurro`.
+
+Nelle sfide del circuito, i morsetti si chiamano con l'id del componente: `P.+` e `P.-` per la pila, `L1.a` e `L1.b` per una lampadina, e così via. Il campo `soluzione` (facoltativo) è l'elenco dei fili: in modalità LIM il pulsante «Mostra la soluzione» li aggiunge uno alla volta.
+
+---
+
+## 7. Aggiungere una curiosità, un ponte o una parola del glossario
+
+In `tappa.json` aggiungete un elemento all'elenco giusto, **ricordando la virgola** dopo l'elemento precedente:
+
+```json
+"curiosita": [
+  "Prima curiosità.",
+  "Nuova curiosità!"
+],
+```
+
+---
+
+## 8. Immagini
+
+### Dove vanno
+
+| Immagine | Cartella | Nome |
+|---|---|---|
+| copertina, mappa, macchina del tempo, timbro, passaporto | `public/immagini/comuni/` | `copertina.png`, `mappa-mondo.png`, `macchina-del-tempo.png`, `timbro-base.png`, `passaporto.png` |
+| scena della tappa | `content/<classe>/<tappa>/immagini/` | `sfondo.png` |
+| personaggio guida | `content/<classe>/<tappa>/immagini/` | `guida-<cognome>.png` (es. `guida-volta.png`), oppure il nome scritto in `guida.immagine` |
+| illustrazioni della teoria | `content/<classe>/<tappa>/immagini/` | qualunque nome, richiamato in teoria.md con `![descrizione](nome.png)` |
+
+### Come caricarle da GitHub
+
+1. Aprite la cartella `immagini` della tappa.
+2. **«Add file» → «Upload files»** e trascinate le immagini.
+3. **Commit changes**.
+
+Se la cartella `immagini` non esiste ancora (GitHub non mostra le cartelle vuote), createla così: dalla cartella della tappa scegliete «Add file» → «Create new file», scrivete come nome `immagini/LEGGIMI.md`, una parola qualsiasi nel testo, e fate Commit. Poi caricate le immagini nella cartella appena creata.
+
+### Che cosa fa l'app
+
+- Crea da sola le versioni leggere (WebP) per telefono, computer e LIM: **non serve ridimensionare**.
+- Le figure con lo **sfondo bianco** (`guida-…`, `macchina-del-tempo`, `timbro-base`) vengono **scontornate** da sole. Per scontornare un'altra immagine aggiungete `-scontorna` al nome (es. `vaso-scontorna.png`).
+- Finché un'immagine manca, l'app mostra un **segnaposto** nello stesso stile.
+- Le immagini non devono contenere scritte: titoli e didascalie li aggiunge l'app.
+- Scrivete sempre una **descrizione** tra le parentesi quadre `![…]`: serve a chi usa un lettore di schermo.
+
+### La mappa del mondo
+
+Se caricate `mappa-mondo.png`, l'app la usa al posto della mappa disegnata. I segnaposto vengono posizionati in base a latitudine e longitudine, supponendo che la mappa copra da 180° Ovest a 180° Est e da 80° Nord a 60° Sud (valori modificabili in `configurazione.json`, `mappaImmagine`). Se la vostra mappa è disegnata liberamente, indicate la posizione a mano in ogni tappa con `"mappa": { "x": 52, "y": 30 }` dentro `luogo` (percentuali).
+
+### Immagini prese da internet
+
+Solo con **licenza libera** (es. Creative Commons, pubblico dominio), e scrivendo autore e licenza in `CREDITI.md`.
+
+---
+
+## 9. Audio registrati
+
+Se in una tappa c'è un file audio, l'app lo usa al posto della voce sintetica. Mettete i file nella cartella `audio/` della tappa con questi nomi:
+
+| File | Che cosa legge |
+|---|---|
+| `dialogo-1.mp3`, `dialogo-2.mp3`, … | una battuta del dialogo d'arrivo ciascuno, in ordine |
+| `sezione-<id-del-capitolo>.mp3` | un capitolo della teoria (es. `sezione-le-materie-prime.mp3`) |
+
+Formati: mp3, m4a, ogg, wav.
+
+---
+
+## 10. Mostrare o nascondere una tappa agli studenti
+
+In `tappa.json`:
+
+| Scrivo | Risultato |
+|---|---|
+| `"visibileStudenti": true` | gli studenti la vedono |
+| `"visibileStudenti": false` | è nascosta (il docente la vede sempre) |
+| `"visibileStudenti": false` e `"dataSblocco": "2027-02-15"` | compare da sola dal 15 febbraio 2027 |
+
+Ricordate: è una separazione pratica, non una protezione. Chi è esperto può comunque leggere i contenuti dal codice del sito.
+
+---
+
+## 11. Premi, livelli e accessori
+
+Sono in `content/premi.json`. Per ogni medaglia o accessorio si sceglie una **condizione**:
+
+| Condizione | Significato |
+|---|---|
+| `{ "tipo": "sempre" }` | disponibile da subito |
+| `{ "tipo": "tappeCompletate", "numero": 3 }` | dopo 3 timbri |
+| `{ "tipo": "tappa", "tappa": "classe-1/vetro-murano" }` | dopo il timbro di quella tappa |
+| `{ "tipo": "punteggioPieno" }` | dopo una prova con il 100% |
+| `{ "tipo": "livello", "livello": 3 }` | al livello 3 |
+| `{ "tipo": "area", "area": "disegno", "numero": 1 }` | dopo una tappa di disegno |
+| `{ "tipo": "attivitaCompletate", "numero": 4 }` | dopo 4 esperimenti o giochi |
+
+Nuovi costumi e accessori richiedono un disegno nel codice: si aggiungeranno nelle prossime fasi.
+
+---
+
+## 12. Nome dell'app e testi dell'interfaccia
+
+- `configurazione.json`: nome dell'app, sottotitolo, **PIN docente**, indirizzo dello script dei risultati.
+- `testi-interfaccia.json`: tutte le scritte di pulsanti e pagine. Cambiate solo il testo tra virgolette a destra dei due punti; le parole tra graffe come `{nome}` vanno lasciate.
+
+---
+
+## 13. Se qualcosa è scritto male
+
+L'app **non si blocca**: la tappa con un errore compare come «Tappa in manutenzione» e le altre funzionano.
+
+Per sapere che cosa correggere:
+
+- **Area docente → «Controlla tutti i contenuti»**: elenca file, riga e problema, per esempio
+  `content/classe-1/vetro-murano/tappa.json, riga 12: manca una virgola "," tra due elementi`.
+- Oppure nella scheda **Actions** di GitHub: gli errori compaiono come avvisi gialli.
+- Sul vostro computer: `npm run controlla`.
+
+Gli errori più comuni: virgola mancante o in più, virgolette curve copiate da Word, `true` scritto tra virgolette, un blocco `:::` non chiuso, l'id che non corrisponde al nome della cartella.

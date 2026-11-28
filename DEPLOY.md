@@ -1,0 +1,118 @@
+# Pubblicare l'app su GitHub Pages e lavorare con un collega
+
+L'app è un sito «statico»: GitHub la pubblica gratuitamente con **GitHub Pages**. Ogni volta che si modifica un file nel repository, un'automazione (**GitHub Actions**) controlla i contenuti, esegue i test, ricostruisce il sito e lo pubblica. Non serve nessun server.
+
+---
+
+## 1. Creare l'account e il repository
+
+1. Create un account su [github.com](https://github.com) (se possibile con l'email della scuola).
+2. In alto a destra: **+ → New repository**.
+3. Nome: per esempio `tecnonauti`. Visibilità: **Public** (GitHub Pages gratuito richiede un repository pubblico; il sito sarà comunque pubblico).
+4. **Non** aggiungete README, .gitignore o licenza: il progetto li ha già.
+5. Cliccate **Create repository** e lasciate aperta la pagina: c'è l'indirizzo del repository, tipo `https://github.com/vostro-nome/tecnonauti.git`.
+
+## 2. Caricare il progetto (la prima volta)
+
+Il progetto sul vostro computer è già un repository Git con tutta la storia delle modifiche. Aprite PowerShell nella cartella del progetto e scrivete, uno alla volta (sostituite l'indirizzo con il vostro):
+
+```powershell
+git remote add origin https://github.com/vostro-nome/tecnonauti.git
+```
+
+```powershell
+git push -u origin main
+```
+
+La prima volta si apre una finestra per accedere a GitHub: accedete con il browser e autorizzate.
+
+> In alternativa potete usare **GitHub Desktop** ([desktop.github.com](https://desktop.github.com)): «File → Add local repository», scegliete la cartella del progetto e poi «Publish repository».
+
+## 3. Attivare GitHub Pages
+
+1. Nel repository: **Settings → Pages**.
+2. In «Build and deployment», alla voce **Source** scegliete **GitHub Actions**.
+3. Andate nella scheda **Actions**: l'automazione «Pubblica su GitHub Pages» parte da sola (se non parte, apritela e cliccate **Run workflow**).
+4. Dopo 2–3 minuti, il pallino diventa verde ✓. L'indirizzo del sito è:
+
+   **`https://vostro-nome.github.io/tecnonauti/`**
+
+   Lo trovate anche in **Settings → Pages**.
+
+Questo è l'indirizzo da dare agli studenti (per esempio in uno stream di Classroom). Dal telefono possono **installare** l'app: nel browser compare «Aggiungi a schermata Home» o «Installa app».
+
+## 4. Invitare il collega
+
+1. Nel repository: **Settings → Collaborators** (può chiedere di nuovo la password).
+2. **Add people** → scrivete il nome utente GitHub o l'email del collega → **Add to repository**.
+3. Il collega riceve un'email: deve cliccare **Accetta l'invito**.
+
+Da quel momento il collega può modificare i contenuti dal sito di GitHub, come spiegato in [COME-AGGIUNGERE-CONTENUTI.md](COME-AGGIUNGERE-CONTENUTI.md). Ogni modifica viene pubblicata da sola.
+
+### Consigli per lavorare in due
+
+- Prima di modificare, accordatevi su chi lavora su quale tappa: due persone sullo stesso file nello stesso momento possono creare conflitti.
+- Nella descrizione del «commit» scrivete che cosa avete fatto («Quiz del legno: aggiunte 3 domande»). La scheda **History** di ogni file mostra chi ha cambiato che cosa.
+- Una modifica sbagliata si può sempre annullare: aprite la storia del file, trovate la versione precedente e copiatene il testo.
+
+## 5. Lavorare dal computer (facoltativo)
+
+Chi preferisce lavorare sul proprio computer:
+
+```powershell
+git clone https://github.com/vostro-nome/tecnonauti.git
+```
+
+```powershell
+cd tecnonauti
+```
+
+```powershell
+npm install
+```
+
+```powershell
+npm run dev
+```
+
+Dopo le modifiche, per pubblicarle:
+
+```powershell
+git add -A
+```
+
+```powershell
+git commit -m "Descrizione della modifica"
+```
+
+```powershell
+git push
+```
+
+Prima di ricominciare a lavorare, scaricate le modifiche del collega:
+
+```powershell
+git pull
+```
+
+## 6. Se la pubblicazione non riesce
+
+Nella scheda **Actions** una croce rossa ✗ indica un problema. Cliccateci sopra per leggere i dettagli:
+
+- **errori nei contenuti** (file scritti male) compaiono come avvisi gialli e **non bloccano** la pubblicazione: la tappa interessata comparirà «in manutenzione»;
+- se fallisce il passaggio **«Esegui i test»** o **«Costruisci il sito»**, probabilmente è stato modificato un file di codice: annullate l'ultima modifica oppure chiedete aiuto.
+
+## 7. Configurazione
+
+Il file `configurazione.json` contiene:
+
+| Campo | Che cosa è |
+|---|---|
+| `nomeApp`, `nomeBreve`, `sottotitolo`, `descrizione` | nome e descrizione dell'app (anche per l'icona installata) |
+| `pinDocente` | il PIN per l'area docente (cambiatelo!) |
+| `urlScriptRisultati` | indirizzo dello script Google (vedi CONFIGURA-RISULTATI.md); vuoto = funzione spenta |
+| `chiaveControllo` | frase usata per il codice di controllo dei riepiloghi |
+| `mappaImmagine` | i confini geografici della vostra `mappa-mondo.png` |
+| `coloreTema`, `coloreSfondo` | colori dell'app installata |
+
+Ricordate che il repository e il sito sono **pubblici**: il PIN e la chiave possono essere letti da chi guarda il codice. Servono a separare in modo pratico, non a proteggere dati riservati.
