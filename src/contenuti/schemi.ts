@@ -1,0 +1,391 @@
+// Schemi dei file dei contenuti (tappa.json, quiz.json, premi.json).
+// Ogni campo ha un commento: è la "regola" che il file deve rispettare.
+import { z } from 'zod';
+import { ACCESSORI, COSTRUZIONI, FIGURE, MATERIE, SIMBOLI_TIMBRO, SOLIDI } from './elenchi';
+
+const testo = z.string().trim().min(1, 'non può essere vuoto');
+const percentuale = z.number().min(0, 'deve essere tra 0 e 100').max(100, 'deve essere tra 0 e 100');
+const nomeFile = z
+  .string()
+  .regex(/^[^/\\]+\.[a-zA-Z0-9]+$/, 'deve essere il nome di un file, per esempio "sfondo.png"');
+
+// ---------- Tappa ----------
+
+const luogo = z
+  .object({
+    nome: testo, // es. "Murano"
+    citta: testo.optional(), // es. "Venezia"
+    paese: testo, // es. "Italia"
+    lat: z.number().min(-90).max(90), // latitudine (Nord positiva)
+    lon: z.number().min(-180).max(180), // longitudine (Est positiva)
+    mappa: z.object({ x: percentuale, y: percentuale }).strict().optional(), // posizione manuale sulla mappa illustrata
+  })
+  .strict();
+
+const epoca = z
+  .object({
+    etichetta: testo, // es. "Rinascimento, XV secolo"
+    anno: z.number().int('deve essere un numero intero'), // anni a.C. con il segno meno: -300
+  })
+  .strict();
+
+const guida = z
+  .object({
+    nome: testo,
+    ruolo: testo.optional(),
+    immagine: nomeFile.optional(), // es. "guida-volta.png" nella cartella immagini
+    storico: z.boolean().default(true), // true = personaggio storico reale
+  })
+  .strict();
+
+const battuta = z
+  .object({
+    chi: z.enum(['guida', 'avatar', 'narratore']),
+    testo,
+  })
+  .strict();
+
+const puntoEsplorazione = z
+  .object({
+    x: percentuale,
+    y: percentuale,
+    etichetta: testo,
+    sezione: testo, // id del capitolo di teoria (titolo "##" scritto in minuscolo con i trattini)
+  })
+  .strict();
+
+const baseAttivita = {
+  ruolo: z.enum(['esperimento', 'gioco']),
+  titolo: testo,
+  consegna: testo,
+};
+
+const smista = z
+  .object({
+    tipo: z.literal('smista'),
+    ...baseAttivita,
+    categorie: z
+      .array(
+        z
+          .object({
+            id: testo,
+            nome: testo,
+            colore: testo.optional(),
+            descrizione: testo.optional(),
+          })
+          .strict(),
+      )
+      .min(2),
+    oggetti: z
+      .array(
+        z
+          .object({
+            nome: testo,
+            categoria: testo,
+            icona: testo.optional(),
+            spiegazione: testo.optional(),
+          })
+          .strict(),
+      )
+      .min(2),
+  })
+  .strict();
+
+function controllaSmista(a: z.infer<typeof smista>, ctx: z.RefinementCtx, base: (string | number)[]) {
+  const ids = new Set(a.categorie.map((c) => c.id));
+  a.oggetti.forEach((o, i) => {
+    if (!ids.has(o.categoria))
+      ctx.addIssue({
+        code: 'custom',
+        path: [...base, 'oggetti', i, 'categoria'],
+        message: `la categoria "${o.categoria}" non esiste: usa uno di questi id: ${[...ids].join(', ')}`,
+      });
+  });
+}
+
+const memory = z
+  .object({
+    tipo: z.literal('memory'),
+    ...baseAttivita,
+    coppie: z.array(z.object({ a: testo, b: testo }).strict()).min(2).max(12),
+  })
+  .strict();
+
+const laboratorio = z
+  .object({
+    tipo: z.literal('laboratorio-materiali'),
+    ...baseAttivita,
+    prove: z.array(z.enum(['galleggia', 'conduce', 'magnetico'])).min(1),
+    materiali: z
+      .array(
+        z
+          .object({
+            id: testo,
+            nome: testo,
+            icona: testo.optional(),
+            colore: testo.optional(),
+            galleggia: z.boolean(),
+            conduce: z.boolean(),
+            magnetico: z.boolean(),
+            spiegazione: testo.optional(),
+          })
+          .strict(),
+      )
+      .min(2),
+  })
+  .strict();
+
+const componenteCircuito = z
+  .object({
+    id: z.string().regex(/^[A-Za-z][A-Za-z0-9]*$/, 'usa solo lettere e numeri, es. "L1"'),
+    tipo: z.enum(['pila', 'lampadina', 'interruttore', 'prova']),
+    etichetta: testo.optional(),
+  })
+  .strict();
+
+const circuito = z
+  .object({
+    tipo: z.literal('circuito-elettrico'),
+    ...baseAttivita,
+    componenti: z.array(componenteCircuito).min(2),
+    materialiProva: z.array(z.object({ nome: testo, conduce: z.boolean(), icona: testo.optional() }).strict()).optional(),
+    sfide: z
+      .array(
+        z
+          .object({
+            testo,
+            accese: z.array(testo), // lampadine che devono essere accese
+            collegamento: z.enum(['serie', 'parallelo']).optional(),
+            interruttoreSpegne: z.array(testo).optional(), // aprendo l'interruttore si spengono queste
+            soluzione: z.array(z.tuple([testo, testo])).optional(), // fili, es. ["P.+", "L1.a"]
+            spiegazione: testo.optional(),
+          })
+          .strict(),
+      )
+      .default([]),
+  })
+  .strict();
+
+function controllaCircuito(a: z.infer<typeof circuito>, ctx: z.RefinementCtx, base: (string | number)[]) {
+  const ids = a.componenti.map((c) => c.id);
+  const doppi = ids.filter((id, i) => ids.indexOf(id) !== i);
+  if (doppi.length) ctx.addIssue({ code: 'custom', path: [...base, 'componenti'], message: `id ripetuto: ${doppi.join(', ')}` });
+  if (a.componenti.filter((c) => c.tipo === 'pila').length !== 1)
+    ctx.addIssue({ code: 'custom', path: [...base, 'componenti'], message: 'serve esattamente una pila' });
+  const lampadine = new Set(a.componenti.filter((c) => c.tipo === 'lampadina').map((c) => c.id));
+  const terminali = new Set(
+    a.componenti.flatMap((c) => (c.tipo === 'pila' ? [`${c.id}.+`, `${c.id}.-`] : [`${c.id}.a`, `${c.id}.b`])),
+  );
+  a.sfide.forEach((s, i) => {
+    [...s.accese, ...(s.interruttoreSpegne ?? [])].forEach((l) => {
+      if (!lampadine.has(l))
+        ctx.addIssue({ code: 'custom', path: [...base, 'sfide', i], message: `la lampadina "${l}" non è tra i componenti` });
+    });
+    s.soluzione?.forEach((filo, j) =>
+      filo.forEach((t) => {
+        if (!terminali.has(t))
+          ctx.addIssue({
+            code: 'custom',
+            path: [...base, 'sfide', i, 'soluzione', j],
+            message: `il terminale "${t}" non esiste (esempi validi: ${[...terminali].slice(0, 4).join(', ')})`,
+          });
+      }),
+    );
+  });
+}
+
+const costruzione = z
+  .object({
+    tipo: z.literal('costruzione-geometrica'),
+    ...baseAttivita,
+    costruzioni: z.array(z.enum(COSTRUZIONI)).min(1),
+    provaTu: z.boolean().default(true),
+  })
+  .strict();
+
+const solido = z
+  .object({
+    tipo: z.literal('solido-3d'),
+    ...baseAttivita,
+    solidi: z.array(z.enum(SOLIDI)).min(1),
+    ribaltamento: z.boolean().default(true),
+  })
+  .strict();
+
+export const schemaAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido], {
+  errorMap: (issue, ctx) =>
+    issue.code === 'invalid_union_discriminator'
+      ? { message: `"tipo" non valido. Tipi possibili: ${issue.options.join(', ')}` }
+      : { message: ctx.defaultError },
+});
+
+export const schemaTappa = z
+  .object({
+    id: z.string().regex(/^[a-z0-9-]+$/, 'usa solo lettere minuscole, numeri e trattini, es. "vetro-murano"'),
+    titolo: testo,
+    sottotitolo: testo.optional(),
+    descrizione: testo, // una o due frasi per la scheda sulla mappa
+    classe: z.union([z.literal(1), z.literal(2), z.literal(3)], {
+      errorMap: () => ({ message: 'deve essere 1, 2 oppure 3 (senza virgolette)' }),
+    }),
+    area: z.enum(['teoria', 'disegno']),
+    ordine: z.number().default(100),
+    luogo,
+    epoca,
+    outfit: testo,
+    guida: guida.optional(),
+    visibileStudenti: z.boolean(),
+    dataSblocco: z
+      .string()
+      .regex(/^\d{4}-\d{2}-\d{2}$/, 'scrivi la data così: "2027-01-31" (anno-mese-giorno)')
+      .optional(),
+    arrivo: z.object({ dialogo: z.array(battuta).min(1), audio: nomeFile.optional() }).strict(),
+    esplorazione: z.array(puntoEsplorazione).default([]),
+    attivita: z.array(schemaAttivita).default([]),
+    curiosita: z.array(testo).default([]),
+    ponti: z.array(z.object({ materia: z.enum(MATERIE), testo }).strict()).default([]),
+    glossario: z.array(z.object({ it: testo, en: testo, definizione: testo.optional() }).strict()).default([]),
+    timbro: z
+      .object({ simbolo: z.enum(SIMBOLI_TIMBRO), colore: testo.optional() })
+      .strict()
+      .default({ simbolo: 'stella' }),
+  })
+  .strict()
+  .superRefine((t, ctx) => {
+    t.attivita.forEach((a, i) => {
+      if (a.tipo === 'smista') controllaSmista(a, ctx, ['attivita', i]);
+      if (a.tipo === 'circuito-elettrico') controllaCircuito(a, ctx, ['attivita', i]);
+    });
+  });
+
+export type Tappa = z.infer<typeof schemaTappa>;
+export type Attivita = z.infer<typeof schemaAttivita>;
+export type AttivitaDi<T extends Attivita['tipo']> = Extract<Attivita, { tipo: T }>;
+
+// ---------- Quiz ----------
+
+const baseDomanda = {
+  id: testo.optional(),
+  domanda: testo,
+  immagine: nomeFile.optional(),
+  punti: z.number().positive().default(1),
+  spiegazione: testo.optional(),
+};
+
+const sceltaMultipla = z
+  .object({
+    tipo: z.literal('scelta-multipla'),
+    ...baseDomanda,
+    opzioni: z.array(testo).min(2).max(6),
+    corretta: z.number().int().min(0, 'conta le opzioni da 0: la prima è 0, la seconda 1…'),
+  })
+  .strict();
+
+const veroFalso = z.object({ tipo: z.literal('vero-falso'), ...baseDomanda, corretta: z.boolean() }).strict();
+
+const abbinamento = z
+  .object({
+    tipo: z.literal('abbinamento'),
+    ...baseDomanda,
+    coppie: z.array(z.object({ sinistra: testo, destra: testo }).strict()).min(2).max(8),
+  })
+  .strict();
+
+const ordinamento = z
+  .object({ tipo: z.literal('ordinamento'), ...baseDomanda, elementi: z.array(testo).min(3).max(8) })
+  .strict();
+
+const completamento = z
+  .object({
+    tipo: z.literal('completamento'),
+    ...baseDomanda,
+    testo: testo.refine((t) => /\[\[[^\]]+\]\]/.test(t), 'metti almeno una parola da completare tra [[doppie parentesi]]'),
+    banca: z.boolean().default(false), // true = mostra le parole tra cui scegliere
+    distrattori: z.array(testo).default([]), // parole in più (sbagliate) nella banca
+  })
+  .strict();
+
+const trascinaImmagine = z
+  .object({
+    tipo: z.literal('trascina-immagine'),
+    ...baseDomanda,
+    figura: z.enum(FIGURE).optional(),
+    etichette: z.array(z.object({ testo, x: percentuale, y: percentuale }).strict()).min(2).max(8),
+  })
+  .strict();
+
+export const schemaDomanda = z.discriminatedUnion(
+  'tipo',
+  [sceltaMultipla, veroFalso, abbinamento, ordinamento, completamento, trascinaImmagine],
+  {
+    errorMap: (issue, ctx) =>
+      issue.code === 'invalid_union_discriminator'
+        ? { message: `"tipo" mancante o non valido. Tipi possibili: ${issue.options.join(', ')}` }
+        : { message: ctx.defaultError },
+  },
+);
+
+export const schemaQuiz = z
+  .object({
+    titolo: testo.optional(),
+    soglia: percentuale.default(60), // percentuale minima per superare la prova
+    mescola: z.boolean().default(true),
+    domande: z.array(schemaDomanda).min(1),
+  })
+  .strict()
+  .superRefine((q, ctx) => {
+    q.domande.forEach((d, i) => {
+      if (d.tipo === 'scelta-multipla' && d.corretta >= d.opzioni.length)
+        ctx.addIssue({
+          code: 'custom',
+          path: ['domande', i, 'corretta'],
+          message: `il numero è troppo grande: ci sono ${d.opzioni.length} opzioni, contate da 0 (la prima è 0)`,
+        });
+      if (d.tipo === 'trascina-immagine' && !d.figura && !d.immagine)
+        ctx.addIssue({
+          code: 'custom',
+          path: ['domande', i],
+          message: 'indica "immagine" (un file) oppure "figura" (uno schema già pronto)',
+        });
+    });
+  });
+
+export type Quiz = z.infer<typeof schemaQuiz>;
+export type Domanda = z.infer<typeof schemaDomanda>;
+export type DomandaDi<T extends Domanda['tipo']> = Extract<Domanda, { tipo: T }>;
+
+// ---------- Premi ----------
+
+const condizione = z.discriminatedUnion('tipo', [
+  z.object({ tipo: z.literal('tappeCompletate'), numero: z.number().int().min(1) }).strict(),
+  z.object({ tipo: z.literal('tappa'), tappa: testo }).strict(),
+  z.object({ tipo: z.literal('punteggioPieno') }).strict(),
+  z.object({ tipo: z.literal('livello'), livello: z.number().int().min(1) }).strict(),
+  z.object({ tipo: z.literal('area'), area: z.enum(['teoria', 'disegno']), numero: z.number().int().min(1) }).strict(),
+  z.object({ tipo: z.literal('attivitaCompletate'), numero: z.number().int().min(1) }).strict(),
+  z.object({ tipo: z.literal('sempre') }).strict(),
+]);
+
+export const schemaPremi = z
+  .object({
+    punti: z
+      .object({
+        arrivo: z.number().int().min(0),
+        esplorazione: z.number().int().min(0),
+        teoria: z.number().int().min(0),
+        attivita: z.number().int().min(0),
+        provaMassimo: z.number().int().min(0),
+      })
+      .strict(),
+    livelli: z.array(z.object({ livello: z.number().int(), nome: testo, xp: z.number().int().min(0) }).strict()).min(1),
+    medaglie: z
+      .array(z.object({ id: testo, nome: testo, descrizione: testo, simbolo: z.enum(SIMBOLI_TIMBRO), condizione }).strict())
+      .default([]),
+    accessori: z
+      .array(z.object({ id: z.enum(ACCESSORI), nome: testo, descrizione: testo, condizione }).strict())
+      .default([]),
+  })
+  .strict();
+
+export type Premi = z.infer<typeof schemaPremi>;
+export type Condizione = z.infer<typeof condizione>;

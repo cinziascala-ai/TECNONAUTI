@@ -1,0 +1,67 @@
+// Elenchi di valori ammessi nei file dei contenuti.
+// Quando si aggiunge un nuovo outfit, accessorio, solido o costruzione nel codice,
+// va aggiunto anche qui: così la validazione lo riconosce.
+
+export const OUTFIT = [
+  'contemporaneo-laboratorio',
+  'rinascimento',
+  'grecia-antica',
+  'settecento',
+  'ottocento',
+] as const;
+export type IdOutfit = (typeof OUTFIT)[number];
+export const OUTFIT_PREDEFINITO: IdOutfit = 'contemporaneo-laboratorio';
+
+export const ACCESSORI = ['occhiali-protettivi', 'casco', 'zaino', 'cappello-esploratore', 'compasso-oro'] as const;
+export type IdAccessorio = (typeof ACCESSORI)[number];
+
+export const MATERIE = [
+  'storia',
+  'geografia',
+  'scienze',
+  'matematica',
+  'arte',
+  'italiano',
+  'inglese',
+  'musica',
+  'educazione-civica',
+  'educazione-fisica',
+] as const;
+export type Materia = (typeof MATERIE)[number];
+
+export const NOMI_MATERIE: Record<Materia, string> = {
+  storia: 'Storia',
+  geografia: 'Geografia',
+  scienze: 'Scienze',
+  matematica: 'Matematica',
+  arte: 'Arte e immagine',
+  italiano: 'Italiano',
+  inglese: 'Inglese',
+  musica: 'Musica',
+  'educazione-civica': 'Educazione civica',
+  'educazione-fisica': 'Educazione fisica',
+};
+
+export const SOLIDI = [
+  'cubo',
+  'parallelepipedo',
+  'prisma-triangolare',
+  'prisma-esagonale',
+  'piramide-quadrata',
+  'cilindro',
+  'cono',
+  'casetta',
+] as const;
+export type IdSolido = (typeof SOLIDI)[number];
+
+export const COSTRUZIONI = ['asse-segmento', 'triangolo-equilatero', 'esagono-regolare', 'bisettrice-angolo'] as const;
+export type IdCostruzione = (typeof COSTRUZIONI)[number];
+
+export const FIGURE = ['triedro', 'pila-volta', 'circuito-semplice', 'fornace', 'compasso'] as const;
+export type IdFigura = (typeof FIGURE)[number];
+
+export const SIMBOLI_TIMBRO = ['vetro', 'compasso', 'cubo', 'fulmine', 'ingranaggio', 'foglia', 'casa', 'stella'] as const;
+export type SimboloTimbro = (typeof SIMBOLI_TIMBRO)[number];
+
+export const BLOCCHI_TEORIA = ['chiave', 'definizione', 'mappa', 'sapevi', 'ponte', 'attenzione', 'esempio'] as const;
+export type TipoBlocco = (typeof BLOCCHI_TEORIA)[number];

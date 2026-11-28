@@ -1,0 +1,32 @@
+// Premi: punti esperienza, livelli, medaglie e accessori.
+// Le "condizioni" possibili sono spiegate in COME-AGGIUNGERE-CONTENUTI.md.
+{
+  // Punti esperienza assegnati per ogni parte della tappa
+  "punti": {
+    "arrivo": 10,
+    "esplorazione": 5,
+    "teoria": 20,
+    "attivita": 30,
+    "provaMassimo": 100
+  },
+  "livelli": [
+    { "livello": 1, "nome": "Apprendista", "xp": 0 },
+    { "livello": 2, "nome": "Esploratrice / Esploratore", "xp": 120 },
+    { "livello": 3, "nome": "Inventrice / Inventore", "xp": 300 },
+    { "livello": 4, "nome": "Maestra / Maestro di bottega", "xp": 550 },
+    { "livello": 5, "nome": "Tecnonauta", "xp": 850 }
+  ],
+  "medaglie": [
+    { "id": "primo-viaggio", "nome": "Primo viaggio", "descrizione": "Hai completato la tua prima tappa.", "simbolo": "stella", "condizione": { "tipo": "tappeCompletate", "numero": 1 } },
+    { "id": "mente-perfetta", "nome": "Tutto giusto", "descrizione": "Hai risposto bene a tutte le domande di una prova.", "simbolo": "stella", "condizione": { "tipo": "punteggioPieno" } },
+    { "id": "mano-ferma", "nome": "Mano ferma", "descrizione": "Hai completato una tappa di disegno.", "simbolo": "compasso", "condizione": { "tipo": "area", "area": "disegno", "numero": 1 } },
+    { "id": "sperimentatore", "nome": "Laboratorio aperto", "descrizione": "Hai completato 4 esperimenti o giochi.", "simbolo": "ingranaggio", "condizione": { "tipo": "attivitaCompletate", "numero": 4 } }
+  ],
+  "accessori": [
+    { "id": "zaino", "nome": "Zaino da viaggio", "descrizione": "Per portare con te tutto quello che impari.", "condizione": { "tipo": "sempre" } },
+    { "id": "occhiali-protettivi", "nome": "Occhiali protettivi", "descrizione": "Indispensabili davanti alla fornace.", "condizione": { "tipo": "tappa", "tappa": "classe-1/vetro-murano" } },
+    { "id": "compasso-oro", "nome": "Compasso d'oro", "descrizione": "Per chi costruisce figure perfette.", "condizione": { "tipo": "tappa", "tappa": "classe-1/riga-compasso-alessandria" } },
+    { "id": "casco", "nome": "Casco da cantiere", "descrizione": "Sicurezza prima di tutto!", "condizione": { "tipo": "tappeCompletate", "numero": 2 } },
+    { "id": "cappello-esploratore", "nome": "Cappello da esploratore", "descrizione": "Per chi ha raggiunto il livello 3.", "condizione": { "tipo": "livello", "livello": 3 } }
+  ]
+}
