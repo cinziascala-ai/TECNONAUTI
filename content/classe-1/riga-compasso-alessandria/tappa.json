@@ -15,7 +15,7 @@
     "ruolo": "Matematico di Alessandria",
     "immagine": "guida-euclide.png",
     "storico": true,
-    "aspetto": { "pelle": "#d9a077", "capelliForma": "ricci", "capelliColore": "#8c8c8c" }
+    "aspetto": { "pelle": "#d9a077", "capelliForma": "ricci", "capelliColore": "#8c8c8c", "barba": true }
   },
   "visibileStudenti": true,
   "arrivo": {

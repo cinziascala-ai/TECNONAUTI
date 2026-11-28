@@ -9,8 +9,10 @@ import { segnaEsplorato, useProgressi } from '../stato/progressi';
 import { Scena } from './Scena';
 import { SezioneTeoria } from './VistaTeoria';
 
+const NESSUNO: string[] = [];
+
 export function Esplorazione({ tappa, teoria, chiaveTappa, onFine }: { tappa: Tappa; teoria?: Teoria; chiaveTappa: string; onFine: () => void }) {
-  const esplorati = useProgressi((s) => s.tappe[chiaveTappa]?.esplorati ?? []);
+  const esplorati = useProgressi((s) => s.tappe[chiaveTappa]?.esplorati ?? NESSUNO);
   const [aperto, setAperto] = useState<number | null>(null);
   const punti = tappa.esplorazione;
   const punto = aperto !== null ? punti[aperto] : undefined;

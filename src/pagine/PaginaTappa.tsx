@@ -20,7 +20,13 @@ import { useDocente } from '../stato/usi';
 type Passo = 'arrivo' | 'esplora' | 'teoria' | 'esperimento' | 'gioco' | 'prova' | 'timbro';
 const ICONE: Record<Passo, string> = { arrivo: 'bussola', esplora: 'occhio', teoria: 'libro', esperimento: 'provetta', gioco: 'gioco', prova: 'documento', timbro: 'passaporto' };
 
+/** Ogni tappa ha la sua pagina: cambiando tappa lo stato riparte da zero. */
 export default function PaginaTappa() {
+  const { classe, id } = useParams();
+  return <ContenutoTappa key={`${classe}/${id}`} />;
+}
+
+function ContenutoTappa() {
   const { classe, id, passo: passoUrl } = useParams();
   const chiave = `${classe}/${id}`;
   const voce = trovaTappa(chiave);

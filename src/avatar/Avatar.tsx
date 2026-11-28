@@ -3,8 +3,8 @@ import { useId } from 'react';
 import type { DatiAvatar } from '../stato/profilo';
 import type { IdAccessorio } from '../contenuti/elenchi';
 import { REGISTRO_ACCESSORI } from './accessori';
-import { disegnoOutfit } from './outfit';
-import { CapelliDavanti, CapelliDietro, Collo, Mani, Occhiali, Testa, Viso } from './parti';
+import { disegnoOutfit, type Colori } from './outfit';
+import { Barba, CapelliDavanti, CapelliDietro, Collo, Mani, Occhiali, Testa, Viso } from './parti';
 
 interface Props {
   avatar: DatiAvatar;
@@ -15,11 +15,15 @@ interface Props {
   className?: string;
   /** solo busto (per i dialoghi) */
   busto?: boolean;
+  /** colori dell'outfit diversi da quelli del registro (es. per i personaggi guida) */
+  coloriOutfit?: Partial<Colori>;
+  barba?: boolean;
 }
 
-export function Avatar({ avatar, outfit, accessori, titolo, className, busto }: Props) {
+export function Avatar({ avatar, outfit, accessori, titolo, className, busto, coloriOutfit, barba }: Props) {
   const id = useId().replace(/:/g, '');
   const disegno = disegnoOutfit(outfit);
+  const colori = { ...disegno.colori, ...coloriOutfit };
   const indossati = (accessori ?? avatar.accessori).map((a) => REGISTRO_ACCESSORI[a]).filter(Boolean);
   const coperturaTesta = indossati.some((a) => a.posto === 'testa');
   const viewBox = busto ? '40 10 120 150' : '30 4 140 304';
@@ -30,13 +34,14 @@ export function Avatar({ avatar, outfit, accessori, titolo, className, busto }: 
       {indossati.map((a, i) => a.dietro && <g key={`d${i}`}>{a.dietro()}</g>)}
       <CapelliDietro avatar={avatar} />
       <Collo pelle={avatar.pelle} />
-      {disegno.corpo({ taglio: avatar.taglio, colori: disegno.colori, pelle: avatar.pelle })}
+      {disegno.corpo({ taglio: avatar.taglio, colori, pelle: avatar.pelle })}
       <Mani pelle={avatar.pelle} />
       <Testa pelle={avatar.pelle} />
       <Viso avatar={avatar} />
+      {barba && <Barba colore={avatar.capelliColore} />}
       <CapelliDavanti avatar={avatar} />
       <Occhiali tipo={avatar.occhiali} />
-      {!coperturaTesta && disegno.copricapo?.({ taglio: avatar.taglio, colori: disegno.colori })}
+      {!coperturaTesta && disegno.copricapo?.({ taglio: avatar.taglio, colori })}
       {indossati.map((a, i) => (
         <g key={`a${i}`}>{a.davanti()}</g>
       ))}

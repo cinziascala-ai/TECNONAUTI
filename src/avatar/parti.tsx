@@ -171,3 +171,15 @@ export function Occhiali({ tipo }: { tipo: DatiAvatar['occhiali'] }) {
     </g>
   );
 }
+
+export function Barba({ colore }: { colore: string }) {
+  return (
+    <path
+      d="M68 88 C70 110 84 124 100 124 C116 124 130 110 132 88 C126 100 118 102 112 101 Q100 96 88 101 C82 102 74 100 68 88 Z M92 106 Q100 111 108 106"
+      fill={colore}
+      stroke={INCHIOSTRO}
+      strokeWidth={TRATTO}
+      strokeLinejoin="round"
+    />
+  );
+}

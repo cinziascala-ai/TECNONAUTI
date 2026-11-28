@@ -11,6 +11,14 @@ import { useProfilo, AVATAR_PREDEFINITO, type DatiAvatar } from '../stato/profil
 import { useImpostazioni } from '../stato/impostazioni';
 import { leggiElemento, ferma } from '../narrazione/narratore';
 import { Scena } from './Scena';
+import { disegnoOutfit } from '../avatar/outfit';
+import { tono } from '../avatar/forme';
+
+/** La guida veste lo stesso costume dell'avatar, ma con colori più scuri. */
+function coloriGuida(outfit: string) {
+  const c = disegnoOutfit(outfit).colori;
+  return { principale: tono(c.principale, -0.35), secondario: tono(c.secondario, -0.25), gambe: tono(c.gambe, -0.4), accento: c.accento };
+}
 
 export function FiguraGuida({ tappa, chiaveTappa }: { tappa: Tappa; chiaveTappa: string }) {
   const g = tappa.guida;
@@ -32,7 +40,7 @@ export function FiguraGuida({ tappa, chiaveTappa }: { tappa: Tappa; chiaveTappa:
       alt={g.nome}
       className="figura-guida-img"
       scontorna
-      segnaposto={<Avatar avatar={aspetto} outfit={tappa.outfit} accessori={[]} titolo={g.nome} className="figura-guida-svg" />}
+      segnaposto={<Avatar avatar={aspetto} outfit={tappa.outfit} accessori={[]} titolo={g.nome} className="figura-guida-svg" coloriOutfit={coloriGuida(tappa.outfit)} barba={g.aspetto?.barba} />}
     />
   );
 }

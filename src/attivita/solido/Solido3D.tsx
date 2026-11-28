@@ -183,9 +183,10 @@ export default function Solido3D({ attivita, onCompletata, lim }: PropsAttivita<
       if (tratteggiato) l.computeLineDistances();
       return l;
     };
-    const proietta = (lista: LineaVista[], f: (p: V3) => V3) => {
+    // le linee in vista stanno un po' più vicine a chi guarda di quelle nascoste
+    const proietta = (lista: LineaVista[], f: (p: V3, d: number) => V3) => {
       const visibili: number[] = [], nascoste: number[] = [];
-      lista.forEach((l) => (l.nascosta ? nascoste : visibili).push(...f(l.a), ...f(l.b)));
+      lista.forEach((l) => (l.nascosta ? nascoste.push(...f(l.a, 0.006), ...f(l.b, 0.006)) : visibili.push(...f(l.a, 0.014), ...f(l.b, 0.014))));
       return [segmenti(visibili, false), segmenti(nascoste, true, 0x7a6a60)];
     };
 
@@ -208,9 +209,9 @@ export default function Solido3D({ attivita, onCompletata, lim }: PropsAttivita<
         spigoliVivi(v.vertici, v.facce).forEach((s) => vivi.push(...v.vertici[s.a], ...v.vertici[s.b]));
         solidoGruppo.add(segmenti(vivi, false));
         if (opz.proiezioni) {
-          lineePV.add(...proietta(v.pv, (p) => [p[0], p[1], 0.012]));
-          lineePO.add(...proietta(v.po, (p) => [p[0], 0.012, p[2]]));
-          lineePL.add(...proietta(v.pl, (p) => [-0.012, p[1], p[2]]));
+          lineePV.add(...proietta(v.pv, (p, d) => [p[0], p[1], d]));
+          lineePO.add(...proietta(v.po, (p, d) => [p[0], d, p[2]]));
+          lineePL.add(...proietta(v.pl, (p, d) => [-d, p[1], p[2]]));
         }
         if (opz.raggi && v.pochiVertici) {
           const r: number[] = [];
@@ -219,6 +220,9 @@ export default function Solido3D({ attivita, onCompletata, lim }: PropsAttivita<
         }
       },
       ribalta: (n) => {
+        // con i piani aperti il solido coprirebbe le viste: lo nascondiamo
+        solidoGruppo.visible = n === 0;
+        lineeRaggi.visible = n === 0;
         animRibalta = { da: [gruppoPO.rotation.x, gruppoPL.rotation.y], a: [n >= 1 ? Math.PI / 2 : 0, n >= 2 ? Math.PI / 2 : 0], t0: performance.now() };
       },
       vista: (fr) => {

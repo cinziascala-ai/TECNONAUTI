@@ -86,7 +86,7 @@
 .scena-personaggio { position: absolute; bottom: 2%; height: 78%; transition: transform 0.3s ease; filter: drop-shadow(0 6px 6px rgba(0,0,0,0.15)); }
 .scena-personaggio svg, .scena-personaggio img { height: 100%; width: auto; }
 .scena-avatar { left: 4%; }
-.scena-guida { right: 4%; }
+.scena-guida { right: 4%; height: 86%; }
 .scena-guida .figura-guida-svg { transform: scaleX(-1); }
 .scena-personaggio.parla { transform: translateY(-2%) scale(1.03); }
 .scena-cartiglio { position: absolute; top: 4%; left: 50%; transform: translateX(-50%); background: rgba(251, 247, 239, 0.9); border: 1px solid var(--bordo); border-radius: 999px; padding: 0.3rem 1.2rem; display: flex; gap: 0.6rem; align-items: baseline; white-space: nowrap; font-size: clamp(0.8rem, 2vw, 1rem); }
@@ -320,3 +320,13 @@ html.lim .domanda-testo { font-size: 1.9rem; }
 html.lim .foglio { max-width: 70rem; }
 html.lim .foglio-disegno, html.lim .foglio-viste { max-width: 64rem; }
 html.lim .passo-testo p { font-size: 1.5rem; }
+
+/* Smista su smartphone: gli oggetti scorrono in orizzontale, così i contenitori restano vicini */
+@media (max-width: 640px) {
+  .smista-pezzi { flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x proximity; }
+  .smista-pezzo { flex-shrink: 0; scroll-snap-align: start; }
+  .smista-contenitori { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .scena { aspect-ratio: 4 / 3; }
+}

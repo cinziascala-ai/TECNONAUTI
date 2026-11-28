@@ -43,6 +43,7 @@ const guida = z
         capelliColore: testo.optional(),
         occhiali: z.enum(['nessuno', 'tondi', 'rettangolari']).optional(),
         taglio: z.enum(['pantaloni', 'veste']).optional(),
+        barba: z.boolean().optional(),
       })
       .strict()
       .optional(),

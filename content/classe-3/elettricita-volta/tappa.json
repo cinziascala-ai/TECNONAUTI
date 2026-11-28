@@ -7,7 +7,7 @@
   "classe": 3,
   "area": "teoria",
   "ordine": 20,
-  "luogo": { "nome": "Como", "citta": "tra Como e Pavia", "paese": "Italia", "lat": 45.8081, "lon": 9.0852 },
+  "luogo": { "nome": "Como", "paese": "Italia", "lat": 45.8081, "lon": 9.0852 },
   "epoca": { "etichetta": "1800, l'invenzione della pila", "anno": 1800 },
   "outfit": "ottocento",
   "guida": {

@@ -91,7 +91,7 @@ export default function Viaggio() {
             <span className="viaggio-etichetta">{T.viaggio.anno}</span>
             <span className="viaggio-anno">{formattaAnno(anno)}</span>
           </div>
-          <div className={`viaggio-luogo ${arrivato ? 'visibile' : ''}`}>
+          <div className="viaggio-luogo visibile">
             <span className="viaggio-etichetta">{T.viaggio.destinazione}</span>
             <strong>
               {t.luogo.nome}

@@ -46,17 +46,22 @@ export function ContenitoreAvvisi() {
   );
 }
 
+const giaAnnunciati = new Set<string>();
+
 /** Controlla se ci sono premi nuovi e li annuncia. */
 export function AnnunciaPremi() {
   const riepilogo = useRiepilogoPremi();
   const visti = useProgressi((s) => s.premiVisti);
   useEffect(() => {
     const ids = [...riepilogo.medaglie.map((m) => `medaglia:${m}`), ...riepilogo.accessori.map((a) => `accessorio:${a}`), `livello:${riepilogo.livello.livello}`];
-    const nuovi = ids.filter((id) => !visti.includes(id));
+    const nuovi = ids.filter((id) => !visti.includes(id) && !giaAnnunciati.has(id));
     if (!nuovi.length) return;
+    nuovi.forEach((id) => giaAnnunciati.add(id));
     for (const id of nuovi) {
       const [tipo, valore] = id.split(':');
       if (tipo === 'livello' && valore === '1') continue;
+      // i premi disponibili da subito non si annunciano
+      if (tipo === 'accessorio' && premi.accessori.find((a) => a.id === valore)?.condizione.tipo === 'sempre') continue;
       const nome =
         tipo === 'medaglia'
           ? premi.medaglie.find((m) => m.id === valore)?.nome
