@@ -199,15 +199,35 @@ html[data-stile] .passo { box-shadow: 0 2px 0 rgba(59, 47, 42, 0.25), 0 4px 10px
 .avatar2 .av-braccio-d { transform-origin: 133px 104px; }
 .avatar2 .av-braccio-s { transform-origin: 67px 104px; }
 .avatar2 .av-corpo-intero, .avatar2 .av-ombra { transform-origin: 100px 398px; }
-.azione-saluto .av-braccio-d { animation: av-saluto 2.4s ease-in-out 0.3s 1 both; }
-@keyframes av-saluto {
+.avatar2 .av-avambraccio-d { transform-box: view-box; transform-origin: 139px 172px; }
+.azione-saluto .av-braccio-d { animation: av-saluto-braccio 2.8s cubic-bezier(0.45, 0, 0.3, 1) 0.3s 1 both; }
+.azione-saluto .av-avambraccio-d { animation: av-saluto-mano 2.8s cubic-bezier(0.45, 0, 0.3, 1) 0.3s 1 both; }
+.azione-saluto .av-corpo-intero { animation: av-saluto-corpo 2.8s ease-in-out 0.3s 1 both; }
+/* braccio: resta vicino al fianco e si apre appena */
+@keyframes av-saluto-braccio {
   0% { transform: rotate(0deg); }
-  18% { transform: rotate(-150deg); }
-  32% { transform: rotate(-128deg); }
-  46% { transform: rotate(-152deg); }
-  60% { transform: rotate(-128deg); }
-  74% { transform: rotate(-148deg); }
+  20% { transform: rotate(-14deg); }
+  40% { transform: rotate(-10deg); }
+  60% { transform: rotate(-16deg); }
+  80% { transform: rotate(-12deg); }
   100% { transform: rotate(0deg); }
+}
+/* avambraccio: sale accanto al viso e la mano oscilla dal gomito, come in un vero «ciao» */
+@keyframes av-saluto-mano {
+  0% { transform: rotate(0deg); }
+  20% { transform: rotate(-166deg); }
+  30% { transform: rotate(-146deg); }
+  40% { transform: rotate(-180deg); }
+  50% { transform: rotate(-146deg); }
+  60% { transform: rotate(-180deg); }
+  70% { transform: rotate(-150deg); }
+  80% { transform: rotate(-166deg); }
+  100% { transform: rotate(0deg); }
+}
+/* il corpo si inclina appena dalla parte opposta, come quando si saluta davvero */
+@keyframes av-saluto-corpo {
+  0%, 100% { transform: rotate(0deg); }
+  25%, 75% { transform: rotate(-1.6deg); }
 }
 .azione-salto .av-corpo-intero { animation: av-salto 0.85s cubic-bezier(0.3, 0.7, 0.4, 1) 2 both; }
 .azione-salto .av-ombra { animation: av-salto-ombra 0.85s ease-in-out 2 both; }

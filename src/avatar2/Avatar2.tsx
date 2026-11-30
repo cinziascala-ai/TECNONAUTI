@@ -64,11 +64,18 @@ export function Avatar2({ avatar, outfit, accessori, titolo, className, busto, c
               {disegno.braccio({ ...par, lato: 's' })}
             </g>
             <g className="av-braccio-d">
-              <Mano p={p} pelle={avatar.pelle} lato="d" />
-              {disegno.braccio({ ...par, lato: 'd' })}
-              {nellaMano.map((a, i) => (
-                <g key={`m${i}`}>{a.davanti(p)}</g>
-              ))}
+              {/* braccio: dalla spalla al gomito */}
+              <g clipPath={`url(#${uid}-sopra-gomito)`}>{disegno.braccio({ ...par, lato: 'd' })}</g>
+              {/* avambraccio e mano: ruotano attorno al gomito */}
+              <g className="av-avambraccio-d">
+                <g clipPath={`url(#${uid}-sotto-gomito)`}>
+                  <Mano p={p} pelle={avatar.pelle} lato="d" />
+                  {disegno.braccio({ ...par, lato: 'd' })}
+                  {nellaMano.map((a, i) => (
+                    <g key={`m${i}`}>{a.davanti(p)}</g>
+                  ))}
+                </g>
+              </g>
             </g>
             <g transform={adulto ? 'translate(100 92) scale(0.92) translate(-100 -92)' : undefined}>
               <Testa p={p} pelle={avatar.pelle} />
@@ -85,6 +92,14 @@ export function Avatar2({ avatar, outfit, accessori, titolo, className, busto, c
           </g>
         </g>
       </g>
+      <defs>
+        <clipPath id={`${uid}-sopra-gomito`} clipPathUnits="userSpaceOnUse">
+          <rect x="118" y="80" width="60" height="98" />
+        </clipPath>
+        <clipPath id={`${uid}-sotto-gomito`} clipPathUnits="userSpaceOnUse">
+          <rect x="118" y="166" width="60" height="140" />
+        </clipPath>
+      </defs>
       <DefsPittore p={p} />
     </svg>
   );
