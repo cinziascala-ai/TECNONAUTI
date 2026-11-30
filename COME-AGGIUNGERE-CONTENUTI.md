@@ -195,6 +195,8 @@ Ogni attività è un componente riutilizzabile: **cambiando solo il testo nel fi
 | `sviluppo-solido` | `solidi` (come sopra) | il solido si apre fino allo sviluppo piano e si richiude |
 | `simmetria` | `sfide`: ognuna con `trasformazione` (`assiale-verticale`, `assiale-orizzontale`, `centrale`, `rotazione`, `traslazione`), `colonne`, `righe`, `celle` già posate (`[colonna, riga]`, contando da 0), `passo` per la traslazione, `testo` e `colore` facoltativi; `libera` | completare figure simmetriche, fregi, rosoni |
 | `scala` | `oggetti` (nome, `larghezza` e `profondita` reali in cm), `scale` (es. `"1:20"`, `"2:1"`), `sfide` con `testo`, `scala` e `reale` (cm: si chiede la misura sul disegno in mm) oppure `disegno` (mm: si chiede la misura reale in cm) | scale di riduzione e ingrandimento |
+| `sezione-solido` | `solidi` (come per `solido-3d`) | un piano orizzontale, verticale o inclinato taglia il solido; la sezione si vede in vera forma |
+| `pianta` | `scale` (`1:50`, `1:100`, `1:200`); `sfide` con `testo`, `stanza` (`soggiorno`, `cucina`, `corridoio`, `camera`, `cameretta`, `bagno`) e `misura` (`orizzontale`, `verticale` in m, oppure `area` in m²) | lettura della pianta di un appartamento d'esempio in scala, con righello |
 
 Colori per `smista`: `verde`, `blu`, `giallo`, `grigio`, `marrone`, `rosso`, `bianco`, `viola`, `arancione`, `azzurro`.
 

@@ -1,7 +1,7 @@
 // Schemi dei file dei contenuti (tappa.json, quiz.json, premi.json).
 // Ogni campo ha un commento: è la "regola" che il file deve rispettare.
 import { z } from 'zod';
-import { ACCESSORI, COSTRUZIONI, FIGURE, MATERIE, SIMBOLI_TIMBRO, SOLIDI, TRASFORMAZIONI, VISTE_ASSONOMETRIA } from './elenchi';
+import { ACCESSORI, COSTRUZIONI, FIGURE, MATERIE, SIMBOLI_TIMBRO, SOLIDI, STANZE, TRASFORMAZIONI, VISTE_ASSONOMETRIA } from './elenchi';
 
 const testo = z.string().trim().min(1, 'non può essere vuoto');
 const percentuale = z.number().min(0, 'deve essere tra 0 e 100').max(100, 'deve essere tra 0 e 100');
@@ -303,7 +303,34 @@ const scala = z
   })
   .strict();
 
-export const schemaAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido, assonometria, sviluppo, simmetria, scala], {
+const sezioneSolido = z
+  .object({
+    tipo: z.literal('sezione-solido'),
+    ...baseAttivita,
+    solidi: z.array(z.enum(SOLIDI)).min(1),
+  })
+  .strict();
+
+const pianta = z
+  .object({
+    tipo: z.literal('pianta'),
+    ...baseAttivita,
+    scale: z.array(z.enum(['1:50', '1:100', '1:200'])).min(1).default(['1:50', '1:100']),
+    sfide: z
+      .array(
+        z
+          .object({
+            testo,
+            stanza: z.enum(STANZE),
+            misura: z.enum(['orizzontale', 'verticale', 'area']), // lato orizzontale o verticale (m) oppure area (m²)
+          })
+          .strict(),
+      )
+      .default([]),
+  })
+  .strict();
+
+export const schemaAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido, assonometria, sviluppo, simmetria, scala, sezioneSolido, pianta], {
   errorMap: (issue, ctx) =>
     issue.code === 'invalid_union_discriminator'
       ? { message: `"tipo" non valido. Tipi possibili: ${issue.options.join(', ')}` }

@@ -377,3 +377,12 @@ html[data-stile] .scheda .tenue { color: #574639; }
 .scala-sfide ol { display: grid; gap: 0.7rem; padding-left: 1.4rem; }
 .scala-sfida p { margin: 0 0 0.3rem; }
 .testo-avviso { color: #9b3424; }
+
+/* sezioni e pianta */
+.sezione-solido, .pianta-casa { display: grid; gap: 0.8rem; }
+.sezione-fogli { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 0.8rem; align-items: start; }
+@media (max-width: 700px) { .sezione-fogli { grid-template-columns: minmax(0, 1fr); } }
+.foglio-sezione, .sezione-vera svg, .foglio-pianta { width: 100%; display: block; border-radius: 10px; }
+.foglio-sezione { max-height: 56vh; }
+.sezione-vera { margin: 0; }
+.pianta-legenda { margin: 0; padding-left: 1.2rem; }

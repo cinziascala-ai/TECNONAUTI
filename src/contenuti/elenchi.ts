@@ -67,7 +67,9 @@ export type IdCostruzione = (typeof COSTRUZIONI)[number];
 
 export const VISTE_ASSONOMETRIA = ['isometrica', 'cavaliera', 'monometrica'] as const;
 
-export const TRASFORMAZIONI = ['assiale-verticale', 'assiale-orizzontale', 'centrale', 'rotazione', 'traslazione'] as const;
+export const STANZE = ['soggiorno', 'cucina', 'corridoio', 'camera', 'cameretta', 'bagno'] as const;
+
+export const TRASFORMAZIONI =['assiale-verticale', 'assiale-orizzontale', 'centrale', 'rotazione', 'traslazione'] as const;
 
 export const FIGURE = ['triedro', 'pila-volta', 'circuito-semplice', 'fornace', 'compasso'] as const;
 export type IdFigura = (typeof FIGURE)[number];

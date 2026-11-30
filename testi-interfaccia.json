@@ -362,6 +362,60 @@
       "verifica": "Verifica",
       "giusto": "Giusto: {v} {u}",
       "riprova": "Non ancora: ricontrolla il calcolo (ricorda: 1 cm = 10 mm)."
+    },
+    "sezione": {
+      "inclinazione": "Inclinazione del piano: {g}°",
+      "posizione": "Posizione del piano",
+      "piani": "Piani già pronti",
+      "orizzontale": "Orizzontale",
+      "verticale": "Verticale",
+      "inclinato": "Inclinato",
+      "risultato": "Sezione: {nome}.",
+      "titoloSolido": "il solido tagliato dal piano",
+      "veraForma": "La sezione in vera forma, tratteggiata a 45° come nel disegno tecnico",
+      "trovate": "Sezioni diverse trovate: {n} ({elenco}). Trovane almeno tre.",
+      "nomi": {
+        "nessuna": "il piano non taglia il solido",
+        "triangolo": "triangolo",
+        "quadrato": "quadrato",
+        "rettangolo": "rettangolo",
+        "quadrilatero": "quadrilatero",
+        "pentagono": "pentagono",
+        "esagono": "esagono",
+        "poligono": "poligono",
+        "cerchio": "cerchio",
+        "ellisse": "ellisse",
+        "parabola": "parabola",
+        "iperbole": "iperbole",
+        "ellisse-tagliata": "ellisse tagliata da una base"
+      },
+      "spiega": {
+        "cerchio": "Un piano perpendicolare all'asse di un cilindro o di un cono taglia sempre un cerchio.",
+        "ellisse": "Inclinando un po' il piano, il cerchio si allunga e diventa un'ellisse.",
+        "parabola": "Il piano è parallelo al fianco del cono: la curva si apre e non si chiude più. È una parabola.",
+        "iperbole": "Il piano è più ripido del fianco del cono: la sezione è un ramo di iperbole.",
+        "ellisse-tagliata": "Il piano taglia anche una base: l'ellisse resta tagliata da una corda.",
+        "triangolo": "Una sezione con tre lati: succede, per esempio, tagliando vicino a un vertice.",
+        "esagono": "Prova a inclinare il piano su un cubo: da certe posizioni la sezione diventa un esagono!"
+      }
+    },
+    "pianta": {
+      "scegliScala": "Scegli la scala",
+      "righello": "Usa il righello",
+      "primoPunto": "Righello: tocca il primo punto sulla pianta (i punti si agganciano ogni 10 cm reali).",
+      "secondoPunto": "Ora tocca il secondo punto.",
+      "misurato": "Sul disegno misuri {mm} mm. Usa la scala per trovare la misura reale. Tocca di nuovo per una nuova misura.",
+      "toccaArredo": "Tocca un mobile, una porta o una finestra per conoscerne il nome e le misure.",
+      "arredo": "{nome}: {w} × {h} cm reali, sul disegno {dw} × {dh} mm.",
+      "titoloDisegno": "Pianta di un appartamento in scala {scala}",
+      "scala": "scala",
+      "porta": "Porta",
+      "finestra": "Finestra",
+      "legendaMuri": "Muri: linee spesse (i muri esterni sono più spessi di quelli interni).",
+      "legendaPorte": "Porte: l'anta e un arco tratteggiato che mostra dove si apre.",
+      "legendaFinestre": "Finestre: tre linee sottili parallele dentro il muro.",
+      "sfide": "Sfide di misura",
+      "riprova": "Non ancora: misura con il righello e moltiplica per la scala. Ricorda: 1000 mm = 1 m."
     }
   },
   "quiz": {
