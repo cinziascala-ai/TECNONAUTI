@@ -1,0 +1,105 @@
+// Tappa: L'alimentazione e la conservazione dei cibi – Nicolas Appert, 1810 (classe seconda, teoria)
+{
+  "id": "alimentazione-appert",
+  "titolo": "Gli alimenti e la loro conservazione",
+  "sottotitolo": "Dalla bottiglia di Appert all'etichetta",
+  "descrizione": "Nel laboratorio di Nicolas Appert, l'inventore delle conserve, scopri che cosa c'è negli alimenti, perché i cibi si guastano, come si conservano e come si legge un'etichetta.",
+  "classe": 2,
+  "area": "teoria",
+  "ordine": 30,
+  "luogo": { "nome": "Massy", "citta": "Parigi", "paese": "Francia", "lat": 48.7309, "lon": 2.2713 },
+  "epoca": { "etichetta": "Età napoleonica, 1810", "anno": 1810 },
+  "outfit": "ottocento",
+  "guida": {
+    "nome": "Nicolas Appert",
+    "ruolo": "Pasticcere e inventore delle conserve",
+    "immagine": "guida-appert.png",
+    "storico": true,
+    "aspetto": { "pelle": "#efc6a4", "capelliForma": "corti", "capelliColore": "#c9c3b8" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Massy, vicino a Parigi, nel 1810. In un laboratorio pieno di vapore, file di bottiglie tappate bollono dentro grandi pentoloni d'acqua." },
+      { "chi": "guida", "testo": "Benvenuto, {nome}! Sono Nicolas Appert. Facevo il pasticcere, ma da anni cerco il modo di conservare i cibi per mesi senza che si guastino." },
+      { "chi": "avatar", "testo": "E ci è riuscito? Senza frigorifero?" },
+      { "chi": "guida", "testo": "Frigo… che cosa? Io chiudo i cibi in bottiglie di vetro con un buon tappo e le faccio bollire a lungo. Non so ancora perché funzioni, ma funziona: i soldati di Napoleone possono portare con sé piselli e carne in conserva! Vieni a vedere." },
+      { "chi": "narratore", "testo": "Esplora il laboratorio: tocca i punti luminosi per scoprire i segreti degli alimenti." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 20, "y": 58, "etichetta": "Le bottiglie nel bagno bollente", "sezione": "nicolas-appert-e-le-conserve" },
+    { "x": 42, "y": 70, "etichetta": "Il cesto della spesa", "sezione": "i-principi-nutritivi" },
+    { "x": 64, "y": 44, "etichetta": "Il pane ammuffito", "sezione": "perche-i-cibi-si-guastano" },
+    { "x": 84, "y": 62, "etichetta": "Una scatola moderna", "sezione": "l-etichetta" }
+  ],
+  "attivita": [
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Come si conserva?",
+      "consegna": "Ogni alimento è conservato con un metodo diverso. Mettilo nel gruppo giusto.",
+      "categorie": [
+        { "id": "freddo", "nome": "Con il freddo", "colore": "azzurro" },
+        { "id": "caldo", "nome": "Con il calore", "colore": "rosso" },
+        { "id": "acqua", "nome": "Togliendo l'acqua", "colore": "giallo" },
+        { "id": "sostanze", "nome": "Aggiungendo sale, zucchero, olio o aceto", "colore": "verde" }
+      ],
+      "oggetti": [
+        { "nome": "Piselli surgelati", "icona": "🫛", "categoria": "freddo", "spiegazione": "La surgelazione abbassa in fretta la temperatura fino a –18 °C o meno." },
+        { "nome": "Gelato", "icona": "🍨", "categoria": "freddo" },
+        { "nome": "Latte fresco pastorizzato", "icona": "🥛", "categoria": "caldo", "spiegazione": "È stato scaldato per pochi secondi a circa 72 °C: si conserva in frigo per pochi giorni." },
+        { "nome": "Latte UHT a lunga conservazione", "icona": "🧃", "categoria": "caldo", "spiegazione": "È stato scaldato a circa 140 °C per pochi secondi: chiuso, dura mesi fuori dal frigo." },
+        { "nome": "Pomodori pelati in scatola", "icona": "🥫", "categoria": "caldo", "spiegazione": "È il metodo di Appert: si chiude il contenitore e si scalda." },
+        { "nome": "Prugne secche", "icona": "🍇", "categoria": "acqua", "spiegazione": "Senza acqua i microrganismi non riescono a moltiplicarsi." },
+        { "nome": "Latte in polvere", "icona": "🍼", "categoria": "acqua" },
+        { "nome": "Caffè liofilizzato", "icona": "☕", "categoria": "acqua", "spiegazione": "La liofilizzazione congela il caffè e poi toglie l'acqua sotto vuoto." },
+        { "nome": "Prosciutto crudo", "icona": "🥓", "categoria": "sostanze", "spiegazione": "Il sale toglie acqua alla carne e la protegge." },
+        { "nome": "Marmellata", "icona": "🍓", "categoria": "sostanze", "spiegazione": "Tanto zucchero impedisce ai microrganismi di crescere." },
+        { "nome": "Cetriolini sottaceto", "icona": "🥒", "categoria": "sostanze" },
+        { "nome": "Carciofini sott'olio", "icona": "🫒", "categoria": "sostanze", "spiegazione": "L'olio copre il cibo e lo separa dall'aria." }
+      ]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "esperimento",
+      "titolo": "Nutrienti ed etichette",
+      "consegna": "Trova le coppie: ogni principio nutritivo con il suo compito, ogni scritta dell'etichetta con il suo significato.",
+      "coppie": [
+        { "a": "Carboidrati", "b": "Energia pronta: pane, pasta, riso, patate" },
+        { "a": "Proteine", "b": "Costruiscono il corpo: carne, pesce, uova, legumi" },
+        { "a": "Grassi", "b": "Riserva di energia: olio, burro, frutta secca" },
+        { "a": "Vitamine", "b": "Regolano il corpo: frutta e verdura" },
+        { "a": "Sali minerali", "b": "Calcio per le ossa, ferro per il sangue" },
+        { "a": "Fibre", "b": "Aiutano l'intestino: verdure e cereali integrali" },
+        { "a": "Da consumare entro", "b": "Data di scadenza: dopo non va mangiato" },
+        { "a": "Da consumarsi preferibilmente entro", "b": "Dopo la data può perdere sapore, ma di solito si può ancora mangiare" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Nel 1810 il governo francese diede ad Appert un premio di **12 000 franchi** per la sua invenzione, chiedendogli in cambio di pubblicarla in un libro per tutti.",
+    "Le prime **scatolette di latta** furono brevettate in Inghilterra pochi mesi dopo il libro di Appert. Ma l'apriscatole arrivò decenni più tardi: all'inizio si aprivano con martello e scalpello!",
+    "Solo circa cinquant'anni dopo **Louis Pasteur** capì perché il metodo di Appert funzionava: il calore uccide i microrganismi e il tappo impedisce che ne entrino di nuovi."
+  ],
+  "ponti": [
+    { "materia": "storia", "testo": "Napoleone cercava un modo per nutrire i suoi eserciti in marcia: per questo il governo francese premiava chi inventava nuovi metodi di conservazione." },
+    { "materia": "scienze", "testo": "**Batteri, muffe e lieviti** sono microrganismi: alcuni guastano i cibi, altri ci aiutano a produrre pane, yogurt e formaggio." },
+    { "materia": "educazione-fisica", "testo": "Chi fa sport ha bisogno di più energia e di più acqua: bere spesso è importante quanto mangiare bene." },
+    { "materia": "educazione-civica", "testo": "Agenda 2030, obiettivo 12: ridurre lo **spreco alimentare**. Leggere bene le date sull'etichetta aiuta a non buttare cibo ancora buono." },
+    { "materia": "geografia", "testo": "La **dieta mediterranea**, ricca di cereali, verdure, legumi, frutta e olio d'oliva, è patrimonio dell'umanità UNESCO dal 2010." }
+  ],
+  "glossario": [
+    { "it": "alimento", "en": "food" },
+    { "it": "conservare", "en": "to preserve" },
+    { "it": "conserva", "en": "preserve / canned food" },
+    { "it": "scatoletta", "en": "can / tin" },
+    { "it": "data di scadenza", "en": "use-by date" },
+    { "it": "da consumarsi preferibilmente entro", "en": "best before" },
+    { "it": "proteine", "en": "proteins" },
+    { "it": "carboidrati", "en": "carbohydrates" },
+    { "it": "etichetta", "en": "label" },
+    { "it": "spreco alimentare", "en": "food waste" }
+  ],
+  "timbro": { "simbolo": "barattolo" }
+}
