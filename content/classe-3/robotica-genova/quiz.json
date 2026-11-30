@@ -1,0 +1,79 @@
+// Prova finale: Robotica e automazione
+{
+  "titolo": "Prova finale: robotica e automazione",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni parte del robot al suo compito.",
+      "coppie": [
+        { "sinistra": "Sensori", "destra": "Percepire l'ambiente" },
+        { "sinistra": "Controllore", "destra": "Decidere che cosa fare" },
+        { "sinistra": "Attuatori", "destra": "Agire e muoversi" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di questi è un attuatore?",
+      "opzioni": ["La fotoresistenza", "Il sensore a ultrasuoni", "Il servomotore", "La telecamera"],
+      "corretta": 2
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Il termostato accende la caldaia quando fa freddo e la spegne quando la stanza è calda. Che tipo di controllo è?",
+      "opzioni": ["Ad anello aperto", "Ad anello chiuso, con retroazione", "Manuale", "Casuale"],
+      "corretta": 1
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa il programma del robot.",
+      "testo": "Il programma dice: [[se]] il sensore vede un ostacolo, il robot gira; [[altrimenti]] avanza.",
+      "banca": true,
+      "distrattori": ["ripeti", "quando", "mai"]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "La parola «robot» viene da una parola ceca che significa «lavoro faticoso».",
+      "corretta": true
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni robot al suo campo.",
+      "coppie": [
+        { "sinistra": "Braccio meccanico", "destra": "Fabbrica" },
+        { "sinistra": "Rover", "destra": "Esplorazione di Marte" },
+        { "sinistra": "Robot aspirapolvere", "destra": "Casa" },
+        { "sinistra": "Robot chirurgico", "destra": "Ospedale" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cos'è l'apprendimento automatico?",
+      "opzioni": [
+        "Un robot che studia a scuola",
+        "Una tecnica con cui il computer impara da moltissimi esempi",
+        "Un tipo di sensore",
+        "Un motore elettrico speciale"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "L'intelligenza artificiale non sbaglia mai.",
+      "corretta": false,
+      "spiegazione": "Può sbagliare e anche inventare informazioni: le sue risposte vanno sempre controllate."
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine quello che succede quando un robot aspirapolvere incontra un mobile.",
+      "elementi": ["Il sensore sente l'urto", "Il controllore decide di girare", "I motori delle ruote eseguono la curva", "Il robot riparte"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Come si chiama ogni movimento indipendente di un braccio robotico?",
+      "opzioni": ["Grado di libertà", "Bit", "Retroazione", "Attuatore"],
+      "corretta": 0
+    }
+  ]
+}

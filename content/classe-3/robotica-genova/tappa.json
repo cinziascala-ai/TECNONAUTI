@@ -1,0 +1,104 @@
+// Tappa: Robotica e automazione – un laboratorio di robotica a Genova, oggi (classe terza, teoria)
+{
+  "id": "robotica-genova",
+  "titolo": "Robotica e automazione",
+  "sottotitolo": "Sensori, attuatori e intelligenza artificiale",
+  "descrizione": "In un laboratorio di robotica di Genova scopri come una macchina percepisce il mondo con i sensori, decide con un controllore e agisce con gli attuatori, e che cosa può fare, e che cosa no, l'intelligenza artificiale.",
+  "classe": 3,
+  "area": "teoria",
+  "ordine": 110,
+  "luogo": { "nome": "Laboratorio di robotica", "citta": "Genova", "paese": "Italia", "lat": 44.4056, "lon": 8.9463 },
+  "epoca": { "etichetta": "Oggi", "anno": 2025 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Sara",
+    "ruolo": "Ingegnera robotica",
+    "immagine": "guida-sara.png",
+    "storico": false,
+    "aspetto": { "pelle": "#b97e55", "capelliForma": "raccolti", "capelliColore": "#1f1712", "occhiali": "rettangolari" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Genova, oggi. In un grande laboratorio sulle colline, un piccolo robot umanoide con il viso illuminato prova ad afferrare una pallina rossa. Accanto, un braccio meccanico monta dei pezzi senza fermarsi mai." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Sara, ingegnera robotica. Questo robot sta imparando, un po' come un bambino: guarda la pallina con le sue telecamere e prova a prenderla." },
+      { "chi": "avatar", "testo": "Ma come fa a sapere dov'è la pallina? E chi gli dice di muovere la mano?" },
+      { "chi": "guida", "testo": "Ogni robot ha tre cose: sensori per percepire, un controllore per decidere e attuatori per muoversi. E tutto funziona grazie a un programma. Vieni, ti faccio vedere come sono fatti." },
+      { "chi": "narratore", "testo": "Esplora il laboratorio: tocca i punti luminosi per scoprire i segreti dei robot." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 20, "y": 54, "etichetta": "Il robot umanoide", "sezione": "che-cos-e-un-robot" },
+    { "x": 42, "y": 66, "etichetta": "I sensori sul tavolo", "sezione": "sensori-controllore-attuatori" },
+    { "x": 64, "y": 44, "etichetta": "Il braccio industriale", "sezione": "i-tipi-di-robot" },
+    { "x": 84, "y": 60, "etichetta": "Lo schermo con il programma", "sezione": "l-intelligenza-artificiale" }
+  ],
+  "attivita": [
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Sensore, attuatore o controllore?",
+      "consegna": "Ogni componente di un robot ha un compito: percepire (sensore), decidere (controllore) o agire (attuatore). Mettilo nel gruppo giusto.",
+      "categorie": [
+        { "id": "sensori", "nome": "Sensori", "colore": "verde", "descrizione": "percepiscono" },
+        { "id": "controllori", "nome": "Controllori", "colore": "viola", "descrizione": "decidono" },
+        { "id": "attuatori", "nome": "Attuatori", "colore": "arancione", "descrizione": "agiscono" }
+      ],
+      "oggetti": [
+        { "nome": "Sensore di temperatura", "icona": "🌡️", "categoria": "sensori" },
+        { "nome": "Fotoresistenza (sensore di luce)", "icona": "💡", "categoria": "sensori" },
+        { "nome": "Sensore a ultrasuoni", "icona": "🦇", "categoria": "sensori", "spiegazione": "Misura la distanza con l'eco degli ultrasuoni, come fanno i pipistrelli." },
+        { "nome": "Telecamera", "icona": "📷", "categoria": "sensori" },
+        { "nome": "Pulsante di contatto", "icona": "🔘", "categoria": "sensori" },
+        { "nome": "Microcontrollore", "icona": "🔲", "categoria": "controllori", "spiegazione": "Un piccolo computer su un solo chip, come quello delle schede Arduino." },
+        { "nome": "Computer di bordo", "icona": "💻", "categoria": "controllori" },
+        { "nome": "Motore elettrico delle ruote", "icona": "⚙️", "categoria": "attuatori" },
+        { "nome": "Servomotore del braccio", "icona": "🦾", "categoria": "attuatori", "spiegazione": "Un motore che si ferma esattamente all'angolo richiesto." },
+        { "nome": "LED", "icona": "🔴", "categoria": "attuatori" },
+        { "nome": "Altoparlante", "icona": "🔊", "categoria": "attuatori" },
+        { "nome": "Pinza meccanica", "icona": "🤏", "categoria": "attuatori" }
+      ]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "esperimento",
+      "titolo": "Le parole della robotica",
+      "consegna": "Trova le coppie: ogni parola della robotica con il suo significato.",
+      "coppie": [
+        { "a": "Robot", "b": "Macchina programmabile che percepisce, decide e agisce" },
+        { "a": "Automazione", "b": "Far svolgere un lavoro alle macchine senza l'intervento continuo dell'uomo" },
+        { "a": "Retroazione", "b": "Il sistema controlla il risultato e si corregge da solo" },
+        { "a": "Grado di libertà", "b": "Ogni movimento indipendente di un braccio robotico" },
+        { "a": "Umanoide", "b": "Robot con una forma simile al corpo umano" },
+        { "a": "Rover", "b": "Robot su ruote che esplora altri pianeti" },
+        { "a": "Drone", "b": "Robot volante comandato a distanza o autonomo" },
+        { "a": "Apprendimento automatico", "b": "Il computer impara da tanti esempi invece che da regole scritte" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "La parola **robot** fu inventata nel **1920** dallo scrittore ceco Karel Čapek per una sua commedia: viene da *robota*, che in ceco significa «lavoro faticoso».",
+    "Il rover **Perseverance** esplora Marte dal 2021: i segnali radio impiegano diversi minuti ad arrivare dalla Terra, quindi deve saper evitare gli ostacoli da solo.",
+    "La scheda **Arduino**, usata in tutto il mondo per costruire robot a scuola, è nata nel **2005** a Ivrea."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "Il nostro corpo funziona come un robot molto raffinato: gli **organi di senso** sono i sensori, il **cervello** è il controllore, i **muscoli** sono gli attuatori." },
+    { "materia": "italiano", "testo": "Lo scrittore **Isaac Asimov** immaginò le «tre leggi della robotica»: un robot non deve fare del male a un essere umano, deve obbedire e deve proteggere sé stesso." },
+    { "materia": "storia", "testo": "Già nel Rinascimento Leonardo da Vinci progettò un «cavaliere meccanico» che si muoveva grazie a pulegge e cavi." },
+    { "materia": "educazione-civica", "testo": "L'intelligenza artificiale pone domande importanti: chi è responsabile se una macchina sbaglia? Come si proteggono i dati personali? Come cambierà il lavoro?" },
+    { "materia": "matematica", "testo": "Per muovere un braccio robotico nel punto giusto il controllore calcola **angoli e distanze** con la geometria e la trigonometria." }
+  ],
+  "glossario": [
+    { "it": "robot", "en": "robot" },
+    { "it": "sensore", "en": "sensor" },
+    { "it": "attuatore", "en": "actuator" },
+    { "it": "controllore", "en": "controller" },
+    { "it": "braccio robotico", "en": "robotic arm" },
+    { "it": "automazione", "en": "automation" },
+    { "it": "retroazione", "en": "feedback" },
+    { "it": "intelligenza artificiale", "en": "artificial intelligence (AI)" },
+    { "it": "programmare", "en": "to program" },
+    { "it": "apprendimento automatico", "en": "machine learning", "definizione": "tecnica con cui un programma impara da molti esempi" }
+  ],
+  "timbro": { "simbolo": "robot" }
+}
