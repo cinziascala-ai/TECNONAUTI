@@ -60,10 +60,60 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 - [ ] L'acqua salata conduce; l'acqua distillata conduce pochissimo (non indicato nell'app, utile da precisare in classe).
 - [ ] Regole di sicurezza elettrica e funzione dell'interruttore differenziale («salvavita»): descrizione semplificata.
 
+## Nuove tappe della classe prima (nascoste agli studenti finché non le aprite)
+
+- [ ] **Costumi**: per Fabriano (Duecento), Populonia (età etrusca) e l'Alhambra (Trecento, regno nasride) l'app usa i costumi più vicini che ha («rinascimento» e «grecia-antica»). Non sono abiti dell'epoca.
+- [ ] **Guide inventate**: Mastro Bartolo (Fabriano), Mastro Zuane (Arsenale), Larth (Populonia), Ibrahim (Alhambra) sono personaggi inventati; l'app lo dichiara.
+- [ ] **Scene**: le quattro tappe usano la scena dipinta generica finché non aggiungete le illustrazioni (vedi il file LEGGIMI.md nella cartella immagini di ogni tappa). I punti da esplorare sono posizionati pensando alle scene descritte lì.
+
+### La carta – Fabriano
+
+- [ ] **1264**: l'anno è quello indicato spesso come il primo documento sui cartai di Fabriano; le fonti danno date un po' diverse (seconda metà del Duecento).
+- [ ] Cai Lun e l'invenzione della carta all'inizio del II secolo d.C. (105 d.C. secondo la tradizione; reperti archeologici indicano carte ancora più antiche).
+- [ ] Le tre innovazioni di Fabriano (pila a magli multipli, collatura con gelatina animale, filigrana): così le presenta il Museo della Carta e della Filigrana; la data della filigrana più antica (fine Duecento) varia secondo le fonti.
+- [ ] Arrivo della carta in Europa attraverso la Spagna e la Sicilia arabe intorno all'XI-XII secolo.
+- [ ] **Limiti di grammatura** carta / cartoncino / cartone (150 e 400 g/m²): sono valori indicativi; alcuni libri di testo usano 150 e 450 g/m², o altri limiti.
+- [ ] Grammature degli oggetti del gioco (fazzoletto 20, giornale 45, foglio da disegno 120 g/m²…): valori tipici.
+- [ ] Fibre riciclabili «circa 5-7 volte»: valore comunemente citato.
+- [ ] Banconote in euro di fibra di cotone con filigrana.
+- [ ] **Raccolta della carta**: scontrini (carta termica) nell'indifferenziato, fazzoletti e tovaglioli usati spesso nell'organico, carta unta esclusa. Le regole cambiano da comune a comune.
+
+### Il legno – Arsenale di Venezia
+
+- [ ] Numero degli arsenalotti nel Cinquecento («migliaia»: le stime vanno da circa 2000 a oltre 3000 nei momenti di punta).
+- [ ] La galea montata durante il banchetto per Enrico III (1574): è un racconto tradizionale, l'app lo presenta come «si racconta».
+- [ ] Boschi riservati della Serenissima: Cadore (abeti e larici, fluitazione sul Piave), Cansiglio (faggio per i remi), Montello (rovere). Date e regole delle riserve sono semplificate.
+- [ ] Legni usati per le parti della nave (rovere per lo scafo, larice e abete per alberi e fasciame, faggio per i remi): semplificazione.
+- [ ] Dante, Inferno, canto XXI: l'Arsenale dei Veneziani con la pece che bolle d'inverno.
+- [ ] Classificazione legni teneri / duri: il larice è a volte indicato come semiduro.
+- [ ] **Ebano che affonda**: la densità dell'ebano è di solito superiore a 1 g/cm³; il rovere (circa 0,7) galleggia.
+- [ ] Le parti del tronco (libro, cambio, alburno, durame, midollo) con le funzioni semplificate.
+
+### I metalli – Populonia
+
+- [ ] Populonia come unica grande città etrusca sul mare e centro della lavorazione del ferro dell'Elba (soprattutto VI-III secolo a.C.); l'anno della tappa (450 a.C.) è indicativo.
+- [ ] «Aithalia» («la fumosa»), nome greco dell'Elba.
+- [ ] Recupero delle scorie etrusche nel Novecento (anni Venti-Cinquanta) e scoperta delle necropoli.
+- [ ] Limite tra ghisa e acciaio al 2% di carbonio (spesso si indica 2,06% o 2,1%).
+- [ ] Temperature di fusione: stagno circa 232 °C, ferro circa 1538 °C.
+- [ ] In Italia la maggior parte dell'acciaio si produce da rottame nel forno elettrico.
+- [ ] **Materiali del laboratorio**: alluminio e ottone non magnetici; la scatoletta in banda stagnata magnetica; la mina della matita (grafite) che conduce. Le mine colorate o molto morbide possono condurre meno.
+- [ ] Raccolta dei metalli insieme alla plastica: dipende dal comune.
+- [ ] Chimera di Arezzo come bronzo etrusco (V-IV secolo a.C.).
+
+### I poligoni regolari – Alhambra
+
+- [ ] Alhambra costruita soprattutto nel Trecento dai sultani nasridi (Yusuf I e Muhammad V); l'anno della tappa (1360) è indicativo.
+- [ ] Significato del nome «la rossa» e la tecnica dell'alicatado (piastrelle tagliate a mano).
+- [ ] M. C. Escher visitò l'Alhambra (1922 e 1936) e ne fu ispirato.
+- [ ] Il **metodo per il pentagono** è quello classico (di Tolomeo); i libri di testo propongono a volte anche un metodo dato il lato.
+- [ ] Il **metodo per il quadrato dato il lato** usa l'asse del lato e la circonferenza circoscritta: molti libri usano invece le perpendicolari agli estremi del lato. Il risultato è lo stesso.
+- [ ] Il regno di Granada terminò nel 1492.
+
 ## Mappa
 
 - [ ] I contorni dei continenti della mappa disegnata dall'app sono **semplificati a mano**: sono adatti a localizzare le tappe, non a studiare la geografia. Sostituiteli con la vostra `mappa-mondo.png` quando sarà pronta.
-- [ ] Coordinate delle tappe: Murano 45,46 N 12,35 E; Alessandria 31,20 N 29,92 E; Parigi 48,86 N 2,35 E; Como 45,81 N 9,09 E.
+- [ ] Coordinate delle tappe: Murano 45,46 N 12,35 E; Alessandria 31,20 N 29,92 E; Parigi 48,86 N 2,35 E; Como 45,81 N 9,09 E; Fabriano 43,34 N 12,90 E; Arsenale di Venezia 45,44 N 12,35 E; Populonia 42,99 N 10,49 E; Alhambra 37,18 N 3,59 O.
 
 ## Fase 2 – grafica
 

@@ -7,7 +7,7 @@
   "classe": 1,
   "area": "teoria",
   "ordine": 50,
-  "luogo": { "nome": "Populonia", "citta": "Piombino (Livorno)", "paese": "Italia", "lat": 42.99, "lon": 10.49 },
+  "luogo": { "nome": "Populonia", "citta": "Piombino", "paese": "Italia", "lat": 42.99, "lon": 10.49 },
   "epoca": { "etichetta": "Età etrusca, V secolo a.C.", "anno": -450 },
   "outfit": "grecia-antica",
   "guida": {
