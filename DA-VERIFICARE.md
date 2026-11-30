@@ -64,3 +64,11 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 
 - [ ] I contorni dei continenti della mappa disegnata dall'app sono **semplificati a mano**: sono adatti a localizzare le tappe, non a studiare la geografia. Sostituiteli con la vostra `mappa-mondo.png` quando sarà pronta.
 - [ ] Coordinate delle tappe: Murano 45,46 N 12,35 E; Alessandria 31,20 N 29,92 E; Parigi 48,86 N 2,35 E; Como 45,81 N 9,09 E.
+
+## Fase 2 – grafica
+
+- [ ] **Costumi ridisegnati** (Rinascimento, Grecia antica, Settecento, inizio Ottocento): sono interpretazioni illustrate, non ricostruzioni storiche. In particolare: chitone e himation per l'Alessandria ellenistica; marsina, panciotto, culottes e tricorno per la Parigi del 1795 (negli anni della Rivoluzione molti indossavano già pantaloni lunghi); frac, cilindro e abito a vita alta per il 1800.
+- [ ] **Scene dipinte dall'app**: lo studio di Volta, la Parigi di Monge e il colonnato di Alessandria sono ambientazioni immaginate. La «scuola di Monge» non riproduce un edificio reale.
+- [ ] **Circuito**: gli elettroni disegnati vanno dal polo − al polo + (verso reale degli elettroni), cioè al contrario del verso convenzionale della corrente. Conviene spiegarlo in classe.
+- [ ] **Vasca del laboratorio**: la simulazione è semplificata (gli oggetti sono rettangoli con una densità «leggera» o «pesante»), serve a mostrare il galleggiamento, non a misurarlo.
+- [ ] **Musiche delle epoche**: sono evocative, generate dall'app, non brani storici.

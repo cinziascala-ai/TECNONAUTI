@@ -19,6 +19,16 @@ Lo studente crea il suo avatar e viaggia nello spazio e nel tempo verso luoghi r
 - **Accessibilità**: dimensione del testo, alto contrasto, font Atkinson Hyperlegible e OpenDyslexic, animazioni ridotte, navigazione da tastiera, lettura ad alta voce con frase evidenziata.
 - **PWA**: si installa su telefono e computer e funziona anche senza internet.
 
+## Che cosa è cambiato nella Fase 2 (grafica)
+
+- **Stile semi-realistico caldo**: pittura digitale con luci e ombre morbide, pulsanti e schede in rilievo, piccole animazioni al passaggio del mouse e al tocco.
+- **Avatar semi-realistico**: 8 toni della pelle, 10 acconciature, 13 colori di capelli, 9 di occhi, lentiggini, fascia o cerchietto; espressioni (sorriso, stupore, concentrazione, gioia) che cambiano nei dialoghi, nei giochi e nelle prove; respiro, battito delle ciglia, saluto, salto di gioia, camminata sulla mappa; 5 costumi ridisegnati con materiali (lino, velluto, cuoio, tessuto tecnico).
+- **Scene a livelli** con effetto profondità ed effetti d'ambiente per ogni tappa; macchina del tempo con vortice di luce.
+- **Esperimenti più realistici**: elettroni visibili nei fili, vasca con simulazione fisica, solidi 3D in legno o metallo con le proiezioni come ombre, compasso e matita che tracciano con segno di grafite, matita libera con la penna.
+- **Premi**: schermata con coriandoli, medaglie e timbri che brillano, barra dei progressi animata.
+- **Suoni** sintetizzati e **musica** per epoca (spenta all'inizio), regolabili nelle impostazioni.
+- **Tablet, notebook e Chromebook**: teoria accanto alle attività sui tablet in orizzontale, pizzica per ingrandire i disegni, aree da toccare di almeno 44 px, frecce della tastiera nelle animazioni passo passo, qualità grafica che si abbassa da sola sui dispositivi lenti.
+
 ## Le guide
 
 | Guida | Per chi | Che cosa spiega |

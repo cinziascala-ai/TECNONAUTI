@@ -39,7 +39,24 @@ La prima volta si apre una finestra per accedere a GitHub: accedete con il brows
 
    Lo trovate anche in **Settings → Pages**.
 
-Questo è l'indirizzo da dare agli studenti (per esempio in uno stream di Classroom). Dal telefono possono **installare** l'app: nel browser compare «Aggiungi a schermata Home» o «Installa app».
+Questo è l'indirizzo da dare agli studenti (per esempio in uno stream di Classroom).
+
+### Aggiungere l'app alla schermata Home
+
+Una volta installata, l'app si apre come un'applicazione vera e funziona anche senza internet.
+
+| Dispositivo | Come si fa |
+|---|---|
+| **iPad e iPhone** (Safari) | aprite l'indirizzo con **Safari** → toccate il pulsante **Condividi** (il quadrato con la freccia verso l'alto) → **Aggiungi alla schermata Home** → **Aggiungi** |
+| **Tablet e telefoni Android** (Chrome) | aprite l'indirizzo con Chrome → menu **⋮** in alto a destra → **Installa app** (oppure «Aggiungi a schermata Home») |
+| **Chromebook e computer** (Chrome o Edge) | nella barra dell'indirizzo compare l'icona **Installa** (un monitor con la freccia): cliccatela; oppure menu ⋮ → **Installa Tecnonauti** |
+
+Dalle **Impostazioni** dell'app compare anche un pulsante «Installa l'app» quando il browser lo permette.
+
+Note per iPad e Safari:
+
+- l'**effetto profondità** con l'inclinazione del tablet chiede un permesso: nella scena compare il pulsante «📱 Effetto profondità»; se non lo concedete, la scena si muove da sola, piano;
+- la **lettura ad alta voce** usa le voci installate sull'iPad: se non c'è una voce italiana, aggiungetela da *Impostazioni → Accessibilità → Contenuti letti → Voci → Italiano*.
 
 ## 4. Invitare il collega
 

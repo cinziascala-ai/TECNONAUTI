@@ -238,6 +238,27 @@ Se la cartella `immagini` non esiste ancora (GitHub non mostra le cartelle vuote
 - Le immagini non devono contenere scritte: titoli e didascalie li aggiunge l'app.
 - Scrivete sempre una **descrizione** tra le parentesi quadre `![…]`: serve a chi usa un lettore di schermo.
 
+### La scena della tappa: un'immagine sola o tre livelli
+
+La scena si vede in **formato 16:9** (orizzontale, per esempio 1920 × 1080 px). Usate sempre questa proporzione: così i punti da esplorare cadono sugli oggetti giusti su ogni schermo.
+
+Avete due possibilità:
+
+| Che cosa caricate in `immagini/` | Risultato |
+|---|---|
+| `sfondo.png` | la scena è un'immagine unica |
+| `sfondo-fondo.png` e `sfondo-medio.png` (e, se volete, `sfondo-primo-piano.png`) | **effetto profondità (parallasse)**: i livelli si muovono un po' quando si sposta il mouse o si inclina il tablet |
+
+Per i tre livelli:
+
+- `sfondo-fondo.png` è la parte più lontana (cielo, pareti, paesaggio) e copre tutta l'immagine;
+- `sfondo-medio.png` contiene gli oggetti a metà distanza (la fornace, un tavolo, un edificio) su **sfondo trasparente**;
+- `sfondo-primo-piano.png` (facoltativo) contiene gli elementi più vicini (una trave, una pianta) su **sfondo trasparente**. Lasciate libera la parte in basso a sinistra e a destra: lì stanno l'avatar e la guida.
+
+Se ci sono i livelli, l'app usa quelli; altrimenti `sfondo.png`; altrimenti la scena disegnata dall'app.
+
+Gli **effetti d'ambiente** (scintille della fornace, pulviscolo e riflessi del mare, raggi di luce, fiamme dei lumi e scintille elettriche) si scelgono da soli in base al simbolo del timbro della tappa (`vetro`, `compasso`, `cubo`, `fulmine`). Gli studenti possono spegnere l'effetto profondità nelle impostazioni; con «Riduci animazioni» si spengono anche gli effetti.
+
 ### La mappa del mondo
 
 Se caricate `mappa-mondo.png`, l'app la usa al posto della mappa disegnata. I segnaposto vengono posizionati in base a latitudine e longitudine, supponendo che la mappa copra da 180° Ovest a 180° Est e da 80° Nord a 60° Sud (valori modificabili in `configurazione.json`, `mappaImmagine`). Se la vostra mappa è disegnata liberamente, indicate la posizione a mano in ogni tappa con `"mappa": { "x": 52, "y": 30 }` dentro `luogo` (percentuali).

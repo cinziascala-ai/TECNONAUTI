@@ -43,6 +43,22 @@ I caratteri sono inclusi nell'app tramite i pacchetti `@fontsource`, quindi funz
 | sharp (preparazione immagini) | Apache 2.0 |
 | Vitest, tsx, TypeScript | MIT / Apache 2.0 |
 
+## Suoni e musica
+
+Tutti gli effetti sonori (clic, timbro, premio, viaggio, risposta giusta e sbagliata) e le musiche di sottofondo delle epoche sono **sintetizzati al momento** dall'app con la Web Audio API: non ci sono file audio di terzi, quindi non ci sono licenze da rispettare.
+
+Le musiche sono **evocative**, non ricostruzioni storiche: usano scale, ritmi e timbri che richiamano l'epoca (un pizzico simile al liuto per il Rinascimento, al clavicembalo per il Settecento, al pianoforte per l'inizio dell'Ottocento).
+
+Se in futuro aggiungerete brani registrati, usate solo musica con licenza libera (per esempio CC0) e scrivetene qui autore e licenza.
+
+## Altre librerie (Fase 2)
+
+| Libreria | Uso | Licenza |
+|---|---|---|
+| motion (Framer Motion) | transizioni tra le pagine | MIT |
+| matter.js | simulazione fisica della vasca nel laboratorio | MIT |
+| three.js – RoomEnvironment | riflessi dei materiali metallici nel 3D | MIT |
+
 ## Emoji
 
 Le emoji delle attività (🍾, 🔩, ✏️…) sono caratteri Unicode mostrati con i caratteri del dispositivo dello studente.
