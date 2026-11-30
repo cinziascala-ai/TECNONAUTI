@@ -1,0 +1,103 @@
+// Tappa: Motori e trasporti – Barsanti e Matteucci e il motore a scoppio, Firenze, 1853 (classe terza, teoria)
+{
+  "id": "motori-barsanti",
+  "titolo": "Motori e trasporti",
+  "sottotitolo": "Dal motore a scoppio alla mobilità sostenibile",
+  "descrizione": "A Firenze, con Eugenio Barsanti e Felice Matteucci, inventori di uno dei primi motori a scoppio, scopri come funziona il motore a quattro tempi, quali motori muovono i mezzi di trasporto e come si può viaggiare inquinando meno.",
+  "classe": 3,
+  "area": "teoria",
+  "ordine": 100,
+  "luogo": { "nome": "Firenze", "paese": "Italia", "lat": 43.7696, "lon": 11.2558 },
+  "epoca": { "etichetta": "Metà dell'Ottocento, 1853", "anno": 1853 },
+  "outfit": "ottocento",
+  "guida": {
+    "nome": "Eugenio Barsanti",
+    "ruolo": "Padre scolopio e inventore",
+    "immagine": "guida-barsanti.png",
+    "storico": true,
+    "aspetto": { "pelle": "#efc6a4", "capelliForma": "corti", "capelliColore": "#2f2018", "taglio": "veste" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Firenze, giugno 1853. All'Accademia dei Georgofili un sacerdote e un ingegnere consegnano un plico sigillato: dentro c'è la descrizione di un motore nuovo." },
+      { "chi": "guida", "testo": "Benvenuto, {nome}! Sono padre Eugenio Barsanti; il mio amico è l'ingegner Felice Matteucci. Ho visto una piccola esplosione spingere un tappo: ho pensato che si potesse usare per muovere una macchina." },
+      { "chi": "avatar", "testo": "Un'esplosione dentro un motore? Non è pericoloso?" },
+      { "chi": "guida", "testo": "È una piccola esplosione controllata, dentro un cilindro chiuso: spinge un pistone, e il pistone fa girare una ruota. Niente caldaie enormi come nelle macchine a vapore! Vieni, ti mostro il nostro cilindro." },
+      { "chi": "narratore", "testo": "Esplora l'officina: tocca i punti luminosi per scoprire i segreti dei motori." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 20, "y": 56, "etichetta": "Il cilindro e il pistone", "sezione": "il-motore-a-quattro-tempi" },
+    { "x": 42, "y": 66, "etichetta": "La vecchia macchina a vapore", "sezione": "che-cos-e-un-motore" },
+    { "x": 62, "y": 44, "etichetta": "Il plico sigillato", "sezione": "barsanti-e-matteucci" },
+    { "x": 84, "y": 62, "etichetta": "Un tram elettrico dal futuro", "sezione": "la-mobilita-sostenibile" }
+  ],
+  "attivita": [
+    {
+      "tipo": "memory",
+      "ruolo": "esperimento",
+      "titolo": "Il motore a quattro tempi",
+      "consegna": "Trova le coppie: ogni tempo e ogni parte del motore con quello che succede o che fa.",
+      "coppie": [
+        { "a": "Aspirazione", "b": "Il pistone scende ed entra la miscela di aria e carburante" },
+        { "a": "Compressione", "b": "Il pistone sale e comprime la miscela" },
+        { "a": "Scoppio ed espansione", "b": "La scintilla accende la miscela, che spinge giù il pistone" },
+        { "a": "Scarico", "b": "Il pistone risale e spinge fuori i gas bruciati" },
+        { "a": "Candela", "b": "Fa scoccare la scintilla" },
+        { "a": "Biella e albero motore", "b": "Trasformano il su e giù del pistone in rotazione" },
+        { "a": "Motore Diesel", "b": "Il gasolio si accende da solo per la forte compressione" },
+        { "a": "Motore a reazione", "b": "Un getto di gas caldissimi spinge l'aereo in avanti" }
+      ]
+    },
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Che cosa lo fa muovere?",
+      "consegna": "Metti ogni mezzo di trasporto nel gruppo giusto, secondo il motore o l'energia che lo fa muovere.",
+      "categorie": [
+        { "id": "combustione", "nome": "Motore a combustione interna", "colore": "rosso", "descrizione": "benzina, gasolio, metano" },
+        { "id": "elettrico", "nome": "Motore elettrico", "colore": "blu" },
+        { "id": "reazione", "nome": "Motore a reazione", "colore": "grigio" },
+        { "id": "naturale", "nome": "Muscoli o vento", "colore": "verde" }
+      ],
+      "oggetti": [
+        { "nome": "Scooter a benzina", "icona": "🛵", "categoria": "combustione" },
+        { "nome": "Camion", "icona": "🚚", "categoria": "combustione" },
+        { "nome": "Trattore", "icona": "🚜", "categoria": "combustione" },
+        { "nome": "Tram", "icona": "🚋", "categoria": "elettrico" },
+        { "nome": "Metropolitana", "icona": "🚇", "categoria": "elettrico" },
+        { "nome": "Treno ad alta velocità", "icona": "🚄", "categoria": "elettrico", "spiegazione": "Prende la corrente dalla linea aerea con il pantografo." },
+        { "nome": "Monopattino elettrico", "icona": "🛴", "categoria": "elettrico" },
+        { "nome": "Aereo di linea", "icona": "✈️", "categoria": "reazione" },
+        { "nome": "Bicicletta", "icona": "🚲", "categoria": "naturale" },
+        { "nome": "Barca a vela", "icona": "⛵", "categoria": "naturale" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Barsanti e Matteucci depositarono la descrizione del loro motore all'Accademia dei Georgofili il **5 giugno 1853**, più di vent'anni prima del famoso motore a quattro tempi del tedesco Nikolaus Otto (1876).",
+    "Nel motore di un'auto che va a velocità costante, i pistoni salgono e scendono decine di volte al **secondo**.",
+    "Una persona in bicicletta consuma, per ogni chilometro, molta meno energia di una persona che cammina: la bici è uno dei mezzi più efficienti mai inventati."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "Nel motore l'**energia chimica** del carburante diventa **energia termica** con la combustione, poi **energia meccanica** che fa girare le ruote." },
+    { "materia": "storia", "testo": "La **macchina a vapore** di James Watt (1769) fu il motore della prima rivoluzione industriale; il motore a scoppio quello della seconda, con l'automobile e l'aereo." },
+    { "materia": "geografia", "testo": "Le grandi vie di comunicazione (autostrade, ferrovie, porti, aeroporti) hanno cambiato le città e il paesaggio: le zone ben collegate crescono più in fretta." },
+    { "materia": "educazione-civica", "testo": "Educazione stradale: casco in bici e in monopattino, cintura di sicurezza in auto, rispetto dei pedoni e dei limiti di velocità salvano vite." },
+    { "materia": "matematica", "testo": "La **cilindrata** di un motore è il volume dei cilindri: un motore da 1000 cm³ (1 litro) con 4 cilindri ha cilindri da 250 cm³ ciascuno." }
+  ],
+  "glossario": [
+    { "it": "motore", "en": "engine / motor" },
+    { "it": "cilindro", "en": "cylinder" },
+    { "it": "pistone", "en": "piston" },
+    { "it": "carburante", "en": "fuel" },
+    { "it": "candela", "en": "spark plug" },
+    { "it": "scarico", "en": "exhaust" },
+    { "it": "ruota", "en": "wheel" },
+    { "it": "mezzo di trasporto", "en": "means of transport" },
+    { "it": "trasporto pubblico", "en": "public transport" },
+    { "it": "mobilità sostenibile", "en": "sustainable mobility", "definizione": "spostarsi inquinando e consumando il meno possibile" }
+  ],
+  "timbro": { "simbolo": "motore" }
+}

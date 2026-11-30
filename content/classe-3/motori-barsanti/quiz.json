@@ -1,0 +1,76 @@
+// Prova finale: Motori e trasporti
+{
+  "titolo": "Prova finale: motori e trasporti",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa fa un motore?",
+      "opzioni": [
+        "Trasforma una forma di energia in movimento",
+        "Produce carburante",
+        "Trasforma il movimento in carburante",
+        "Immagazzina elettricità"
+      ],
+      "corretta": 0
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine i quattro tempi del motore a scoppio.",
+      "elementi": ["Aspirazione", "Compressione", "Scoppio ed espansione", "Scarico"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale dei quattro tempi produce lavoro, spingendo il pistone?",
+      "opzioni": ["Aspirazione", "Compressione", "Scoppio ed espansione", "Scarico"],
+      "corretta": 2
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni parte del motore alla sua funzione.",
+      "coppie": [
+        { "sinistra": "Candela", "destra": "Fa scoccare la scintilla" },
+        { "sinistra": "Pistone", "destra": "Scorre su e giù nel cilindro" },
+        { "sinistra": "Biella", "destra": "Collega il pistone all'albero motore" },
+        { "sinistra": "Valvola di scarico", "destra": "Lascia uscire i gas bruciati" }
+      ]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Il motore Diesel non ha bisogno della candela, perché il gasolio si accende da solo per la forte compressione.",
+      "corretta": true
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "La macchina a vapore è un motore a combustione [[esterna]]; il motore a scoppio è un motore a combustione [[interna]].",
+      "banca": true,
+      "distrattori": ["elettrica", "solare"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che tipo di motore muove di solito un aereo di linea?",
+      "opzioni": ["Un motore a vapore", "Un motore a reazione", "Un motore a due tempi", "Nessun motore"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Dove depositarono Barsanti e Matteucci la descrizione del loro motore, nel 1853?",
+      "opzioni": ["All'Accademia dei Georgofili di Firenze", "Al Politecnico di Milano", "All'Università di Bologna", "A Parigi"],
+      "corretta": 0
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Un autobus pieno di passeggeri inquina, per persona, più di tante auto con una persona a bordo.",
+      "corretta": false,
+      "spiegazione": "Un autobus pieno toglie dalla strada decine di auto: per persona inquina molto meno."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di queste scelte fa parte della mobilità sostenibile?",
+      "opzioni": ["Usare l'auto anche per pochi metri", "Andare a scuola in bicicletta o con il pedibus", "Lasciare il motore acceso da fermi", "Viaggiare sempre da soli in auto"],
+      "corretta": 1
+    }
+  ]
+}
