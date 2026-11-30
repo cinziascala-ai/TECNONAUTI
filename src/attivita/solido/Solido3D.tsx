@@ -3,6 +3,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { useQualita } from '../../stato/qualita';
 import type { AttivitaDi } from '../../contenuti/schemi';
 import type { IdSolido } from '../../contenuti/elenchi';
 import { T } from '../../config';
@@ -96,6 +98,37 @@ function Foglio({ v, raggi }: { v: Viste; raggi: boolean }) {
   );
 }
 
+type Materiale = 'legno' | 'metallo' | 'carta';
+const NOMI_MATERIALI: Record<Materiale, string> = { legno: 'Legno', metallo: 'Metallo', carta: 'Cartoncino' };
+
+function texturaLegno(): THREE.CanvasTexture {
+  const c = document.createElement('canvas');
+  c.width = 256;
+  c.height = 256;
+  const g = c.getContext('2d')!;
+  g.fillStyle = '#c8955a';
+  g.fillRect(0, 0, 256, 256);
+  for (let i = 0; i < 46; i++) {
+    const y = (i / 46) * 256;
+    g.strokeStyle = i % 3 ? 'rgba(120, 70, 30, 0.35)' : 'rgba(90, 50, 20, 0.5)';
+    g.lineWidth = 1 + (i % 4);
+    g.beginPath();
+    for (let x = 0; x <= 256; x += 8) g.lineTo(x, y + Math.sin(x * 0.03 + i) * 4 + Math.sin(x * 0.11 + i * 2) * 1.5);
+    g.stroke();
+  }
+  const t = new THREE.CanvasTexture(c);
+  t.wrapS = t.wrapT = THREE.RepeatWrapping;
+  t.colorSpace = THREE.SRGBColorSpace;
+  return t;
+}
+
+function creaMateriale(m: Materiale, legno: THREE.Texture): THREE.Material {
+  const comune = { side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 };
+  if (m === 'legno') return new THREE.MeshStandardMaterial({ map: legno, roughness: 0.75, metalness: 0, ...comune });
+  if (m === 'metallo') return new THREE.MeshStandardMaterial({ color: 0xc9ced4, roughness: 0.28, metalness: 0.9, flatShading: true, ...comune });
+  return new THREE.MeshStandardMaterial({ color: COLORI.solido, roughness: 0.9, flatShading: true, ...comune });
+}
+
 export default function Solido3D({ attivita, onCompletata, lim }: PropsAttivita<AttivitaDi<'solido-3d'>>) {
   const [solido, setSolido] = useState<IdSolido>(attivita.solidi[0]);
   const [angolo, setAngolo] = useState(0);
@@ -104,8 +137,10 @@ export default function Solido3D({ attivita, onCompletata, lim }: PropsAttivita<
   const [raggi, setRaggi] = useState(false);
   const [ribalta, setRibalta] = useState(0); // 0 = chiuso, 1 = PO ribaltato, 2 = anche PL
   const [frontale, setFrontale] = useState(false);
+  const [materiale, setMateriale] = useState<Materiale>('legno');
+  const qualita = useQualita();
   const contenitore = useRef<HTMLDivElement>(null);
-  const scena = useRef<{ aggiorna: (v: Viste, opz: { proiezioni: boolean; raggi: boolean }) => void; ribalta: (n: number) => void; vista: (frontale: boolean) => void } | null>(null);
+  const scena = useRef<{ aggiorna: (v: Viste, opz: { proiezioni: boolean; raggi: boolean; materiale: Materiale }) => void; ribalta: (n: number) => void; vista: (frontale: boolean) => void } | null>(null);
   const supportato = useMemo(webglDisponibile, []);
   const viste = useMemo(() => calcolaViste(solido, angolo, inclinazione), [solido, angolo, inclinazione]);
 
@@ -113,8 +148,13 @@ export default function Solido3D({ attivita, onCompletata, lim }: PropsAttivita<
   useEffect(() => {
     if (!supportato || !contenitore.current) return;
     const el = contenitore.current;
-    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    const renderer = new THREE.WebGLRenderer({ antialias: qualita !== 'bassa', alpha: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, qualita === 'alta' ? 2 : qualita === 'media' ? 1.5 : 1));
+    const ombre = qualita !== 'bassa';
+    renderer.shadowMap.enabled = ombre;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    const legno = texturaLegno();
     el.appendChild(renderer.domElement);
     renderer.domElement.setAttribute('aria-label', S.ruotaVista);
     renderer.domElement.setAttribute('role', 'img');
@@ -128,10 +168,34 @@ export default function Solido3D({ attivita, onCompletata, lim }: PropsAttivita<
     controlli.enableDamping = true;
     controlli.minDistance = 6;
     controlli.maxDistance = 40;
-    scene.add(new THREE.AmbientLight(0xffffff, 1.6));
-    const luce = new THREE.DirectionalLight(0xffffff, 1.6);
-    luce.position.set(-4, 10, 7);
+    const pmrem = new THREE.PMREMGenerator(renderer);
+    const ambiente = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+    scene.environment = ambiente;
+    scene.add(new THREE.HemisphereLight(0xfff4e0, 0x8a6a4a, 0.9));
+    const luce = new THREE.DirectionalLight(0xfff1dc, 1.8);
+    luce.position.set(-6, 10, 9);
     scene.add(luce);
+    // tre luci perpendicolari ai piani: le ombre del solido sono proprio le sue proiezioni ortogonali
+    const luceOmbra = (pos: [number, number, number], bersaglio: [number, number, number]) => {
+      const l = new THREE.DirectionalLight(0xffffff, 0.12);
+      l.position.set(...pos);
+      l.target.position.set(...bersaglio);
+      l.castShadow = ombre;
+      l.shadow.mapSize.set(qualita === 'alta' ? 2048 : 1024, qualita === 'alta' ? 2048 : 1024);
+      const cam = l.shadow.camera as THREE.OrthographicCamera;
+      cam.left = -5; cam.right = 5; cam.top = 5; cam.bottom = -5; cam.near = 0.5; cam.far = 40;
+      l.shadow.bias = -0.0005;
+      l.shadow.normalBias = 0.02;
+      scene.add(l, l.target);
+    };
+    luceOmbra([-3, 2.3, 20], [-3, 2.3, 0]);
+    luceOmbra([-3, 20, 3], [-3, 0, 3]);
+    luceOmbra([-20, 2.3, 3], [0, 2.3, 3]);
+    const pianoOmbra = (w: number, h: number) => {
+      const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.ShadowMaterial({ opacity: 0.38, color: 0x2b1a10, side: THREE.DoubleSide }));
+      m.receiveShadow = true;
+      return m;
+    };
 
     const piano = (w: number, h: number, colore: number) => {
       const g = new THREE.Group();
@@ -145,12 +209,19 @@ export default function Solido3D({ attivita, onCompletata, lim }: PropsAttivita<
     const pv = piano(LATO, ALTO, COLORI.pv);
     pv.position.set(-LATO / 2, ALTO / 2, 0);
     scene.add(pv);
+    const ombraPV = pianoOmbra(LATO, ALTO);
+    ombraPV.position.set(-LATO / 2, ALTO / 2, 0.004);
+    scene.add(ombraPV);
     // PO: piano y = 0, dentro un gruppo che ruota attorno alla linea di terra
     const gruppoPO = new THREE.Group();
     const po = piano(LATO, LATO, COLORI.po);
     po.rotation.x = -Math.PI / 2;
     po.position.set(-LATO / 2, 0, LATO / 2);
     gruppoPO.add(po);
+    const ombraPO = pianoOmbra(LATO, LATO);
+    ombraPO.rotation.x = -Math.PI / 2;
+    ombraPO.position.set(-LATO / 2, 0.004, LATO / 2);
+    gruppoPO.add(ombraPO);
     scene.add(gruppoPO);
     // PL: piano x = 0, ruota attorno all'asse verticale
     const gruppoPL = new THREE.Group();
@@ -158,6 +229,11 @@ export default function Solido3D({ attivita, onCompletata, lim }: PropsAttivita<
     pl.rotation.y = Math.PI / 2;
     pl.position.set(0, ALTO / 2, LATO / 2);
     gruppoPL.add(pl);
+    const ombraPL = pianoOmbra(LATO, ALTO);
+    ombraPL.rotation.y = Math.PI / 2;
+    ombraPL.position.set(-0.004, ALTO / 2, LATO / 2);
+    gruppoPL.add(ombraPL);
+    const ombrePiani = [ombraPV, ombraPO, ombraPL];
     scene.add(gruppoPL);
 
     const solidoGruppo = new THREE.Group();
@@ -204,7 +280,14 @@ export default function Solido3D({ attivita, onCompletata, lim }: PropsAttivita<
         const geo = new THREE.BufferGeometry();
         geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
         geo.computeVertexNormals();
-        solidoGruppo.add(new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color: COLORI.solido, flatShading: true, side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 })));
+        // coordinate per la texture del legno: proiezione semplice sui lati
+        const uv: number[] = [];
+        for (let i = 0; i < pos.length; i += 3) uv.push((pos[i] + pos[i + 2]) * 0.35, pos[i + 1] * 0.35);
+        geo.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2));
+        const mesh = new THREE.Mesh(geo, creaMateriale(opz.materiale, legno));
+        mesh.castShadow = true;
+        solidoGruppo.add(mesh);
+        ombrePiani.forEach((o) => (o.visible = opz.proiezioni));
         const vivi: number[] = [];
         spigoliVivi(v.vertici, v.facce).forEach((s) => vivi.push(...v.vertici[s.a], ...v.vertici[s.b]));
         solidoGruppo.add(segmenti(vivi, false));
@@ -223,6 +306,8 @@ export default function Solido3D({ attivita, onCompletata, lim }: PropsAttivita<
         // con i piani aperti il solido coprirebbe le viste: lo nascondiamo
         solidoGruppo.visible = n === 0;
         lineeRaggi.visible = n === 0;
+        // le ombre valgono solo con i piani chiusi
+        ombrePiani.forEach((o) => (o.visible = n === 0));
         animRibalta = { da: [gruppoPO.rotation.x, gruppoPL.rotation.y], a: [n >= 1 ? Math.PI / 2 : 0, n >= 2 ? Math.PI / 2 : 0], t0: performance.now() };
       },
       vista: (fr) => {
@@ -275,15 +360,18 @@ export default function Solido3D({ attivita, onCompletata, lim }: PropsAttivita<
         const mat = m.material as THREE.Material | undefined;
         mat?.dispose?.();
       });
+      legno.dispose();
+      ambiente.dispose();
+      pmrem.dispose();
       renderer.dispose();
       el.removeChild(renderer.domElement);
       scena.current = null;
     };
-  }, [supportato]);
+  }, [supportato, qualita]);
 
   useEffect(() => {
-    scena.current?.aggiorna(viste, { proiezioni, raggi });
-  }, [viste, proiezioni, raggi]);
+    scena.current?.aggiorna(viste, { proiezioni, raggi, materiale });
+  }, [viste, proiezioni, raggi, materiale, qualita]);
 
   useEffect(() => {
     scena.current?.ribalta(ribalta);
@@ -324,6 +412,13 @@ export default function Solido3D({ attivita, onCompletata, lim }: PropsAttivita<
         <button type="button" className="pulsante pulsante-piccolo" onClick={() => setInclinazione((i) => (i ? 0 : -Math.PI / 9))} aria-pressed={inclinazione !== 0}>
           ↻ Inclina
         </button>
+        <span className="gruppo-scelte" role="group" aria-label="Materiale">
+          {(Object.keys(NOMI_MATERIALI) as Materiale[]).map((m) => (
+            <button key={m} type="button" className="scelta" aria-pressed={materiale === m} onClick={() => setMateriale(m)}>
+              {NOMI_MATERIALI[m]}
+            </button>
+          ))}
+        </span>
         <label className="riga piccolo">
           <input type="checkbox" checked={proiezioni} onChange={(e) => setProiezioni(e.target.checked)} /> {S.proiezioni}
         </label>
