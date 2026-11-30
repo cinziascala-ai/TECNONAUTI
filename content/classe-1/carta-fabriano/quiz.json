@@ -1,0 +1,81 @@
+// Prova finale: La carta
+{
+  "titolo": "Prova finale: la carta",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Di che cosa è fatta la carta?",
+      "opzioni": ["Di fibre di cellulosa intrecciate", "Di sabbia fusa", "Di plastica pressata", "Di argilla cotta"],
+      "corretta": 0,
+      "spiegazione": "La carta è un intreccio di fibre di cellulosa, una sostanza che si ricava dalle piante."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale materia prima usavano i cartai di Fabriano nel Medioevo?",
+      "opzioni": ["Il legno degli abeti", "Gli stracci di lino e canapa", "Il papiro", "La carta da macero"],
+      "corretta": 1,
+      "spiegazione": "La pasta di legno si usa solo dall'Ottocento: prima la carta si faceva con gli stracci."
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "La carta è stata inventata in Cina.",
+      "corretta": true,
+      "spiegazione": "Dalla Cina il segreto della carta passò agli Arabi e poi in Europa."
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine le fasi della produzione della carta a mano.",
+      "elementi": [
+        "Macerazione degli stracci",
+        "Sfibratura con la pila a magli",
+        "Formazione del foglio con la forma nel tino",
+        "Pressatura tra i feltri con il torchio",
+        "Asciugatura nello spanditoio"
+      ]
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni oggetto alla sua famiglia.",
+      "coppie": [
+        { "sinistra": "Foglio per la stampante (80 g/m²)", "destra": "Carta" },
+        { "sinistra": "Cartolina (300 g/m²)", "destra": "Cartoncino" },
+        { "sinistra": "Scatola da trasloco (600 g/m²)", "destra": "Cartone" }
+      ]
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "La [[filigrana]] è un disegno che si vede guardando il foglio in [[controluce]].",
+      "banca": true,
+      "distrattori": ["grammatura", "collatura", "penombra"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa indica la grammatura della carta?",
+      "opzioni": ["Il colore del foglio", "Quanti grammi pesa un metro quadrato di foglio", "Quante volte è stata riciclata", "La lunghezza delle fibre"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Gli scontrini dei negozi vanno nella raccolta della carta.",
+      "corretta": false,
+      "spiegazione": "Gli scontrini sono di carta termica, trattata con sostanze chimiche: vanno nell'indifferenziato."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché la carta non si può riciclare all'infinito?",
+      "opzioni": ["Perché cambia colore", "Perché a ogni riciclo le fibre si accorciano", "Perché diventa magnetica", "Perché perde la filigrana"],
+      "corretta": 1,
+      "spiegazione": "Dopo alcuni ricicli le fibre sono troppo corte e bisogna aggiungere fibre nuove."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di queste proprietà NON appartiene alla carta?",
+      "opzioni": ["È flessibile", "Assorbe l'umidità", "Conduce bene l'elettricità", "È biodegradabile"],
+      "corretta": 2,
+      "spiegazione": "La carta è un isolante elettrico."
+    }
+  ]
+}

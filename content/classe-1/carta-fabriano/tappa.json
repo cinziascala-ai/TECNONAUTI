@@ -1,0 +1,101 @@
+// Tappa: La carta – Fabriano, XIII secolo (classe prima, teoria)
+{
+  "id": "carta-fabriano",
+  "titolo": "La carta",
+  "sottotitolo": "Dagli stracci al foglio",
+  "descrizione": "Nelle cartiere di Fabriano scopri come nasce un foglio di carta, che cos'è la filigrana e perché la carta riciclata è una risorsa preziosa.",
+  "classe": 1,
+  "area": "teoria",
+  "ordine": 30,
+  "luogo": { "nome": "Fabriano", "citta": "Ancona", "paese": "Italia", "lat": 43.3364, "lon": 12.9047 },
+  "epoca": { "etichetta": "Medioevo, seconda metà del Duecento", "anno": 1264 },
+  "outfit": "rinascimento",
+  "guida": {
+    "nome": "Mastro Bartolo",
+    "ruolo": "Cartaio di Fabriano",
+    "immagine": "guida-bartolo.png",
+    "storico": false,
+    "aspetto": { "pelle": "#e4b58f", "capelliForma": "corti", "capelliColore": "#6b4a2e", "barba": true, "taglio": "veste" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Fabriano, nelle Marche, seconda metà del Duecento. Lungo il fiume Giano si sente un rumore ritmico: tum, tum, tum. Sono i magli delle cartiere, mossi dalla forza dell'acqua." },
+      { "chi": "guida", "testo": "Benvenuto, {nome}! Io sono Bartolo, cartaio. Qui trasformiamo vecchi stracci di lino e di canapa in fogli bianchi e robusti." },
+      { "chi": "avatar", "testo": "Stracci? Pensavo che la carta si facesse con il legno!" },
+      { "chi": "guida", "testo": "Ai tuoi tempi forse sì, ma qui usiamo i tessuti consumati. L'importante sono le fibre: battute e mescolate con l'acqua diventano una pasta. Vieni, ti faccio vedere come nasce un foglio." },
+      { "chi": "narratore", "testo": "Esplora la cartiera: tocca i punti luminosi per scoprire i segreti della carta." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 22, "y": 62, "etichetta": "La ruota ad acqua e i magli", "sezione": "la-carta-a-fabriano" },
+    { "x": 45, "y": 55, "etichetta": "Il tino con la pasta", "sezione": "come-si-faceva-la-carta" },
+    { "x": 66, "y": 40, "etichetta": "Un foglio in controluce", "sezione": "la-filigrana" },
+    { "x": 84, "y": 66, "etichetta": "La cesta degli stracci", "sezione": "le-materie-prime" }
+  ],
+  "attivita": [
+    {
+      "tipo": "memory",
+      "ruolo": "esperimento",
+      "titolo": "Gli attrezzi del cartaio",
+      "consegna": "Trova le coppie: ogni attrezzo o parola della cartiera antica con il suo significato.",
+      "coppie": [
+        { "a": "Stracci", "b": "Tessuti di lino e canapa usati come materia prima" },
+        { "a": "Pila a magli", "b": "Martelli mossi dall'acqua che sfibrano gli stracci" },
+        { "a": "Tino", "b": "Vasca con l'acqua e la pasta di fibre" },
+        { "a": "Forma", "b": "Telaio con una rete fitta che raccoglie il foglio" },
+        { "a": "Feltro", "b": "Panno di lana su cui si appoggia il foglio bagnato" },
+        { "a": "Filigrana", "b": "Disegno che si vede guardando il foglio in controluce" },
+        { "a": "Collatura", "b": "Trattamento che impedisce all'inchiostro di sbavare" },
+        { "a": "Spanditoio", "b": "Stanza dove i fogli vengono stesi ad asciugare" }
+      ]
+    },
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Carta, cartoncino o cartone?",
+      "consegna": "Guarda la grammatura, cioè quanti grammi pesa un metro quadrato di materiale, e metti ogni oggetto nella famiglia giusta.",
+      "categorie": [
+        { "id": "carta", "nome": "Carta (fino a 150 g/m²)", "colore": "azzurro" },
+        { "id": "cartoncino", "nome": "Cartoncino (da 150 a 400 g/m²)", "colore": "giallo" },
+        { "id": "cartone", "nome": "Cartone (oltre 400 g/m²)", "colore": "marrone" }
+      ],
+      "oggetti": [
+        { "nome": "Foglio per la stampante – 80 g/m²", "icona": "📄", "categoria": "carta", "spiegazione": "È la carta più comune negli uffici e a scuola." },
+        { "nome": "Fazzoletto di carta – 20 g/m²", "icona": "🤧", "categoria": "carta", "spiegazione": "È carta leggerissima e morbida, detta «tissue»." },
+        { "nome": "Pagina di giornale – 45 g/m²", "icona": "📰", "categoria": "carta", "spiegazione": "La carta dei giornali è sottile ed economica." },
+        { "nome": "Foglio da disegno – 120 g/m²", "icona": "🎨", "categoria": "carta", "spiegazione": "È più spesso della carta da stampa, ma è ancora carta." },
+        { "nome": "Biglietto d'auguri – 250 g/m²", "icona": "💌", "categoria": "cartoncino" },
+        { "nome": "Copertina del quaderno – 200 g/m²", "icona": "📒", "categoria": "cartoncino" },
+        { "nome": "Cartolina – 300 g/m²", "icona": "🏞️", "categoria": "cartoncino" },
+        { "nome": "Scatola da trasloco – 600 g/m²", "icona": "📦", "categoria": "cartone", "spiegazione": "È cartone ondulato: due fogli lisci con in mezzo un foglio a onde, leggero e robusto." },
+        { "nome": "Retro di un blocco da disegno – 800 g/m²", "icona": "🗂️", "categoria": "cartone" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Le banconote in euro non sono fatte di carta di legno, ma di **cotone**: per questo resistono anche se finiscono in lavatrice. E hanno la filigrana, proprio come i fogli di Fabriano.",
+    "Un foglio A0 misura esattamente **1 metro quadrato**. Piegandolo a metà si ottiene un A1, poi un A2, e così via fino al tuo foglio A4.",
+    "Le fibre della carta si possono riciclare circa **5-7 volte**: a ogni giro diventano più corte, e alla fine bisogna aggiungere fibre nuove."
+  ],
+  "ponti": [
+    { "materia": "storia", "testo": "La carta è nata in **Cina**: la tradizione la attribuisce a Cai Lun, all'inizio del II secolo d.C. Gli Arabi la portarono nel Mediterraneo e da lì arrivò in Spagna e in Italia." },
+    { "materia": "scienze", "testo": "La carta è fatta di **cellulosa**, la sostanza che forma le pareti delle cellule delle piante." },
+    { "materia": "arte", "testo": "Gli artisti scelgono la carta in base alla tecnica: liscia per la matita, ruvida e pesante per l'acquerello." },
+    { "materia": "educazione-civica", "testo": "Agenda 2030, obiettivo 15 «Vita sulla terra»: riciclare la carta e scegliere carta certificata aiuta a proteggere le foreste." },
+    { "materia": "geografia", "testo": "Fabriano si trova nell'entroterra delle Marche, in una valle ricca di acqua: l'acqua serviva a muovere i magli e a preparare la pasta." }
+  ],
+  "glossario": [
+    { "it": "carta", "en": "paper" },
+    { "it": "cartone", "en": "cardboard" },
+    { "it": "foglio", "en": "sheet" },
+    { "it": "fibra", "en": "fibre / fiber" },
+    { "it": "cellulosa", "en": "cellulose", "definizione": "sostanza che forma le pareti delle cellule vegetali" },
+    { "it": "pasta di carta", "en": "pulp" },
+    { "it": "stracci", "en": "rags" },
+    { "it": "filigrana", "en": "watermark" },
+    { "it": "cartiera", "en": "paper mill" },
+    { "it": "riciclare", "en": "to recycle" }
+  ],
+  "timbro": { "simbolo": "carta" }
+}
