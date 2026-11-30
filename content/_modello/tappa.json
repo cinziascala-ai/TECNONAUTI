@@ -124,6 +124,6 @@
     { "it": "legno", "en": "wood", "definizione": "materiale che si ricava dal fusto degli alberi" }
   ],
 
-  // Timbro del passaporto. Simboli: vetro, compasso, cubo, fulmine, ingranaggio, foglia, casa, stella, carta, legno, martello, poligono, spiga, barattolo, molecola, arco, assi, sole, onda, calamita, sviluppo
+  // Timbro del passaporto. Simboli: vetro, compasso, cubo, fulmine, ingranaggio, foglia, casa, stella, carta, legno, martello, poligono, spiga, barattolo, molecola, arco, assi, sole, onda, calamita, sviluppo, filo, vaso, simmetria, metro, pecora, rubinetto, sezione, pianta, petrolio, chip, motore, robot, prospettiva
   "timbro": { "simbolo": "stella" }
 }

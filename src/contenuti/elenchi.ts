@@ -67,7 +67,7 @@ export type IdCostruzione = (typeof COSTRUZIONI)[number];
 
 export const VISTE_ASSONOMETRIA = ['isometrica', 'cavaliera', 'monometrica'] as const;
 
-export const FIGURE =['triedro', 'pila-volta', 'circuito-semplice', 'fornace', 'compasso'] as const;
+export const FIGURE = ['triedro', 'pila-volta', 'circuito-semplice', 'fornace', 'compasso'] as const;
 export type IdFigura = (typeof FIGURE)[number];
 
 export const SIMBOLI_TIMBRO = [
@@ -92,6 +92,19 @@ export const SIMBOLI_TIMBRO = [
   'onda',
   'calamita',
   'sviluppo',
+  'filo',
+  'vaso',
+  'simmetria',
+  'metro',
+  'pecora',
+  'rubinetto',
+  'sezione',
+  'pianta',
+  'petrolio',
+  'chip',
+  'motore',
+  'robot',
+  'prospettiva',
 ] as const;
 export type SimboloTimbro = (typeof SIMBOLI_TIMBRO)[number];
 
