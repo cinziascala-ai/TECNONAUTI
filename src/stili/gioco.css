@@ -328,3 +328,6 @@ select { max-width: 100%; }
 html[data-stile] .pulsante[aria-pressed='true'] { background: var(--gioco-primario); color: var(--gioco-primario-testo); border-color: var(--gioco-primario-bordo); }
 html[data-stile].lim .scena { width: min(100%, calc((100vh - 13rem) * 1.7778)); }
 html[data-stile].lim .arrivo .scena { width: min(100%, calc((100vh - 18rem) * 1.7778)); }
+/* testo secondario abbastanza scuro anche sul fondo color pergamena (WCAG AA ≥ 4,5:1) */
+html[data-stile='A'] { --inchiostro-tenue: #574639; --gioco-tenue-esterno: #574639; }
+html[data-stile] .scheda .tenue { color: #574639; }
