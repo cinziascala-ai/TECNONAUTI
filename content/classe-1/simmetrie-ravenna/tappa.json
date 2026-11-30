@@ -1,0 +1,128 @@
+// Tappa: Simmetrie e decorazioni – Ravenna, i mosaici di San Vitale, VI secolo (classe prima, disegno)
+{
+  "id": "simmetrie-ravenna",
+  "titolo": "Simmetrie e decorazioni",
+  "sottotitolo": "Specchi, giri e fregi",
+  "descrizione": "Tra i mosaici di Ravenna scopri la simmetria assiale e centrale, le rotazioni e le traslazioni, e impara a progettare decorazioni con un modulo che si ripete.",
+  "classe": 1,
+  "area": "disegno",
+  "ordine": 90,
+  "luogo": { "nome": "Basilica di San Vitale", "citta": "Ravenna", "paese": "Italia", "lat": 44.4206, "lon": 12.196 },
+  "epoca": { "etichetta": "Età bizantina, VI secolo", "anno": 547 },
+  "outfit": "grecia-antica",
+  "guida": {
+    "nome": "Teodoro",
+    "ruolo": "Maestro mosaicista",
+    "immagine": "guida-teodoro.png",
+    "storico": false,
+    "aspetto": { "pelle": "#d6a27a", "capelliForma": "ricci", "capelliColore": "#2a1c14", "barba": true, "taglio": "veste" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Ravenna, verso la metà del VI secolo. Nella nuova basilica di San Vitale le pareti brillano d'oro, di verde e di blu: migliaia di tessere di vetro e di pietra formano figure, fiori e cornici." },
+      { "chi": "guida", "testo": "Benvenuto, {nome}! Sono Teodoro, mosaicista. Guarda questa cornice: è fatta sempre dallo stesso disegno, ripetuto. E questo rosone è uguale da ogni lato, come se ci fosse uno specchio." },
+      { "chi": "avatar", "testo": "Come fate a farli così perfetti, con tutti questi pezzetti?" },
+      { "chi": "guida", "testo": "Disegniamo prima su una griglia: un quadretto, una tessera. Poi usiamo le regole della simmetria. Ti insegno: prendi le tessere!" },
+      { "chi": "narratore", "testo": "Esplora la basilica: tocca i punti luminosi per scoprire i segreti delle simmetrie." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 22, "y": 46, "etichetta": "Il rosone", "sezione": "la-rotazione" },
+    { "x": 44, "y": 30, "etichetta": "Il pavone allo specchio", "sezione": "la-simmetria-assiale" },
+    { "x": 50, "y": 76, "etichetta": "La cornice a greca", "sezione": "la-traslazione-e-i-fregi" },
+    { "x": 80, "y": 54, "etichetta": "Le tessere del mosaicista", "sezione": "i-mosaici-di-ravenna" }
+  ],
+  "attivita": [
+    {
+      "tipo": "simmetria",
+      "ruolo": "esperimento",
+      "titolo": "Il laboratorio del mosaicista",
+      "consegna": "Completa ogni figura sulla griglia: i quadretti con il bordo scuro sono già posati, tu aggiungi quelli che mancano secondo la regola. Poi premi «Controlla». Alla fine prova «Crea il tuo modulo».",
+      "sfide": [
+        {
+          "trasformazione": "assiale-verticale",
+          "testo": "Completa l'anfora: l'asse verticale è come uno specchio, ogni tessera ha la sua gemella dall'altra parte.",
+          "colonne": 10,
+          "righe": 10,
+          "celle": [[4, 1], [3, 2], [4, 2], [3, 3], [2, 4], [3, 4], [4, 4], [1, 5], [2, 5], [3, 5], [4, 5], [2, 6], [3, 6], [4, 6], [3, 7], [4, 7], [2, 8], [3, 8], [4, 8]],
+          "colore": "#c8643b"
+        },
+        {
+          "trasformazione": "assiale-orizzontale",
+          "testo": "La montagna si specchia nel lago: completa il riflesso sotto l'asse orizzontale.",
+          "colonne": 10,
+          "righe": 8,
+          "celle": [[4, 1], [5, 1], [3, 2], [4, 2], [5, 2], [6, 2], [1, 3], [2, 3], [3, 3], [4, 3], [5, 3], [6, 3], [7, 3], [8, 3]],
+          "colore": "#5b8a4a"
+        },
+        {
+          "trasformazione": "centrale",
+          "colonne": 8,
+          "righe": 8,
+          "celle": [[0, 0], [1, 0], [1, 1], [2, 1], [3, 2], [5, 0], [6, 1], [4, 3]],
+          "colore": "#3f6690"
+        },
+        {
+          "trasformazione": "rotazione",
+          "testo": "Completa il rosone: ruota il disegno tre volte di un quarto di giro intorno al centro.",
+          "colonne": 8,
+          "righe": 8,
+          "celle": [[1, 0], [2, 0], [3, 0], [2, 1], [3, 1], [3, 2]],
+          "colore": "#d9a43a"
+        },
+        {
+          "trasformazione": "traslazione",
+          "testo": "Completa la cornice a greca: ripeti il modulo, spostandolo ogni volta di 4 quadretti verso destra.",
+          "colonne": 12,
+          "righe": 4,
+          "passo": 4,
+          "celle": [[0, 3], [1, 3], [2, 3], [3, 3], [0, 2], [0, 1], [0, 0], [1, 0], [2, 0], [2, 1]],
+          "colore": "#3f6690"
+        }
+      ],
+      "libera": true
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "gioco",
+      "titolo": "Il memory delle simmetrie",
+      "consegna": "Trova le coppie: ogni parola della geometria delle decorazioni con il suo significato.",
+      "coppie": [
+        { "a": "Asse di simmetria", "b": "Retta che divide la figura in due metà speculari" },
+        { "a": "Simmetria centrale", "b": "Ogni punto ha il gemello dalla parte opposta del centro" },
+        { "a": "Rotazione", "b": "La figura gira intorno a un punto di un certo angolo" },
+        { "a": "Traslazione", "b": "La figura si sposta tutta nella stessa direzione, della stessa misura" },
+        { "a": "Modulo", "b": "Figura base che si ripete" },
+        { "a": "Fregio", "b": "Decorazione a striscia con un modulo ripetuto" },
+        { "a": "Rosone", "b": "Decorazione circolare che si ripete girando intorno al centro" },
+        { "a": "Isometria", "b": "Trasformazione che non cambia né la forma né le misure" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Il **mausoleo di Galla Placidia**, a Ravenna, ha una volta di mosaico blu scuro coperta di centinaia di stelle d'oro disposte in cerchi intorno a una croce: è uno dei cieli stellati più famosi dell'arte.",
+    "Le tessere dei mosaici bizantini erano spesso di **vetro**, alcune con una sottilissima foglia d'oro all'interno: per questo i mosaici brillano alla luce delle candele.",
+    "Quasi tutti gli animali hanno una **simmetria assiale**: la parte destra e la sinistra del corpo sono quasi uguali. Le stelle marine invece hanno una simmetria di rotazione a cinque bracci."
+  ],
+  "ponti": [
+    { "materia": "storia", "testo": "Ravenna fu capitale dell'Impero romano d'Occidente, poi del regno dei Goti di Teodorico e infine dei Bizantini in Italia. I suoi monumenti sono patrimonio UNESCO." },
+    { "materia": "arte", "testo": "Nei mosaici di San Vitale l'imperatore **Giustiniano** e l'imperatrice **Teodora** sono raffigurati con la loro corte, una di fronte all'altro." },
+    { "materia": "matematica", "testo": "Le trasformazioni che conservano forma e misure si chiamano **isometrie**: simmetria assiale, simmetria centrale, rotazione e traslazione." },
+    { "materia": "scienze", "testo": "I fiocchi di neve hanno una simmetria di rotazione di ordine sei: girandoli di 60° tornano uguali." },
+    { "materia": "musica", "testo": "Anche in musica ci sono «simmetrie»: un tema può essere ripetuto (traslazione) o suonato al contrario, come in uno specchio." }
+  ],
+  "glossario": [
+    { "it": "simmetria", "en": "symmetry" },
+    { "it": "asse di simmetria", "en": "line of symmetry" },
+    { "it": "riflessione", "en": "reflection" },
+    { "it": "rotazione", "en": "rotation" },
+    { "it": "traslazione", "en": "translation" },
+    { "it": "modulo", "en": "module / pattern unit" },
+    { "it": "mosaico", "en": "mosaic" },
+    { "it": "tessera", "en": "tessera / tile" },
+    { "it": "griglia", "en": "grid" },
+    { "it": "decorazione", "en": "decoration / pattern" }
+  ],
+  "timbro": { "simbolo": "simmetria" }
+}

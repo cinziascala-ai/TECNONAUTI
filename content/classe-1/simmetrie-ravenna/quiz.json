@@ -1,0 +1,72 @@
+// Prova finale: Simmetrie e decorazioni
+{
+  "titolo": "Prova finale: simmetrie e decorazioni",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa hanno in comune tutte le isometrie?",
+      "opzioni": ["Ingrandiscono la figura", "Non cambiano la forma né le misure della figura", "Cambiano il colore", "Deformano la figura"],
+      "corretta": 1
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni trasformazione alla sua descrizione.",
+      "coppie": [
+        { "sinistra": "Simmetria assiale", "destra": "Riflette la figura in un asse, come uno specchio" },
+        { "sinistra": "Simmetria centrale", "destra": "Fa fare mezzo giro alla figura intorno a un punto" },
+        { "sinistra": "Rotazione", "destra": "Fa girare la figura di un angolo intorno a un centro" },
+        { "sinistra": "Traslazione", "destra": "Sposta la figura in linea retta, sempre della stessa misura" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quanti assi di simmetria ha un quadrato?",
+      "opzioni": ["1", "2", "4", "8"],
+      "corretta": 2,
+      "spiegazione": "Due assi passano per i punti medi dei lati opposti, due lungo le diagonali."
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Nella simmetria assiale un punto e il suo simmetrico stanno sulla stessa [[perpendicolare]] all'asse e alla stessa [[distanza]] dall'asse.",
+      "banca": true,
+      "distrattori": ["parallela", "altezza", "diagonale"]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "La simmetria centrale equivale a una rotazione di 180° intorno al centro.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Una girandola a quattro pale torna uguale ogni quanti gradi di rotazione?",
+      "opzioni": ["45°", "60°", "90°", "180°"],
+      "corretta": 2
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Come si chiama una decorazione a striscia formata da un modulo ripetuto con una traslazione?",
+      "opzioni": ["Rosone", "Fregio", "Asse", "Reticolo"],
+      "corretta": 1
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine i passi per progettare una decorazione modulare.",
+      "elementi": ["Scegli la griglia", "Disegna il modulo", "Scegli la regola di ripetizione", "Ripeti il modulo", "Scegli i colori"]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "La lettera F ha un asse di simmetria verticale.",
+      "corretta": false,
+      "spiegazione": "La F non ha assi di simmetria: la A ne ha uno verticale, la B uno orizzontale."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Di che cosa sono fatti i mosaici di Ravenna?",
+      "opzioni": ["Di piastrelle dipinte", "Di tessere di pietra e di vetro colorato", "Di legno intarsiato", "Di carta colorata"],
+      "corretta": 1
+    }
+  ]
+}
