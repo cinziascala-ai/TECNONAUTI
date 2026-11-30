@@ -1,0 +1,103 @@
+// Tappa: La ceramica – Faenza e la maiolica, fine del Quattrocento (classe prima, teoria)
+{
+  "id": "ceramica-faenza",
+  "titolo": "La ceramica",
+  "sottotitolo": "Terra, acqua e fuoco",
+  "descrizione": "Nella bottega di un maiolicaro di Faenza scopri come l'argilla diventa vaso, piatto, mattone o porcellana, quali sono le fasi della lavorazione e le proprietà dei materiali ceramici.",
+  "classe": 1,
+  "area": "teoria",
+  "ordine": 80,
+  "luogo": { "nome": "Faenza", "citta": "Ravenna", "paese": "Italia", "lat": 44.2858, "lon": 11.8833 },
+  "epoca": { "etichetta": "Rinascimento, fine del Quattrocento", "anno": 1490 },
+  "outfit": "rinascimento",
+  "guida": {
+    "nome": "Mastro Nicolò",
+    "ruolo": "Maiolicaro di Faenza",
+    "immagine": "guida-nicolo.png",
+    "storico": false,
+    "aspetto": { "pelle": "#e4b58f", "capelliForma": "corti", "capelliColore": "#2f2018", "barba": true }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Faenza, in Romagna, alla fine del Quattrocento. Nelle botteghe lungo le strade i vasai fanno girare i torni, mentre i pittori decorano piatti bianchi con il blu, il giallo e il verde." },
+      { "chi": "guida", "testo": "Benvenuto, {nome}! Sono Nicolò, maiolicaro. Questo pezzo d'argilla bagnata, tra poco, sarà un vaso. Guarda come cresce tra le mie mani sul tornio!" },
+      { "chi": "avatar", "testo": "Ma l'argilla bagnata è morbida. Come fa a diventare dura come un piatto?" },
+      { "chi": "guida", "testo": "Con il fuoco! Nel forno l'argilla cambia per sempre e non torna più fango. Poi la copriamo di smalto bianco, la dipingiamo e la cuociamo di nuovo. Vieni a vedere la bottega." },
+      { "chi": "narratore", "testo": "Esplora la bottega: tocca i punti luminosi per scoprire i segreti della ceramica." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 18, "y": 66, "etichetta": "La vasca dell'argilla", "sezione": "l-argilla" },
+    { "x": 40, "y": 54, "etichetta": "Il tornio", "sezione": "come-si-lavora-la-ceramica" },
+    { "x": 62, "y": 44, "etichetta": "Il forno", "sezione": "i-tipi-di-ceramica" },
+    { "x": 84, "y": 60, "etichetta": "I piatti dipinti", "sezione": "la-maiolica-di-faenza" }
+  ],
+  "attivita": [
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Che ceramica è?",
+      "consegna": "Metti ogni oggetto nel tipo di ceramica giusto. Ricorda: terracotta e maiolica sono porose, gres e porcellana sono compatte.",
+      "categorie": [
+        { "id": "terracotta", "nome": "Terracotta e laterizi", "colore": "arancione", "descrizione": "porosi, senza smalto" },
+        { "id": "maiolica", "nome": "Maiolica", "colore": "azzurro", "descrizione": "terracotta coperta di smalto bianco" },
+        { "id": "gres", "nome": "Gres", "colore": "grigio", "descrizione": "compatto, cotto ad alta temperatura" },
+        { "id": "porcellana", "nome": "Porcellana", "colore": "bianco", "descrizione": "bianca, compatta, traslucida" }
+      ],
+      "oggetti": [
+        { "nome": "Vaso da fiori", "icona": "🪴", "categoria": "terracotta", "spiegazione": "È poroso: l'acqua lo attraversa lentamente e fa respirare le radici." },
+        { "nome": "Mattone", "icona": "🧱", "categoria": "terracotta" },
+        { "nome": "Tegola", "icona": "🏠", "categoria": "terracotta" },
+        { "nome": "Anfora antica", "icona": "🏺", "categoria": "terracotta" },
+        { "nome": "Piatto dipinto di Faenza", "icona": "🍽️", "categoria": "maiolica" },
+        { "nome": "Albarello da farmacia", "icona": "⚗️", "categoria": "maiolica", "spiegazione": "Era il vaso decorato in cui gli speziali conservavano erbe e medicine." },
+        { "nome": "Piastrella del pavimento", "icona": "🔲", "categoria": "gres", "spiegazione": "Il gres porcellanato è durissimo e non assorbe l'acqua: perfetto per i pavimenti." },
+        { "nome": "Tubo di scarico in gres", "icona": "🚿", "categoria": "gres" },
+        { "nome": "Tazzina sottile", "icona": "☕", "categoria": "porcellana", "spiegazione": "Guardata controluce, la porcellana sottile lascia passare un po' di luce." },
+        { "nome": "Isolatore dei tralicci elettrici", "icona": "⚡", "categoria": "porcellana", "spiegazione": "La porcellana è un ottimo isolante elettrico e resiste alla pioggia e al gelo." }
+      ]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "esperimento",
+      "titolo": "Le fasi della ceramica",
+      "consegna": "Trova le coppie: ogni fase o parola del ceramista con il suo significato.",
+      "coppie": [
+        { "a": "Impasto", "b": "Argilla mescolata con acqua, sabbia e altre sostanze" },
+        { "a": "Foggiatura al tornio", "b": "Il vaso prende forma su un disco che gira" },
+        { "a": "Colaggio", "b": "Argilla liquida versata in uno stampo di gesso" },
+        { "a": "Essiccazione", "b": "Il pezzo perde lentamente l'acqua all'aria" },
+        { "a": "Biscotto", "b": "Il pezzo dopo la prima cottura, senza smalto" },
+        { "a": "Smaltatura", "b": "Si copre il pezzo con uno strato vetroso" },
+        { "a": "Seconda cottura", "b": "Lo smalto fonde e diventa lucido e impermeabile" },
+        { "a": "Refrattario", "b": "Materiale che resiste a temperature altissime" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "In francese la maiolica si chiama **faïence** e in inglese **faience**: il nome viene proprio dalla città di Faenza.",
+    "Le navette spaziali erano rivestite di **piastrelle ceramiche** speciali che le proteggevano dal calore fortissimo del rientro nell'atmosfera.",
+    "Le ceramiche più antiche conosciute sono statuine di argilla cotta di circa **25 000 anni fa**, molto prima che si inventasse l'agricoltura."
+  ],
+  "ponti": [
+    { "materia": "storia", "testo": "Gli archeologi datano gli scavi anche grazie ai **cocci** di ceramica: ogni epoca e ogni popolo aveva forme e decorazioni riconoscibili." },
+    { "materia": "arte", "testo": "I **Della Robbia**, a Firenze, crearono nel Quattrocento sculture in terracotta invetriata bianca e azzurra, famose in tutto il mondo." },
+    { "materia": "scienze", "testo": "Durante la cottura l'argilla perde l'acqua e si trasforma chimicamente: il cambiamento è **irreversibile**, l'argilla cotta non torna più plastica." },
+    { "materia": "geografia", "testo": "In Italia sono famosi i centri della ceramica di Faenza, Deruta, Caltagirone, Vietri sul Mare e Sassuolo, capitale delle piastrelle." },
+    { "materia": "educazione-civica", "testo": "Ceramica e porcellana non vanno nella raccolta del vetro: fondono a temperature diverse e rovinano il vetro riciclato. Vanno nell'indifferenziato." }
+  ],
+  "glossario": [
+    { "it": "ceramica", "en": "ceramics / pottery" },
+    { "it": "argilla", "en": "clay" },
+    { "it": "tornio", "en": "potter's wheel" },
+    { "it": "forno", "en": "kiln" },
+    { "it": "cuocere", "en": "to fire" },
+    { "it": "smalto", "en": "glaze" },
+    { "it": "mattone", "en": "brick" },
+    { "it": "porcellana", "en": "porcelain" },
+    { "it": "piastrella", "en": "tile" },
+    { "it": "poroso", "en": "porous", "definizione": "pieno di piccoli fori che lasciano passare acqua e aria" }
+  ],
+  "timbro": { "simbolo": "vaso" }
+}

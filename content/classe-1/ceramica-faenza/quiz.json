@@ -1,0 +1,76 @@
+// Prova finale: La ceramica
+{
+  "titolo": "Prova finale: la ceramica",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Qual è la materia prima principale della ceramica?",
+      "opzioni": ["La sabbia silicea", "L'argilla", "Il legno", "Il calcare"],
+      "corretta": 1
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Mescolata con l'acqua, l'argilla diventa [[plastica]] e si può modellare. Seccando e cuocendo, si [[restringe]] un po'.",
+      "banca": true,
+      "distrattori": ["magnetica", "allunga", "trasparente"]
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine le fasi della lavorazione della ceramica.",
+      "elementi": ["Preparazione dell'impasto", "Foggiatura", "Essiccazione", "Prima cottura", "Smaltatura", "Seconda cottura"]
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni tecnica di foggiatura al prodotto tipico.",
+      "coppie": [
+        { "sinistra": "Tornio", "destra": "Vasi e piatti rotondi" },
+        { "sinistra": "Colaggio", "destra": "Pezzi fatti in stampi di gesso" },
+        { "sinistra": "Pressatura", "destra": "Piastrelle" },
+        { "sinistra": "Estrusione", "destra": "Mattoni forati" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Come si chiama il pezzo dopo la prima cottura, prima della smaltatura?",
+      "opzioni": ["Biscotto", "Barbottina", "Chamotte", "Smalto"],
+      "corretta": 0
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "La terracotta è una ceramica a pasta porosa.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale ceramica, se è sottile, lascia passare un po' di luce?",
+      "opzioni": ["La terracotta", "Il mattone", "La porcellana", "La tegola"],
+      "corretta": 2
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cos'è la maiolica?",
+      "opzioni": [
+        "Terracotta coperta di smalto bianco e decorata",
+        "Un tipo di vetro colorato",
+        "Una porcellana cinese",
+        "Un mattone forato"
+      ],
+      "corretta": 0
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Una tazza di ceramica rotta va nella raccolta del vetro.",
+      "corretta": false,
+      "spiegazione": "La ceramica rovina il vetro riciclato: va nell'indifferenziato."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché la porcellana si usa per gli isolatori dei tralicci elettrici?",
+      "opzioni": ["Perché conduce bene l'elettricità", "Perché è un ottimo isolante elettrico", "Perché è magnetica", "Perché è leggerissima"],
+      "corretta": 1
+    }
+  ]
+}
