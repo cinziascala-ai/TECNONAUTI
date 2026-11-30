@@ -1,0 +1,105 @@
+// Tappa: Costruire – Il Pantheon di Roma, II secolo d.C. (classe seconda, teoria)
+{
+  "id": "costruire-pantheon",
+  "titolo": "Costruire: materiali e strutture",
+  "sottotitolo": "Archi, volte e calcestruzzo",
+  "descrizione": "Nel cantiere del Pantheon di Roma scopri i materiali da costruzione, il segreto del calcestruzzo romano e come archi, travi e cupole reggono il peso degli edifici.",
+  "classe": 2,
+  "area": "teoria",
+  "ordine": 50,
+  "luogo": { "nome": "Pantheon", "citta": "Roma", "paese": "Italia", "lat": 41.8986, "lon": 12.4769 },
+  "epoca": { "etichetta": "Età imperiale romana, II secolo d.C.", "anno": 126 },
+  "outfit": "grecia-antica",
+  "guida": {
+    "nome": "Quinto",
+    "ruolo": "Capomastro del cantiere",
+    "immagine": "guida-quinto.png",
+    "storico": false,
+    "aspetto": { "pelle": "#d6a27a", "capelliForma": "corti", "capelliColore": "#3a2a20", "barba": true, "taglio": "veste" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Roma, al tempo dell'imperatore Adriano. In Campo Marzio sta nascendo un tempio dedicato a tutti gli dèi: il Pantheon. Sopra le mura rotonde, gli operai stanno chiudendo una cupola enorme." },
+      { "chi": "guida", "testo": "Ave, {nome}! Io sono Quinto, capomastro. Questa cupola sarà larga centocinquanta piedi: nessuno ne ha mai costruita una così grande." },
+      { "chi": "avatar", "testo": "E come fa a non crollare? Non c'è nemmeno una colonna sotto!" },
+      { "chi": "guida", "testo": "Merito della forma e del nostro calcestruzzo: calce, acqua, pietre e una polvere vulcanica speciale, la pozzolana. In basso lo facciamo pesante, in alto leggerissimo. Vieni, ti mostro come si costruisce." },
+      { "chi": "narratore", "testo": "Esplora il cantiere: tocca i punti luminosi per scoprire i segreti delle costruzioni." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 18, "y": 70, "etichetta": "I mucchi di materiali", "sezione": "i-materiali-da-costruzione" },
+    { "x": 38, "y": 50, "etichetta": "Il pronao con le colonne", "sezione": "le-strutture-portanti" },
+    { "x": 60, "y": 32, "etichetta": "La cupola", "sezione": "il-pantheon" },
+    { "x": 82, "y": 60, "etichetta": "L'arco della porta", "sezione": "il-trilite-l-arco-la-volta-e-la-cupola" }
+  ],
+  "attivita": [
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Il magazzino del cantiere",
+      "consegna": "Metti in ordine il magazzino: ogni materiale da costruzione nel gruppo giusto.",
+      "categorie": [
+        { "id": "naturali", "nome": "Materiali naturali", "colore": "verde" },
+        { "id": "laterizi", "nome": "Laterizi e ceramici", "colore": "rosso", "descrizione": "argilla cotta in fornace" },
+        { "id": "leganti", "nome": "Leganti e conglomerati", "colore": "grigio" },
+        { "id": "metalli", "nome": "Metalli e vetro", "colore": "azzurro" }
+      ],
+      "oggetti": [
+        { "nome": "Blocco di travertino", "icona": "🪨", "categoria": "naturali", "spiegazione": "Il travertino è una pietra usatissima a Roma: il Colosseo ne è rivestito." },
+        { "nome": "Lastra di marmo", "icona": "⬜", "categoria": "naturali" },
+        { "nome": "Trave di legno", "icona": "🪵", "categoria": "naturali" },
+        { "nome": "Mattone", "icona": "🧱", "categoria": "laterizi", "spiegazione": "I mattoni sono di argilla cotta: i Romani li marchiavano con il bollo della fornace." },
+        { "nome": "Tegola", "icona": "🏠", "categoria": "laterizi" },
+        { "nome": "Piastrella di ceramica", "icona": "🔲", "categoria": "laterizi" },
+        { "nome": "Sacco di cemento", "icona": "🛍️", "categoria": "leganti", "spiegazione": "Il cemento è un legante idraulico: fa presa anche sott'acqua." },
+        { "nome": "Calce", "icona": "🪣", "categoria": "leganti" },
+        { "nome": "Calcestruzzo", "icona": "🏗️", "categoria": "leganti", "spiegazione": "Cemento, sabbia, ghiaia e acqua: è un conglomerato." },
+        { "nome": "Malta", "icona": "🧰", "categoria": "leganti", "spiegazione": "Legante, sabbia e acqua: si usa per unire i mattoni." },
+        { "nome": "Tondino d'acciaio", "icona": "🔩", "categoria": "metalli", "spiegazione": "Messo dentro il calcestruzzo forma il cemento armato." },
+        { "nome": "Lastra di vetro", "icona": "🪟", "categoria": "metalli" }
+      ]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "esperimento",
+      "titolo": "Le strutture",
+      "consegna": "Trova le coppie: ogni elemento di una costruzione con la sua descrizione.",
+      "coppie": [
+        { "a": "Fondazioni", "b": "Portano il peso dell'edificio al terreno" },
+        { "a": "Pilastro", "b": "Elemento verticale schiacciato dal peso (compressione)" },
+        { "a": "Trave", "b": "Elemento orizzontale che si piega sotto il carico (flessione)" },
+        { "a": "Trilite", "b": "Due sostegni verticali e un architrave" },
+        { "a": "Arco", "b": "Conci che si spingono a vicenda e scaricano il peso ai lati" },
+        { "a": "Chiave di volta", "b": "Il concio più alto, al centro dell'arco" },
+        { "a": "Volta a botte", "b": "Un arco prolungato in profondità" },
+        { "a": "Cupola", "b": "Un arco fatto ruotare intorno al suo centro" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Dentro il Pantheon starebbe una **sfera perfetta**: l'altezza della cupola dal pavimento è uguale al suo diametro, circa 43 metri.",
+    "Dopo quasi **1900 anni** la cupola del Pantheon è ancora la più grande del mondo in calcestruzzo senza armatura d'acciaio.",
+    "L'**oculo**, il foro in cima alla cupola, è largo circa 9 metri ed è sempre aperto: quando piove, l'acqua esce da piccoli fori nel pavimento leggermente inclinato."
+  ],
+  "ponti": [
+    { "materia": "storia", "testo": "I Romani costruirono strade, ponti, acquedotti, terme e anfiteatri in tutto l'impero: molti sono ancora in piedi grazie all'arco e al calcestruzzo." },
+    { "materia": "arte", "testo": "Il Pantheon ha ispirato architetti di ogni epoca: Brunelleschi lo studiò prima di costruire la cupola di Santa Maria del Fiore a Firenze." },
+    { "materia": "scienze", "testo": "La **pozzolana** è una cenere vulcanica dei dintorni di Roma e di Pozzuoli: reagendo con la calce e l'acqua forma un materiale durissimo, anche in acqua di mare." },
+    { "materia": "matematica", "testo": "Il diametro della cupola è di circa 150 piedi romani; un piede romano misurava circa 29,6 centimetri." },
+    { "materia": "educazione-civica", "testo": "L'Italia è un paese sismico: le norme antisismiche dicono come progettare edifici che resistono ai terremoti e proteggono chi ci vive." }
+  ],
+  "glossario": [
+    { "it": "edificio", "en": "building" },
+    { "it": "mattone", "en": "brick" },
+    { "it": "calcestruzzo", "en": "concrete" },
+    { "it": "cemento armato", "en": "reinforced concrete" },
+    { "it": "fondazioni", "en": "foundations" },
+    { "it": "pilastro", "en": "pillar / column" },
+    { "it": "trave", "en": "beam" },
+    { "it": "arco", "en": "arch" },
+    { "it": "cupola", "en": "dome" },
+    { "it": "cantiere", "en": "building site" }
+  ],
+  "timbro": { "simbolo": "arco" }
+}

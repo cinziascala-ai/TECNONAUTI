@@ -1,0 +1,83 @@
+// Prova finale: Costruire
+{
+  "titolo": "Prova finale: costruire",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa sono i laterizi?",
+      "opzioni": ["Pietre naturali tagliate", "Prodotti di argilla cotta in fornace, come i mattoni", "Travi di acciaio", "Lastre di vetro"],
+      "corretta": 1
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni conglomerato alla sua ricetta.",
+      "coppie": [
+        { "sinistra": "Malta", "destra": "Legante, sabbia e acqua" },
+        { "sinistra": "Calcestruzzo", "destra": "Cemento, sabbia, ghiaia e acqua" },
+        { "sinistra": "Cemento armato", "destra": "Calcestruzzo con tondini d'acciaio" }
+      ]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Il cemento è un legante idraulico: indurisce anche sott'acqua.",
+      "corretta": true
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni forza alla situazione.",
+      "coppie": [
+        { "sinistra": "Compressione", "destra": "Un pilastro schiacciato dal peso del tetto" },
+        { "sinistra": "Trazione", "destra": "Il cavo di un ponte sospeso" },
+        { "sinistra": "Flessione", "destra": "Una trave che si piega sotto un carico" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché nel cemento armato si mettono i tondini di acciaio?",
+      "opzioni": [
+        "Per renderlo più leggero",
+        "Perché l'acciaio resiste alla trazione, mentre il calcestruzzo resiste soprattutto alla compressione",
+        "Per farlo asciugare prima",
+        "Per decorarlo"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "L'arco è fatto di pietre a cuneo chiamate [[conci]]. Quello più alto, al centro, si chiama [[chiave di volta]].",
+      "banca": true,
+      "distrattori": ["mattoni", "architrave", "pilastro"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cos'è la cupola?",
+      "opzioni": [
+        "Un arco prolungato in profondità",
+        "Un arco fatto ruotare intorno al suo asse verticale",
+        "Due pilastri con una trave sopra",
+        "Una griglia di travi e pilastri"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale polvere vulcanica rendeva così resistente il calcestruzzo romano?",
+      "opzioni": ["La pozzolana", "Il gesso", "Il caolino", "La bauxite"],
+      "corretta": 0
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Nella cupola del Pantheon i Romani usarono materiali più leggeri in alto e più pesanti in basso.",
+      "corretta": true,
+      "spiegazione": "Vicino all'oculo usarono la pomice, una pietra vulcanica leggerissima."
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine le fasi della costruzione di un edificio moderno.",
+      "elementi": ["Progetto", "Scavo e fondazioni", "Struttura portante", "Tamponature e tetto", "Impianti e finiture"]
+    }
+  ]
+}
