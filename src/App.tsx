@@ -18,6 +18,7 @@ const Impostazioni = lazy(() => import('./pagine/Impostazioni'));
 const Docente = lazy(() => import('./pagine/Docente'));
 const Viaggio = lazy(() => import('./pagine/Viaggio'));
 const PaginaTappa = lazy(() => import('./pagine/PaginaTappa'));
+const AnteprimaStili = lazy(() => import('./pagine/AnteprimaStili'));
 
 const VOCI = [
   { a: '/', icona: 'casa', testo: T.nav.home },
@@ -96,6 +97,7 @@ function Struttura() {
               <Route path="/passaporto" element={<Passaporto />} />
               <Route path="/impostazioni" element={<Impostazioni />} />
               <Route path="/docente" element={<Docente />} />
+              <Route path="/anteprima-stili" element={<AnteprimaStili />} />
               <Route path="/viaggio/:classe/:id" element={<Viaggio />} />
               <Route path="/tappa/:classe/:id" element={<PaginaTappa />} />
               <Route path="/tappa/:classe/:id/:passo" element={<PaginaTappa />} />

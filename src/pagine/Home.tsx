@@ -7,6 +7,8 @@ import { useProfilo } from '../stato/profilo';
 import { useRiepilogoPremi } from '../stato/usi';
 import { Icona } from '../componenti/Icone';
 import { OUTFIT_PREDEFINITO } from '../contenuti/elenchi';
+import { stileAttivo } from '../stile/stile';
+import { CopertinaGioco } from '../scene/CopertinaGioco';
 
 function CopertinaIllustrata() {
   // Illustrazione di riserva finché non c'è copertina.png
@@ -59,6 +61,18 @@ export default function Home() {
     : 100;
   return (
     <div className="contenitore home">
+      {stileAttivo ? (
+        <CopertinaGioco
+          stile={stileAttivo}
+          avatar={<Avatar avatar={avatar} outfit={OUTFIT_PREDEFINITO} espressione="sorriso" />}
+          titolo={
+            <>
+              <h1>{config.nomeApp}</h1>
+              <p className="home-sottotitolo">{config.sottotitolo}</p>
+            </>
+          }
+        />
+      ) : (
       <section className="home-copertina scheda">
         <div className="home-immagine">
           <Illustrazione sorgente={immagineComune('copertina.png')} alt="" segnaposto={<CopertinaIllustrata />} caricamento="eager" sizes="(max-width: 900px) 100vw, 1180px" />
@@ -68,6 +82,7 @@ export default function Home() {
           <p className="home-sottotitolo">{config.sottotitolo}</p>
         </div>
       </section>
+      )}
 
       <section className="home-griglia">
         <div className="scheda home-benvenuto">
@@ -105,9 +120,21 @@ export default function Home() {
             </div>
           )}
         </div>
-        <Link to="/avatar" className="scheda home-avatar" aria-label={T.nav.avatar}>
-          <Avatar avatar={avatar} outfit={OUTFIT_PREDEFINITO} />
-        </Link>
+        {!stileAttivo && (
+          <Link to="/avatar" className="scheda home-avatar" aria-label={T.nav.avatar}>
+            <Avatar avatar={avatar} outfit={OUTFIT_PREDEFINITO} />
+          </Link>
+        )}
+        {stileAttivo && (
+          <div className="scheda home-passaporto-mini">
+            <h2>{T.nav.passaporto}</h2>
+            <p className="home-numero">{riepilogo.timbri}</p>
+            <p className="tenue">{T.passaporto.timbri}</p>
+            <Link className="pulsante" to="/passaporto">
+              <Icona nome="passaporto" /> {T.nav.passaporto}
+            </Link>
+          </div>
+        )}
       </section>
     </div>
   );

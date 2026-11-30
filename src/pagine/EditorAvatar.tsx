@@ -20,6 +20,8 @@ import {
 import { useDocente, useRiepilogoPremi } from '../stato/usi';
 import { mostraAvviso } from '../componenti/Avvisi';
 import { Icona } from '../componenti/Icone';
+import { stileAttivo } from '../stile/stile';
+import { outfitDisponibile2 } from '../avatar2/Avatar2';
 
 function Scelte<V extends string>({ etichetta, valori, valore, nomi, onScegli }: { etichetta: string; valori: readonly V[]; valore: V; nomi: Record<string, string>; onScegli: (v: V) => void }) {
   return (
@@ -68,11 +70,11 @@ export default function EditorAvatar() {
       </div>
       <div className="editor-avatar">
         <div className="scheda editor-anteprima">
-          <Avatar avatar={a} outfit={outfit} className="avatar-grande" />
+          <Avatar avatar={a} outfit={outfit} className="avatar-grande" espressione="sorriso" />
           <label className="campo">
             {T.avatar.provaOutfit}
             <select value={outfit} onChange={(e) => setOutfit(e.target.value as IdOutfit)}>
-              {OUTFIT.map((o) => (
+              {OUTFIT.filter((o) => !stileAttivo || outfitDisponibile2(o)).map((o) => (
                 <option key={o} value={o}>
                   {REGISTRO_OUTFIT[o].nome}
                 </option>

@@ -5,6 +5,14 @@ import { immagineComune } from '../contenuti/media';
 import { config, T } from '../config';
 import type { Tappa } from '../contenuti/schemi';
 import { Icona } from '../componenti/Icone';
+import { stileAttivo } from '../stile/stile';
+
+const TAVOLE = {
+  classico: { mare1: '#e4eef1', mare2: '#c9dce3', terra: '#f3e7c9', alone: '#c9b48a', costa: '#6b5a50', reticolo: '#9fb8c2' },
+  A: { mare1: '#cfe6ec', mare2: '#7fa9bb', terra: '#f0dcaa', alone: '#fff3d0', costa: '#6b4a32', reticolo: '#e9f4f6' },
+  B: { mare1: '#1d4466', mare2: '#0a1726', terra: '#cdb07a', alone: '#7fd0ff', costa: '#2a1c10', reticolo: '#3c6a8f' },
+};
+const TAV = TAVOLE[stileAttivo ?? 'classico'];
 
 export interface Segnaposto {
   chiave: string;
@@ -143,8 +151,19 @@ export function MappaMondo({ segnaposti, selezionata, onSeleziona }: { segnapost
             <feDisplacementMap in="SourceGraphic" scale="2.5" />
           </filter>
           <radialGradient id="mare" cx="50%" cy="45%" r="75%">
-            <stop offset="0" stopColor="#e4eef1" />
-            <stop offset="1" stopColor="#c9dce3" />
+            <stop offset="0" stopColor={TAV.mare1} />
+            <stop offset="1" stopColor={TAV.mare2} />
+          </radialGradient>
+          <linearGradient id="terra-luce" x1="0" y1="0" x2="0.3" y2="1">
+            <stop offset="0" stopColor={TAV.terra} />
+            <stop offset="1" stopColor={stileAttivo === 'B' ? '#8a7048' : stileAttivo ? '#d6b77c' : TAV.terra} />
+          </linearGradient>
+          <filter id="terra-rilievo" x="-5%" y="-5%" width="110%" height="110%">
+            <feDropShadow dx={1.5 * unita} dy={2.5 * unita} stdDeviation={2.5 * unita} floodColor="#000" floodOpacity={stileAttivo === 'B' ? 0.6 : 0.3} />
+          </filter>
+          <radialGradient id="mappa-vignetta" cx="0.5" cy="0.5" r="0.7">
+            <stop offset="0.6" stopColor="#000" stopOpacity="0" />
+            <stop offset="1" stopColor="#000" stopOpacity={stileAttivo === 'B' ? 0.55 : stileAttivo ? 0.18 : 0} />
           </radialGradient>
         </defs>
         <rect width={LARGHEZZA} height={ALTEZZA} fill="url(#mare)" />
@@ -152,7 +171,7 @@ export function MappaMondo({ segnaposti, selezionata, onSeleziona }: { segnapost
           <image href={immagine.src} x="0" y="0" width={LARGHEZZA} height={ALTEZZA} preserveAspectRatio="none" />
         ) : (
           <g>
-            <g stroke="#9fb8c2" strokeWidth={0.6 * unita} opacity="0.6">
+            <g stroke={TAV.reticolo} strokeWidth={0.6 * unita} opacity="0.6">
               {[-150, -120, -90, -60, -30, 0, 30, 60, 90, 120, 150].map((lon) => {
                 const [x] = proietta(lon, 0);
                 return <line key={lon} x1={x} y1={0} x2={x} y2={ALTEZZA} strokeDasharray={`${3 * unita} ${5 * unita}`} />;
@@ -164,14 +183,16 @@ export function MappaMondo({ segnaposti, selezionata, onSeleziona }: { segnapost
             </g>
             <g filter="url(#mappa-acquerello)">
               {terre.map((d, i) => (
-                <path key={i} d={d} fill="#efe1bf" stroke="#c9b48a" strokeWidth={5 * unita} strokeLinejoin="round" opacity="0.55" />
+                <path key={i} d={d} fill={TAV.alone} stroke={TAV.alone} strokeWidth={(stileAttivo ? 7 : 5) * unita} strokeLinejoin="round" opacity={stileAttivo === 'B' ? 0.35 : 0.55} />
               ))}
             </g>
-            {terre.map((d, i) => (
-              <path key={i} d={d} fill="#f3e7c9" stroke="#6b5a50" strokeWidth={1 * unita} strokeLinejoin="round" />
-            ))}
+            <g filter={stileAttivo ? 'url(#terra-rilievo)' : undefined}>
+              {terre.map((d, i) => (
+                <path key={i} d={d} fill={stileAttivo ? 'url(#terra-luce)' : TAV.terra} stroke={TAV.costa} strokeWidth={1 * unita} strokeLinejoin="round" />
+              ))}
+            </g>
             {laghi.map((d, i) => (
-              <path key={i} d={d} fill="#cfe0e6" stroke="#6b5a50" strokeWidth={0.8 * unita} />
+              <path key={i} d={d} fill={stileAttivo ? TAV.mare1 : "#cfe0e6"} stroke="#6b5a50" strokeWidth={0.8 * unita} />
             ))}
             {/* rosa dei venti */}
             <g transform={`translate(${proietta(-35, -40).join(' ')})`} stroke="#6b5a50" strokeWidth="0.8" fill="#fbf7ef" opacity="0.85">
@@ -182,6 +203,7 @@ export function MappaMondo({ segnaposti, selezionata, onSeleziona }: { segnapost
             </g>
           </g>
         )}
+        {stileAttivo && <rect x={vista.x} y={vista.y} width={vista.w} height={vista.h} fill="url(#mappa-vignetta)" pointerEvents="none" />}
         {segnaposti.map(({ chiave, tappa, completata }) => {
           const [x, y] = posizione(tappa);
           const attiva = chiave === selezionata;
@@ -203,6 +225,8 @@ export function MappaMondo({ segnaposti, selezionata, onSeleziona }: { segnapost
                 }
               }}
             >
+              {stileAttivo && <circle cy={-raggio * 2} r={raggio * 1.6} fill={colore} opacity={attiva ? 0.45 : 0.22} className="alone-segnaposto" />}
+              {stileAttivo && <ellipse cx={0} cy={0} rx={raggio * 0.7} ry={raggio * 0.25} fill="#000" opacity="0.35" />}
               <path
                 d={`M0 0 C ${-raggio * 0.4} ${-raggio * 0.9} ${-raggio} ${-raggio * 1.3} ${-raggio} ${-raggio * 2} A ${raggio} ${raggio} 0 1 1 ${raggio} ${-raggio * 2} C ${raggio} ${-raggio * 1.3} ${raggio * 0.4} ${-raggio * 0.9} 0 0 Z`}
                 fill={colore}
