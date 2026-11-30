@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#e4b58f", "capelliForma": "corti", "capelliColore": "#6b4a2e", "barba": true, "taglio": "veste" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Fabriano, nelle Marche, seconda metà del Duecento. Lungo il fiume Giano si sente un rumore ritmico: tum, tum, tum. Sono i magli delle cartiere, mossi dalla forza dell'acqua." },

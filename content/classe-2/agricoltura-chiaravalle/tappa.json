@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#e9c2a0", "capelliForma": "rasati", "capelliColore": "#7a5a3a", "taglio": "veste" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Campagna a sud di Milano, nel Duecento. Dove un tempo c'erano paludi e boschi, ora l'acqua scorre ordinata in canali e rogge, e i prati sono verdi anche d'inverno." },

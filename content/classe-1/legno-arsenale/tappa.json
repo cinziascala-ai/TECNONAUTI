@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#d9a47c", "capelliForma": "ricci", "capelliColore": "#3b2a1e", "barba": true }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Venezia, metà del Cinquecento. Dietro le alte mura dell'Arsenale risuonano martelli, seghe e asce: migliaia di operai, gli «arsenalotti», costruiscono le navi della Serenissima." },

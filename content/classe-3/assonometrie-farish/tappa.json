@@ -17,7 +17,7 @@
     "storico": true,
     "aspetto": { "pelle": "#f0c9a8", "capelliForma": "corti", "capelliColore": "#d8d2c4" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Cambridge, in Inghilterra, nel 1822. In un'aula dell'università sono appoggiati modellini di macchine: ruote dentate, leve, pompe. Un professore li sta disegnando su grandi fogli." },

@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#d6a27a", "capelliForma": "corti", "capelliColore": "#3a2a20", "barba": true, "taglio": "veste" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Roma, al tempo dell'imperatore Adriano. In Campo Marzio sta nascendo un tempio dedicato a tutti gli dèi: il Pantheon. Sopra le mura rotonde, gli operai stanno chiudendo una cupola enorme." },

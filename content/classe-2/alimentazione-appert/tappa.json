@@ -17,7 +17,7 @@
     "storico": true,
     "aspetto": { "pelle": "#efc6a4", "capelliForma": "corti", "capelliColore": "#c9c3b8" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Massy, vicino a Parigi, nel 1810. In un laboratorio pieno di vapore, file di bottiglie tappate bollono dentro grandi pentoloni d'acqua." },

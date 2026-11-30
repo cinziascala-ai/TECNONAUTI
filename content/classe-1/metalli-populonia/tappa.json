@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#c98d62", "capelliForma": "ricci", "capelliColore": "#2a1c14", "barba": true, "taglio": "veste" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Populonia, sulla costa della Toscana, nel V secolo avanti Cristo. Sulla spiaggia del golfo di Baratti fumano decine di piccoli forni: gli Etruschi fondono il ferro." },

@@ -17,7 +17,7 @@
     "storico": true,
     "aspetto": { "pelle": "#f0c9a8", "capelliForma": "corti", "capelliColore": "#6b4a2e" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Pontecchio, vicino a Bologna, nel 1895. Nella soffitta di Villa Griffone un ragazzo di ventun anni ha riempito il tavolo di fili, bobine e batterie. Fuori, oltre la collina dei Celestini, aspetta suo fratello Alfonso con un fucile." },

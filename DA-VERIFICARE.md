@@ -60,7 +60,7 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 - [ ] L'acqua salata conduce; l'acqua distillata conduce pochissimo (non indicato nell'app, utile da precisare in classe).
 - [ ] Regole di sicurezza elettrica e funzione dell'interruttore differenziale («salvavita»): descrizione semplificata.
 
-## Nuove tappe della classe prima (nascoste agli studenti finché non le aprite)
+## Nuove tappe della classe prima
 
 - [ ] **Costumi**: per Fabriano (Duecento), Populonia (età etrusca) e l'Alhambra (Trecento, regno nasride) l'app usa i costumi più vicini che ha («rinascimento» e «grecia-antica»). Non sono abiti dell'epoca.
 - [ ] **Guide inventate**: Mastro Bartolo (Fabriano), Mastro Zuane (Arsenale), Larth (Populonia), Ibrahim (Alhambra) sono personaggi inventati; l'app lo dichiara.
@@ -110,7 +110,7 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 - [ ] Il **metodo per il quadrato dato il lato** usa l'asse del lato e la circonferenza circoscritta: molti libri usano invece le perpendicolari agli estremi del lato. Il risultato è lo stesso.
 - [ ] Il regno di Granada terminò nel 1492.
 
-## Nuove tappe della classe seconda (nascoste agli studenti finché non le aprite)
+## Nuove tappe della classe seconda
 
 - [ ] **Costumi**: per Chiaravalle (Duecento) l'app usa il costume «rinascimento», per il Pantheon (II secolo d.C.) quello «grecia-antica». Per Appert (1810) uso il costume «ottocento», più adatto del «settecento» indicato nel piano.
 - [ ] **Guide inventate**: fra' Anselmo (Chiaravalle) e Quinto (Pantheon). Nicolas Appert e Giulio Natta sono personaggi storici con dialoghi inventati.
@@ -157,7 +157,7 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 - [ ] Brunelleschi e lo studio del Pantheon: è la tradizione, non ci sono documenti precisi.
 - [ ] Piede romano di circa 29,6 cm.
 
-## Nuove tappe della classe terza (nascoste agli studenti finché non le aprite)
+## Nuove tappe della classe terza
 
 - [ ] **Costumi**: tutte le tappe usano costumi esistenti («ottocento» per Pacinotti, Ginori Conti, Marconi e Farish; «rinascimento» per Dürer): sono resi illustrativi.
 - [ ] **Dialoghi**: Pacinotti, Ginori Conti, Marconi, Farish e Dürer sono personaggi storici con dialoghi inventati.

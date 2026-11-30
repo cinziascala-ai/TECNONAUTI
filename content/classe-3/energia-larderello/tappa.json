@@ -17,7 +17,7 @@
     "storico": true,
     "aspetto": { "pelle": "#eebd9a", "capelliForma": "corti", "capelliColore": "#4a3a2e", "barba": true }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Larderello, in Toscana, luglio 1904. Dalla terra escono getti di vapore bianco che fischiano: qui li chiamano «soffioni boraciferi». In un capannone, cinque lampadine sono collegate a una strana macchina." },

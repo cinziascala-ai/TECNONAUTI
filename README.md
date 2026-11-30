@@ -43,7 +43,7 @@ L'app si può usare liberamente per studiare e insegnare. Per copiarla, modifica
 | 2ª | L'agricoltura (Chiaravalle), Gli alimenti e la loro conservazione (Appert), Le materie plastiche (Natta), Costruire (Pantheon) | Le proiezioni ortogonali (Monge) |
 | 3ª | L'elettricità (Volta), Magnetismo e motori (Pacinotti), L'energia (Larderello), Le telecomunicazioni (Marconi) | Le assonometrie (Farish), Lo sviluppo dei solidi (Dürer) |
 
-Le 13 tappe aggiunte dopo le prime quattro partono **nascoste agli studenti**: il docente le vede in modalità docente e le apre cambiando `"visibileStudenti"` in `true` nel loro `tappa.json` (vedi COME-AGGIUNGERE-CONTENUTI.md).
+Tutte le tappe sono visibili agli studenti. Per nascondere una tappa (per esempio finché non la si spiega in classe) basta mettere `"visibileStudenti": false` nel suo `tappa.json`: il docente continua a vederla in modalità docente (vedi COME-AGGIUNGERE-CONTENUTI.md).
 
 ## Le guide
 

@@ -17,7 +17,7 @@
     "storico": true,
     "aspetto": { "pelle": "#efc6a4", "capelliForma": "lunghi", "capelliColore": "#8a5a2e", "barba": true }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Norimberga, in Germania, nel 1525. Nella bottega di un famoso pittore e incisore, i torchi stampano le pagine di un libro di geometria per artisti e artigiani." },

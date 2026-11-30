@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#b97e55", "capelliForma": "corti", "capelliColore": "#1f1712", "barba": true, "taglio": "veste" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Granada, nel sud della Spagna, verso la metà del Trecento. Sulla collina sopra la città sorge l'Alhambra, il palazzo dei sultani: pareti, pavimenti e soffitti sono coperti di stelle, rombi e intrecci." },

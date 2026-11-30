@@ -17,7 +17,7 @@
     "storico": true,
     "aspetto": { "pelle": "#eebd9a", "capelliForma": "corti", "capelliColore": "#7d756b", "occhiali": "tondi" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Milano, marzo 1954. Nei laboratori di chimica del Politecnico c'è un'aria di festa: nel fondo di un recipiente è comparsa una polvere bianca mai vista prima." },
