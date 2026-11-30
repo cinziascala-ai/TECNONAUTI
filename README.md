@@ -35,6 +35,16 @@ L'app si può usare liberamente per studiare e insegnare. Per copiarla, modifica
 - **Suoni** sintetizzati e **musica** per epoca (spenta all'inizio), regolabili nelle impostazioni.
 - **Tablet, notebook e Chromebook**: teoria accanto alle attività sui tablet in orizzontale, pizzica per ingrandire i disegni, aree da toccare di almeno 44 px, frecce della tastiera nelle animazioni passo passo, qualità grafica che si abbassa da sola sui dispositivi lenti.
 
+## Le tappe
+
+| Classe | Teoria | Disegno |
+|---|---|---|
+| 1ª | Il vetro (Murano), La carta (Fabriano), Il legno (Arsenale di Venezia), I metalli (Populonia) | Costruzioni con riga e compasso (Alessandria), I poligoni regolari (Alhambra) |
+| 2ª | L'agricoltura (Chiaravalle), Gli alimenti e la loro conservazione (Appert), Le materie plastiche (Natta), Costruire (Pantheon) | Le proiezioni ortogonali (Monge) |
+| 3ª | L'elettricità (Volta), Magnetismo e motori (Pacinotti), L'energia (Larderello), Le telecomunicazioni (Marconi) | Le assonometrie (Farish), Lo sviluppo dei solidi (Dürer) |
+
+Le 13 tappe aggiunte dopo le prime quattro partono **nascoste agli studenti**: il docente le vede in modalità docente e le apre cambiando `"visibileStudenti"` in `true` nel loro `tappa.json` (vedi COME-AGGIUNGERE-CONTENUTI.md).
+
 ## Le guide
 
 | Guida | Per chi | Che cosa spiega |

@@ -157,10 +157,56 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 - [ ] Brunelleschi e lo studio del Pantheon: è la tradizione, non ci sono documenti precisi.
 - [ ] Piede romano di circa 29,6 cm.
 
+## Nuove tappe della classe terza (nascoste agli studenti finché non le aprite)
+
+- [ ] **Costumi**: tutte le tappe usano costumi esistenti («ottocento» per Pacinotti, Ginori Conti, Marconi e Farish; «rinascimento» per Dürer): sono resi illustrativi.
+- [ ] **Dialoghi**: Pacinotti, Ginori Conti, Marconi, Farish e Dürer sono personaggi storici con dialoghi inventati.
+- [ ] **Scene**: tutte usano la scena dipinta generica finché non aggiungete le illustrazioni (vedi LEGGIMI.md nelle cartelle immagini).
+- [ ] **Attività di Pacinotti**: al posto del circuito elettrico (che non ha il motore tra i componenti) c'è il gioco «Che cosa c'è dentro?» (motore, elettromagnete, generatore).
+
+### Magnetismo e motori elettrici – Pacinotti
+
+- [ ] Date di Antonio Pacinotti (1841-1912); costruzione della macchinetta «intorno al 1860» (spesso indicato 1859-1860) e pubblicazione sul Nuovo Cimento nel **1865**; Zénobe Gramme e le sue dinamo (circa 1869-1871).
+- [ ] Ørsted (1820) e Faraday (1831).
+- [ ] Nord magnetico terrestre come polo sud magnetico (spiegazione semplificata), declinazione magnetica.
+- [ ] Moneta da 1 centesimo magnetica (acciaio ramato).
+- [ ] Classificazione degli oggetti del gioco (l'altoparlante, non presente nel gioco, ha sia un magnete permanente sia una bobina).
+
+### L'energia e le sue fonti – Larderello
+
+- [ ] **4 luglio 1904**: cinque lampadine accese da Piero Ginori Conti con il vapore geotermico; **1913**: prima centrale geotermica (circa 250 kW).
+- [ ] François de Larderel e l'acido borico (dal 1818 circa); il nome del paese.
+- [ ] «In un'ora il Sole invia sulla Terra più energia di quanta l'umanità ne consumi in un anno»: affermazione divulgativa comunemente citata.
+- [ ] Toscana tra le zone al mondo con più uso di geotermia (Larderello e Amiata).
+- [ ] Rendimento LED / incandescenza: descrizione qualitativa.
+
+### Le telecomunicazioni – Marconi
+
+- [ ] Esperimento di Villa Griffone (**1895**): segnale oltre la collina dei Celestini, a circa 2 km; conferma con il colpo di fucile del fratello Alfonso (racconto tradizionale; alcune fonti citano anche un contadino, Mignani).
+- [ ] Brevetto a Londra nel 1896, collegamento transatlantico del 12 dicembre 1901 (Poldhu – Terranova, circa 3500 km), Nobel 1909 con Ferdinand Braun, Titanic 1912 (più di 700 sopravvissuti).
+- [ ] Telegrafo ottico di Chappe (1794), telegrafo di Morse (anni 1830-1840), telefono di Meucci e Bell (anni 1870), risoluzione del Congresso USA su Meucci (2002).
+- [ ] Prime trasmissioni televisive regolari in Italia: 3 gennaio **1954**; Sputnik 1957; World Wide Web al CERN (1989 proposta, 1991 primo sito pubblico).
+- [ ] Lo smistamento «via cavo / senza fili» del gioco: il telefono fisso oggi può essere anche via fibra o via radio.
+
+### Le assonometrie – Farish
+
+- [ ] William Farish (1759-1837) e l'«isometrical perspective» (studio presentato nel 1820 e pubblicato nel **1822**).
+- [ ] **Convenzioni degli assi**: nell'app l'isometrica ha x a sinistra e y a destra a 30°; la cavaliera ha x orizzontale, z verticale e y a 45° con riduzione 1/2; la monometrica ha x a 60° e y a 30° (alcuni libri invertono 30° e 60°, o usano la cavaliera con riduzione 1 o 2/3). Confrontate con il vostro libro di testo.
+- [ ] Riduzione dell'isometria vera (circa 0,82) e «isometria unificata» 1 : 1 : 1.
+- [ ] De Stijl e le architetture in assonometria.
+
+### Lo sviluppo dei solidi – Dürer
+
+- [ ] Albrecht Dürer (1471-1528) e le *Underweysung der Messung* (**1525**), con i primi sviluppi stampati di poliedri.
+- [ ] Il solido di *Melencolia I* (1514), descritto come «facce pentagonali e triangolari».
+- [ ] Il cubo ha **11 sviluppi** diversi.
+- [ ] Pallone da calcio classico come icosaedro troncato (12 pentagoni e 20 esagoni).
+- [ ] Nell'attività, cilindro e cono sono approssimati con 36 strisce o spicchi: lo sviluppo appare come rettangolo e settore circolare.
+
 ## Mappa
 
 - [ ] I contorni dei continenti della mappa disegnata dall'app sono **semplificati a mano**: sono adatti a localizzare le tappe, non a studiare la geografia. Sostituiteli con la vostra `mappa-mondo.png` quando sarà pronta.
-- [ ] Coordinate delle tappe: Murano 45,46 N 12,35 E; Alessandria 31,20 N 29,92 E; Parigi 48,86 N 2,35 E; Como 45,81 N 9,09 E; Fabriano 43,34 N 12,90 E; Arsenale di Venezia 45,44 N 12,35 E; Populonia 42,99 N 10,49 E; Alhambra 37,18 N 3,59 O; Chiaravalle 45,42 N 9,24 E; Massy 48,73 N 2,27 E; Politecnico di Milano 45,48 N 9,23 E; Pantheon 41,90 N 12,48 E.
+- [ ] Coordinate delle tappe: Murano 45,46 N 12,35 E; Alessandria 31,20 N 29,92 E; Parigi 48,86 N 2,35 E; Como 45,81 N 9,09 E; Fabriano 43,34 N 12,90 E; Arsenale di Venezia 45,44 N 12,35 E; Populonia 42,99 N 10,49 E; Alhambra 37,18 N 3,59 O; Chiaravalle 45,42 N 9,24 E; Massy 48,73 N 2,27 E; Politecnico di Milano 45,48 N 9,23 E; Pantheon 41,90 N 12,48 E; Pisa 43,72 N 10,40 E; Larderello 43,24 N 10,88 E; Villa Griffone 44,43 N 11,25 E; Cambridge 52,20 N 0,11 E; Norimberga 49,45 N 11,08 E.
 
 ## Fase 2 – grafica
 
