@@ -1,0 +1,106 @@
+// Tappa: L'allevamento – la transumanza lungo il Tratturo Magno, metà del Quattrocento (classe seconda, teoria)
+{
+  "id": "allevamento-tratturo",
+  "titolo": "L'allevamento",
+  "sottotitolo": "Dal pascolo al formaggio",
+  "descrizione": "Lungo il Tratturo Magno, con un pastore della transumanza, scopri gli animali che alleviamo, i prodotti che ci danno, la filiera del latte e come si può allevare rispettando gli animali e l'ambiente.",
+  "classe": 2,
+  "area": "teoria",
+  "ordine": 60,
+  "luogo": { "nome": "Tratturo Magno", "citta": "Foggia", "paese": "Italia", "lat": 41.4622, "lon": 15.5446 },
+  "epoca": { "etichetta": "Metà del Quattrocento", "anno": 1450 },
+  "outfit": "rinascimento",
+  "guida": {
+    "nome": "Matteo",
+    "ruolo": "Pastore della transumanza",
+    "immagine": "guida-matteo.png",
+    "storico": false,
+    "aspetto": { "pelle": "#c98d62", "capelliForma": "ricci", "capelliColore": "#3a2a20", "barba": true, "taglio": "veste" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Autunno, metà del Quattrocento. Lungo un'immensa pista erbosa larga più di cento metri, migliaia di pecore scendono dai monti dell'Abruzzo verso le pianure della Puglia, guidate dai pastori e dai cani." },
+      { "chi": "guida", "testo": "Salve, {nome}! Io sono Matteo, pastore. D'estate stiamo in montagna, dove l'erba è fresca; d'inverno scendiamo qui al Tavoliere, dove non nevica. È la transumanza." },
+      { "chi": "avatar", "testo": "Ma è lontanissimo! Quanto ci mettete?" },
+      { "chi": "guida", "testo": "Due o tre settimane di cammino, fermandoci a mungere e a fare il formaggio. Le pecore ci danno latte, lana e carne: sono la nostra ricchezza. Cammina con noi, ti racconto." },
+      { "chi": "narratore", "testo": "Esplora il tratturo: tocca i punti luminosi per scoprire i segreti dell'allevamento." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 20, "y": 64, "etichetta": "Il gregge sul tratturo", "sezione": "la-transumanza" },
+    { "x": 42, "y": 52, "etichetta": "Il pastore che munge", "sezione": "la-filiera-del-latte" },
+    { "x": 62, "y": 66, "etichetta": "La lana tosata", "sezione": "gli-animali-allevati" },
+    { "x": 84, "y": 44, "etichetta": "Una stalla moderna", "sezione": "allevamento-estensivo-e-intensivo" }
+  ],
+  "attivita": [
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Da quale animale?",
+      "consegna": "Ogni prodotto viene da un animale allevato. Mettilo nel gruppo giusto.",
+      "categorie": [
+        { "id": "bovini", "nome": "Bovini", "colore": "marrone", "descrizione": "mucche, buoi, bufale" },
+        { "id": "ovini", "nome": "Ovini e caprini", "colore": "bianco", "descrizione": "pecore e capre" },
+        { "id": "suini", "nome": "Suini", "colore": "rosso" },
+        { "id": "avicoli", "nome": "Avicoli", "colore": "giallo", "descrizione": "galline, tacchini, anatre" },
+        { "id": "api", "nome": "Api", "colore": "arancione" }
+      ],
+      "oggetti": [
+        { "nome": "Latte fresco", "icona": "🥛", "categoria": "bovini" },
+        { "nome": "Mozzarella di bufala", "icona": "🧀", "categoria": "bovini", "spiegazione": "La bufala appartiene alla stessa famiglia dei bovini." },
+        { "nome": "Cuoio delle scarpe", "icona": "👞", "categoria": "bovini" },
+        { "nome": "Pecorino", "icona": "🧀", "categoria": "ovini", "spiegazione": "Si fa con il latte di pecora, come il pecorino abruzzese e il pecorino romano." },
+        { "nome": "Lana", "icona": "🧶", "categoria": "ovini" },
+        { "nome": "Ricotta di capra", "icona": "🥣", "categoria": "ovini" },
+        { "nome": "Prosciutto", "icona": "🥓", "categoria": "suini" },
+        { "nome": "Salame", "icona": "🍖", "categoria": "suini" },
+        { "nome": "Uova", "icona": "🥚", "categoria": "avicoli" },
+        { "nome": "Petto di pollo", "icona": "🍗", "categoria": "avicoli" },
+        { "nome": "Miele", "icona": "🍯", "categoria": "api" },
+        { "nome": "Cera d'api", "icona": "🕯️", "categoria": "api" }
+      ]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "esperimento",
+      "titolo": "Le parole dell'allevatore",
+      "consegna": "Trova le coppie: ogni parola dell'allevamento con il suo significato.",
+      "coppie": [
+        { "a": "Allevamento estensivo", "b": "Pochi animali al pascolo su grandi spazi" },
+        { "a": "Allevamento intensivo", "b": "Molti animali in stalla, nutriti con mangimi" },
+        { "a": "Transumanza", "b": "Spostamento stagionale delle greggi tra monti e pianura" },
+        { "a": "Mungitura", "b": "Si estrae il latte dalle mammelle dell'animale" },
+        { "a": "Caglio", "b": "Sostanza che fa coagulare il latte per fare il formaggio" },
+        { "a": "Tosatura", "b": "Si taglia il vello delle pecore per avere la lana" },
+        { "a": "Apicoltura", "b": "Allevamento delle api" },
+        { "a": "Acquacoltura", "b": "Allevamento di pesci, molluschi e crostacei" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Il **Tratturo Magno**, da L'Aquila a Foggia, era lungo circa **244 km** e largo più di 100 metri: una vera «autostrada d'erba» per le greggi.",
+    "Nel **2019** la transumanza è stata riconosciuta dall'UNESCO patrimonio culturale immateriale dell'umanità.",
+    "Un'ape operaia, in tutta la sua vita, produce circa **mezzo cucchiaino di miele**: per un vasetto ne servono migliaia."
+  ],
+  "ponti": [
+    { "materia": "storia", "testo": "Nel **1447** il re Alfonso d'Aragona organizzò la Dogana delle pecore di Foggia: i pastori pagavano una tassa in cambio dei pascoli invernali in Puglia." },
+    { "materia": "scienze", "testo": "I bovini e gli ovini sono **ruminanti**: hanno uno stomaco diviso in quattro parti e masticano due volte l'erba, per digerire la cellulosa." },
+    { "materia": "geografia", "testo": "Il **Tavoliere delle Puglie** è la seconda pianura d'Italia per estensione, dopo la Pianura Padana." },
+    { "materia": "italiano", "testo": "Gabriele D'Annunzio ha dedicato ai pastori abruzzesi una poesia famosa, «I pastori» («Settembre, andiamo. È tempo di migrare»)." },
+    { "materia": "educazione-civica", "testo": "Agenda 2030, obiettivo 12 e 13: gli allevamenti intensivi producono gas serra e consumano molta acqua e terra. Ridurre lo spreco di carne e latte e scegliere prodotti di qualità aiuta l'ambiente." }
+  ],
+  "glossario": [
+    { "it": "allevamento", "en": "livestock farming" },
+    { "it": "pecora", "en": "sheep" },
+    { "it": "mucca", "en": "cow" },
+    { "it": "gregge", "en": "flock" },
+    { "it": "pastore", "en": "shepherd" },
+    { "it": "pascolo", "en": "pasture" },
+    { "it": "stalla", "en": "cowshed / barn" },
+    { "it": "mungere", "en": "to milk" },
+    { "it": "formaggio", "en": "cheese" },
+    { "it": "benessere animale", "en": "animal welfare", "definizione": "condizioni di vita che rispettano i bisogni naturali dell'animale" }
+  ],
+  "timbro": { "simbolo": "pecora" }
+}

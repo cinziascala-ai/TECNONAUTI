@@ -1,0 +1,87 @@
+// Prova finale: L'allevamento
+{
+  "titolo": "Prova finale: l'allevamento",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni allevamento ai suoi animali.",
+      "coppie": [
+        { "sinistra": "Bovino", "destra": "Mucche e bufale" },
+        { "sinistra": "Ovino", "destra": "Pecore" },
+        { "sinistra": "Avicolo", "destra": "Galline e tacchini" },
+        { "sinistra": "Apicoltura", "destra": "Api" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa caratterizza l'allevamento estensivo?",
+      "opzioni": [
+        "Molti animali chiusi in capannoni",
+        "Pochi animali al pascolo su grandi spazi",
+        "Animali nutriti solo con mangimi",
+        "Allevamento di soli pesci"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "La transumanza è lo spostamento stagionale delle greggi tra la montagna e la pianura.",
+      "corretta": true
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine le fasi per fare il formaggio.",
+      "elementi": [
+        "Mungitura",
+        "Aggiunta del caglio al latte",
+        "Formazione della cagliata",
+        "Separazione dal siero e messa nelle forme",
+        "Stagionatura"
+      ]
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Il [[caglio]] fa coagulare il latte. Riscaldando il [[siero]] rimasto si ottiene la ricotta.",
+      "banca": true,
+      "distrattori": ["burro", "lievito", "panna"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Sulle uova il codice che inizia con 0 indica galline allevate…",
+      "opzioni": ["In gabbia", "A terra in capannone", "All'aperto", "Con metodo biologico"],
+      "corretta": 3
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché i ruminanti riescono a digerire l'erba?",
+      "opzioni": [
+        "Perché hanno denti molto affilati",
+        "Perché hanno uno stomaco diviso in più parti e rimasticano il cibo",
+        "Perché bevono molta acqua",
+        "Perché mangiano anche sassi"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Gli allevamenti di ruminanti producono metano, un gas serra.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa sono i tratturi?",
+      "opzioni": ["Macchine per mungere", "Larghe piste erbose percorse dalle greggi", "Formaggi tipici della Puglia", "Stalle per le pecore"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di questi prodotti NON viene dall'allevamento?",
+      "opzioni": ["Il miele", "La lana", "Il cotone", "Il cuoio"],
+      "corretta": 2,
+      "spiegazione": "Il cotone è una fibra vegetale: viene dall'agricoltura."
+    }
+  ]
+}
