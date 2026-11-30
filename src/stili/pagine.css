@@ -327,6 +327,3 @@ html.lim .passo-testo p { font-size: 1.5rem; }
   .smista-pezzo { flex-shrink: 0; scroll-snap-align: start; }
   .smista-contenitori { grid-template-columns: repeat(2, 1fr); }
 }
-@media (max-width: 640px) {
-  .scena { aspect-ratio: 4 / 3; }
-}

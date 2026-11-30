@@ -183,9 +183,9 @@ html[data-stile].lim .punto-cerchio { width: 3.4rem; height: 3.4rem; }
 html[data-stile].lim .scena-cartiglio { font-size: 1.6rem; }
 
 /* la scena non deve spingere il dialogo fuori dallo schermo (notebook 1366 × 768) */
-html[data-stile] .scena { aspect-ratio: auto; width: 100%; height: min(56vw, clamp(15rem, calc(100vh - 19rem), 40rem)); }
-html[data-stile] .arrivo .scena { height: min(56vw, clamp(14rem, calc(100vh - 26rem), 40rem)); }
-@media (max-width: 640px) { html[data-stile] .scena, html[data-stile] .arrivo .scena { height: 75vw; } }
+/* la scena resta in 16:9 (così i punti da esplorare cadono sugli oggetti) e si restringe se lo schermo è basso */
+html[data-stile] .scena { aspect-ratio: 16 / 9; width: min(100%, calc((100vh - 19rem) * 1.7778)); min-width: min(100%, 20rem); margin-inline: auto; }
+html[data-stile] .arrivo .scena { width: min(100%, calc((100vh - 25rem) * 1.7778)); }
 
 /* stile B: gli elementi chiari fuori dalle schede tengono il testo scuro */
 html[data-stile='B'] .passo, html[data-stile='B'] .scena-cartiglio, html[data-stile='B'] .chip, html[data-stile='B'] .scelta,
@@ -241,3 +241,6 @@ html.lim .avatar-reattivo { width: 6.4rem; height: 8.6rem; }
 /* avatar che cammina sulla mappa */
 .avatar-mappa { transition: transform 1.2s cubic-bezier(0.45, 0, 0.3, 1); }
 .avatar-mappa svg { filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.35)); }
+
+.scena-immagine { width: 100%; height: 100%; object-fit: cover; display: block; }
+.scena-permesso { position: absolute; right: 0.6rem; bottom: 0.6rem; z-index: 6; }
