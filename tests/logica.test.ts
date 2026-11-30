@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { risolvi, verificaSfida, type Componente } from '../src/attivita/circuito/risolvi';
 import { codiceControllo, correggi, cyrb53, type DatiRiepilogo } from '../src/quiz/valutazione';
-import { puntiDisponibili } from '../src/attivita/costruzione/geometria';
+import { dist, puntiDisponibili, type Oggetto } from '../src/attivita/costruzione/geometria';
 import { COSTRUZIONI_DISPONIBILI } from '../src/attivita/costruzione/costruzioni';
 import { SOLIDI_DISPONIBILI, lineeVista } from '../src/attivita/solido/solidi';
 import { schemaTappa } from '../src/contenuti/schemi';
@@ -69,6 +69,32 @@ describe('costruzioni geometriche', () => {
     const cerchi = [O, c.punti.A, c.punti.B, c.punti.C, c.punti.D].map((p) => ({ tipo: 'cerchio' as const, c: p, r }));
     const punti = puntiDisponibili([O, c.punti.A], cerchi);
     for (const v of ['B', 'C', 'D', 'E', 'F']) expect(punti.some((p) => Math.hypot(p.x - c.punti[v].x, p.y - c.punti[v].y) < 1)).toBe(true);
+  });
+
+  // Ogni punto che compare in un passo deve nascere dalle intersezioni di quanto è già disegnato:
+  // così anche nella modalità «prova tu» lo studente lo può trovare con riga e compasso.
+  for (const [id, crea] of Object.entries(COSTRUZIONI_DISPONIBILI)) {
+    it(`${id}: ogni punto nasce da archi e linee già tracciati`, () => {
+      const c = crea();
+      const oggetti: Oggetto[] = c.segmentiDati.map(([a, b]) => ({ tipo: 'segmento', a: c.punti[a], b: c.punti[b] }));
+      for (const passo of c.passi)
+        for (const az of passo.azioni) {
+          if (az.tipo === 'compasso') oggetti.push({ tipo: 'cerchio', c: c.punti[az.centro], r: dist(c.punti[az.centro], c.punti[az.per]) });
+          if (az.tipo === 'riga') oggetti.push({ tipo: 'segmento', a: c.punti[az.da], b: c.punti[az.a] });
+          if (az.tipo === 'punti') {
+            const disponibili = puntiDisponibili(c.dati.map((n) => c.punti[n]), oggetti);
+            for (const n of az.nomi) expect(disponibili.some((p) => dist(p, c.punti[n]) < 1), `${id}: punto ${n}`).toBe(true);
+          }
+        }
+    });
+  }
+
+  it('i poligoni regolari hanno tutti i lati uguali', () => {
+    for (const id of ['quadrato-lato', 'pentagono-regolare', 'ottagono-regolare'] as const) {
+      const c = COSTRUZIONI_DISPONIBILI[id]();
+      const lati = (id === 'quadrato-lato' ? [['A', 'B'], ...c.obiettivo.segmenti] : c.obiettivo.segmenti).map(([a, b]) => dist(c.punti[a], c.punti[b]));
+      for (const l of lati) expect(Math.abs(l - lati[0])).toBeLessThan(0.5);
+    }
   });
 });
 

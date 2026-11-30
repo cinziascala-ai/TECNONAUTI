@@ -54,7 +54,15 @@ export const SOLIDI = [
 ] as const;
 export type IdSolido = (typeof SOLIDI)[number];
 
-export const COSTRUZIONI = ['asse-segmento', 'triangolo-equilatero', 'esagono-regolare', 'bisettrice-angolo'] as const;
+export const COSTRUZIONI = [
+  'asse-segmento',
+  'triangolo-equilatero',
+  'esagono-regolare',
+  'bisettrice-angolo',
+  'quadrato-lato',
+  'pentagono-regolare',
+  'ottagono-regolare',
+] as const;
 export type IdCostruzione = (typeof COSTRUZIONI)[number];
 
 export const FIGURE = ['triedro', 'pila-volta', 'circuito-semplice', 'fornace', 'compasso'] as const;

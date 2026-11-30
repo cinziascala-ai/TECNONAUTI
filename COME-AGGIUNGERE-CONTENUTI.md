@@ -189,7 +189,7 @@ Ogni attività è un componente riutilizzabile: **cambiando solo il testo nel fi
 | `memory` | `coppie` (`a`, `b`), da 2 a 12 | termine–definizione, strumento–uso |
 | `laboratorio-materiali` | `prove` (`galleggia`, `conduce`, `magnetico`) e `materiali` con `true`/`false` per ogni prova | confronto tra materiali |
 | `circuito-elettrico` | `componenti` (pila, lampadina, interruttore, prova), `materialiProva`, `sfide` | serie, parallelo, conduttori |
-| `costruzione-geometrica` | `costruzioni`: `esagono-regolare`, `triangolo-equilatero`, `asse-segmento`, `bisettrice-angolo`; `provaTu` | disegno geometrico |
+| `costruzione-geometrica` | `costruzioni`: `asse-segmento`, `bisettrice-angolo`, `triangolo-equilatero`, `quadrato-lato`, `pentagono-regolare`, `esagono-regolare`, `ottagono-regolare`; `provaTu` | disegno geometrico |
 | `solido-3d` | `solidi`: `cubo`, `parallelepipedo`, `prisma-triangolare`, `prisma-esagonale`, `piramide-quadrata`, `cilindro`, `cono`, `casetta`; `ribaltamento` | proiezioni ortogonali |
 
 Colori per `smista`: `verde`, `blu`, `giallo`, `grigio`, `marrone`, `rosso`, `bianco`, `viola`, `arancione`, `azzurro`.
