@@ -261,3 +261,25 @@ html.lim .avatar-reattivo { width: 6.4rem; height: 8.6rem; }
 .tappa-passo { display: flex; flex-direction: column; gap: 1rem; min-width: 0; }
 .viaggio-macchina { width: min(70vw, 300px, 34vh); }
 .viaggio-contenuto { gap: min(1.2rem, 2vh); }
+
+/* ---------- Schermata del premio ---------- */
+.schermata-premio { position: fixed; inset: 0; z-index: 90; display: grid; place-items: center; background: radial-gradient(circle at 50% 40%, rgba(60, 35, 15, 0.55), rgba(20, 12, 6, 0.82)); padding: 1rem; animation: entra 0.3s ease; }
+.coriandoli { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.premio-carta { position: relative; width: min(26rem, 94vw); text-align: center; background: linear-gradient(180deg, #fffaf0, #f3e3c0); border: 2px solid #e3b24f; border-radius: 26px; padding: 1.4rem 1.4rem 1.6rem; box-shadow: 0 0 0 6px rgba(227, 178, 79, 0.25), 0 30px 70px rgba(0, 0, 0, 0.5); animation: premio-entra 0.6s cubic-bezier(0.3, 1.5, 0.5, 1); color: #3b2f2a; }
+@keyframes premio-entra { from { transform: scale(0.6) translateY(30px); opacity: 0; } }
+.premio-sopra { margin: 0; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #a64b22; font-size: 0.9rem; }
+.premio-scena { position: relative; height: 13rem; display: grid; place-items: center; }
+.premio-raggi { position: absolute; inset: -10% 10%; background: repeating-conic-gradient(from 0deg, rgba(255, 215, 120, 0.45) 0 10deg, transparent 10deg 24deg); border-radius: 50%; animation: gira 18s linear infinite; mask-image: radial-gradient(circle, #000 30%, transparent 70%); -webkit-mask-image: radial-gradient(circle, #000 30%, transparent 70%); }
+.premio-avatar { position: relative; height: 100%; width: auto; }
+.premio-medaglia { position: relative; width: 8.5rem; height: 8.5rem; border-radius: 50%; display: grid; place-items: center; color: #6e4610; background: radial-gradient(circle at 35% 30%, #fff3c4, #e3b24f 55%, #a8681a); border: 4px solid #fff3cf; box-shadow: 0 0 0 4px #c9952f, 0 0 40px rgba(255, 210, 120, 0.9); animation: brilla 1.8s ease-in-out infinite; }
+@keyframes brilla { 0%, 100% { box-shadow: 0 0 0 4px #c9952f, 0 0 26px rgba(255, 210, 120, 0.7); } 50% { box-shadow: 0 0 0 4px #c9952f, 0 0 56px rgba(255, 210, 120, 1); } }
+.premio-carta h2 { margin: 0.4rem 0 0.2rem; }
+
+/* medaglie e timbri ottenuti brillano */
+html[data-stile] .premi-elenco li.ottenuto .medaglia { background: radial-gradient(circle at 35% 30%, #fff3c4, #e3b24f 60%, #a8681a); border-color: #fff3cf; box-shadow: 0 0 0 2px #c9952f, 0 0 16px rgba(255, 210, 120, 0.7); animation: brilla 3s ease-in-out infinite; }
+html[data-stile] .timbro-pagina .timbro-disegno { filter: drop-shadow(0 0 14px rgba(255, 200, 100, 0.6)); }
+html[data-stile] .timbri .timbro { transition: transform 0.2s; }
+html[data-stile] .timbri .timbro:hover { transform: rotate(0deg) scale(1.06) !important; }
+.timbro-pagina { position: relative; overflow: hidden; }
+.timbro-pagina .coriandoli { z-index: 0; }
+.timbro-pagina > *:not(.coriandoli) { position: relative; z-index: 1; }

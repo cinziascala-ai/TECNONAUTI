@@ -9,6 +9,7 @@ import type { ErroreContenuto } from '../contenuti/valida';
 import { ErroriContenuto } from '../componenti/ErroriContenuto';
 import { Icona } from '../componenti/Icone';
 import { Timbro } from '../componenti/Timbro';
+import { Coriandoli } from '../componenti/Coriandoli';
 import { VistaAttivita } from '../attivita/registro';
 import { Arrivo } from '../tappa/Arrivo';
 import { Esplorazione } from '../tappa/Esplorazione';
@@ -167,6 +168,7 @@ function ContenutoTappa() {
           <div className="scheda centro pila timbro-pagina">
             {progresso.timbro ? (
               <>
+                <Coriandoli />
                 <h2>{T.timbro.titolo}</h2>
                 <Timbro tappa={tappa} data={progresso.timbro} />
                 <p>{fmt(T.timbro.testo, { luogo: tappa.luogo.nome })}</p>

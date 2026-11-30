@@ -441,5 +441,12 @@
   },
   "segnaposto": {
     "immagine": "Illustrazione in arrivo"
+  },
+  "premio": {
+    "nuovaMedaglia": "Nuova medaglia!",
+    "nuovoAccessorio": "Nuovo accessorio!",
+    "nuovoLivello": "Sei salito di livello!",
+    "livelloTesto": "Continua a viaggiare e a scoprire: ogni tappa ti fa crescere.",
+    "continua": "Fantastico, continua"
   }
 }
