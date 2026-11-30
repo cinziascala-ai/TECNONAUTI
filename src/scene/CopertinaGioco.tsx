@@ -1,6 +1,18 @@
 // Copertina dipinta della home (stile da gioco): cielo, luoghi del viaggio all'orizzonte,
 // macchina del tempo luminosa e avatar in primo piano.
-import { useId, type ReactNode } from 'react';
+import { useEffect, useId, useState, type ReactNode } from 'react';
+
+function useStretto() {
+  const q = '(max-width: 640px)';
+  const [v, setV] = useState(() => typeof window !== 'undefined' && window.matchMedia?.(q).matches);
+  useEffect(() => {
+    const m = window.matchMedia(q);
+    const f = () => setV(m.matches);
+    m.addEventListener('change', f);
+    return () => m.removeEventListener('change', f);
+  }, []);
+  return v;
+}
 import type { IdStile } from '../stile/stile';
 
 const CIELI: Record<IdStile, [string, string, string]> = {
@@ -12,6 +24,7 @@ export function CopertinaGioco({ stile, avatar, titolo }: { stile: IdStile; avat
   const id = useId().replace(/:/g, '');
   const [c1, c2, c3] = CIELI[stile];
   const notte = stile === 'B';
+  const stretto = useStretto();
   return (
     <div className="copertina-gioco">
       <svg viewBox="0 0 1600 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true" className="copertina-gioco-sfondo">
@@ -66,7 +79,7 @@ export function CopertinaGioco({ stile, avatar, titolo }: { stile: IdStile; avat
         <path d="M0 520 Q300 470 600 505 T1200 500 T1600 510 V700 H0 Z" fill={`url(#${id}-colli)`} />
         <path d="M0 590 Q400 560 800 580 T1600 575 V700 H0 Z" fill={`url(#${id}-terra)`} />
         {/* macchina del tempo */}
-        <g transform="translate(560 330)">
+        <g transform={stretto ? 'translate(690 380) scale(0.78)' : 'translate(560 330)'}>
           <circle r="230" fill={`url(#${id}-nucleo)`} opacity={notte ? 0.75 : 0.55} className="pulsa-lento" />
           <g className="anello-gira" style={{ transformOrigin: '0 0' }}>
             <ellipse rx="190" ry="62" fill="none" stroke={`url(#${id}-ottone)`} strokeWidth="12" transform="rotate(-18)" />

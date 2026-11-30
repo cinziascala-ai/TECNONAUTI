@@ -22,7 +22,7 @@ html[data-stile='A'] {
   --gioco-testata: rgba(255, 247, 232, 0.86);
   --gioco-testo-esterno: #3b2f2a;
   --gioco-tenue-esterno: #6b5a50;
-  --gioco-primario: linear-gradient(180deg, #e88a52 0%, #c4602f 55%, #a64b22 100%);
+  --gioco-primario: linear-gradient(180deg, #c4602f 0%, #a64b22 55%, #8e3f1d 100%);
   --gioco-primario-bordo: #7c3519;
   --gioco-primario-testo: #fff;
   --gioco-oro: #c9952f;
@@ -314,3 +314,17 @@ html[data-stile] .chip { min-height: 1.75rem; }
   .interruttore-riga input[type='checkbox'] { width: 1.8rem; height: 1.8rem; }
   input[type='range'] { height: 2.75rem; }
 }
+html[data-stile] .campione { width: 2.75rem; height: 2.75rem; }
+
+/* i testi per i lettori di schermo restano dentro i contenitori scorrevoli */
+.passi, .tabella-scorri, .smista-pezzi, .mappa-concettuale-scorri, .laboratorio-materiali { position: relative; }
+/* le griglie non devono allargarsi oltre lo schermo */
+.griglia > * { min-width: 0; }
+@media (min-width: 640px) { .griglia-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .griglia-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 960px) { .griglia-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+select { max-width: 100%; }
+.interruttore-riga { flex-wrap: wrap; }
+.interruttore-riga > label { flex: 1 1 12rem; }
+html[data-stile] .pulsante[aria-pressed='true'] { background: var(--gioco-primario); color: var(--gioco-primario-testo); border-color: var(--gioco-primario-bordo); }
+html[data-stile].lim .scena { width: min(100%, calc((100vh - 13rem) * 1.7778)); }
+html[data-stile].lim .arrivo .scena { width: min(100%, calc((100vh - 18rem) * 1.7778)); }
