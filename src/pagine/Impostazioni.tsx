@@ -6,6 +6,7 @@ import { azzeraProgressi } from '../stato/progressi';
 import { salvaStudente, useProfilo } from '../stato/profilo';
 import { mostraAvviso } from '../componenti/Avvisi';
 import { Icona } from '../componenti/Icone';
+import { suona } from '../suoni/suoni';
 
 type EventoInstallazione = Event & { prompt: () => Promise<void> };
 
@@ -91,6 +92,52 @@ export default function Impostazioni() {
           </div>
           <button type="button" className="pulsante" disabled={!sintesiDisponibile} onClick={() => leggiTesto(T.impostazioni.fraseProva)}>
             <Icona nome="altoparlante" /> {T.impostazioni.prova}
+          </button>
+        </section>
+
+        <section className="scheda">
+          <h2>{T.impostazioni.grafica}</h2>
+          <div className="interruttore-riga">
+            <label htmlFor="parallasse">
+              {T.impostazioni.parallasse}
+              <span className="aiuto piccolo tenue" style={{ display: 'block' }}>{T.impostazioni.parallasseSpiegazione}</span>
+            </label>
+            <input id="parallasse" type="checkbox" checked={imp.parallasse} onChange={(e) => cambiaImpostazioni({ parallasse: e.target.checked })} />
+          </div>
+          <div className="interruttore-riga">
+            <label htmlFor="qualita">{T.impostazioni.qualita}</label>
+            <select id="qualita" value={imp.qualita} onChange={(e) => cambiaImpostazioni({ qualita: e.target.value as typeof imp.qualita })}>
+              <option value="auto">{T.impostazioni.qualitaAuto}</option>
+              <option value="alta">{T.impostazioni.qualitaAlta}</option>
+              <option value="media">{T.impostazioni.qualitaMedia}</option>
+              <option value="bassa">{T.impostazioni.qualitaBassa}</option>
+            </select>
+          </div>
+        </section>
+
+        <section className="scheda">
+          <h2>{T.impostazioni.suoni}</h2>
+          <div className="interruttore-riga">
+            <label htmlFor="effetti">{T.impostazioni.effettiSonori}</label>
+            <input id="effetti" type="checkbox" checked={imp.effettiSonori} onChange={(e) => cambiaImpostazioni({ effettiSonori: e.target.checked })} />
+          </div>
+          <div className="interruttore-riga">
+            <label htmlFor="vol-effetti">{T.impostazioni.volumeEffetti}</label>
+            <input id="vol-effetti" type="range" min={0} max={1} step={0.1} value={imp.volumeEffetti} disabled={!imp.effettiSonori} onChange={(e) => cambiaImpostazioni({ volumeEffetti: Number(e.target.value) })} />
+          </div>
+          <div className="interruttore-riga">
+            <label htmlFor="musica">
+              {T.impostazioni.musica}
+              <span className="aiuto piccolo tenue" style={{ display: 'block' }}>{T.impostazioni.musicaSpiegazione}</span>
+            </label>
+            <input id="musica" type="checkbox" checked={imp.musica} onChange={(e) => cambiaImpostazioni({ musica: e.target.checked })} />
+          </div>
+          <div className="interruttore-riga">
+            <label htmlFor="vol-musica">{T.impostazioni.volumeMusica}</label>
+            <input id="vol-musica" type="range" min={0} max={1} step={0.1} value={imp.volumeMusica} disabled={!imp.musica} onChange={(e) => cambiaImpostazioni({ volumeMusica: Number(e.target.value) })} />
+          </div>
+          <button type="button" className="pulsante" onClick={() => suona('premio')}>
+            <Icona nome="musica" /> {T.impostazioni.provaSuono}
           </button>
         </section>
 

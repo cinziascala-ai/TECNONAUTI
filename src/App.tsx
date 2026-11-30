@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect } from 'react';
+import { AnimatePresence, MotionConfig, motion } from 'motion/react';
 import { HashRouter, NavLink, Route, Routes, useLocation, Link } from 'react-router';
 import { T, config } from './config';
 import { useImpostazioni } from './stato/impostazioni';
@@ -89,18 +90,7 @@ function Struttura() {
         )}
         <BarrieraErrori>
           <Suspense fallback={<div className="contenitore"><p className="tenue">{T.generale.caricamento}</p></div>}>
-            <Routes>
-              <Route path="/" element={<Home />} />
-              <Route path="/mappa" element={<Mappa />} />
-              <Route path="/avatar" element={<EditorAvatar />} />
-              <Route path="/passaporto" element={<Passaporto />} />
-              <Route path="/impostazioni" element={<Impostazioni />} />
-              <Route path="/docente" element={<Docente />} />
-              <Route path="/viaggio/:classe/:id" element={<Viaggio />} />
-              <Route path="/tappa/:classe/:id" element={<PaginaTappa />} />
-              <Route path="/tappa/:classe/:id/:passo" element={<PaginaTappa />} />
-              <Route path="*" element={<Home />} />
-            </Routes>
+            <Pagine />
           </Suspense>
         </BarrieraErrori>
       </main>
@@ -127,12 +117,39 @@ function Struttura() {
   );
 }
 
-export default function App() {
+function Pagine() {
+  const location = useLocation();
+  // tutti i passi di una tappa sono la stessa pagina (la tappa anima da sola i suoi passi)
+  const chiave = location.pathname.startsWith('/tappa/') ? location.pathname.split('/').slice(0, 4).join('/') : location.pathname;
   return (
+    <AnimatePresence mode="wait">
+      <motion.div key={chiave} initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }}>
+        <Routes location={location}>
+          <Route path="/" element={<Home />} />
+          <Route path="/mappa" element={<Mappa />} />
+          <Route path="/avatar" element={<EditorAvatar />} />
+          <Route path="/passaporto" element={<Passaporto />} />
+          <Route path="/impostazioni" element={<Impostazioni />} />
+          <Route path="/docente" element={<Docente />} />
+          <Route path="/viaggio/:classe/:id" element={<Viaggio />} />
+          <Route path="/tappa/:classe/:id" element={<PaginaTappa />} />
+          <Route path="/tappa/:classe/:id/:passo" element={<PaginaTappa />} />
+          <Route path="*" element={<Home />} />
+        </Routes>
+      </motion.div>
+    </AnimatePresence>
+  );
+}
+
+export default function App() {
+  const ridotte = useImpostazioni((s) => s.animazioniRidotte);
+  return (
+    <MotionConfig reducedMotion={ridotte ? 'always' : 'user'}>
     <HashRouter>
       <ApplicaImpostazioni />
       <AlCambioPagina />
       <Struttura />
     </HashRouter>
+    </MotionConfig>
   );
 }

@@ -384,7 +384,22 @@
     "confermaCancella": "Vuoi davvero cancellare progressi, timbri e premi? Non si può tornare indietro.",
     "cancellati": "Progressi cancellati.",
     "installa": "Installa l'app",
-    "installaSpiegazione": "Puoi installare l'app sul telefono o sul computer e usarla anche senza internet."
+    "installaSpiegazione": "Puoi installare l'app sul telefono o sul computer e usarla anche senza internet.",
+    "grafica": "Grafica",
+    "parallasse": "Effetto profondità nelle scene",
+    "parallasseSpiegazione": "Le scene si muovono leggermente con il mouse o inclinando il tablet.",
+    "qualita": "Qualità grafica",
+    "qualitaAuto": "Automatica (consigliata)",
+    "qualitaAlta": "Alta",
+    "qualitaMedia": "Media",
+    "qualitaBassa": "Bassa (dispositivi lenti)",
+    "suoni": "Suoni e musica",
+    "effettiSonori": "Effetti sonori",
+    "volumeEffetti": "Volume degli effetti",
+    "musica": "Musica di sottofondo",
+    "musicaSpiegazione": "Una musica diversa per ogni epoca. All'inizio è spenta.",
+    "volumeMusica": "Volume della musica",
+    "provaSuono": "Prova un suono"
   },
   "narrazione": {
     "leggi": "Leggi ad alta voce",

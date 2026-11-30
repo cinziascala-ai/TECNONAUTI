@@ -54,6 +54,7 @@ export const segnaAttivita = (chiave: string, indice: number) =>
   aggiorna(chiave, (p) => ({ attivita: p.attivita.includes(indice) ? p.attivita : [...p.attivita, indice] }));
 
 export function registraProva(chiave: string, percentuale: number, superata: boolean) {
+  if (superata && !useProgressi.getState().tappe[chiave]?.timbro) window.setTimeout(() => import('../suoni/suoni').then((m) => m.suona('timbro')), 400);
   aggiorna(chiave, (p) => ({
     prove: p.prove + 1,
     migliorePercentuale: Math.max(p.migliorePercentuale ?? 0, percentuale),

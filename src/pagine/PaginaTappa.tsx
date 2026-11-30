@@ -16,6 +16,10 @@ import { VistaTeoria } from '../tappa/VistaTeoria';
 import { Prova } from '../quiz/Prova';
 import { segnaArrivo, useProgressi, PROGRESSO_VUOTO } from '../stato/progressi';
 import { useDocente } from '../stato/usi';
+import { impostaEpoca } from '../suoni/suoni';
+import { AnimatePresence, motion } from 'motion/react';
+import { estraiStudio } from '../contenuti/teoria';
+import { VistaSegmento } from '../teoria/Segmento';
 
 type Passo = 'arrivo' | 'esplora' | 'teoria' | 'esperimento' | 'gioco' | 'prova' | 'timbro';
 const ICONE: Record<Passo, string> = { arrivo: 'bussola', esplora: 'occhio', teoria: 'libro', esperimento: 'provetta', gioco: 'gioco', prova: 'documento', timbro: 'passaporto' };
@@ -36,6 +40,11 @@ function ContenutoTappa() {
   const [teoria, setTeoria] = useState<Teoria>();
   const [quiz, setQuiz] = useState<Quiz>();
   const [errori, setErrori] = useState<ErroreContenuto[]>([]);
+  const [affianca, setAffianca] = useState(false);
+
+  useEffect(() => {
+    if (voce?.tappa) impostaEpoca(voce.tappa.outfit);
+  }, [voce]);
 
   useEffect(() => {
     if (!voce?.tappa) return;
@@ -115,7 +124,30 @@ function ContenutoTappa() {
       {docente && errori.length > 0 && <ErroriContenuto errori={errori} titolo={T.teoria.errori} />}
       {!docente && gravi.length > 0 && <p className="avviso">{T.mappa.manutenzioneDettaglio}</p>}
 
-      <div className="tappa-corpo">
+      <AnimatePresence mode="wait">
+      <motion.div
+        key={passo}
+        className={`tappa-corpo ${(passo === 'esperimento' || passo === 'gioco') && affianca && teoria ? 'con-teoria' : ''}`}
+        initial={{ opacity: 0, x: 18 }}
+        animate={{ opacity: 1, x: 0 }}
+        exit={{ opacity: 0, x: -18 }}
+        transition={{ duration: 0.22, ease: 'easeOut' }}
+      >
+        {(passo === 'esperimento' || passo === 'gioco') && teoria && (
+          <button type="button" className="pulsante pulsante-piccolo pulsante-affianca" aria-pressed={affianca} onClick={() => setAffianca(!affianca)}>
+            <Icona nome="libro" /> {affianca ? 'Nascondi la teoria' : 'Teoria accanto'}
+          </button>
+        )}
+        {(passo === 'esperimento' || passo === 'gioco') && affianca && teoria && (
+          <aside className="teoria-accanto scheda" aria-label="Ripasso della teoria">
+            <h2>{T.teoria.studio}</h2>
+            {(() => {
+              const st = estraiStudio(teoria);
+              return [...st.chiavi, ...st.definizioni].map((s, i) => <VistaSegmento key={i} s={s} chiaveTappa={chiave} />);
+            })()}
+          </aside>
+        )}
+        <div className="tappa-passo">
         {passo === 'arrivo' && (
           <Arrivo
             tappa={tappa}
@@ -155,7 +187,9 @@ function ContenutoTappa() {
             </div>
           </div>
         )}
-      </div>
+        </div>
+      </motion.div>
+      </AnimatePresence>
 
       {prossimo && passo !== 'arrivo' && passo !== 'prova' && (
         <div className="tappa-piede">

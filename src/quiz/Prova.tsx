@@ -14,6 +14,7 @@ import { codiceControllo, completa, correggi, rispostaVuota, type DatiRiepilogo,
 import { scaricaPdf } from './pdf';
 import { datiDaInviare, inviaRisultato, invioAttivo, type EsitoInvio } from './invio';
 import { AvatarReattivo, reagisci } from '../avatar2/reazioni';
+import { suona } from '../suoni/suoni';
 
 function Riepilogo({ r, onRifai, onTimbro }: { r: DatiRiepilogo; onRifai: () => void; onTimbro: () => void }) {
   const codice = useMemo(() => codiceControllo(r, config.chiaveControllo), [r]);
@@ -216,7 +217,7 @@ export function Prova({ quiz, tappa, chiaveTappa, onTimbro }: { quiz: Quiz; tapp
       <div className="riga-spazio">
         <span />
         {!confermata ? (
-          <button type="button" className="pulsante pulsante-primario" disabled={!completa(r)} onClick={() => { setConfermata(true); const c = correggi(d, r); reagisci(c.punti >= c.max ? 'gioia' : c.punti > 0 ? 'sorriso' : 'stupore', 2200); }}>
+          <button type="button" className="pulsante pulsante-primario" disabled={!completa(r)} onClick={() => { setConfermata(true); const c = correggi(d, r); reagisci(c.punti >= c.max ? 'gioia' : c.punti > 0 ? 'sorriso' : 'stupore', 2200); suona(c.punti >= c.max ? 'giusto' : 'sbagliato'); }}>
             <Icona nome="check" /> {T.quiz.conferma}
           </button>
         ) : ultima ? (

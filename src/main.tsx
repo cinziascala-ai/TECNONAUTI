@@ -18,7 +18,10 @@ import './stili/gioco.css';
 import App from './App';
 import { config } from './config';
 
+import { avviaSuoni } from './suoni/suoni';
+
 document.title = config.nomeApp;
+avviaSuoni();
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

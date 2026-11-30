@@ -9,6 +9,8 @@ import { Icona } from '../componenti/Icone';
 import { OUTFIT_PREDEFINITO } from '../contenuti/elenchi';
 import { stileAttivo } from '../stile/stile';
 import { CopertinaGioco } from '../scene/CopertinaGioco';
+import { useEffect } from 'react';
+import { impostaEpoca } from '../suoni/suoni';
 
 function CopertinaIllustrata() {
   // Illustrazione di riserva finché non c'è copertina.png
@@ -56,6 +58,7 @@ function CopertinaIllustrata() {
 export default function Home() {
   const { creato, avatar } = useProfilo();
   const riepilogo = useRiepilogoPremi();
+  useEffect(() => impostaEpoca('contemporaneo-laboratorio'), []);
   const percentuale = riepilogo.prossimo
     ? Math.round(((riepilogo.xp - riepilogo.livello.xp) / (riepilogo.prossimo.xp - riepilogo.livello.xp)) * 100)
     : 100;

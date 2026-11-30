@@ -6,6 +6,7 @@ import type { AttivitaDi } from '../contenuti/schemi';
 import { T, fmt } from '../config';
 import { mescola, type PropsAttivita } from './registro';
 import { reagisci } from '../avatar2/reazioni';
+import { suona } from '../suoni/suoni';
 
 type Oggetto = AttivitaDi<'smista'>['oggetti'][number] & { idx: number };
 
@@ -78,10 +79,12 @@ export default function Smista({ attivita, onCompletata }: PropsAttivita<Attivit
       setMessaggio({ testo: `${T.attivita.smista.giusto} ${o.spiegazione ?? ''}`.trim(), ok: true });
       setScelto(null);
       reagisci('sorriso', 900);
+      suona('giusto');
       if (Object.keys(nuovi).length === iniziali.length) onCompletata();
     } else {
       setErrori((e) => e + 1);
       reagisci('stupore');
+      suona('sbagliato');
       setScuoti(idx);
       window.setTimeout(() => setScuoti(null), 500);
       setMessaggio({ testo: `${T.attivita.smista.sbagliato}${o.spiegazione ? ' ' + o.spiegazione : ''}`, ok: false });

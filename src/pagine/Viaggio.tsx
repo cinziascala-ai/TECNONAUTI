@@ -7,6 +7,8 @@ import { immagineComune } from '../contenuti/media';
 import { Illustrazione } from '../componenti/Illustrazione';
 import { formattaAnno } from '../componenti/SchedaTappa';
 import { useImpostazioni } from '../stato/impostazioni';
+import { Vortice } from '../scene/Vortice';
+import { suona } from '../suoni/suoni';
 
 function MacchinaSvg() {
   return (
@@ -59,6 +61,7 @@ export default function Viaggio() {
       naviga(`/tappa/${chiave}`, { replace: true });
       return;
     }
+    suona('viaggio');
     const partenza = new Date().getFullYear();
     const inizio = performance.now();
     let raf = 0;
@@ -82,6 +85,7 @@ export default function Viaggio() {
   return (
     <div className="viaggio" role="dialog" aria-label={T.viaggio.destinazione}>
       <div className="viaggio-stelle" aria-hidden="true" />
+      <Vortice />
       <div className="viaggio-contenuto">
         <div className={`viaggio-macchina ${arrivato ? 'ferma' : ''}`}>
           <Illustrazione sorgente={immagineComune('macchina-del-tempo.png')} alt="" segnaposto={<MacchinaSvg />} scontorna caricamento="eager" />
