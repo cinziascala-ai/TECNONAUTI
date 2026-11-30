@@ -191,6 +191,8 @@ Ogni attività è un componente riutilizzabile: **cambiando solo il testo nel fi
 | `circuito-elettrico` | `componenti` (pila, lampadina, interruttore, prova), `materialiProva`, `sfide` | serie, parallelo, conduttori |
 | `costruzione-geometrica` | `costruzioni`: `asse-segmento`, `bisettrice-angolo`, `triangolo-equilatero`, `quadrato-lato`, `pentagono-regolare`, `esagono-regolare`, `ottagono-regolare`; `provaTu` | disegno geometrico |
 | `solido-3d` | `solidi`: `cubo`, `parallelepipedo`, `prisma-triangolare`, `prisma-esagonale`, `piramide-quadrata`, `cilindro`, `cono`, `casetta`; `ribaltamento` | proiezioni ortogonali |
+| `assonometria` | `solidi` (come sopra); `viste`: `isometrica`, `cavaliera`, `monometrica` (se manca, tutte e tre) | assonometrie passo passo con assi, parallelepipedo d'ingombro, spigoli in vista e nascosti |
+| `sviluppo-solido` | `solidi` (come sopra) | il solido si apre fino allo sviluppo piano e si richiude |
 
 Colori per `smista`: `verde`, `blu`, `giallo`, `grigio`, `marrone`, `rosso`, `bianco`, `viola`, `arancione`, `azzurro`.
 

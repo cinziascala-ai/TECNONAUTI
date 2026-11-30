@@ -1,7 +1,7 @@
 // Schemi dei file dei contenuti (tappa.json, quiz.json, premi.json).
 // Ogni campo ha un commento: è la "regola" che il file deve rispettare.
 import { z } from 'zod';
-import { ACCESSORI, COSTRUZIONI, FIGURE, MATERIE, SIMBOLI_TIMBRO, SOLIDI } from './elenchi';
+import { ACCESSORI, COSTRUZIONI, FIGURE, MATERIE, SIMBOLI_TIMBRO, SOLIDI, VISTE_ASSONOMETRIA } from './elenchi';
 
 const testo = z.string().trim().min(1, 'non può essere vuoto');
 const percentuale = z.number().min(0, 'deve essere tra 0 e 100').max(100, 'deve essere tra 0 e 100');
@@ -224,7 +224,24 @@ const solido = z
   })
   .strict();
 
-export const schemaAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido], {
+const assonometria = z
+  .object({
+    tipo: z.literal('assonometria'),
+    ...baseAttivita,
+    solidi: z.array(z.enum(SOLIDI)).min(1),
+    viste: z.array(z.enum(VISTE_ASSONOMETRIA)).min(1).default([...VISTE_ASSONOMETRIA]),
+  })
+  .strict();
+
+const sviluppo = z
+  .object({
+    tipo: z.literal('sviluppo-solido'),
+    ...baseAttivita,
+    solidi: z.array(z.enum(SOLIDI)).min(1),
+  })
+  .strict();
+
+export const schemaAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido, assonometria, sviluppo], {
   errorMap: (issue, ctx) =>
     issue.code === 'invalid_union_discriminator'
       ? { message: `"tipo" non valido. Tipi possibili: ${issue.options.join(', ')}` }

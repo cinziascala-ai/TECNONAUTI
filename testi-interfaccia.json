@@ -287,6 +287,36 @@
       "nonSupportato": "Questo dispositivo non riesce a mostrare il 3D. Puoi comunque studiare le tre viste qui sotto.",
       "vistaFronte": "Vista frontale",
       "vistaLibera": "Vista libera"
+    },
+    "assonometria": {
+      "scegliVista": "Scegli l'assonometria",
+      "isometrica": "Isometrica",
+      "cavaliera": "Cavaliera",
+      "monometrica": "Monometrica",
+      "tipoOrtogonale": "assonometria ortogonale",
+      "tipoObliqua": "assonometria obliqua",
+      "regolaIsometrica": "Gli assi x e y sono inclinati di 30° sull'orizzontale e formano tra loro angoli di 120°; l'asse z è verticale. Tutte le misure si riportano in vera grandezza (1 : 1 : 1).",
+      "regolaCavaliera": "La faccia frontale resta in vera forma: l'asse x è orizzontale e l'asse z verticale, in vera grandezza. La profondità (asse y) va indietro a 45° e si riduce a metà.",
+      "regolaMonometrica": "La pianta resta in vera forma, ruotata: l'asse x è inclinato di 60° e l'asse y di 30° sull'orizzontale. Le altezze (asse z) sono verticali. Tutte le misure si riportano in vera grandezza.",
+      "nascoste": "Mostra le linee nascoste",
+      "passo1": "Traccia gli assi a partire dall'origine O, con la matita 2H, e misura gli angoli con le squadre.",
+      "passo2": "Riporta sugli assi larghezza, profondità e altezza del solido e disegna il parallelepipedo d'ingombro, la «scatola» che lo contiene: linee sottili, chiare e continue, con la matita 2H.",
+      "passo3": "Dentro la scatola individua i vertici del solido e ripassa gli spigoli in vista con la matita HB, con un segno deciso.",
+      "passo4": "Disegna gli spigoli nascosti con una linea tratteggiata sottile. Le linee di costruzione restano: mostrano come hai lavorato."
+    },
+    "sviluppo": {
+      "apri": "Apri il solido",
+      "chiudi": "Richiudi il solido",
+      "apertura": "Apertura",
+      "giro": "Gira la vista",
+      "dallAlto": "Guarda dall'alto",
+      "titoloDisegno": "Sviluppo del solido",
+      "spiegaChiuso": "Il solido è chiuso. Premi «Apri il solido» o muovi il cursore: le facce si apriranno come quelle di una scatola di cartoncino.",
+      "spiegaMeta": "Le facce ruotano intorno agli spigoli, come le pagine di un libro intorno alla costola.",
+      "spiegaAperto": "Ecco lo sviluppo: tutte le facce stese su un piano. Le linee tratteggiate sono le pieghe. Guarda dall'alto per vederlo in vera forma, come lo disegneresti sul foglio.",
+      "eulero": "Facce: {f} · Vertici: {v} · Spigoli: {s}. Per ogni poliedro vale la relazione di Eulero: facce + vertici − spigoli = 2.",
+      "notaCilindro": "Lo sviluppo del cilindro è un rettangolo, largo quanto la circonferenza di base (2 × π × raggio) e alto quanto il cilindro, più due cerchi. Qui la superficie curva è divisa in tante strisce sottili.",
+      "notaCono": "Lo sviluppo del cono è un settore circolare, con il raggio uguale all'apotema del cono, più il cerchio di base. Qui la superficie curva è divisa in tanti spicchi sottili."
     }
   },
   "quiz": {

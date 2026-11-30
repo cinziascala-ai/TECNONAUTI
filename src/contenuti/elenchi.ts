@@ -65,7 +65,9 @@ export const COSTRUZIONI = [
 ] as const;
 export type IdCostruzione = (typeof COSTRUZIONI)[number];
 
-export const FIGURE = ['triedro', 'pila-volta', 'circuito-semplice', 'fornace', 'compasso'] as const;
+export const VISTE_ASSONOMETRIA = ['isometrica', 'cavaliera', 'monometrica'] as const;
+
+export const FIGURE =['triedro', 'pila-volta', 'circuito-semplice', 'fornace', 'compasso'] as const;
 export type IdFigura = (typeof FIGURE)[number];
 
 export const SIMBOLI_TIMBRO = [

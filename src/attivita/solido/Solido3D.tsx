@@ -12,13 +12,13 @@ import type { PropsAttivita } from '../registro';
 import { Icona } from '../../componenti/Icone';
 import { ZoomPan } from '../../componenti/ZoomPan';
 import { SOLIDI_DISPONIBILI, lineeVista, ruota, spigoliVivi, type LineaVista, type V3 } from './solidi';
+// matita 2H: linee di costruzione e di proiezione sottili, chiare e continue
+import { MATITA_2H } from '../matita';
 
 const S = T.attivita.solido;
 const POSIZIONE: V3 = [-2.9, 0.7, 2.9];
 const LATO = 6;
 const ALTO = 4.6;
-// matita 2H: linee di costruzione e di proiezione sottili, chiare e continue
-const MATITA_2H = { colore: '#a3a9b1', spessore: 0.7 };
 
 const COLORI = { pv: 0x9dbad6, po: 0xe7c98b, pl: 0xe3aaa2, inchiostro: 0x3b2f2a, solido: 0xeadbbd };
 
