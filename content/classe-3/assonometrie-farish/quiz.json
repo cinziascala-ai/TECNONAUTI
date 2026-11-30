@@ -1,0 +1,77 @@
+// Prova finale: Le assonometrie
+{
+  "titolo": "Prova finale: le assonometrie",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa hanno di particolare i raggi di proiezione nell'assonometria?",
+      "opzioni": ["Partono tutti dall'occhio di chi guarda", "Sono paralleli tra loro", "Sono curvi", "Non ci sono raggi"],
+      "corretta": 1,
+      "spiegazione": "Per questo le linee parallele dell'oggetto restano parallele nel disegno."
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni assonometria alla sua regola.",
+      "coppie": [
+        { "sinistra": "Isometrica", "destra": "Assi a 120°, misure 1 : 1 : 1" },
+        { "sinistra": "Cavaliera", "destra": "Faccia frontale vera, profondità a 45° ridotta a metà" },
+        { "sinistra": "Monometrica", "destra": "Pianta vera ruotata di 30° e 60°" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Nell'assonometria isometrica, di quanti gradi sono inclinati gli assi x e y rispetto all'orizzontale?",
+      "opzioni": ["15°", "30°", "45°", "60°"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Nella cavaliera, come si riportano le misure della profondità?",
+      "opzioni": ["In vera grandezza", "Ridotte a metà", "Raddoppiate", "Non si riportano"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Nell'assonometria monometrica la pianta dell'oggetto resta in vera forma.",
+      "corretta": true
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine i passi per disegnare un solido in assonometria.",
+      "elementi": [
+        "Traccia gli assi con la matita 2H",
+        "Riporta le misure sugli assi",
+        "Disegna il parallelepipedo d'ingombro",
+        "Ripassa gli spigoli in vista con la HB",
+        "Disegna gli spigoli nascosti tratteggiati"
+      ]
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Il parallelepipedo d'[[ingombro]] è la scatola che contiene il solido. Gli spigoli [[nascosti]] si disegnano con una linea tratteggiata.",
+      "banca": true,
+      "distrattori": ["appoggio", "in vista", "curvi"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale strumento serve per tracciare gli assi dell'isometrica?",
+      "opzioni": ["Il compasso", "La squadra a 30° e 60°", "Il goniometro da solo", "Il curvilineo"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Nell'assonometria gli oggetti lontani sembrano più piccoli, come nella prospettiva.",
+      "corretta": false,
+      "spiegazione": "Nell'assonometria non ci sono punti di fuga: gli oggetti uguali hanno la stessa grandezza ovunque."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale assonometria è più adatta per disegnare un quartiere partendo dalla sua pianta?",
+      "opzioni": ["La cavaliera", "La monometrica", "Nessuna", "La prospettiva"],
+      "corretta": 1
+    }
+  ]
+}

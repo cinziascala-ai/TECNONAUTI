@@ -1,0 +1,87 @@
+// Tappa: Le assonometrie – William Farish, Cambridge, 1822 (classe terza, disegno)
+{
+  "id": "assonometrie-farish",
+  "titolo": "Le assonometrie",
+  "sottotitolo": "Isometrica, cavaliera, monometrica",
+  "descrizione": "A Cambridge, con William Farish, impari a disegnare un solido in un'unica immagine che sembra tridimensionale: l'assonometria isometrica, la cavaliera e la monometrica.",
+  "classe": 3,
+  "area": "disegno",
+  "ordine": 60,
+  "luogo": { "nome": "Università di Cambridge", "citta": "Cambridge", "paese": "Regno Unito", "lat": 52.2043, "lon": 0.1149 },
+  "epoca": { "etichetta": "Primo Ottocento, 1822", "anno": 1822 },
+  "outfit": "ottocento",
+  "guida": {
+    "nome": "William Farish",
+    "ruolo": "Professore all'Università di Cambridge",
+    "immagine": "guida-farish.png",
+    "storico": true,
+    "aspetto": { "pelle": "#f0c9a8", "capelliForma": "corti", "capelliColore": "#d8d2c4" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Cambridge, in Inghilterra, nel 1822. In un'aula dell'università sono appoggiati modellini di macchine: ruote dentate, leve, pompe. Un professore li sta disegnando su grandi fogli." },
+      { "chi": "guida", "testo": "Buongiorno, {nome}! Sono William Farish. Per le mie lezioni devo spiegare come sono fatte queste macchine, ma non posso portarle sempre in aula." },
+      { "chi": "avatar", "testo": "Non basta disegnare le tre viste, di fronte, dall'alto e di lato?" },
+      { "chi": "guida", "testo": "Le viste sono precisissime, ma bisogna saperle leggere. Io ho inventato un modo per mostrare un oggetto in un solo disegno, che sembra in rilievo, e dove si possono ancora misurare tutte le lunghezze: l'ho chiamato «prospettiva isometrica». Ti insegno!" },
+      { "chi": "narratore", "testo": "Esplora l'aula: tocca i punti luminosi per scoprire i segreti delle assonometrie." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 20, "y": 56, "etichetta": "I modellini delle macchine", "sezione": "rappresentare-un-oggetto" },
+    { "x": 42, "y": 40, "etichetta": "Il disegno isometrico", "sezione": "l-assonometria-isometrica" },
+    { "x": 64, "y": 62, "etichetta": "Le squadre sul tavolo", "sezione": "come-si-disegna-un-assonometria" },
+    { "x": 84, "y": 42, "etichetta": "La finestra sul cortile", "sezione": "le-assonometrie-oblique" }
+  ],
+  "attivita": [
+    {
+      "tipo": "assonometria",
+      "ruolo": "esperimento",
+      "titolo": "Il tavolo da disegno",
+      "consegna": "Scegli un solido e un'assonometria, poi segui i passi (puoi usare le frecce della tastiera): assi, parallelepipedo d'ingombro, spigoli in vista, linee nascoste. Prova tutte e tre le assonometrie e confrontale.",
+      "solidi": ["cubo", "parallelepipedo", "prisma-triangolare", "piramide-quadrata", "casetta", "prisma-esagonale", "cilindro", "cono"],
+      "viste": ["isometrica", "cavaliera", "monometrica"]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "gioco",
+      "titolo": "Il memory delle assonometrie",
+      "consegna": "Trova le coppie: ogni tipo di rappresentazione o strumento con la sua descrizione.",
+      "coppie": [
+        { "a": "Isometrica", "b": "Assi a 120°, tutte le misure in vera grandezza" },
+        { "a": "Cavaliera", "b": "Faccia frontale in vera forma, profondità a 45° ridotta a metà" },
+        { "a": "Monometrica", "b": "Pianta in vera forma, ruotata di 30° e 60°" },
+        { "a": "Parallelepipedo d'ingombro", "b": "La scatola che contiene il solido" },
+        { "a": "Proiezioni ortogonali", "b": "Tre viste separate su PV, PO e PL" },
+        { "a": "Prospettiva", "b": "Raggi che partono dall'occhio, con i punti di fuga" },
+        { "a": "Squadra a 30° e 60°", "b": "Serve per tracciare gli assi inclinati" },
+        { "a": "Linea tratteggiata", "b": "Indica uno spigolo nascosto" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Le istruzioni di montaggio dei mobili e dei giocattoli a mattoncini sono quasi sempre disegnate in **assonometria**: si capisce la forma e i pezzi hanno le misure giuste.",
+    "Molti videogiochi usano una **visuale isometrica**: le città, le fattorie e i castelli si vedono dall'alto, un po' di sbieco, e gli oggetti lontani non diventano più piccoli.",
+    "L'assonometria monometrica si chiama anche **militare**: si usava per disegnare le fortezze, perché la pianta resta in vera forma e si possono misurare le distanze."
+  ],
+  "ponti": [
+    { "materia": "arte", "testo": "Nella **prospettiva** gli oggetti lontani sembrano più piccoli, come nella realtà; nell'assonometria no. Gli artisti del Novecento, come i pittori del gruppo De Stijl, usarono l'assonometria per le loro architetture dipinte." },
+    { "materia": "matematica", "testo": "Nell'isometrica gli assi formano tre angoli di 120°: 120° × 3 = 360°, un angolo giro." },
+    { "materia": "storia", "testo": "Nell'Ottocento, con la **rivoluzione industriale**, servivano disegni chiari per costruire e riparare le macchine: il disegno tecnico divenne una vera lingua comune." },
+    { "materia": "inglese", "testo": "In inglese l'isometrica si chiama **isometric projection**, la cavaliera **cavalier projection**; il disegno tecnico è il **technical drawing**." },
+    { "materia": "geografia", "testo": "Le carte delle città antiche spesso erano «a volo d'uccello», disegnate quasi in assonometria per mostrare insieme la pianta e la forma degli edifici." }
+  ],
+  "glossario": [
+    { "it": "assonometria", "en": "axonometric projection" },
+    { "it": "isometrica", "en": "isometric" },
+    { "it": "cavaliera", "en": "cavalier (oblique)" },
+    { "it": "asse", "en": "axis" },
+    { "it": "spigolo", "en": "edge" },
+    { "it": "vertice", "en": "vertex" },
+    { "it": "linea nascosta", "en": "hidden line" },
+    { "it": "squadra", "en": "set square" },
+    { "it": "vera grandezza", "en": "true length", "definizione": "misura riportata senza riduzioni" },
+    { "it": "disegno tecnico", "en": "technical drawing" }
+  ],
+  "timbro": { "simbolo": "assi" }
+}
