@@ -1,0 +1,105 @@
+// Tappa: Il computer – Ivrea, la Programma 101 dell'Olivetti, 1965 (classe terza, teoria)
+{
+  "id": "computer-olivetti",
+  "titolo": "Il computer",
+  "sottotitolo": "Bit, programmi e algoritmi",
+  "descrizione": "A Ivrea, dove l'Olivetti creò la Programma 101, uno dei primi computer da scrivania al mondo, scopri come è fatto un computer, come rappresenta le informazioni con 0 e 1 e che cosa sono gli algoritmi e i programmi.",
+  "classe": 3,
+  "area": "teoria",
+  "ordine": 90,
+  "luogo": { "nome": "Ivrea", "citta": "Torino", "paese": "Italia", "lat": 45.4669, "lon": 7.8761 },
+  "epoca": { "etichetta": "Anni Sessanta, 1965", "anno": 1965 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Pier Giorgio Perotto",
+    "ruolo": "Ingegnere, progettista della Programma 101",
+    "immagine": "guida-perotto.png",
+    "storico": true,
+    "aspetto": { "pelle": "#eebd9a", "capelliForma": "corti", "capelliColore": "#2f2018", "occhiali": "rettangolari" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Ivrea, vicino a Torino, 1965. Nei laboratori dell'Olivetti, tra edifici di vetro e giardini, un piccolo gruppo di ingegneri prepara una macchina che starà su una scrivania." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Pier Giorgio Perotto. Oggi i calcolatori sono grandi come una stanza e li usano solo gli specialisti. Questa invece è la Programma 101: la può usare chiunque." },
+      { "chi": "avatar", "testo": "Ma è un computer? Sembra una calcolatrice un po' grande!" },
+      { "chi": "guida", "testo": "Molto di più: puoi scriverle un programma, cioè una sequenza di istruzioni, e salvarlo su questa scheda magnetica. Lei lo esegue da sola, passo dopo passo. Vieni, ti mostro come ragiona." },
+      { "chi": "narratore", "testo": "Esplora il laboratorio: tocca i punti luminosi per scoprire i segreti del computer." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 22, "y": 58, "etichetta": "La Programma 101", "sezione": "la-programma-101" },
+    { "x": 42, "y": 40, "etichetta": "La lavagna con gli 0 e gli 1", "sezione": "il-codice-binario" },
+    { "x": 62, "y": 62, "etichetta": "La scheda magnetica", "sezione": "algoritmi-e-programmi" },
+    { "x": 84, "y": 44, "etichetta": "Un computer di oggi", "sezione": "com-e-fatto-un-computer" }
+  ],
+  "attivita": [
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Hardware o software?",
+      "consegna": "Metti ogni elemento nel gruppo giusto: le parti fisiche del computer (periferiche di ingresso, di uscita, memorie) oppure il software, cioè i programmi.",
+      "categorie": [
+        { "id": "input", "nome": "Periferiche di ingresso (input)", "colore": "verde" },
+        { "id": "output", "nome": "Periferiche di uscita (output)", "colore": "arancione" },
+        { "id": "memorie", "nome": "Memorie di massa", "colore": "grigio" },
+        { "id": "software", "nome": "Software", "colore": "viola" }
+      ],
+      "oggetti": [
+        { "nome": "Tastiera", "icona": "⌨️", "categoria": "input" },
+        { "nome": "Mouse", "icona": "🖱️", "categoria": "input" },
+        { "nome": "Microfono", "icona": "🎤", "categoria": "input" },
+        { "nome": "Webcam", "icona": "📷", "categoria": "input" },
+        { "nome": "Monitor", "icona": "🖥️", "categoria": "output" },
+        { "nome": "Stampante", "icona": "🖨️", "categoria": "output" },
+        { "nome": "Casse acustiche", "icona": "🔊", "categoria": "output" },
+        { "nome": "Chiavetta USB", "icona": "🔑", "categoria": "memorie" },
+        { "nome": "Disco SSD", "icona": "💽", "categoria": "memorie" },
+        { "nome": "Sistema operativo", "icona": "🪟", "categoria": "software", "spiegazione": "Gestisce l'hardware e fa funzionare tutti gli altri programmi." },
+        { "nome": "Browser", "icona": "🌐", "categoria": "software" },
+        { "nome": "Videogioco", "icona": "🎮", "categoria": "software" }
+      ]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "esperimento",
+      "titolo": "Le parole del computer",
+      "consegna": "Trova le coppie: ogni parola dell'informatica con il suo significato.",
+      "coppie": [
+        { "a": "Bit", "b": "La più piccola informazione: 0 oppure 1" },
+        { "a": "Byte", "b": "Gruppo di 8 bit" },
+        { "a": "CPU", "b": "Il «cervello» che esegue le istruzioni" },
+        { "a": "RAM", "b": "Memoria di lavoro, che si cancella spegnendo" },
+        { "a": "Algoritmo", "b": "Sequenza finita e ordinata di istruzioni per risolvere un problema" },
+        { "a": "Programma", "b": "Algoritmo scritto in un linguaggio che il computer capisce" },
+        { "a": "Sistema operativo", "b": "Software che gestisce l'hardware e gli altri programmi" },
+        { "a": "Microprocessore", "b": "Una CPU intera su un solo chip" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "La Programma 101 fu presentata a New York nel **1965** e ne furono vendute decine di migliaia. Si racconta che la NASA la usò per alcuni calcoli delle missioni Apollo.",
+    "Il primo **microprocessore** commerciale, l'Intel 4004 del **1971**, fu progettato dall'italiano **Federico Faggin**, nato a Vicenza.",
+    "La scheda **Arduino**, usata in tutto il mondo per costruire robot e progetti elettronici, è nata a **Ivrea** nel 2005, proprio come la Programma 101."
+  ],
+  "ponti": [
+    { "materia": "matematica", "testo": "Nel **sistema binario** si usano solo le cifre 0 e 1: il numero 5 si scrive 101, perché 1×4 + 0×2 + 1×1 = 5." },
+    { "materia": "storia", "testo": "Il primo grande calcolatore elettronico, l'**ENIAC** (1946), pesava 27 tonnellate e occupava una stanza intera. Oggi uno smartphone è milioni di volte più potente." },
+    { "materia": "arte", "testo": "La Programma 101 fu disegnata dal designer **Mario Bellini**: è esposta al MoMA di New York come esempio di design industriale." },
+    { "materia": "inglese", "testo": "Quasi tutte le parole dell'informatica sono inglesi: **hardware** (ferramenta, la parte dura), **software** (la parte morbida), **input**, **output**, **bug** (insetto, cioè errore)." },
+    { "materia": "educazione-civica", "testo": "**Cittadinanza digitale**: sapere come funzionano computer e algoritmi aiuta a usarli in modo consapevole, a proteggere i propri dati e a riconoscere le informazioni false." }
+  ],
+  "glossario": [
+    { "it": "computer", "en": "computer" },
+    { "it": "tastiera", "en": "keyboard" },
+    { "it": "schermo", "en": "screen / monitor" },
+    { "it": "memoria", "en": "memory / storage" },
+    { "it": "programma", "en": "program / software" },
+    { "it": "algoritmo", "en": "algorithm" },
+    { "it": "codice binario", "en": "binary code" },
+    { "it": "elaborare", "en": "to process" },
+    { "it": "rete", "en": "network" },
+    { "it": "programmare", "en": "to code / to program", "definizione": "scrivere istruzioni che un computer può eseguire" }
+  ],
+  "timbro": { "simbolo": "chip" }
+}

@@ -1,0 +1,86 @@
+// Prova finale: Il computer
+{
+  "titolo": "Prova finale: il computer",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Qual è la differenza tra hardware e software?",
+      "opzioni": [
+        "L'hardware sono i programmi, il software le parti fisiche",
+        "L'hardware sono le parti fisiche, il software i programmi",
+        "Sono la stessa cosa",
+        "Il software è solo il monitor"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni parte del computer alla sua funzione.",
+      "coppie": [
+        { "sinistra": "CPU", "destra": "Esegue le istruzioni" },
+        { "sinistra": "RAM", "destra": "Memoria di lavoro che si cancella spegnendo" },
+        { "sinistra": "Disco SSD", "destra": "Conserva i file anche a computer spento" },
+        { "sinistra": "Monitor", "destra": "Periferica di output" }
+      ]
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Un [[bit]] può valere 0 oppure 1; un byte è formato da [[8]] bit.",
+      "banca": true,
+      "distrattori": ["byte", "10", "2"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Come si scrive il numero 5 nel sistema binario?",
+      "opzioni": ["5", "11", "101", "111"],
+      "corretta": 2,
+      "spiegazione": "1×4 + 0×2 + 1×1 = 5."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cos'è un algoritmo?",
+      "opzioni": [
+        "Un tipo di computer",
+        "Una sequenza finita e ordinata di istruzioni per risolvere un problema",
+        "Una periferica di input",
+        "Un virus informatico"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni blocco del diagramma di flusso al suo significato.",
+      "coppie": [
+        { "sinistra": "Ovale", "destra": "Inizio e fine" },
+        { "sinistra": "Rettangolo", "destra": "Un'azione da eseguire" },
+        { "sinistra": "Rombo", "destra": "Una domanda con risposta sì o no" }
+      ]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "La tastiera è una periferica di output.",
+      "corretta": false,
+      "spiegazione": "La tastiera serve a inserire dati: è una periferica di input."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Come si chiama un errore in un programma?",
+      "opzioni": ["Byte", "Bug", "Pixel", "Chip"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "La Programma 101 dell'Olivetti è considerata uno dei primi personal computer della storia.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale struttura di un algoritmo dice «ripeti queste istruzioni finché…»?",
+      "opzioni": ["La sequenza", "La selezione", "La ripetizione (ciclo)", "L'input"],
+      "corretta": 2
+    }
+  ]
+}
