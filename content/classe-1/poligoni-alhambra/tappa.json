@@ -1,0 +1,87 @@
+// Tappa: I poligoni regolari – Alhambra di Granada, XIV secolo (classe prima, disegno)
+{
+  "id": "poligoni-alhambra",
+  "titolo": "I poligoni regolari",
+  "sottotitolo": "Riga, compasso e mosaici",
+  "descrizione": "Tra i mosaici dell'Alhambra di Granada impari a costruire con riga e compasso il quadrato, il pentagono, l'esagono e l'ottagono, e scopri quali poligoni riempiono un pavimento senza lasciare spazi.",
+  "classe": 1,
+  "area": "disegno",
+  "ordine": 60,
+  "luogo": { "nome": "Alhambra", "citta": "Granada", "paese": "Spagna", "lat": 37.1761, "lon": -3.5881 },
+  "epoca": { "etichetta": "Regno di Granada, metà del Trecento", "anno": 1360 },
+  "outfit": "rinascimento",
+  "guida": {
+    "nome": "Ibrahim",
+    "ruolo": "Maestro dei mosaici",
+    "immagine": "guida-ibrahim.png",
+    "storico": false,
+    "aspetto": { "pelle": "#b97e55", "capelliForma": "corti", "capelliColore": "#1f1712", "barba": true, "taglio": "veste" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Granada, nel sud della Spagna, verso la metà del Trecento. Sulla collina sopra la città sorge l'Alhambra, il palazzo dei sultani: pareti, pavimenti e soffitti sono coperti di stelle, rombi e intrecci." },
+      { "chi": "guida", "testo": "Benvenuto, {nome}! Io sono Ibrahim, maestro dei mosaici. Ogni disegno che vedi nasce da due soli strumenti: una riga e un compasso." },
+      { "chi": "avatar", "testo": "Solo due strumenti? Ma queste stelle sono complicatissime!" },
+      { "chi": "guida", "testo": "Sembrano complicate, ma sono fatte di poligoni regolari: triangoli, quadrati, esagoni, ottagoni. Se impari a costruirli, puoi inventare tutte le stelle che vuoi. Prendi il compasso!" },
+      { "chi": "narratore", "testo": "Esplora la sala: tocca i punti luminosi per scoprire i segreti dei poligoni." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 24, "y": 40, "etichetta": "La tavoletta del mosaicista", "sezione": "gli-elementi-di-un-poligono-regolare" },
+    { "x": 50, "y": 30, "etichetta": "La stella a otto punte", "sezione": "costruire-i-poligoni-regolari" },
+    { "x": 46, "y": 76, "etichetta": "Il pavimento", "sezione": "le-tassellature" },
+    { "x": 80, "y": 58, "etichetta": "Il cortile dei Leoni", "sezione": "l-alhambra-di-granada" }
+  ],
+  "attivita": [
+    {
+      "tipo": "costruzione-geometrica",
+      "ruolo": "esperimento",
+      "titolo": "La bottega dei poligoni",
+      "consegna": "Guarda ogni costruzione passo passo (puoi usare le frecce della tastiera), poi scegli «Prova tu» e rifalla con il compasso e la riga virtuali. Le linee di costruzione sono leggere, come se fossero tracciate con la matita 2H.",
+      "costruzioni": ["triangolo-equilatero", "quadrato-lato", "pentagono-regolare", "esagono-regolare", "ottagono-regolare"],
+      "provaTu": true
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "gioco",
+      "titolo": "Il memory dei poligoni",
+      "consegna": "Trova le coppie: ogni poligono regolare con i suoi lati e il suo angolo interno, ogni parola con il suo significato.",
+      "coppie": [
+        { "a": "Triangolo equilatero", "b": "3 lati, angoli di 60°" },
+        { "a": "Quadrato", "b": "4 lati, angoli di 90°" },
+        { "a": "Pentagono regolare", "b": "5 lati, angoli di 108°" },
+        { "a": "Esagono regolare", "b": "6 lati, angoli di 120°" },
+        { "a": "Ottagono regolare", "b": "8 lati, angoli di 135°" },
+        { "a": "Apotema", "b": "Distanza dal centro al punto medio di un lato" },
+        { "a": "Angolo al centro", "b": "360° diviso il numero dei lati" },
+        { "a": "Tassellatura", "b": "Figure che coprono il piano senza buchi né sovrapposizioni" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Le celle delle api sono **esagoni regolari**: con questa forma le api riempiono il favo senza lasciare spazi e usano meno cera possibile.",
+    "L'artista olandese **M. C. Escher** visitò l'Alhambra e ne ricopiò i mosaici. Da lì nacquero le sue famose tassellature di pesci, uccelli e lucertole che si incastrano perfettamente.",
+    "Il pentagono regolare nasconde il **rapporto aureo**: la diagonale è circa 1,618 volte il lato. Lo stesso numero si ritrova in molte opere d'arte."
+  ],
+  "ponti": [
+    { "materia": "matematica", "testo": "La somma degli angoli interni di un poligono con n lati è **(n − 2) × 180°**. Dividendo per n trovi l'angolo di un poligono regolare." },
+    { "materia": "arte", "testo": "Nell'arte islamica le decorazioni geometriche, gli intrecci e la calligrafia coprono interi edifici: si ripetono all'infinito, come un'idea di eternità." },
+    { "materia": "scienze", "testo": "In natura ci sono molti poligoni regolari: i cristalli di neve sono esagonali, molti fiori hanno cinque petali disposti come un pentagono." },
+    { "materia": "storia", "testo": "Il regno di Granada fu l'ultimo regno musulmano della penisola iberica: terminò nel **1492**, lo stesso anno del primo viaggio di Colombo." },
+    { "materia": "geografia", "testo": "Granada si trova in Andalusia, ai piedi della Sierra Nevada, una catena montuosa con cime di oltre 3000 metri." }
+  ],
+  "glossario": [
+    { "it": "poligono", "en": "polygon" },
+    { "it": "poligono regolare", "en": "regular polygon", "definizione": "poligono con tutti i lati e tutti gli angoli uguali" },
+    { "it": "lato", "en": "side" },
+    { "it": "vertice", "en": "vertex" },
+    { "it": "angolo", "en": "angle" },
+    { "it": "circonferenza", "en": "circle" },
+    { "it": "raggio", "en": "radius" },
+    { "it": "inscritto", "en": "inscribed" },
+    { "it": "tassellatura", "en": "tessellation / tiling" },
+    { "it": "simmetria", "en": "symmetry" }
+  ],
+  "timbro": { "simbolo": "poligono" }
+}

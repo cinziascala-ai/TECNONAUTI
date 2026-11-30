@@ -1,0 +1,87 @@
+// Prova finale: I poligoni regolari
+{
+  "titolo": "Prova finale: i poligoni regolari",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quando un poligono si dice regolare?",
+      "opzioni": [
+        "Quando ha tutti i lati uguali",
+        "Quando ha tutti gli angoli uguali",
+        "Quando ha tutti i lati e tutti gli angoli uguali",
+        "Quando ha almeno un angolo retto"
+      ],
+      "corretta": 2
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Il rombo è un poligono regolare.",
+      "corretta": false,
+      "spiegazione": "Il rombo ha i lati uguali, ma gli angoli no."
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni poligono regolare al suo angolo interno.",
+      "coppie": [
+        { "sinistra": "Triangolo equilatero", "destra": "60°" },
+        { "sinistra": "Quadrato", "destra": "90°" },
+        { "sinistra": "Pentagono", "destra": "108°" },
+        { "sinistra": "Esagono", "destra": "120°" },
+        { "sinistra": "Ottagono", "destra": "135°" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Nell'esagono regolare inscritto in una circonferenza, quanto è lungo il lato?",
+      "opzioni": ["Quanto il diametro", "Quanto il raggio", "Quanto l'apotema", "Metà del raggio"],
+      "corretta": 1,
+      "spiegazione": "Per questo si costruisce riportando sei volte il raggio sulla circonferenza."
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "L'[[apotema]] è la distanza dal centro al punto medio di un lato; il [[raggio]] è la distanza dal centro a un vertice.",
+      "banca": true,
+      "distrattori": ["diametro", "perimetro", "asse"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quanto misura l'angolo al centro di un ottagono regolare?",
+      "opzioni": ["30°", "45°", "60°", "135°"],
+      "corretta": 1,
+      "spiegazione": "360° : 8 = 45°."
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine i passi per costruire l'ottagono regolare inscritto.",
+      "elementi": [
+        "Traccia la circonferenza di centro O",
+        "Traccia due diametri perpendicolari",
+        "Traccia le bisettrici dei quattro angoli retti",
+        "Unisci in ordine gli otto punti sulla circonferenza"
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Con quale di questi poligoni regolari, da solo, NON si può piastrellare un pavimento senza lasciare buchi?",
+      "opzioni": ["Triangolo equilatero", "Quadrato", "Pentagono", "Esagono"],
+      "corretta": 2,
+      "spiegazione": "L'angolo del pentagono (108°) non sta un numero intero di volte in 360°."
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Un pentagono regolare ha cinque assi di simmetria.",
+      "corretta": true,
+      "spiegazione": "Un poligono regolare con n lati ha n assi di simmetria."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Con quale matita si tracciano le linee di costruzione?",
+      "opzioni": ["Con una matita morbida, come la 2B", "Con una matita dura, come la 2H", "Con il pennarello", "Con la penna a sfera"],
+      "corretta": 1,
+      "spiegazione": "La matita dura lascia un segno sottile e chiaro."
+    }
+  ]
+}
