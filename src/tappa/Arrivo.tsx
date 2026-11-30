@@ -68,6 +68,16 @@ export function Arrivo({ tappa, chiaveTappa, onFine }: { tappa: Tappa; chiaveTap
   const chi = b.chi === 'guida' ? (tappa.guida?.nome ?? T.arrivo.narratore) : b.chi === 'avatar' ? nomeAvatar : T.arrivo.narratore;
 
   useEffect(() => {
+    const tasto = (e: KeyboardEvent) => {
+      if ((e.target as HTMLElement).closest('input, textarea, select')) return;
+      if (e.key === 'ArrowRight') setI((n) => Math.min(battute.length - 1, n + 1));
+      if (e.key === 'ArrowLeft') setI((n) => Math.max(0, n - 1));
+    };
+    window.addEventListener('keydown', tasto);
+    return () => window.removeEventListener('keydown', tasto);
+  }, [battute.length]);
+
+  useEffect(() => {
     if (automatica && refFumetto.current) leggiElemento(refFumetto.current, 'dialogo', audio);
     return () => ferma();
   }, [i, automatica, audio]);

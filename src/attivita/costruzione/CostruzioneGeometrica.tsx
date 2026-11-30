@@ -5,6 +5,7 @@ import type { IdCostruzione } from '../../contenuti/elenchi';
 import { T, fmt } from '../../config';
 import type { PropsAttivita } from '../registro';
 import { Icona } from '../../componenti/Icone';
+import { ZoomPan } from '../../componenti/ZoomPan';
 import { COSTRUZIONI_DISPONIBILI, type Costruzione } from './costruzioni';
 import { dist, puntiDisponibili, type Oggetto, type P } from './geometria';
 
@@ -151,6 +152,7 @@ function Guarda({ c, lim, onFine }: { c: Costruzione; lim: boolean; onFine?: () 
   const nuovi = elementi.filter((e) => e.passo === passo);
   return (
     <div className="costruzione-guarda">
+      <ZoomPan>
       <svg viewBox="0 0 600 450" className="foglio-disegno" role="img" aria-label={`${c.titolo}. ${c.passi[passo].testo}`}>
         <Griglia />
         {elementi.map((e, i) => (
@@ -167,6 +169,7 @@ function Guarda({ c, lim, onFine }: { c: Costruzione; lim: boolean; onFine?: () 
           ),
         )}
       </svg>
+      </ZoomPan>
       <div className="passo-testo" aria-live="polite">
         <span className="chip">{fmt(T.attivita.passo, { n: passo + 1, tot: c.passi.length })}</span>
         <p className="leggibile">{c.passi[passo].testo}</p>
@@ -319,6 +322,7 @@ function ProvaTu({ c, onRiuscita }: { c: Costruzione; onRiuscita: () => void }) 
         </button>
       </div>
       <p className="tenue piccolo">{strumento === 'compasso' ? K.istruzioniCompasso : strumento === 'riga' ? K.istruzioniRiga : K.istruzioniMatita}</p>
+      <ZoomPan>
       <svg
         ref={svg}
         viewBox="0 0 600 450"
@@ -346,6 +350,7 @@ function ProvaTu({ c, onRiuscita }: { c: Costruzione; onRiuscita: () => void }) 
         ))}
         {primo && strumento === 'compasso' && <circle cx={primo.x} cy={primo.y} r="14" fill="none" stroke="#c98d1e" strokeWidth="2" strokeDasharray="4 3" />}
       </svg>
+      </ZoomPan>
       <details className="punti-tastiera">
         <summary>{K.punti}</summary>
         <div className="gruppo-scelte">

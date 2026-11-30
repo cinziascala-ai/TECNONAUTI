@@ -297,3 +297,20 @@ html[data-stile] .timbri .timbro:hover { transform: rotate(0deg) scale(1.06) !im
 .foglio-disegno.modo-matita { cursor: crosshair; touch-action: none; }
 .suggerimento-tastiera { display: none; }
 @media (hover: hover) and (pointer: fine) { .suggerimento-tastiera { display: inline; } }
+
+/* ---------- Ingrandimento dei disegni ---------- */
+.zoompan { position: relative; overflow: hidden; touch-action: pan-x pan-y; border-radius: 12px; max-width: 100%; }
+.zoompan-interno { transform-origin: 0 0; will-change: transform; }
+.zoompan-comandi { position: absolute; right: 0.4rem; top: 0.4rem; display: flex; gap: 0.3rem; z-index: 2; opacity: 0.85; }
+.zoompan-comandi .pulsante { min-height: 2.75rem; }
+
+/* ---------- Aree da toccare di almeno 44 × 44 px ---------- */
+html[data-stile] .pulsante-piccolo { min-height: 2.75rem; }
+html[data-stile] .zona, html[data-stile] .punto-cerchio { min-width: 2.75rem; min-height: 2.75rem; width: auto; height: auto; }
+html[data-stile] .punto-cerchio { width: 2.75rem; height: 2.75rem; }
+html[data-stile] .chip { min-height: 1.75rem; }
+@media (pointer: coarse) {
+  .scelta, .pulsante, .passo, .opzione, .smista-pezzo, .etichetta-trascina { min-height: 2.75rem; }
+  .interruttore-riga input[type='checkbox'] { width: 1.8rem; height: 1.8rem; }
+  input[type='range'] { height: 2.75rem; }
+}

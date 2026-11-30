@@ -10,6 +10,7 @@ import type { IdSolido } from '../../contenuti/elenchi';
 import { T } from '../../config';
 import type { PropsAttivita } from '../registro';
 import { Icona } from '../../componenti/Icone';
+import { ZoomPan } from '../../componenti/ZoomPan';
 import { SOLIDI_DISPONIBILI, lineeVista, ruota, spigoliVivi, type LineaVista, type V3 } from './solidi';
 
 const S = T.attivita.solido;
@@ -450,7 +451,9 @@ export default function Solido3D({ attivita, onCompletata, lim }: PropsAttivita<
         <p className="avviso">{S.nonSupportato}</p>
       )}
       <h3>{S.foglio}</h3>
-      <Foglio v={viste} raggi={raggi} />
+      <ZoomPan>
+        <Foglio v={viste} raggi={raggi} />
+      </ZoomPan>
       {!supportato && (
         <button type="button" className="pulsante" onClick={onCompletata}>
           {T.attivita.fatto}

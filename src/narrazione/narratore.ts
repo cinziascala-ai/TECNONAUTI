@@ -29,6 +29,7 @@ export function vociItaliane(): SpeechSynthesisVoice[] {
 }
 
 function scegliVoce(): SpeechSynthesisVoice | undefined {
+  if (!voci.length && sintesiDisponibile) voci = window.speechSynthesis.getVoices();
   const { voce } = useImpostazioni.getState();
   const italiane = vociItaliane();
   return italiane.find((v) => v.name === voce) ?? italiane.find((v) => /google|natural|online/i.test(v.name)) ?? italiane[0];

@@ -1,10 +1,11 @@
 // Circuito elettrico: collega pila, lampadine e interruttore con i fili (in serie o in parallelo).
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { AttivitaDi } from '../../contenuti/schemi';
 import { T, fmt } from '../../config';
 import type { PropsAttivita } from '../registro';
 import { movimentoRidotto } from '../../stato/qualita';
 import { Icona } from '../../componenti/Icone';
+import { ZoomPan } from '../../componenti/ZoomPan';
 import { reagisci } from '../../avatar2/reazioni';
 import { ACCESA, risolvi, terminali, verificaSfida, type Componente } from './risolvi';
 
@@ -62,6 +63,16 @@ export default function CircuitoElettrico({ attivita, onCompletata, lim }: Props
   const materiali = attivita.materialiProva ?? [];
   const stato = { componenti, fili, chiusi, provaConduce: materiali[materiale]?.conduce ?? false };
   const r = risolvi(stato);
+  // area di tocco dei morsetti: almeno 44 px anche su uno schermo piccolo
+  const tavola = useRef<HTMLDivElement>(null);
+  const [raggioTocco, setRaggioTocco] = useState(22);
+  useEffect(() => {
+    const el = tavola.current;
+    if (!el) return;
+    const ro = new ResizeObserver(([e]) => setRaggioTocco(Math.max(22, 22 / Math.max(0.2, e.contentRect.width / 800))));
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
   const ridotte = movimentoRidotto();
   const sfidaCorrente = sfida >= 0 ? attivita.sfide[sfida] : undefined;
 
@@ -141,7 +152,8 @@ export default function CircuitoElettrico({ attivita, onCompletata, lim }: Props
         </div>
       )}
       {sfidaCorrente && <p className="sfida-testo leggibile"><strong>{sfidaCorrente.testo}</strong></p>}
-      <div className="circuito-tavola">
+      <ZoomPan>
+      <div className="circuito-tavola" ref={tavola}>
         <svg viewBox="0 0 800 500" role="group" aria-label={T.attivita.circuito.istruzioni}>
           <defs>
             <radialGradient id="bagliore-lampadina">
@@ -253,7 +265,7 @@ export default function CircuitoElettrico({ attivita, onCompletata, lim }: Props
               const sel = selezionato === t;
               return (
                 <g key={t} className="morsetto" role="button" tabIndex={0} aria-label={`${fmt(C.morsetto, { n: t })}${sel ? ' (selezionato)' : ''}`} aria-pressed={sel} onClick={() => tocca(t)} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tocca(t); } }}>
-                  <circle cx={x} cy={y} r="22" fill="transparent" />
+                  <circle cx={x} cy={y} r={raggioTocco} fill="transparent" />
                   <circle cx={x} cy={y} r={sel ? 13 : 10} fill={sel ? '#ffe27a' : '#fbf7ef'} stroke="#3b2f2a" strokeWidth="3" />
                   <circle cx={x} cy={y} r="3.5" fill="#3b2f2a" />
                 </g>
@@ -262,6 +274,7 @@ export default function CircuitoElettrico({ attivita, onCompletata, lim }: Props
           )}
         </svg>
       </div>
+      </ZoomPan>
       {r.cortocircuito && <p className="avviso avviso-errore" role="alert">{C.cortocircuito}</p>}
       <div className="riga-spazio">
         <div className="riga">

@@ -238,6 +238,7 @@ export function MappaMondo({ segnaposti, selezionata, onSeleziona }: { segnapost
                 }
               }}
             >
+              <circle cy={-raggio * 1.4} r={Math.max(raggio * 1.8, 24 * unita)} fill="transparent" />
               {stileAttivo && <circle cy={-raggio * 2} r={raggio * 1.6} fill={colore} opacity={attiva ? 0.45 : 0.22} className="alone-segnaposto" />}
               {stileAttivo && <ellipse cx={0} cy={0} rx={raggio * 0.7} ry={raggio * 0.25} fill="#000" opacity="0.35" />}
               <path
