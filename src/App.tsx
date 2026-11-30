@@ -1,7 +1,7 @@
 import { lazy, Suspense, useEffect } from 'react';
 import { AnimatePresence, MotionConfig, motion } from 'motion/react';
 import { HashRouter, NavLink, Route, Routes, useLocation, Link } from 'react-router';
-import { T, config } from './config';
+import { T, config, fmt } from './config';
 import { useImpostazioni } from './stato/impostazioni';
 import { useSessione } from './stato/sessione';
 import { Icona } from './componenti/Icone';
@@ -19,6 +19,7 @@ const Impostazioni = lazy(() => import('./pagine/Impostazioni'));
 const Docente = lazy(() => import('./pagine/Docente'));
 const Viaggio = lazy(() => import('./pagine/Viaggio'));
 const PaginaTappa = lazy(() => import('./pagine/PaginaTappa'));
+const Crediti = lazy(() => import('./pagine/Crediti'));
 
 const VOCI = [
   { a: '/', icona: 'casa', testo: T.nav.home },
@@ -99,7 +100,11 @@ function Struttura() {
           <span>
             {config.nomeApp} · {config.sottotitolo}
           </span>
-          <Link to="/docente">{T.nav.docente}</Link>
+          <span className="piede-collegamenti">
+            <Link to="/crediti">{T.crediti.link}</Link>
+            <Link to="/docente">{T.nav.docente}</Link>
+          </span>
+          <span className="piede-diritti">{fmt(T.crediti.diritti, { anno: config.annoDiritti, titolari: config.titolariDiritti })}</span>
         </div>
       </footer>
       <nav className="nav-mobile" aria-label={T.nav.menu}>
@@ -131,6 +136,7 @@ function Pagine() {
           <Route path="/passaporto" element={<Passaporto />} />
           <Route path="/impostazioni" element={<Impostazioni />} />
           <Route path="/docente" element={<Docente />} />
+          <Route path="/crediti" element={<Crediti />} />
           <Route path="/viaggio/:classe/:id" element={<Viaggio />} />
           <Route path="/tappa/:classe/:id" element={<PaginaTappa />} />
           <Route path="/tappa/:classe/:id/:passo" element={<PaginaTappa />} />

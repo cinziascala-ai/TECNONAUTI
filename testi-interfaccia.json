@@ -451,5 +451,21 @@
     "nuovoLivello": "Sei salito di livello!",
     "livelloTesto": "Continua a viaggiare e a scoprire: ogni tappa ti fa crescere.",
     "continua": "Fantastico, continua"
+  },
+  "crediti": {
+    "titolo": "Crediti e licenze",
+    "diritti": "© {anno} {titolari} – Tutti i diritti riservati.",
+    "link": "Crediti e licenze",
+    "intro": "Questa app, con i suoi testi, disegni, scene, quiz e codice, è un'opera protetta dal diritto d'autore. I diritti appartengono agli autori.",
+    "permessoTitolo": "Che cosa puoi fare",
+    "permesso": "Puoi usare liberamente l'app per studiare e per insegnare: aprirla, usarla in classe e a casa, installarla sul tuo dispositivo.",
+    "divietoTitolo": "Che cosa serve il permesso degli autori",
+    "divieto": "Per copiare, modificare, ripubblicare o usare l'app o i suoi contenuti altrove, anche in parte, serve il permesso scritto degli autori. Non è permesso l'uso commerciale.",
+    "terziTitolo": "Parti di altri autori",
+    "terzi": "Alcune parti appartengono ad altri autori e restano soggette alle loro licenze libere:",
+    "caratteri": "Caratteri tipografici: Fraunces, Nunito, Atkinson Hyperlegible, OpenDyslexic (SIL Open Font License 1.1).",
+    "librerie": "Librerie software: React, React Router, Vite, three.js, jsPDF, zod, zustand, dnd-kit, react-markdown, motion, matter.js, Workbox (licenze MIT e Apache 2.0).",
+    "suoni": "Suoni e musiche: sintetizzati dall'app, senza file di terzi.",
+    "immagini": "Illustrazioni: disegnate per il progetto; le eventuali immagini create con strumenti di intelligenza artificiale sono indicate nel file CREDITI.md del progetto."
   }
 }

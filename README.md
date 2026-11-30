@@ -19,6 +19,12 @@ Lo studente crea il suo avatar e viaggia nello spazio e nel tempo verso luoghi r
 - **Accessibilità**: dimensione del testo, alto contrasto, font Atkinson Hyperlegible e OpenDyslexic, animazioni ridotte, navigazione da tastiera, lettura ad alta voce con frase evidenziata.
 - **PWA**: si installa su telefono e computer e funziona anche senza internet.
 
+## Diritti d'autore
+
+**Copyright © 2026 Cinzia Scala e Andrea Giorda. Tutti i diritti riservati.**
+
+L'app si può usare liberamente per studiare e insegnare. Per copiarla, modificarla o ripubblicarla, anche in parte, serve il permesso scritto degli autori. I caratteri e le librerie di terzi mantengono le loro licenze. Tutti i dettagli sono in [LICENZA.md](LICENZA.md).
+
 ## Che cosa è cambiato nella Fase 2 (grafica)
 
 - **Stile semi-realistico caldo**: pittura digitale con luci e ombre morbide, pulsanti e schede in rilievo, piccole animazioni al passaggio del mouse e al tocco.

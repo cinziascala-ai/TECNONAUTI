@@ -351,3 +351,7 @@ html[data-stile].lim .arrivo .scena { width: min(100%, calc((100vh - 18rem) * 1.
 /* testo secondario abbastanza scuro anche sul fondo color pergamena (WCAG AA ≥ 4,5:1) */
 html[data-stile='A'] { --inchiostro-tenue: #574639; --gioco-tenue-esterno: #574639; }
 html[data-stile] .scheda .tenue { color: #574639; }
+
+/* riga dei diritti in fondo a ogni pagina */
+.piede-collegamenti { display: inline-flex; gap: 1.2rem; flex-wrap: wrap; }
+.piede-diritti { flex-basis: 100%; font-size: 0.82rem; }
