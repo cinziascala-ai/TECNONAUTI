@@ -244,10 +244,50 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 - [ ] Regole della quotatura (UNI/ISO): semplificate per la scuola media.
 - [ ] Nell'attività la moneta da 1 euro (diametro 23,25 mm) è arrotondata a 2,3 cm; il campo da calcio misura 105 × 68 m.
 
+## Seconde nuove tappe della classe seconda
+
+- [ ] **Costumi**: per il tratturo (Quattrocento) «rinascimento»; per Pompei e Perga «grecia-antica»; per Palladio «rinascimento».
+- [ ] **Guide inventate**: Matteo (tratturo) e Aulo (Pompei). Apollonio di Perga e Andrea Palladio sono storici, con dialoghi inventati.
+
+### L'allevamento – Tratturo Magno
+
+- [ ] Lunghezza del Tratturo Magno (circa 244 km) e larghezza (oltre 100 m, in origine circa 111 m).
+- [ ] Dogana della mena delle pecore di Foggia istituita da Alfonso d'Aragona nel **1447**.
+- [ ] Transumanza patrimonio UNESCO (2019, candidatura di Italia, Grecia e Austria).
+- [ ] Codici delle uova (0 biologico, 1 all'aperto, 2 a terra, 3 in gabbia).
+- [ ] «Un'ape operaia produce circa mezzo cucchiaino di miele nella sua vita»: valore divulgativo (spesso si cita 1/12 di cucchiaino).
+- [ ] Le «cinque libertà» del benessere animale (Farm Animal Welfare Council, 1979): formulazione semplificata.
+- [ ] Citazione di D'Annunzio, «I pastori» (Alcyone, 1903).
+
+### La casa e gli impianti – Pompei
+
+- [ ] Eruzione del Vesuvio del **79 d.C.**: la data tradizionale è il 24 agosto, ma studi recenti propongono il 24 ottobre.
+- [ ] Castellum aquae di Porta Vesuvio, tre condotte, torri piezometriche, fistulae di piombo, acquedotto dal Serino (Aqua Augusta).
+- [ ] «Quasi nessuno abitava a più di 50 metri da una fontana» (stima ripresa da studi su Pompei).
+- [ ] Tensione domestica 230 V, colori dei fili (giallo-verde per la terra), funzione di differenziale e magnetotermico: descrizione semplificata.
+- [ ] Consumo medio di acqua «più di 200 litri al giorno per abitante» (dato ISTAT di acqua erogata, che include le perdite di rete).
+- [ ] Regole di comportamento in caso di fuga di gas: verificate con le indicazioni dei Vigili del fuoco o del distributore locale.
+
+### Le sezioni dei solidi – Apollonio
+
+- [ ] Date di Apollonio (circa 262-190 a.C.) e struttura delle *Coniche* (libri I-IV in greco, V-VII in arabo, VIII perduto).
+- [ ] Nell'attività cilindro e cono sono approssimati con 36 facce: le curve sono poligoni con molti lati. Il riconoscimento di parabola e iperbole si basa sull'inclinazione del piano rispetto al fianco del cono (circa 63°).
+- [ ] Sezione esagonale regolare del cubo (piano per i punti medi di sei spigoli).
+- [ ] Convenzioni del disegno tecnico (linea mista per la traccia, tratteggio a 45°): semplificate.
+
+### Disegnare la casa in pianta – Palladio
+
+- [ ] Date di Palladio (1508-1580), *I quattro libri dell'architettura* (Venezia, **1570**), Villa La Rotonda (iniziata verso il 1566-1567).
+- [ ] Piede vicentino di circa 35,7 cm.
+- [ ] Thomas Jefferson e Monticello ispirati a Palladio.
+- [ ] Altezza del piano di taglio della pianta («circa un metro», spesso 1-1,5 m dal pavimento).
+- [ ] Misure tipiche degli arredi e dei passaggi (80-90 cm): valori indicativi; le norme sull'accessibilità (DM 236/1989) fissano valori precisi.
+- [ ] L'appartamento dell'attività è un esempio inventato: le misure delle stanze sono prese sull'asse dei muri.
+
 ## Mappa
 
 - [ ] I contorni dei continenti della mappa disegnata dall'app sono **semplificati a mano**: sono adatti a localizzare le tappe, non a studiare la geografia. Sostituiteli con la vostra `mappa-mondo.png` quando sarà pronta.
-- [ ] Coordinate delle tappe: Murano 45,46 N 12,35 E; Alessandria 31,20 N 29,92 E; Parigi 48,86 N 2,35 E; Como 45,81 N 9,09 E; Fabriano 43,34 N 12,90 E; Arsenale di Venezia 45,44 N 12,35 E; Populonia 42,99 N 10,49 E; Alhambra 37,18 N 3,59 O; Chiaravalle 45,42 N 9,24 E; Massy 48,73 N 2,27 E; Politecnico di Milano 45,48 N 9,23 E; Pantheon 41,90 N 12,48 E; Pisa 43,72 N 10,40 E; Larderello 43,24 N 10,88 E; Villa Griffone 44,43 N 11,25 E; Cambridge 52,20 N 0,11 E; Norimberga 49,45 N 11,08 E; Como 45,81 N 9,09 E; Faenza 44,29 N 11,88 E; Ravenna (San Vitale) 44,42 N 12,20 E; Osservatorio di Parigi 48,84 N 2,34 E.
+- [ ] Coordinate delle tappe: Murano 45,46 N 12,35 E; Alessandria 31,20 N 29,92 E; Parigi 48,86 N 2,35 E; Como 45,81 N 9,09 E; Fabriano 43,34 N 12,90 E; Arsenale di Venezia 45,44 N 12,35 E; Populonia 42,99 N 10,49 E; Alhambra 37,18 N 3,59 O; Chiaravalle 45,42 N 9,24 E; Massy 48,73 N 2,27 E; Politecnico di Milano 45,48 N 9,23 E; Pantheon 41,90 N 12,48 E; Pisa 43,72 N 10,40 E; Larderello 43,24 N 10,88 E; Villa Griffone 44,43 N 11,25 E; Cambridge 52,20 N 0,11 E; Norimberga 49,45 N 11,08 E; Como 45,81 N 9,09 E; Faenza 44,29 N 11,88 E; Ravenna (San Vitale) 44,42 N 12,20 E; Osservatorio di Parigi 48,84 N 2,34 E; Foggia 41,46 N 15,54 E; Pompei 40,75 N 14,49 E; Perga 36,96 N 30,85 E; Villa La Rotonda 45,53 N 11,56 E.
 
 ## Fase 2 – grafica
 
