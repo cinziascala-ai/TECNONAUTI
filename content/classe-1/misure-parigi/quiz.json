@@ -1,0 +1,77 @@
+// Prova finale: Misure e scale
+{
+  "titolo": "Prova finale: misure e scale",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Qual è l'unità di misura della lunghezza nel Sistema Internazionale?",
+      "opzioni": ["Il centimetro", "Il metro", "Il piede", "Il chilometro"],
+      "corretta": 1
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa le equivalenze.",
+      "testo": "1 m = [[100]] cm = [[1000]] mm.",
+      "banca": true,
+      "distrattori": ["10", "10000"]
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni strumento a ciò che misura.",
+      "coppie": [
+        { "sinistra": "Calibro", "destra": "Spessori e diametri" },
+        { "sinistra": "Goniometro", "destra": "Angoli" },
+        { "sinistra": "Bilancia", "destra": "Massa" },
+        { "sinistra": "Metro a nastro", "destra": "Lunghezze grandi" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che tipo di scala è 1:50?",
+      "opzioni": ["Di ingrandimento", "Al vero", "Di riduzione", "Non è una scala"],
+      "corretta": 2
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Un tavolo lungo 160 cm, disegnato in scala 1:20, quanto è lungo sul disegno?",
+      "opzioni": ["8 mm", "80 mm", "800 mm", "32 mm"],
+      "corretta": 1,
+      "spiegazione": "160 cm = 1600 mm; 1600 : 20 = 80 mm."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Su una pianta in scala 1:100, 1 cm sul disegno a quanto corrisponde nella realtà?",
+      "opzioni": ["1 cm", "10 cm", "1 m", "100 m"],
+      "corretta": 2
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Le quote scritte su un disegno in scala 1:10 indicano le misure del disegno, non quelle reali.",
+      "corretta": false,
+      "spiegazione": "Le quote indicano sempre le misure reali dell'oggetto."
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "In scala 5:1 il disegno è cinque volte più grande dell'oggetto.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché nel 1799 si creò il metro campione?",
+      "opzioni": [
+        "Perché ogni città aveva misure diverse e serviva un'unità uguale per tutti",
+        "Perché il piede era troppo corto",
+        "Per misurare la temperatura",
+        "Perché lo chiese il re d'Inghilterra"
+      ],
+      "corretta": 0
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine queste scale, dalla riduzione più forte all'ingrandimento più forte.",
+      "elementi": ["1:100", "1:20", "1:2", "1:1", "2:1", "10:1"]
+    }
+  ]
+}

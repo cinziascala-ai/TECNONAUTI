@@ -1,0 +1,103 @@
+// Tappa: Misure e scale di rappresentazione – Parigi e il metro, 1799 (classe prima, disegno)
+{
+  "id": "misure-parigi",
+  "titolo": "Misure e scale",
+  "sottotitolo": "Dal metro al disegno in scala",
+  "descrizione": "A Parigi, nell'anno in cui nasce il metro campione, scopri le unità di misura e gli strumenti per misurare, e impara a disegnare un oggetto in scala di riduzione o di ingrandimento.",
+  "classe": 1,
+  "area": "disegno",
+  "ordine": 100,
+  "luogo": { "nome": "Osservatorio di Parigi", "citta": "Parigi", "paese": "Francia", "lat": 48.8365, "lon": 2.3364 },
+  "epoca": { "etichetta": "Fine del Settecento, 1799", "anno": 1799 },
+  "outfit": "settecento",
+  "guida": {
+    "nome": "Jean-Baptiste Delambre",
+    "ruolo": "Astronomo, misuratore del meridiano",
+    "immagine": "guida-delambre.png",
+    "storico": true,
+    "aspetto": { "pelle": "#efc6a4", "capelliForma": "corti", "capelliColore": "#d8d2c4" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Parigi, giugno 1799. Due regoli di platino lucidissimi vengono portati agli Archivi della Repubblica: uno è lungo esattamente un metro, l'altro pesa esattamente un chilogrammo." },
+      { "chi": "guida", "testo": "Benvenuto, {nome}! Sono Jean-Baptiste Delambre, astronomo. Per sette anni io e il mio collega Méchain abbiamo misurato la Terra, da Dunkerque fino a Barcellona, per stabilire quanto è lungo il metro." },
+      { "chi": "avatar", "testo": "Avete misurato la Terra per inventare il metro? Ma prima come si misurava?" },
+      { "chi": "guida", "testo": "Con braccia, piedi, pollici, palmi… e ogni città aveva i suoi! Un caos. Ora invece il metro sarà uguale per tutti, «per tutti i tempi e per tutti i popoli». Vieni, ti insegno a usarlo, anche per disegnare." },
+      { "chi": "narratore", "testo": "Esplora l'osservatorio: tocca i punti luminosi per scoprire i segreti della misura." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 20, "y": 56, "etichetta": "Il metro di platino", "sezione": "la-nascita-del-metro" },
+    { "x": 42, "y": 66, "etichetta": "Gli strumenti di misura", "sezione": "gli-strumenti-di-misura" },
+    { "x": 64, "y": 42, "etichetta": "La carta della Francia", "sezione": "le-scale-di-rappresentazione" },
+    { "x": 84, "y": 62, "etichetta": "Il disegno quotato", "sezione": "la-quotatura" }
+  ],
+  "attivita": [
+    {
+      "tipo": "scala",
+      "ruolo": "esperimento",
+      "titolo": "Il disegno in scala",
+      "consegna": "Scegli un oggetto e una scala: guarda come cambia il disegno sul foglio A4 e prova a farlo entrare nel foglio. Poi risolvi le sfide di calcolo: le misure sul disegno si scrivono in millimetri.",
+      "oggetti": [
+        { "nome": "Tavolo", "larghezza": 160, "profondita": 80, "icona": "🪑" },
+        { "nome": "Letto", "larghezza": 190, "profondita": 90, "icona": "🛏️" },
+        { "nome": "Quaderno A4", "larghezza": 29.7, "profondita": 21, "icona": "📒" },
+        { "nome": "Smartphone", "larghezza": 15, "profondita": 7, "icona": "📱" },
+        { "nome": "Moneta da 1 euro (quadrato che la contiene)", "larghezza": 2.3, "profondita": 2.3, "icona": "🪙" },
+        { "nome": "Aula di 7 × 6 m", "larghezza": 700, "profondita": 600, "icona": "🏫" },
+        { "nome": "Campo da calcio", "larghezza": 10500, "profondita": 6800, "icona": "⚽" }
+      ],
+      "scale": ["5:1", "2:1", "1:1", "1:2", "1:5", "1:10", "1:20", "1:50", "1:100", "1:500"],
+      "sfide": [
+        { "testo": "Il tavolo è lungo 160 cm. Quanto sarà lungo sul disegno in scala 1:20?", "scala": "1:20", "reale": 160 },
+        { "testo": "Il letto è lungo 190 cm. Quanto misurerà sul disegno in scala 1:10?", "scala": "1:10", "reale": 190 },
+        { "testo": "Un quaderno A4 è largo 21 cm. Quanto sarà largo disegnato in scala 1:2?", "scala": "1:2", "reale": 21 },
+        { "testo": "La moneta da 1 euro ha un diametro di circa 2,3 cm. Quanto misura il diametro in scala di ingrandimento 5:1?", "scala": "5:1", "reale": 2.3 },
+        { "testo": "Su una pianta in scala 1:50 una parete misura 84 mm. Quanto è lunga la parete vera, in centimetri?", "scala": "1:50", "disegno": 84 },
+        { "testo": "Su un disegno in scala 1:500 il campo da calcio è lungo 210 mm. Quanto è lungo il campo vero, in centimetri?", "scala": "1:500", "disegno": 210 }
+      ]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "gioco",
+      "titolo": "Strumenti e unità",
+      "consegna": "Trova le coppie: ogni strumento con ciò che misura, ogni parola con il suo significato.",
+      "coppie": [
+        { "a": "Calibro", "b": "Misura spessori e diametri con precisione di un decimo di millimetro" },
+        { "a": "Metro a nastro", "b": "Misura lunghezze grandi, come le pareti di una stanza" },
+        { "a": "Goniometro", "b": "Misura gli angoli in gradi" },
+        { "a": "Bilancia", "b": "Misura la massa" },
+        { "a": "Scala 1:1", "b": "Il disegno ha le stesse misure dell'oggetto" },
+        { "a": "Scala 1:100", "b": "1 cm sul disegno vale 1 m nella realtà" },
+        { "a": "Scala 10:1", "b": "Il disegno è dieci volte più grande dell'oggetto" },
+        { "a": "Quota", "b": "Numero che indica la misura reale sul disegno" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Il metro fu definito all'inizio come **la decimilionesima parte** della distanza tra il Polo Nord e l'Equatore, misurata lungo il meridiano di Parigi.",
+    "Oggi il metro non dipende più da un regolo di metallo: è la distanza che la **luce** percorre nel vuoto in 1/299 792 458 di secondo.",
+    "Gli Stati Uniti sono uno dei pochissimi paesi che usano ancora pollici, piedi e miglia: nel 1999 una sonda della NASA si perse vicino a Marte anche per un errore di conversione tra unità di misura."
+  ],
+  "ponti": [
+    { "materia": "storia", "testo": "Il sistema metrico decimale nacque durante la **Rivoluzione francese**, con l'idea di misure uguali per tutti i cittadini. L'Italia lo adottò dopo l'Unità, nel 1861." },
+    { "materia": "matematica", "testo": "Il sistema metrico è **decimale**: si passa da un'unità alla successiva moltiplicando o dividendo per 10, 100, 1000." },
+    { "materia": "geografia", "testo": "Le carte geografiche sono disegni in scala: una carta in scala 1:25 000 riduce il territorio di 25 000 volte, e 1 cm sulla carta corrisponde a 250 m." },
+    { "materia": "scienze", "testo": "Il **microscopio** ingrandisce le cellule centinaia di volte: i disegni di ciò che si vede sono in scala di ingrandimento." },
+    { "materia": "inglese", "testo": "In inglese la scala del disegno si chiama **scale** e le quote **dimensions**; un disegno «not to scale» non è in scala." }
+  ],
+  "glossario": [
+    { "it": "misura", "en": "measurement" },
+    { "it": "unità di misura", "en": "unit of measurement" },
+    { "it": "metro", "en": "metre / meter" },
+    { "it": "righello", "en": "ruler" },
+    { "it": "calibro", "en": "calliper / caliper" },
+    { "it": "scala", "en": "scale" },
+    { "it": "riduzione", "en": "reduction" },
+    { "it": "ingrandimento", "en": "enlargement" },
+    { "it": "quota", "en": "dimension", "definizione": "numero che indica sul disegno la misura reale" },
+    { "it": "precisione", "en": "precision / accuracy" }
+  ],
+  "timbro": { "simbolo": "metro" }
+}
