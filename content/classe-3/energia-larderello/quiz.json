@@ -1,0 +1,87 @@
+// Prova finale: L'energia e le sue fonti
+{
+  "titolo": "Prova finale: l'energia e le sue fonti",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale unità di misura dell'energia elettrica si trova sulla bolletta?",
+      "opzioni": ["Il watt", "Il chilowattora (kWh)", "Il volt", "Il grado Celsius"],
+      "corretta": 1
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni oggetto alla trasformazione di energia che compie.",
+      "coppie": [
+        { "sinistra": "Pila", "destra": "Da chimica a elettrica" },
+        { "sinistra": "Lampadina", "destra": "Da elettrica a luce e calore" },
+        { "sinistra": "Dinamo", "destra": "Da meccanica a elettrica" },
+        { "sinistra": "Pannello fotovoltaico", "destra": "Da radiante (luce) a elettrica" }
+      ]
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa il principio di conservazione dell'energia.",
+      "testo": "L'energia non si crea e non si [[distrugge]], ma si [[trasforma]].",
+      "banca": true,
+      "distrattori": ["consuma", "accumula", "vende"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di queste è una fonte rinnovabile?",
+      "opzioni": ["Il petrolio", "Il carbone", "Il vento", "L'uranio"],
+      "corretta": 2
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Bruciando i combustibili fossili si produce anidride carbonica, che aumenta l'effetto serra.",
+      "corretta": true
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine il percorso dell'energia in una centrale termoelettrica.",
+      "elementi": [
+        "Il combustibile brucia nella caldaia",
+        "L'acqua diventa vapore",
+        "Il vapore fa girare la turbina",
+        "La turbina fa girare l'alternatore",
+        "L'alternatore produce la corrente"
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale centrale NON usa una turbina?",
+      "opzioni": ["Idroelettrica", "Geotermica", "Fotovoltaica", "Termoelettrica"],
+      "corretta": 2,
+      "spiegazione": "Le celle fotovoltaiche trasformano direttamente la luce in corrente."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa accadde a Larderello nel 1904?",
+      "opzioni": [
+        "Fu costruita la prima diga d'Europa",
+        "Il vapore geotermico accese per la prima volta delle lampadine",
+        "Si accese il primo pannello solare",
+        "Fu scoperto il petrolio"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Le centrali nucleari producono scorie radioattive che restano pericolose per migliaia di anni.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di questi gesti fa risparmiare energia?",
+      "opzioni": [
+        "Lasciare il caricabatterie sempre attaccato",
+        "Usare lampadine LED",
+        "Tenere le finestre aperte con il riscaldamento acceso",
+        "Usare l'auto per pochi metri"
+      ],
+      "corretta": 1
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+// Tappa: L'energia e le sue fonti – Larderello, 1904 (classe terza, teoria)
+{
+  "id": "energia-larderello",
+  "titolo": "L'energia e le sue fonti",
+  "sottotitolo": "Dal vapore della Terra alla luce",
+  "descrizione": "A Larderello, dove nel 1904 si accese la prima lampadina con l'energia del sottosuolo, scopri le forme di energia, le fonti rinnovabili e non rinnovabili e come funzionano le centrali elettriche.",
+  "classe": 3,
+  "area": "teoria",
+  "ordine": 40,
+  "luogo": { "nome": "Larderello", "citta": "Pomarance", "paese": "Italia", "lat": 43.2369, "lon": 10.8826 },
+  "epoca": { "etichetta": "Inizio del Novecento, 1904", "anno": 1904 },
+  "outfit": "ottocento",
+  "guida": {
+    "nome": "Piero Ginori Conti",
+    "ruolo": "Imprenditore e pioniere della geotermia",
+    "immagine": "guida-ginori-conti.png",
+    "storico": true,
+    "aspetto": { "pelle": "#eebd9a", "capelliForma": "corti", "capelliColore": "#4a3a2e", "barba": true }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Larderello, in Toscana, luglio 1904. Dalla terra escono getti di vapore bianco che fischiano: qui li chiamano «soffioni boraciferi». In un capannone, cinque lampadine sono collegate a una strana macchina." },
+      { "chi": "guida", "testo": "Benvenuto, {nome}! Sono il principe Piero Ginori Conti. Da questo vapore estraiamo l'acido borico, ma oggi voglio provare qualcosa di nuovo: usare il vapore per produrre elettricità." },
+      { "chi": "avatar", "testo": "Il vapore che esce dalla terra può accendere le lampadine?" },
+      { "chi": "guida", "testo": "Il vapore fa girare un motore, il motore fa girare una dinamo… e la dinamo produce la corrente. Guarda!" },
+      { "chi": "narratore", "testo": "Le cinque lampadine si accendono: è la prima volta al mondo che l'energia geotermica produce elettricità. Esplora i soffioni: tocca i punti luminosi per scoprire i segreti dell'energia." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 18, "y": 52, "etichetta": "I soffioni boraciferi", "sezione": "l-energia-geotermica-e-larderello" },
+    { "x": 40, "y": 62, "etichetta": "La dinamo e le cinque lampadine", "sezione": "le-trasformazioni-dell-energia" },
+    { "x": 62, "y": 40, "etichetta": "Il cielo e il sole", "sezione": "le-fonti-rinnovabili" },
+    { "x": 84, "y": 64, "etichetta": "Il carbone per le caldaie", "sezione": "le-fonti-non-rinnovabili" }
+  ],
+  "attivita": [
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Rinnovabile o no?",
+      "consegna": "Metti ogni fonte di energia nel gruppo giusto: le fonti rinnovabili si rigenerano in tempi brevi, quelle non rinnovabili prima o poi finiscono.",
+      "categorie": [
+        { "id": "rinnovabili", "nome": "Fonti rinnovabili", "colore": "verde" },
+        { "id": "nonrinnovabili", "nome": "Fonti non rinnovabili", "colore": "grigio" }
+      ],
+      "oggetti": [
+        { "nome": "Sole", "icona": "☀️", "categoria": "rinnovabili" },
+        { "nome": "Vento", "icona": "💨", "categoria": "rinnovabili" },
+        { "nome": "Acqua dei fiumi e delle dighe", "icona": "💧", "categoria": "rinnovabili" },
+        { "nome": "Calore della Terra (geotermia)", "icona": "🌋", "categoria": "rinnovabili", "spiegazione": "Il calore interno della Terra è enorme; bisogna però usare i serbatoi di vapore senza esaurirli." },
+        { "nome": "Biomasse (legna, scarti agricoli)", "icona": "🌾", "categoria": "rinnovabili", "spiegazione": "Sono rinnovabili se si ripiantano le piante che si usano." },
+        { "nome": "Onde e maree", "icona": "🌊", "categoria": "rinnovabili" },
+        { "nome": "Carbone", "icona": "⚫", "categoria": "nonrinnovabili", "spiegazione": "Si è formato in milioni di anni dai resti di antiche foreste." },
+        { "nome": "Petrolio", "icona": "🛢️", "categoria": "nonrinnovabili" },
+        { "nome": "Gas naturale (metano)", "icona": "🔥", "categoria": "nonrinnovabili" },
+        { "nome": "Uranio", "icona": "⚛️", "categoria": "nonrinnovabili", "spiegazione": "È il combustibile delle centrali nucleari: è un minerale e prima o poi finisce." }
+      ]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "esperimento",
+      "titolo": "Fonti e centrali",
+      "consegna": "Trova le coppie: ogni centrale con la fonte che usa o con il modo in cui funziona.",
+      "coppie": [
+        { "a": "Centrale termoelettrica", "b": "Brucia combustibili per fare vapore" },
+        { "a": "Centrale idroelettrica", "b": "L'acqua di una diga fa girare la turbina" },
+        { "a": "Centrale geotermica", "b": "Il vapore del sottosuolo fa girare la turbina" },
+        { "a": "Aerogeneratore", "b": "Il vento fa girare le pale" },
+        { "a": "Pannello fotovoltaico", "b": "Trasforma la luce del sole in elettricità" },
+        { "a": "Pannello solare termico", "b": "Scalda l'acqua con il sole" },
+        { "a": "Centrale nucleare", "b": "La fissione dell'uranio produce calore" },
+        { "a": "Alternatore", "b": "Trasforma il movimento della turbina in corrente" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Il 4 luglio **1904** a Larderello cinque lampadine si accesero grazie al vapore geotermico: fu la prima volta al mondo. Nel 1913 vi entrò in funzione la prima centrale geotermica.",
+    "Il paese di Larderello prende il nome da **François de Larderel**, un imprenditore francese che nell'Ottocento organizzò l'estrazione dell'acido borico dai soffioni.",
+    "Il Sole invia sulla Terra, in un'ora, più energia di quanta l'intera umanità ne consumi in un anno."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "L'energia **non si crea e non si distrugge, ma si trasforma**: è il principio di conservazione dell'energia." },
+    { "materia": "geografia", "testo": "La **Toscana** è una delle regioni al mondo dove si usa di più l'energia geotermica, grazie al calore vicino alla superficie nella zona di Larderello e del monte Amiata." },
+    { "materia": "storia", "testo": "Il **carbone** fu il combustibile della prima rivoluzione industriale, il **petrolio** quello del Novecento: le guerre e la politica sono state spesso legate al controllo delle fonti di energia." },
+    { "materia": "educazione-civica", "testo": "Agenda 2030, obiettivo 7 «Energia pulita e accessibile» e obiettivo 13 «Lotta contro il cambiamento climatico»: passare alle fonti rinnovabili e risparmiare energia." },
+    { "materia": "matematica", "testo": "Una lampadina da 10 watt accesa per 100 ore consuma 1000 wattora, cioè **1 chilowattora** (kWh), l'unità che si trova sulla bolletta." }
+  ],
+  "glossario": [
+    { "it": "energia", "en": "energy" },
+    { "it": "fonte rinnovabile", "en": "renewable source" },
+    { "it": "combustibile fossile", "en": "fossil fuel" },
+    { "it": "centrale elettrica", "en": "power station / power plant" },
+    { "it": "turbina", "en": "turbine" },
+    { "it": "pannello solare", "en": "solar panel" },
+    { "it": "pala eolica", "en": "wind turbine" },
+    { "it": "diga", "en": "dam" },
+    { "it": "geotermia", "en": "geothermal energy", "definizione": "energia del calore interno della Terra" },
+    { "it": "risparmio energetico", "en": "energy saving" }
+  ],
+  "timbro": { "simbolo": "sole" }
+}
