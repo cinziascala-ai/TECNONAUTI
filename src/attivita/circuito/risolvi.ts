@@ -22,6 +22,8 @@ export interface Risultato {
   correntePila: number;
   tensionePila: number;
   cortocircuito: boolean;
+  /** corrente in ogni filo (stesso ordine di "fili"), positiva dal primo al secondo terminale */
+  correntiFili: number[];
 }
 
 export const TENSIONE = 4.5;
@@ -30,6 +32,8 @@ const R_LAMPADINA = 10;
 const R_CHIUSO = 0.01;
 const R_PROVA = 1;
 const P_RIFERIMENTO = 1.8;
+/** i fili hanno una resistenza piccolissima: così si può calcolare la corrente in ognuno */
+const R_FILO = 0.005;
 
 export function terminali(c: Componente): [string, string] {
   return c.tipo === 'pila' ? [`${c.id}.+`, `${c.id}.-`] : [`${c.id}.a`, `${c.id}.b`];
@@ -55,20 +59,11 @@ function risolviSistema(A: number[][], b: number[]): number[] {
 
 export function risolvi(s: StatoCircuito): Risultato {
   // 1. i fili uniscono i terminali in "nodi"
-  const padre = new Map<string, string>();
-  const trova = (x: string): string => {
-    if (!padre.has(x)) padre.set(x, x);
-    const p = padre.get(x)!;
-    if (p === x) return x;
-    const r = trova(p);
-    padre.set(x, r);
-    return r;
-  };
-  s.componenti.forEach((c) => terminali(c).forEach(trova));
-  s.fili.forEach(([a, b]) => padre.set(trova(a), trova(b)));
+  // 1. ogni terminale è un nodo; i fili sono resistenze piccolissime tra i nodi
+  const trova = (x: string): string => x;
 
   const pila = s.componenti.find((c) => c.tipo === 'pila');
-  const vuoto: Risultato = { luminosita: {}, tensioni: {}, correnti: {}, correntePila: 0, tensionePila: TENSIONE, cortocircuito: false };
+  const vuoto: Risultato = { luminosita: {}, tensioni: {}, correnti: {}, correntePila: 0, tensionePila: TENSIONE, cortocircuito: false, correntiFili: s.fili.map(() => 0) };
   if (!pila) return vuoto;
   const [piu, meno] = terminali(pila).map(trova);
   const nodi = [...new Set(s.componenti.flatMap((c) => terminali(c).map(trova)))].filter((n) => n !== meno);
@@ -98,6 +93,7 @@ export function risolvi(s: StatoCircuito): Risultato {
       if (a !== b) aggiungi(a, b, 1 / r);
     }
   }
+  s.fili.forEach(([a, b]) => a !== b && aggiungi(a, b, 1 / R_FILO));
   // 3. pila come generatore di Norton
   aggiungi(piu, meno, 1 / R_INTERNA);
   const ip = indice.get(piu);
@@ -108,7 +104,7 @@ export function risolvi(s: StatoCircuito): Risultato {
 
   const tensionePila = piu === meno ? 0 : V(piu);
   const correntePila = (TENSIONE - tensionePila) / R_INTERNA;
-  const r: Risultato = { ...vuoto, tensionePila, correntePila, cortocircuito: correntePila > 2.5 };
+  const r: Risultato = { ...vuoto, tensionePila, correntePila, cortocircuito: correntePila > 2.5, correntiFili: s.fili.map(([a, b]) => (a === b ? 0 : (V(a) - V(b)) / R_FILO)) };
   for (const res of resistenze) {
     const dv = V(res.a) - V(res.b);
     const corrente = dv / res.r;

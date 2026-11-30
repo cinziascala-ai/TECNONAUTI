@@ -6,6 +6,7 @@ import { T, fmt } from '../config';
 import type { PropsAttivita } from './registro';
 import { reagisci } from '../avatar2/reazioni';
 import { Icona } from '../componenti/Icone';
+import { VascaFisica } from './VascaFisica';
 
 type Materiale = AttivitaDi<'laboratorio-materiali'>['materiali'][number];
 type Prova = 'galleggia' | 'conduce' | 'magnetico';
@@ -26,19 +27,7 @@ function Campione({ m, x, y, s = 1 }: { m: Materiale; x: number; y: number; s?: 
 
 function Animazione({ prova, m, fatta }: { prova: Prova; m: Materiale; fatta: boolean }) {
   const r = m[prova];
-  if (prova === 'galleggia') {
-    const y = !fatta ? 30 : r ? 98 : 168;
-    return (
-      <svg viewBox="0 0 240 200" className="lab-svg" aria-hidden="true">
-        <rect x="30" y="80" width="180" height="110" fill="#bcd9e4" opacity="0.8" />
-        <path d="M30 80 Q60 74 90 80 T150 80 T210 80" fill="none" stroke="#3f6690" strokeWidth="2" />
-        <path d="M30 20 V190 H210 V20" fill="none" stroke="#3b2f2a" strokeWidth="4" strokeLinejoin="round" />
-        <g className="lab-muovi" style={{ transform: `translateY(${y}px)` }}>
-          <Campione m={m} x={120} y={0} />
-        </g>
-      </svg>
-    );
-  }
+  if (prova === 'galleggia') return <VascaFisica key={m.id} galleggia={r} colore={m.colore ?? '#c9a77d'} lascia={fatta} />;
   if (prova === 'conduce') {
     const accesa = fatta && r;
     return (

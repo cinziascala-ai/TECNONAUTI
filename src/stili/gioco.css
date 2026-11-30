@@ -283,3 +283,6 @@ html[data-stile] .timbri .timbro:hover { transform: rotate(0deg) scale(1.06) !im
 .timbro-pagina { position: relative; overflow: hidden; }
 .timbro-pagina .coriandoli { z-index: 0; }
 .timbro-pagina > *:not(.coriandoli) { position: relative; z-index: 1; }
+
+/* circuito: legenda degli elettroni */
+.filo-attivo path:nth-child(3) { filter: brightness(1.15); }

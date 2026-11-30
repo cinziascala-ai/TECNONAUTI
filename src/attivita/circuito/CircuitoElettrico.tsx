@@ -3,6 +3,7 @@ import { useEffect, useMemo, useState } from 'react';
 import type { AttivitaDi } from '../../contenuti/schemi';
 import { T, fmt } from '../../config';
 import type { PropsAttivita } from '../registro';
+import { movimentoRidotto } from '../../stato/qualita';
 import { Icona } from '../../componenti/Icone';
 import { reagisci } from '../../avatar2/reazioni';
 import { ACCESA, risolvi, terminali, verificaSfida, type Componente } from './risolvi';
@@ -37,9 +38,10 @@ function Lampadina({ luce }: { luce: number }) {
   const accesa = luce > ACCESA;
   return (
     <g>
-      {accesa && <circle r={30 + luce * 26} fill="#ffe27a" opacity={0.25 + luce * 0.35} />}
+      {accesa && <circle cy={-12} r={34 + luce * 40} fill="url(#bagliore-lampadina)" opacity={0.4 + luce * 0.6} />}
       <path d="M-14 14 Q-26 -2 -18 -18 Q-8 -34 0 -34 Q8 -34 18 -18 Q26 -2 14 14 Z" fill={accesa ? `rgb(255, ${226 - (1 - luce) * 40}, ${122 - (1 - luce) * 60})` : '#f3efe4'} stroke="#3b2f2a" strokeWidth="3" />
-      <path d="M-8 6 L-4 -12 L0 0 L4 -12 L8 6" fill="none" stroke={accesa ? '#c98d1e' : '#7a7a7a'} strokeWidth="2" />
+      <path d="M-8 6 L-4 -12 L0 0 L4 -12 L8 6" fill="none" stroke={accesa ? '#fff6d0' : '#7a7a7a'} strokeWidth={accesa ? 2.6 : 2} filter={accesa ? 'url(#filamento)' : undefined} />
+      <path d="M-10 -20 Q-14 -10 -10 0" fill="none" stroke="#fff" strokeWidth="2.5" opacity="0.6" strokeLinecap="round" />
       <rect x="-14" y="14" width="28" height="16" rx="3" fill="#9a9a9a" stroke="#3b2f2a" strokeWidth="2.5" />
       <path d="M-50 22 H-14 M14 22 H50" stroke="#3b2f2a" strokeWidth="3" />
     </g>
@@ -60,6 +62,7 @@ export default function CircuitoElettrico({ attivita, onCompletata, lim }: Props
   const materiali = attivita.materialiProva ?? [];
   const stato = { componenti, fili, chiusi, provaConduce: materiali[materiale]?.conduce ?? false };
   const r = risolvi(stato);
+  const ridotte = movimentoRidotto();
   const sfidaCorrente = sfida >= 0 ? attivita.sfide[sfida] : undefined;
 
   const coord = (t: string): [number, number] => {
@@ -140,15 +143,51 @@ export default function CircuitoElettrico({ attivita, onCompletata, lim }: Props
       {sfidaCorrente && <p className="sfida-testo leggibile"><strong>{sfidaCorrente.testo}</strong></p>}
       <div className="circuito-tavola">
         <svg viewBox="0 0 800 500" role="group" aria-label={T.attivita.circuito.istruzioni}>
-          <rect x="6" y="6" width="788" height="488" rx="20" fill="#f4ead6" stroke="#cdb998" strokeWidth="2" />
+          <defs>
+            <radialGradient id="bagliore-lampadina">
+              <stop offset="0" stopColor="#fffbe0" stopOpacity="0.95" />
+              <stop offset="0.35" stopColor="#ffe27a" stopOpacity="0.55" />
+              <stop offset="1" stopColor="#ffb340" stopOpacity="0" />
+            </radialGradient>
+            <filter id="filamento" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="1.6" result="b" />
+              <feMerge>
+                <feMergeNode in="b" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+            <filter id="filo-luce" x="-20%" y="-20%" width="140%" height="140%">
+              <feGaussianBlur stdDeviation="3" />
+            </filter>
+            <pattern id="legno-tavola" width="120" height="40" patternUnits="userSpaceOnUse">
+              <rect width="120" height="40" fill="#e9d6b0" />
+              <path d="M0 10 Q30 6 60 12 T120 10 M0 28 Q40 24 80 30 T120 27" fill="none" stroke="#d2b98a" strokeWidth="1.5" />
+            </pattern>
+          </defs>
+          <rect x="6" y="6" width="788" height="488" rx="20" fill="url(#legno-tavola)" stroke="#a88a5c" strokeWidth="3" />
           {/* fili */}
           {fili.map(([a, b], i) => {
             const [x1, y1] = coord(a), [x2, y2] = coord(b);
             const mx = (x1 + x2) / 2, my = (y1 + y2) / 2 + Math.min(60, Math.hypot(x2 - x1, y2 - y1) * 0.15);
+            const corrente = r.cortocircuito ? 0 : r.correntiFili[i] ?? 0;
+            const attivo = Math.abs(corrente) > 0.02;
+            const dPath = `M${x1} ${y1} Q ${mx} ${my} ${x2} ${y2}`;
+            // gli elettroni vanno dal polo − al polo +: al contrario del verso convenzionale della corrente
+            const durata = Math.max(0.6, 3.2 - Math.abs(corrente) * 4);
             return (
-              <g key={`${a}-${b}`} className="filo" role="button" tabIndex={0} aria-label={`Filo da ${a} a ${b}: premi per toglierlo`} onClick={() => setFili(fili.filter((_, k) => k !== i))} onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && setFili(fili.filter((_, k) => k !== i))}>
+              <g key={`${a}-${b}`} className={`filo ${attivo ? 'filo-attivo' : ''}`} role="button" tabIndex={0} aria-label={`Filo da ${a} a ${b}: premi per toglierlo`} onClick={() => setFili(fili.filter((_, k) => k !== i))} onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && setFili(fili.filter((_, k) => k !== i))}>
                 <path d={`M${x1} ${y1} Q ${mx} ${my} ${x2} ${y2}`} fill="none" stroke="transparent" strokeWidth="22" />
-                <path d={`M${x1} ${y1} Q ${mx} ${my} ${x2} ${y2}`} fill="none" stroke={COLORI_FILI[i % COLORI_FILI.length]} strokeWidth="6" strokeLinecap="round" />
+                {attivo && <path d={dPath} fill="none" stroke="#ffd36b" strokeWidth="14" strokeLinecap="round" opacity="0.45" filter="url(#filo-luce)" />}
+                <path d={dPath} fill="none" stroke="#3b2f2a" strokeWidth="8" strokeLinecap="round" opacity="0.35" />
+                <path d={dPath} fill="none" stroke={COLORI_FILI[i % COLORI_FILI.length]} strokeWidth="6" strokeLinecap="round" />
+                <path d={dPath} fill="none" stroke="#fff" strokeWidth="1.6" strokeLinecap="round" opacity="0.35" transform="translate(-1 -1.5)" />
+                {attivo &&
+                  !ridotte &&
+                  [0, 1, 2, 3].map((k) => (
+                    <circle key={k} r="3.4" fill="#cfe8ff" stroke="#3f6690" strokeWidth="1">
+                      <animateMotion dur={`${durata}s`} repeatCount="indefinite" path={dPath} keyPoints={corrente > 0 ? '1;0' : '0;1'} keyTimes="0;1" calcMode="linear" begin={`${(-k * durata) / 4}s`} />
+                    </circle>
+                  ))}
               </g>
             );
           })}
