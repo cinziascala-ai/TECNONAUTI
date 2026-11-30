@@ -11,6 +11,8 @@ import { useProfilo, AVATAR_PREDEFINITO, type DatiAvatar } from '../stato/profil
 import { useImpostazioni } from '../stato/impostazioni';
 import { leggiElemento, ferma } from '../narrazione/narratore';
 import { Scena } from './Scena';
+import { stileAttivo } from '../stile/stile';
+import type { Espressione } from '../avatar2/corpo';
 import { disegnoOutfit } from '../avatar/outfit';
 import { tono } from '../avatar/forme';
 
@@ -20,10 +22,9 @@ function coloriGuida(outfit: string) {
   return { principale: tono(c.principale, -0.35), secondario: tono(c.secondario, -0.25), gambe: tono(c.gambe, -0.4), accento: c.accento };
 }
 
-export function FiguraGuida({ tappa, chiaveTappa }: { tappa: Tappa; chiaveTappa: string }) {
-  const g = tappa.guida;
-  if (!g) return null;
-  const aspetto: DatiAvatar = {
+function aspettoGuida(tappa: Tappa): DatiAvatar {
+  const g = tappa.guida!;
+  return {
     ...AVATAR_PREDEFINITO,
     nome: g.nome,
     pelle: g.aspetto?.pelle ?? '#e9c2a0',
@@ -33,6 +34,12 @@ export function FiguraGuida({ tappa, chiaveTappa }: { tappa: Tappa; chiaveTappa:
     taglio: g.aspetto?.taglio ?? 'pantaloni',
     occhiForma: 'mandorla',
   };
+}
+
+export function FiguraGuida({ tappa, chiaveTappa, busto, espressione }: { tappa: Tappa; chiaveTappa: string; busto?: boolean; espressione?: Espressione }) {
+  const g = tappa.guida;
+  if (!g) return null;
+  const aspetto = aspettoGuida(tappa);
   const nomeFile = g.immagine ?? `guida-${g.nome.split(' ').pop()!.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')}.png`;
   return (
     <Illustrazione
@@ -40,7 +47,7 @@ export function FiguraGuida({ tappa, chiaveTappa }: { tappa: Tappa; chiaveTappa:
       alt={g.nome}
       className="figura-guida-img"
       scontorna
-      segnaposto={<Avatar avatar={aspetto} outfit={tappa.outfit} accessori={[]} titolo={g.nome} className="figura-guida-svg" coloriOutfit={coloriGuida(tappa.outfit)} barba={g.aspetto?.barba} />}
+      segnaposto={<Avatar avatar={aspetto} outfit={tappa.outfit} accessori={[]} titolo={g.nome} className="figura-guida-svg" coloriOutfit={coloriGuida(tappa.outfit)} barba={g.aspetto?.barba} adulto busto={busto} espressione={espressione} />}
     />
   );
 }
@@ -54,6 +61,9 @@ export function Arrivo({ tappa, chiaveTappa, onFine }: { tappa: Tappa; chiaveTap
   const b = battute[i];
   const nomeAvatar = avatar.nome || T.arrivo.tu;
   const audio = primoAudio(chiaveTappa, [`dialogo-${i + 1}`]);
+  // espressioni automatiche: una domanda stupisce, l'ultima battuta fa sorridere di gioia
+  const esprAvatar: Espressione = b.chi === 'avatar' && b.testo.trim().endsWith('?') ? 'stupore' : i === battute.length - 1 ? 'gioia' : 'sorriso';
+  const esprGuida: Espressione = b.chi === 'guida' ? 'sorriso' : 'neutro';
   const chi = b.chi === 'guida' ? (tappa.guida?.nome ?? T.arrivo.narratore) : b.chi === 'avatar' ? nomeAvatar : T.arrivo.narratore;
 
   useEffect(() => {
@@ -65,11 +75,11 @@ export function Arrivo({ tappa, chiaveTappa, onFine }: { tappa: Tappa; chiaveTap
     <div className="arrivo">
       <Scena tappa={tappa} chiaveTappa={chiaveTappa}>
         <div className={`scena-personaggio scena-avatar ${b.chi === 'avatar' ? 'parla' : ''}`}>
-          <Avatar avatar={avatar} outfit={tappa.outfit} />
+          <Avatar avatar={avatar} outfit={tappa.outfit} espressione={esprAvatar} />
         </div>
         {tappa.guida && (
           <div className={`scena-personaggio scena-guida ${b.chi === 'guida' ? 'parla' : ''}`}>
-            <FiguraGuida tappa={tappa} chiaveTappa={chiaveTappa} />
+            <FiguraGuida tappa={tappa} chiaveTappa={chiaveTappa} espressione={esprGuida} />
           </div>
         )}
         <div className="scena-cartiglio">
@@ -78,6 +88,12 @@ export function Arrivo({ tappa, chiaveTappa, onFine }: { tappa: Tappa; chiaveTap
         </div>
       </Scena>
 
+      <div className={stileAttivo ? 'fumetto-con-ritratti' : undefined}>
+      {stileAttivo && (
+        <div className={`ritratto ritratto-avatar ${b.chi === 'avatar' ? 'parla' : ''}`} aria-hidden="true">
+          <Avatar avatar={avatar} outfit={tappa.outfit} busto espressione={esprAvatar} />
+        </div>
+      )}
       <div className={`fumetto scheda fumetto-${b.chi}`} aria-live="polite">
         <div className="riga-spazio">
           <span className="fumetto-chi">{chi}</span>
@@ -98,7 +114,7 @@ export function Arrivo({ tappa, chiaveTappa, onFine }: { tappa: Tappa; chiaveTap
             )}
           </div>
           {i < battute.length - 1 ? (
-            <button type="button" className="pulsante pulsante-primario" onClick={() => setI(i + 1)} autoFocus>
+            <button type="button" className="pulsante pulsante-primario" onClick={() => setI(i + 1)} ref={(el) => { if (el && i > 0) el.focus({ preventScroll: true }); }}>
               {T.arrivo.avanti} <Icona nome="destra" />
             </button>
           ) : (
@@ -107,6 +123,12 @@ export function Arrivo({ tappa, chiaveTappa, onFine }: { tappa: Tappa; chiaveTap
             </button>
           )}
         </div>
+      </div>
+      {stileAttivo && tappa.guida && (
+        <div className={`ritratto ritratto-guida ${b.chi === 'guida' ? 'parla' : ''}`} aria-hidden="true">
+          <FiguraGuida tappa={tappa} chiaveTappa={chiaveTappa} busto espressione={esprGuida} />
+        </div>
+      )}
       </div>
       {tappa.guida && <p className="nota-ricostruzione piccolo tenue">{tappa.guida.storico ? T.arrivo.notaRicostruzione : T.arrivo.notaInventato}</p>}
     </div>

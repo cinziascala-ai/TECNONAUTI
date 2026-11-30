@@ -3,6 +3,8 @@ import type { ReactNode } from 'react';
 import type { Tappa } from '../contenuti/schemi';
 import { immagineTappa } from '../contenuti/media';
 import { Illustrazione } from '../componenti/Illustrazione';
+import { stileAttivo } from '../stile/stile';
+import { ScenaMurano } from '../scene/ScenaStrati';
 
 function Cielo({ da, a }: { da: string; a: string }) {
   return (
@@ -157,6 +159,14 @@ export function ScenaDiRiserva({ simbolo }: { simbolo: string }) {
 
 /** Contenitore della scena (16:9) con livelli sopra (personaggi, punti da esplorare). */
 export function Scena({ tappa, chiaveTappa, children, alt }: { tappa: Tappa; chiaveTappa: string; children?: ReactNode; alt?: string }) {
+  const descrizione = alt ?? `${tappa.luogo.nome}, ${tappa.epoca.etichetta}`;
+  // stile da gioco (Fase 2): scena dipinta a livelli, finché non c'è uno sfondo.png
+  if (stileAttivo && tappa.timbro.simbolo === 'vetro' && !immagineTappa(chiaveTappa, 'sfondo.png'))
+    return (
+      <ScenaMurano stile={stileAttivo} alt={descrizione}>
+        {children}
+      </ScenaMurano>
+    );
   return (
     <div className="scena">
       <div className="scena-sfondo">
