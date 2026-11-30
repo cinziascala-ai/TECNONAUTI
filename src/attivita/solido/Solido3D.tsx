@@ -17,6 +17,9 @@ const S = T.attivita.solido;
 const POSIZIONE: V3 = [-2.9, 0.7, 2.9];
 const LATO = 6;
 const ALTO = 4.6;
+// matita 2H: linee di costruzione e di proiezione sottili, chiare e continue
+const MATITA_2H = { colore: '#a3a9b1', spessore: 0.7 };
+
 const COLORI = { pv: 0x9dbad6, po: 0xe7c98b, pl: 0xe3aaa2, inchiostro: 0x3b2f2a, solido: 0xeadbbd };
 
 function webglDisponibile(): boolean {
@@ -74,9 +77,9 @@ function Foglio({ v, raggi }: { v: Viste; raggi: boolean }) {
       <rect x={0} y={-H} width={W} height={H} fill="#f6dccd" opacity="0.6" />
       <line x1={-W} y1={0} x2={W} y2={0} stroke="#3b2f2a" strokeWidth="1.5" />
       <line x1={0} y1={-H} x2={0} y2={W} stroke="#3b2f2a" strokeWidth="1.5" />
-      <line x1={0} y1={0} x2={W} y2={W} stroke="#8a7a70" strokeWidth="1" strokeDasharray="3 4" />
+      <line x1={0} y1={0} x2={W} y2={W} stroke={MATITA_2H.colore} strokeWidth={MATITA_2H.spessore} />
       {raggi && v.pochiVertici && (
-        <g stroke="#b5532d" strokeWidth="0.8" strokeDasharray="2 4" opacity="0.7">
+        <g stroke={MATITA_2H.colore} strokeWidth={MATITA_2H.spessore}>
           {v.vertici.map((p, i) => (
             <g key={i}>
               <line x1={p[0] * k} y1={-p[1] * k} x2={p[0] * k} y2={p[2] * k} />
@@ -300,7 +303,7 @@ export default function Solido3D({ attivita, onCompletata, lim }: PropsAttivita<
         if (opz.raggi && v.pochiVertici) {
           const r: number[] = [];
           v.vertici.forEach((p) => r.push(...p, p[0], p[1], 0, ...p, p[0], 0, p[2], ...p, 0, p[1], p[2]));
-          lineeRaggi.add(segmenti(r, true, 0xb5532d));
+          lineeRaggi.add(segmenti(r, false, 0xa3a9b1));
         }
       },
       ribalta: (n) => {

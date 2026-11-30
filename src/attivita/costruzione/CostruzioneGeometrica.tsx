@@ -18,11 +18,11 @@ function Griglia() {
   return (
     <g aria-hidden="true">
       <defs>
-        {/* segno di grafite: tratto leggermente irregolare e granuloso */}
-        <filter id="grafite" x="-2%" y="-2%" width="104%" height="104%">
+        {/* segno di grafite: tratto appena irregolare ma sempre continuo */}
+        {/* filterUnits in coordinate del foglio: altrimenti le linee orizzontali o verticali (altezza zero) sparirebbero */}
+        <filter id="grafite" filterUnits="userSpaceOnUse" x="0" y="0" width="600" height="450">
           <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="5" result="grana" />
-          <feDisplacementMap in="SourceGraphic" in2="grana" scale="1.6" result="mossa" />
-          <feComposite in="mossa" in2="grana" operator="arithmetic" k1="0" k2="1" k3="-0.25" k4="0.08" />
+          <feDisplacementMap in="SourceGraphic" in2="grana" scale="0.8" />
         </filter>
         <pattern id="carta-disegno" width="50" height="50" patternUnits="userSpaceOnUse">
           <rect width="50" height="50" fill="#fffdf8" />
@@ -37,7 +37,8 @@ function Griglia() {
 function Disegno({ o, nuovo, evidenzia, ritardo = 0 }: { o: Oggetto; nuovo?: boolean; evidenzia?: boolean; ritardo?: number }) {
   const stile = nuovo ? { animationDelay: `${ritardo}s` } : undefined;
   if (o.tipo === 'cerchio') {
-    return <circle cx={o.c.x} cy={o.c.y} r={o.r} fill="none" stroke="#6f747c" strokeWidth="1.5" filter="url(#grafite)" className={nuovo ? 'traccia' : ''} style={stile} pathLength={1} strokeDasharray={nuovo ? 1 : undefined} />;
+    // linea di costruzione: matita 2H, sottile, chiara e continua
+    return <circle cx={o.c.x} cy={o.c.y} r={o.r} fill="none" stroke="#a3a9b1" strokeWidth="0.9" className={nuovo ? 'traccia' : ''} style={stile} pathLength={1} strokeDasharray={nuovo ? 1 : undefined} />;
   }
   return (
     <line

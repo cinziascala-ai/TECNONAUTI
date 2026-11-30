@@ -301,7 +301,7 @@ html[data-stile] .timbri .timbro:hover { transform: rotate(0deg) scale(1.06) !im
 /* ---------- Ingrandimento dei disegni ---------- */
 .zoompan { position: relative; overflow: hidden; touch-action: pan-x pan-y; border-radius: 12px; max-width: 100%; }
 .zoompan-interno { transform-origin: 0 0; will-change: transform; }
-.zoompan-comandi { position: absolute; right: 0.4rem; top: 0.4rem; display: flex; gap: 0.3rem; z-index: 2; opacity: 0.85; }
+.zoompan-comandi { position: absolute; right: 0.4rem; bottom: 0.4rem; display: flex; gap: 0.3rem; z-index: 2; opacity: 0.85; }
 .zoompan-comandi .pulsante { min-height: 2.75rem; }
 
 /* ---------- Aree da toccare di almeno 44 × 44 px ---------- */
