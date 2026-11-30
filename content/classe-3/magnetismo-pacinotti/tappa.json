@@ -1,0 +1,102 @@
+// Tappa: Magnetismo, elettromagnetismo e motori – Antonio Pacinotti, Pisa, 1860 (classe terza, teoria)
+{
+  "id": "magnetismo-pacinotti",
+  "titolo": "Magnetismo e motori elettrici",
+  "sottotitolo": "Dalla calamita alla dinamo",
+  "descrizione": "A Pisa, con Antonio Pacinotti e la sua «macchinetta», scopri le calamite, il legame tra elettricità e magnetismo, come gira un motore elettrico e come una dinamo produce corrente.",
+  "classe": 3,
+  "area": "teoria",
+  "ordine": 30,
+  "luogo": { "nome": "Università di Pisa", "citta": "Pisa", "paese": "Italia", "lat": 43.7166, "lon": 10.3994 },
+  "epoca": { "etichetta": "Metà dell'Ottocento, 1860", "anno": 1860 },
+  "outfit": "ottocento",
+  "guida": {
+    "nome": "Antonio Pacinotti",
+    "ruolo": "Fisico, inventore della dinamo ad anello",
+    "immagine": "guida-pacinotti.png",
+    "storico": true,
+    "aspetto": { "pelle": "#efc6a4", "capelliForma": "corti", "capelliColore": "#3a2a20" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Pisa, intorno al 1860. Nel gabinetto di fisica dell'università un giovane studente fa girare una strana ruota di ferro avvolta di fili di rame, tra due grosse calamite." },
+      { "chi": "guida", "testo": "Benvenuto, {nome}! Sono Antonio Pacinotti. Guarda la mia macchinetta: se collego la pila, l'anello gira da solo. Se invece lo faccio girare io con la manovella, produce corrente!" },
+      { "chi": "avatar", "testo": "La stessa macchina fa due cose opposte? Come è possibile?" },
+      { "chi": "guida", "testo": "Perché elettricità e magnetismo sono due facce della stessa medaglia. Una corrente crea una calamita, e una calamita che si muove crea una corrente. Vieni, cominciamo dalle calamite." },
+      { "chi": "narratore", "testo": "Esplora il laboratorio: tocca i punti luminosi per scoprire i segreti del magnetismo." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 20, "y": 64, "etichetta": "La calamita e la limatura di ferro", "sezione": "le-calamite" },
+    { "x": 40, "y": 46, "etichetta": "La bussola sul tavolo", "sezione": "il-campo-magnetico-terrestre" },
+    { "x": 62, "y": 58, "etichetta": "La macchinetta di Pacinotti", "sezione": "pacinotti-e-la-dinamo" },
+    { "x": 84, "y": 42, "etichetta": "La bobina di filo", "sezione": "l-elettromagnete" }
+  ],
+  "attivita": [
+    {
+      "tipo": "laboratorio-materiali",
+      "ruolo": "esperimento",
+      "titolo": "Che cosa attira la calamita?",
+      "consegna": "Avvicina la calamita a ogni oggetto e prova anche se conduce l'elettricità. Prima fai la tua previsione! Scoprirai che non tutti i metalli sono magnetici.",
+      "prove": ["magnetico", "conduce"],
+      "materiali": [
+        { "id": "chiodo", "nome": "Chiodo di ferro", "colore": "#8f9399", "galleggia": false, "conduce": true, "magnetico": true, "spiegazione": "Il ferro è ferromagnetico: la calamita lo attira con forza." },
+        { "id": "graffetta", "nome": "Graffetta d'acciaio", "colore": "#b9bec4", "galleggia": false, "conduce": true, "magnetico": true, "spiegazione": "L'acciaio contiene ferro: è attratto dalla calamita. Strofinata sulla calamita, la graffetta diventa a sua volta una piccola calamita." },
+        { "id": "alluminio", "nome": "Lattina di alluminio", "colore": "#c4c9cf", "galleggia": false, "conduce": true, "magnetico": false, "spiegazione": "L'alluminio è un ottimo conduttore, ma non è magnetico." },
+        { "id": "rame", "nome": "Filo di rame", "colore": "#c8743b", "galleggia": false, "conduce": true, "magnetico": false, "spiegazione": "Il rame non è attratto dalla calamita, ma è il metallo delle bobine degli elettromagneti e dei motori." },
+        { "id": "centesimo", "nome": "Moneta da 1 centesimo", "colore": "#b8733f", "galleggia": false, "conduce": true, "magnetico": true, "spiegazione": "Sembra di rame, ma dentro è di acciaio: per questo la calamita la attira." },
+        { "id": "legno", "nome": "Righello di legno", "colore": "#e0c08a", "galleggia": true, "conduce": false, "magnetico": false, "spiegazione": "Il legno è un isolante e non è magnetico." },
+        { "id": "plastica", "nome": "Tappo di plastica", "colore": "#5b9bc0", "galleggia": true, "conduce": false, "magnetico": false, "spiegazione": "La plastica è isolante e la calamita non la attira." }
+      ]
+    },
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Che cosa c'è dentro?",
+      "consegna": "In ognuno di questi oggetti lavora il magnetismo. Indica se dentro c'è soprattutto un motore elettrico, un elettromagnete o un generatore di corrente.",
+      "categorie": [
+        { "id": "motore", "nome": "Motore elettrico", "colore": "blu", "descrizione": "trasforma l'energia elettrica in movimento" },
+        { "id": "elettromagnete", "nome": "Elettromagnete", "colore": "rosso", "descrizione": "una calamita che si accende e si spegne" },
+        { "id": "generatore", "nome": "Generatore", "colore": "verde", "descrizione": "trasforma il movimento in energia elettrica" }
+      ],
+      "oggetti": [
+        { "nome": "Frullatore", "icona": "🥤", "categoria": "motore" },
+        { "nome": "Ventilatore", "icona": "🌀", "categoria": "motore" },
+        { "nome": "Automobile elettrica", "icona": "🚗", "categoria": "motore", "spiegazione": "Quando frena, il motore funziona al contrario come generatore e ricarica la batteria." },
+        { "nome": "Lavatrice", "icona": "🧺", "categoria": "motore" },
+        { "nome": "Gru per i rottami di ferro", "icona": "🏗️", "categoria": "elettromagnete", "spiegazione": "Un grande elettromagnete solleva i rottami; spegnendo la corrente li lascia cadere." },
+        { "nome": "Campanello", "icona": "🔔", "categoria": "elettromagnete" },
+        { "nome": "Serratura elettrica del portone", "icona": "🚪", "categoria": "elettromagnete" },
+        { "nome": "Dinamo della bicicletta", "icona": "🚲", "categoria": "generatore", "spiegazione": "La ruota fa girare una calamita vicino a una bobina: nasce la corrente che accende il fanale." },
+        { "nome": "Pala eolica", "icona": "💨", "categoria": "generatore" },
+        { "nome": "Centrale idroelettrica", "icona": "💧", "categoria": "generatore", "spiegazione": "L'acqua fa girare la turbina, che fa girare l'alternatore." }
+      ]
+    }
+  ],
+  "curiosita": [
+    "La **Terra** è una gigantesca calamita: l'ago della bussola si orienta verso il polo nord magnetico, che però non coincide con il polo nord geografico e si sposta un po' ogni anno.",
+    "Pacinotti costruì la sua macchinetta da studente, intorno al 1860, ma pubblicò la descrizione solo nel 1865. Pochi anni dopo il belga Zénobe Gramme ne costruì una simile e la vendette in tutto il mondo.",
+    "Le **aurore polari** nascono quando particelle che arrivano dal Sole vengono guidate dal campo magnetico terrestre verso i poli e fanno brillare l'aria."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "Il **campo magnetico terrestre** nasce dai movimenti del ferro fuso nel nucleo esterno della Terra e ci protegge dal vento solare." },
+    { "materia": "storia", "testo": "La **bussola**, usata in Cina e poi in Europa dal Medioevo, permise ai navigatori di orientarsi anche senza vedere il Sole o le stelle." },
+    { "materia": "geografia", "testo": "Sulle carte il **nord geografico** e il **nord magnetico** non coincidono: per usare la bussola con precisione bisogna correggere la differenza, chiamata declinazione." },
+    { "materia": "educazione-civica", "testo": "Agenda 2030, obiettivo 7: i motori elettrici, alimentati da fonti rinnovabili, aiutano a ridurre l'inquinamento delle città." },
+    { "materia": "musica", "testo": "Nelle chitarre elettriche i **pick-up** sono piccole calamite avvolte da una bobina: le corde di metallo che vibrano creano una corrente che diventa suono nell'amplificatore." }
+  ],
+  "glossario": [
+    { "it": "calamita", "en": "magnet" },
+    { "it": "polo nord / polo sud", "en": "north pole / south pole" },
+    { "it": "campo magnetico", "en": "magnetic field" },
+    { "it": "bussola", "en": "compass" },
+    { "it": "elettromagnete", "en": "electromagnet" },
+    { "it": "bobina", "en": "coil" },
+    { "it": "motore elettrico", "en": "electric motor" },
+    { "it": "generatore", "en": "generator" },
+    { "it": "induzione elettromagnetica", "en": "electromagnetic induction", "definizione": "nascita di una corrente in un circuito quando cambia il campo magnetico che lo attraversa" },
+    { "it": "attrarre / respingere", "en": "to attract / to repel" }
+  ],
+  "timbro": { "simbolo": "calamita" }
+}

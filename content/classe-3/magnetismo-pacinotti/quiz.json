@@ -1,0 +1,83 @@
+// Prova finale: Magnetismo e motori elettrici
+{
+  "titolo": "Prova finale: magnetismo e motori elettrici",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "vero-falso",
+      "domanda": "Due poli nord di due calamite si attraggono.",
+      "corretta": false,
+      "spiegazione": "Poli uguali si respingono, poli opposti si attraggono."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quali di questi metalli sono attratti dalla calamita?",
+      "opzioni": ["Ferro, nichel e cobalto", "Rame, alluminio e oro", "Solo l'alluminio", "Tutti i metalli"],
+      "corretta": 0
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa succede se tagli a metà una calamita?",
+      "opzioni": [
+        "Ottieni un polo nord e un polo sud separati",
+        "Ottieni due calamite più piccole, ognuna con due poli",
+        "La calamita perde il magnetismo",
+        "Diventa un elettromagnete"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni scienziato alla sua scoperta.",
+      "coppie": [
+        { "sinistra": "Ørsted (1820)", "destra": "Una corrente crea un campo magnetico" },
+        { "sinistra": "Faraday (1831)", "destra": "Un campo magnetico che cambia crea una corrente" },
+        { "sinistra": "Pacinotti (1860)", "destra": "Una macchina che è insieme motore e dinamo" }
+      ]
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Un elettromagnete è una [[bobina]] di filo avvolta intorno a un nucleo di [[ferro]]: diventa una calamita solo quando passa la corrente.",
+      "banca": true,
+      "distrattori": ["plastica", "pila", "legno"]
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni macchina alla trasformazione di energia.",
+      "coppie": [
+        { "sinistra": "Motore elettrico", "destra": "Da energia elettrica a movimento" },
+        { "sinistra": "Generatore", "destra": "Da movimento a energia elettrica" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Come si chiama la parte del motore elettrico che gira?",
+      "opzioni": ["Statore", "Rotore", "Spazzola", "Bussola"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "L'ago della bussola è una piccola calamita.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Come si può aumentare la forza di un elettromagnete?",
+      "opzioni": [
+        "Usando un nucleo di plastica",
+        "Aumentando la corrente e il numero di spire",
+        "Togliendo il nucleo di ferro",
+        "Usando un filo più corto"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa fa girare l'alternatore in una centrale elettrica?",
+      "opzioni": ["Una calamita fissa", "La turbina, mossa da vapore, acqua o vento", "Una pila", "Il campo magnetico terrestre"],
+      "corretta": 1
+    }
+  ]
+}
