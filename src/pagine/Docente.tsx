@@ -85,16 +85,6 @@ export default function Docente() {
         </div>
       </section>
 
-      <section className="scheda riga-spazio">
-        <div>
-          <h2>Nuova grafica (Fase 2)</h2>
-          <p className="tenue piccolo">Confronta le due proposte di stile prima di sceglierne una.</p>
-        </div>
-        <Link className="pulsante pulsante-primario" to="/anteprima-stili">
-          Apri l'anteprima degli stili
-        </Link>
-      </section>
-
       <section className="scheda">
         <h2>{T.docente.tappe}</h2>
         <p className="piccolo tenue">{T.docente.visibilitaComeCambiare}</p>

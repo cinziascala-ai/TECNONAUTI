@@ -178,14 +178,6 @@ html[data-stile] .editor-anteprima .avatar-grande { filter: drop-shadow(0 18px 1
 html[data-stile] .editor-anteprima::after { content: ''; position: absolute; left: 18%; right: 18%; top: 63%; height: 1.6rem; border-radius: 50%; background: radial-gradient(ellipse, rgba(0, 0, 0, 0.35), transparent 70%); pointer-events: none; }
 html[data-stile] .editor-anteprima > * { position: relative; z-index: 1; }
 
-/* ---------- Pagina di anteprima ---------- */
-.anteprima-colonne { display: grid; gap: 1rem; margin-top: 1rem; }
-@media (min-width: 1000px) { .anteprima-colonne { grid-template-columns: 1fr 1fr; } }
-@media (min-width: 640px) { .anteprima-colonne.stretto { grid-template-columns: 1fr 1fr; } .anteprima-colonne.stretto .anteprima-cornice { max-width: 375px; margin: 0 auto; } }
-.anteprima-colonna h2 { margin: 0; font-size: 1.25rem; }
-.anteprima-cornice { position: relative; width: 100%; overflow: hidden; border-radius: 12px; border: 1px solid var(--bordo); background: #000; }
-.anteprima-cornice iframe { border: 0; transform-origin: 0 0; position: absolute; top: 0; left: 0; }
-
 /* ---------- LIM: tutto più visibile ---------- */
 html[data-stile].lim .punto-cerchio { width: 3.4rem; height: 3.4rem; }
 html[data-stile].lim .scena-cartiglio { font-size: 1.6rem; }

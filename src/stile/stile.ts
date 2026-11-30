@@ -1,5 +1,5 @@
-// Stile grafico "da gioco" (Fase 2). Per ora è in prova: si attiva con ?stile=A oppure ?stile=B
-// nell'indirizzo (lo usa la pagina "Anteprima stili"). Senza parametro l'app resta com'è.
+// Stile grafico "da gioco" (Fase 2). Lo stile scelto è A (semi-realistico caldo).
+// La variante cinematografica B resta disponibile per prova aggiungendo ?stile=B all'indirizzo.
 
 export type IdStile = 'A' | 'B';
 
@@ -12,11 +12,11 @@ function leggiDallIndirizzo(): IdStile | null {
   }
 }
 
-export const stileAttivo: IdStile | null = typeof window !== 'undefined' ? leggiDallIndirizzo() : null;
+export const stileAttivo: IdStile = (typeof window !== 'undefined' ? leggiDallIndirizzo() : null) ?? 'A';
 
-if (stileAttivo && typeof document !== 'undefined') document.documentElement.dataset.stile = stileAttivo;
+if (typeof document !== 'undefined') document.documentElement.dataset.stile = stileAttivo;
 
-export function useStile(): IdStile | null {
+export function useStile(): IdStile {
   return stileAttivo;
 }
 
