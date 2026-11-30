@@ -1,0 +1,94 @@
+// Tappa: Il legno – Arsenale di Venezia e boschi del Cadore, Cinquecento (classe prima, teoria)
+{
+  "id": "legno-arsenale",
+  "titolo": "Il legno",
+  "sottotitolo": "Dal bosco alla nave",
+  "descrizione": "All'Arsenale di Venezia segui il viaggio dei tronchi dai boschi del Cadore fino alle galee: com'è fatto un albero, come si lavora il legno e che cosa se ne ricava.",
+  "classe": 1,
+  "area": "teoria",
+  "ordine": 40,
+  "luogo": { "nome": "Arsenale di Venezia", "citta": "Venezia", "paese": "Italia", "lat": 45.435, "lon": 12.353 },
+  "epoca": { "etichetta": "Rinascimento, metà del Cinquecento", "anno": 1550 },
+  "outfit": "rinascimento",
+  "guida": {
+    "nome": "Mastro Zuane",
+    "ruolo": "Maestro d'ascia dell'Arsenale",
+    "immagine": "guida-zuane.png",
+    "storico": false,
+    "aspetto": { "pelle": "#d9a47c", "capelliForma": "ricci", "capelliColore": "#3b2a1e", "barba": true }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Venezia, metà del Cinquecento. Dietro le alte mura dell'Arsenale risuonano martelli, seghe e asce: migliaia di operai, gli «arsenalotti», costruiscono le navi della Serenissima." },
+      { "chi": "guida", "testo": "Ben arrivato, {nome}! Io sono Zuane, maestro d'ascia. Tutto quello che vedi qui è fatto di legno: le chiglie, le coste, i remi, gli alberi delle navi." },
+      { "chi": "avatar", "testo": "Ma a Venezia ci sono solo acqua e case! Da dove arriva tutto questo legno?" },
+      { "chi": "guida", "testo": "Dalle montagne del Cadore! I tronchi di abete e di larice scendono lungo il Piave legati in zattere, fino alla laguna. Per ogni nave scegliamo il legno giusto: vieni, ti insegno a riconoscerlo." },
+      { "chi": "narratore", "testo": "Esplora il cantiere: tocca i punti luminosi per scoprire i segreti del legno." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 18, "y": 66, "etichetta": "Un tronco tagliato", "sezione": "com-e-fatto-un-tronco" },
+    { "x": 40, "y": 48, "etichetta": "La galea in costruzione", "sezione": "l-arsenale-di-venezia" },
+    { "x": 62, "y": 70, "etichetta": "Le tavole a stagionare", "sezione": "dal-bosco-alla-segheria" },
+    { "x": 84, "y": 44, "etichetta": "Le zattere dal Piave", "sezione": "i-boschi-della-serenissima" }
+  ],
+  "attivita": [
+    {
+      "tipo": "laboratorio-materiali",
+      "ruolo": "esperimento",
+      "titolo": "Il legno alla prova",
+      "consegna": "Metti alla prova diversi legni e confrontali con il ferro. Per ogni prova fai prima una previsione: galleggia? Conduce l'elettricità? È attratto dalla calamita? Attenzione: un legno ti farà una sorpresa!",
+      "prove": ["galleggia", "conduce", "magnetico"],
+      "materiali": [
+        { "id": "abete", "nome": "Abete", "colore": "#e8cf9f", "galleggia": true, "conduce": false, "magnetico": false, "spiegazione": "L'abete è un legno tenero e leggero, pieno di minuscole cavità piene d'aria: galleggia benissimo." },
+        { "id": "rovere", "nome": "Rovere", "colore": "#b88a57", "galleggia": true, "conduce": false, "magnetico": false, "spiegazione": "Il rovere è un legno duro e pesante, ma è comunque meno denso dell'acqua: galleggia, anche se resta più immerso." },
+        { "id": "ebano", "nome": "Ebano", "colore": "#2f2522", "galleggia": false, "conduce": false, "magnetico": false, "spiegazione": "Sorpresa! L'ebano è così denso che affonda. Non tutti i legni galleggiano." },
+        { "id": "compensato", "nome": "Compensato", "colore": "#d9b98a", "galleggia": true, "conduce": false, "magnetico": false, "spiegazione": "Il compensato è fatto di sottili fogli di legno incollati: galleggia e, come il legno, è un isolante." },
+        { "id": "chiodo", "nome": "Chiodo di ferro", "colore": "#8f9399", "galleggia": false, "conduce": true, "magnetico": true, "spiegazione": "Il ferro è un metallo: affonda, conduce l'elettricità ed è attratto dalla calamita. Nelle navi si usavano chiodi di ferro per unire le tavole." },
+        { "id": "sughero", "nome": "Tappo di sughero", "colore": "#c9a77d", "galleggia": true, "conduce": false, "magnetico": false, "spiegazione": "Il sughero è la corteccia della quercia da sughero: è leggerissimo e si usava per i galleggianti delle reti." }
+      ]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "gioco",
+      "titolo": "I derivati del legno",
+      "consegna": "Trova le coppie: ogni derivato del legno con la sua descrizione.",
+      "coppie": [
+        { "a": "Compensato", "b": "Fogli sottili di legno incollati con le venature incrociate" },
+        { "a": "Truciolare", "b": "Trucioli di legno mescolati con colla e pressati" },
+        { "a": "MDF", "b": "Fibre di legno pressate: un pannello liscio e uniforme" },
+        { "a": "Paniforte", "b": "Listelli di legno affiancati tra due fogli sottili" },
+        { "a": "Lamellare", "b": "Tavole incollate una sull'altra per fare travi grandissime" },
+        { "a": "Impiallacciatura", "b": "Foglio sottile di legno pregiato incollato su un legno comune" },
+        { "a": "Sughero", "b": "Corteccia della quercia da sughero" },
+        { "a": "Carta", "b": "Fibre di cellulosa ricavate dal legno" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Venezia è costruita su milioni di **pali di legno** piantati nel fango della laguna. Sott'acqua, senza ossigeno, il legno non marcisce: alcuni pali hanno più di mille anni.",
+    "Contando gli **anelli** di un tronco tagliato puoi scoprire quanti anni aveva l'albero: ogni anello chiaro e scuro corrisponde a un anno di crescita.",
+    "Si racconta che nel 1574, per la visita del re di Francia Enrico III, gli arsenalotti montarono e vararono una galea intera nel tempo di un banchetto."
+  ],
+  "ponti": [
+    { "materia": "storia", "testo": "Grazie all'Arsenale Venezia poteva costruire rapidamente navi da guerra e da commercio: era una delle prime «fabbriche» a catena della storia." },
+    { "materia": "scienze", "testo": "Gli alberi assorbono **anidride carbonica** e la trasformano in legno con la fotosintesi: un mobile di legno conserva il carbonio per tutta la sua vita." },
+    { "materia": "italiano", "testo": "Dante, nel canto XXI dell'Inferno, descrive l'Arsenale dei Veneziani d'inverno, con la pece che bolle per riparare le navi." },
+    { "materia": "geografia", "testo": "Il Cadore è una regione delle Dolomiti, in provincia di Belluno. Il fiume Piave lo collega alla pianura e alla laguna di Venezia." },
+    { "materia": "educazione-civica", "testo": "Agenda 2030, obiettivo 15 «Vita sulla terra»: per ogni albero tagliato in una foresta gestita bene, ne cresce uno nuovo. Il marchio FSC lo garantisce." }
+  ],
+  "glossario": [
+    { "it": "legno", "en": "wood" },
+    { "it": "albero", "en": "tree" },
+    { "it": "tronco", "en": "trunk" },
+    { "it": "corteccia", "en": "bark" },
+    { "it": "anello di accrescimento", "en": "growth ring" },
+    { "it": "tavola", "en": "plank / board" },
+    { "it": "segheria", "en": "sawmill" },
+    { "it": "compensato", "en": "plywood" },
+    { "it": "venatura", "en": "grain", "definizione": "il disegno delle fibre sulla superficie del legno" },
+    { "it": "cantiere navale", "en": "shipyard" }
+  ],
+  "timbro": { "simbolo": "legno" }
+}

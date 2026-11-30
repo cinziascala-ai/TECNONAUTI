@@ -1,0 +1,73 @@
+// Prova finale: Il legno
+{
+  "titolo": "Prova finale: il legno",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale sostanza tiene unite le fibre del legno e lo rende rigido?",
+      "opzioni": ["La lignina", "La silice", "La gelatina", "Il caolino"],
+      "corretta": 0
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni parte del tronco alla sua descrizione.",
+      "coppie": [
+        { "sinistra": "Corteccia", "destra": "Strato esterno che protegge l'albero" },
+        { "sinistra": "Cambio", "destra": "Strato che ogni anno produce legno nuovo" },
+        { "sinistra": "Alburno", "destra": "Legno giovane e chiaro dove scorre la linfa" },
+        { "sinistra": "Durame", "destra": "Legno vecchio, scuro e resistente, al centro" }
+      ]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Contando gli anelli di un tronco si può conoscere l'età dell'albero.",
+      "corretta": true,
+      "spiegazione": "Ogni anno il cambio produce un nuovo anello di accrescimento."
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine il viaggio del legno dal bosco alla falegnameria.",
+      "elementi": ["Abbattimento", "Sramatura e scortecciatura", "Trasporto in segheria", "Segagione in tavole", "Stagionatura"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di questi è un legno duro?",
+      "opzioni": ["Abete", "Pioppo", "Rovere", "Pino"],
+      "corretta": 2,
+      "spiegazione": "Abete, pioppo e pino sono legni teneri. Il rovere è una quercia dal legno duro e resistente."
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Il legno è [[igroscopico]]: assorbe e rilascia l'umidità dell'aria, e intanto si gonfia e si ritira. Per questo, prima di lavorarlo, va fatto [[stagionare]].",
+      "banca": true,
+      "distrattori": ["magnetico", "fondere", "trasparente"]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Tutti i legni galleggiano sull'acqua.",
+      "corretta": false,
+      "spiegazione": "Alcuni legni molto densi, come l'ebano, affondano."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Com'è fatto il compensato?",
+      "opzioni": ["Con trucioli e colla pressati", "Con fogli sottili di legno incollati con le venature incrociate", "Con la corteccia della quercia", "Con fibre di vetro"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Come arrivavano a Venezia i tronchi dei boschi del Cadore?",
+      "opzioni": ["Su carri trainati da buoi lungo la costa", "Legati in zattere lungo il fiume Piave", "A dorso di mulo attraverso le Alpi", "Su navi dal mare Adriatico"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché il legno è un materiale rinnovabile?",
+      "opzioni": ["Perché si può fondere e rifondere", "Perché un albero tagliato può essere sostituito da uno nuovo", "Perché non si consuma mai", "Perché si ricava dal petrolio"],
+      "corretta": 1
+    }
+  ]
+}
