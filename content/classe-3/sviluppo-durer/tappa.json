@@ -1,0 +1,86 @@
+// Tappa: Lo sviluppo dei solidi – Albrecht Dürer, Norimberga, 1525 (classe terza, disegno)
+{
+  "id": "sviluppo-durer",
+  "titolo": "Lo sviluppo dei solidi",
+  "sottotitolo": "Aprire un solido come una scatola",
+  "descrizione": "Nella bottega di Albrecht Dürer, che per primo stampò gli sviluppi dei poliedri, scopri come si apre un solido sul piano e come si disegnano gli sviluppi di prismi, piramidi, cilindri e coni.",
+  "classe": 3,
+  "area": "disegno",
+  "ordine": 70,
+  "luogo": { "nome": "Norimberga", "paese": "Germania", "lat": 49.4521, "lon": 11.0767 },
+  "epoca": { "etichetta": "Rinascimento, 1525", "anno": 1525 },
+  "outfit": "rinascimento",
+  "guida": {
+    "nome": "Albrecht Dürer",
+    "ruolo": "Pittore, incisore e matematico",
+    "immagine": "guida-durer.png",
+    "storico": true,
+    "aspetto": { "pelle": "#efc6a4", "capelliForma": "lunghi", "capelliColore": "#8a5a2e", "barba": true }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Norimberga, in Germania, nel 1525. Nella bottega di un famoso pittore e incisore, i torchi stampano le pagine di un libro di geometria per artisti e artigiani." },
+      { "chi": "guida", "testo": "Willkommen, {nome}! Sono Albrecht Dürer. In questo libro insegno a misurare e costruire le figure con riga e compasso. Guarda questa pagina: è un cubo aperto." },
+      { "chi": "avatar", "testo": "Un cubo aperto? Sembra una croce fatta di quadrati!" },
+      { "chi": "guida", "testo": "Proprio così. Se lo ritagli e pieghi i quadrati lungo i lati, si richiude e torna un cubo. L'ho fatto anche con solidi più difficili: è il modo più semplice per capire come sono fatti. Prova anche tu!" },
+      { "chi": "narratore", "testo": "Esplora la bottega: tocca i punti luminosi per scoprire i segreti degli sviluppi." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 22, "y": 50, "etichetta": "Il libro di Dürer", "sezione": "albrecht-durer-e-gli-sviluppi" },
+    { "x": 44, "y": 66, "etichetta": "Il cubo di carta", "sezione": "lo-sviluppo-dei-poliedri" },
+    { "x": 66, "y": 44, "etichetta": "La botte e l'imbuto", "sezione": "lo-sviluppo-dei-solidi-di-rotazione" },
+    { "x": 84, "y": 66, "etichetta": "Le forbici e la colla", "sezione": "come-si-disegna-uno-sviluppo" }
+  ],
+  "attivita": [
+    {
+      "tipo": "sviluppo-solido",
+      "ruolo": "esperimento",
+      "titolo": "Apri il solido",
+      "consegna": "Scegli un solido e aprilo: guarda come le facce ruotano intorno agli spigoli fino a stendersi sul piano. Gira la vista, guarda lo sviluppo dall'alto, poi richiudilo. Prova almeno due solidi diversi.",
+      "solidi": ["cubo", "parallelepipedo", "prisma-triangolare", "prisma-esagonale", "piramide-quadrata", "casetta", "cilindro", "cono"]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "gioco",
+      "titolo": "Il memory degli sviluppi",
+      "consegna": "Trova le coppie: ogni solido con le figure del suo sviluppo, ogni parola con il suo significato.",
+      "coppie": [
+        { "a": "Cubo", "b": "Sei quadrati uguali" },
+        { "a": "Parallelepipedo", "b": "Tre coppie di rettangoli uguali" },
+        { "a": "Prisma triangolare", "b": "Due triangoli e tre rettangoli" },
+        { "a": "Piramide quadrata", "b": "Un quadrato e quattro triangoli isosceli" },
+        { "a": "Cilindro", "b": "Un rettangolo e due cerchi" },
+        { "a": "Cono", "b": "Un settore circolare e un cerchio" },
+        { "a": "Area laterale", "b": "Somma delle aree delle facce laterali" },
+        { "a": "Linguetta", "b": "Striscia in più da incollare per chiudere il modello" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Il cubo ha esattamente **11 sviluppi diversi**: prova a trovarli tutti con sei quadrati di carta!",
+    "Le scatole dei negozi nascono da un foglio di cartone tagliato da una **fustella**, una lama sagomata come lo sviluppo della scatola, con le linee di piega già segnate.",
+    "Il pallone da calcio classico è lo sviluppo «gonfiato» di un **icosaedro troncato**: 12 pentagoni e 20 esagoni cuciti insieme."
+  ],
+  "ponti": [
+    { "materia": "matematica", "testo": "Con lo sviluppo si calcola l'**area totale** di un solido: basta sommare le aree di tutte le figure piane che lo formano." },
+    { "materia": "arte", "testo": "Dürer è famoso per le sue incisioni, come **Melencolia I**, dove compare un misterioso solido con facce pentagonali e triangolari." },
+    { "materia": "storia", "testo": "Il libro di Dürer uscì nel **1525**, pochi anni dopo l'inizio della Riforma protestante: Norimberga era uno dei centri della stampa in Europa." },
+    { "materia": "scienze", "testo": "In natura molte forme si «piegano» da superfici piane: le foglie nei germogli e le ali degli insetti dentro il bozzolo sono ripiegate come origami." },
+    { "materia": "educazione-civica", "testo": "Progettare imballaggi con lo sviluppo giusto fa usare meno cartone e meno colla: è un piccolo aiuto all'ambiente." }
+  ],
+  "glossario": [
+    { "it": "sviluppo", "en": "net (of a solid)" },
+    { "it": "solido", "en": "solid" },
+    { "it": "poliedro", "en": "polyhedron" },
+    { "it": "faccia", "en": "face" },
+    { "it": "spigolo", "en": "edge" },
+    { "it": "piegare", "en": "to fold" },
+    { "it": "prisma", "en": "prism" },
+    { "it": "piramide", "en": "pyramid" },
+    { "it": "superficie laterale", "en": "lateral surface" },
+    { "it": "apotema", "en": "slant height (of a pyramid or cone)" }
+  ],
+  "timbro": { "simbolo": "sviluppo" }
+}
