@@ -1,0 +1,101 @@
+// Tappa: Le telecomunicazioni – Guglielmo Marconi, Villa Griffone, 1895 (classe terza, teoria)
+{
+  "id": "telecomunicazioni-marconi",
+  "titolo": "Le telecomunicazioni",
+  "sottotitolo": "Dal telegrafo a internet",
+  "descrizione": "A Villa Griffone, dove Guglielmo Marconi inviò il primo segnale radio oltre una collina, scopri come viaggiano le informazioni a distanza: onde, cavi, fibre ottiche, telefoni e internet.",
+  "classe": 3,
+  "area": "teoria",
+  "ordine": 50,
+  "luogo": { "nome": "Villa Griffone", "citta": "Sasso Marconi", "paese": "Italia", "lat": 44.4286, "lon": 11.2531 },
+  "epoca": { "etichetta": "Fine dell'Ottocento, 1895", "anno": 1895 },
+  "outfit": "ottocento",
+  "guida": {
+    "nome": "Guglielmo Marconi",
+    "ruolo": "Inventore della radio, premio Nobel 1909",
+    "immagine": "guida-marconi.png",
+    "storico": true,
+    "aspetto": { "pelle": "#f0c9a8", "capelliForma": "corti", "capelliColore": "#6b4a2e" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Pontecchio, vicino a Bologna, nel 1895. Nella soffitta di Villa Griffone un ragazzo di ventun anni ha riempito il tavolo di fili, bobine e batterie. Fuori, oltre la collina dei Celestini, aspetta suo fratello Alfonso con un fucile." },
+      { "chi": "guida", "testo": "Benvenuto, {nome}! Sono Guglielmo Marconi. Ora premo questo tasto: il mio apparecchio manderà un segnale senza fili, attraverso l'aria, fino all'altra parte della collina." },
+      { "chi": "avatar", "testo": "E come fa a sapere se il segnale è arrivato?" },
+      { "chi": "guida", "testo": "Se il ricevitore suona, mio fratello Alfonso sparerà un colpo di fucile in aria. Ascolta…" },
+      { "chi": "narratore", "testo": "Da dietro la collina arriva un colpo di fucile: il segnale è passato! È l'inizio della radio. Esplora la soffitta: tocca i punti luminosi per scoprire i segreti delle telecomunicazioni." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 22, "y": 58, "etichetta": "Il tasto del telegrafo", "sezione": "dal-telegrafo-al-telefono" },
+    { "x": 44, "y": 44, "etichetta": "L'antenna", "sezione": "le-onde-elettromagnetiche" },
+    { "x": 64, "y": 64, "etichetta": "Il ricevitore di Marconi", "sezione": "marconi-e-la-radio" },
+    { "x": 84, "y": 40, "etichetta": "Uno smartphone dal futuro", "sezione": "internet" }
+  ],
+  "attivita": [
+    {
+      "tipo": "memory",
+      "ruolo": "esperimento",
+      "titolo": "Dal telegrafo a internet",
+      "consegna": "Trova le coppie: ogni invenzione con il suo inventore o con la sua data.",
+      "coppie": [
+        { "a": "Telegrafo ottico", "b": "Claude Chappe, Francia, 1794" },
+        { "a": "Codice Morse", "b": "Punti e linee per scrivere con il telegrafo" },
+        { "a": "Telefono", "b": "Antonio Meucci e Alexander Graham Bell, anni 1870" },
+        { "a": "Radio", "b": "Guglielmo Marconi, 1895" },
+        { "a": "Televisione in Italia", "b": "Prime trasmissioni regolari nel 1954" },
+        { "a": "Primo satellite", "b": "Sputnik, 1957" },
+        { "a": "World Wide Web", "b": "Tim Berners-Lee, CERN di Ginevra, 1989-1991" },
+        { "a": "Smartphone", "b": "Telefono, computer e fotocamera in tasca" }
+      ]
+    },
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Via cavo o senza fili?",
+      "consegna": "Come viaggia il segnale? Metti ogni sistema di comunicazione nel gruppo giusto.",
+      "categorie": [
+        { "id": "cavo", "nome": "Via cavo", "colore": "arancione", "descrizione": "rame o fibra ottica" },
+        { "id": "senzafili", "nome": "Senza fili", "colore": "azzurro", "descrizione": "onde elettromagnetiche nell'aria" }
+      ],
+      "oggetti": [
+        { "nome": "Telegrafo elettrico", "icona": "📟", "categoria": "cavo" },
+        { "nome": "Telefono fisso", "icona": "☎️", "categoria": "cavo" },
+        { "nome": "Fibra ottica di casa", "icona": "💡", "categoria": "cavo", "spiegazione": "Nella fibra ottica il segnale viaggia come impulsi di luce dentro un filo di vetro." },
+        { "nome": "Cavo sottomarino di internet", "icona": "🌊", "categoria": "cavo", "spiegazione": "Quasi tutto il traffico di internet tra i continenti passa in cavi in fibra ottica sul fondo degli oceani." },
+        { "nome": "Radio", "icona": "📻", "categoria": "senzafili" },
+        { "nome": "Wi-Fi", "icona": "📶", "categoria": "senzafili" },
+        { "nome": "Bluetooth delle cuffie", "icona": "🎧", "categoria": "senzafili" },
+        { "nome": "Rete del cellulare (4G, 5G)", "icona": "📱", "categoria": "senzafili" },
+        { "nome": "Navigatore satellitare", "icona": "🛰️", "categoria": "senzafili" },
+        { "nome": "Telecomando del televisore", "icona": "📺", "categoria": "senzafili", "spiegazione": "Il telecomando usa raggi infrarossi, invisibili ai nostri occhi." }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Nel **1901** Marconi riuscì a trasmettere un segnale radio attraverso l'oceano Atlantico, dalla Cornovaglia, in Inghilterra, fino a Terranova, in Canada: circa 3500 chilometri.",
+    "Nel **1912**, quando il Titanic affondò, i messaggi radio con la richiesta di soccorso permisero alla nave Carpathia di salvare più di 700 persone.",
+    "Le onde radio viaggiano alla **velocità della luce**: circa 300 000 chilometri al secondo. In un secondo farebbero più di sette volte il giro della Terra."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "La luce, le onde radio, le microonde, gli infrarossi e i raggi X sono tutte **onde elettromagnetiche**: cambiano solo la frequenza e la lunghezza d'onda." },
+    { "materia": "storia", "testo": "La radio cambiò la storia del Novecento: portò le notizie, la musica e la propaganda nelle case, durante le due guerre mondiali e dopo." },
+    { "materia": "italiano", "testo": "La parola **telecomunicazione** viene dal greco «tele», lontano, e dal latino «communicare», mettere in comune." },
+    { "materia": "inglese", "testo": "Molte parole di internet sono inglesi: **web** (ragnatela), **browser**, **download**, **password**, **link**." },
+    { "materia": "educazione-civica", "testo": "**Cittadinanza digitale**: proteggere i propri dati, usare password sicure, rispettare gli altri in rete, verificare le notizie prima di condividerle." }
+  ],
+  "glossario": [
+    { "it": "telecomunicazioni", "en": "telecommunications" },
+    { "it": "segnale", "en": "signal" },
+    { "it": "onda", "en": "wave" },
+    { "it": "antenna", "en": "antenna / aerial" },
+    { "it": "emittente / ricevente", "en": "transmitter / receiver" },
+    { "it": "frequenza", "en": "frequency" },
+    { "it": "fibra ottica", "en": "optical fibre" },
+    { "it": "rete", "en": "network" },
+    { "it": "senza fili", "en": "wireless" },
+    { "it": "digitale", "en": "digital", "definizione": "rappresentato con numeri, cioè con sequenze di 0 e 1" }
+  ],
+  "timbro": { "simbolo": "onda" }
+}

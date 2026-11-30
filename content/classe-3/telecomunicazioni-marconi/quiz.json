@@ -1,0 +1,80 @@
+// Prova finale: Le telecomunicazioni
+{
+  "titolo": "Prova finale: le telecomunicazioni",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni elemento della comunicazione alla sua descrizione.",
+      "coppie": [
+        { "sinistra": "Emittente", "destra": "Chi invia il messaggio" },
+        { "sinistra": "Codice", "destra": "Le regole per scrivere il messaggio" },
+        { "sinistra": "Canale", "destra": "La strada che il messaggio percorre" },
+        { "sinistra": "Ricevente", "destra": "Chi riceve il messaggio" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Com'è fatto un segnale digitale?",
+      "opzioni": ["Varia in modo continuo", "È una sequenza di 0 e 1", "È sempre un suono", "Viaggia solo nei cavi"],
+      "corretta": 1
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine di tempo queste invenzioni.",
+      "elementi": ["Telegrafo ottico", "Telegrafo elettrico", "Telefono", "Radio", "World Wide Web"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "A che velocità viaggiano le onde elettromagnetiche?",
+      "opzioni": ["Alla velocità del suono", "Circa 300 000 km al secondo", "Circa 300 km all'ora", "Dipende dal vento"],
+      "corretta": 1
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Nel 1895, a Villa Griffone, Guglielmo [[Marconi]] inviò un segnale senza fili oltre una collina: era l'inizio della [[radio]].",
+      "banca": true,
+      "distrattori": ["Meucci", "televisione", "Volta"]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Nella fibra ottica il segnale viaggia come impulsi di luce dentro un filo di vetro.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di questi sistemi trasmette senza fili?",
+      "opzioni": ["Il doppino del telefono fisso", "Il Wi-Fi", "Il cavo sottomarino", "La fibra ottica"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa succede a un file quando viaggia su internet?",
+      "opzioni": [
+        "Viaggia tutto intero in un solo pezzo",
+        "Viene diviso in tanti pacchetti, che vengono rimessi insieme all'arrivo",
+        "Viene stampato e spedito",
+        "Viaggia solo di notte"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Il telecomando del televisore usa raggi infrarossi.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di questi comportamenti protegge i tuoi dati in rete?",
+      "opzioni": [
+        "Usare la stessa password per tutto",
+        "Condividere la password con gli amici",
+        "Usare password diverse e sicure",
+        "Pubblicare il proprio indirizzo di casa"
+      ],
+      "corretta": 2
+    }
+  ]
+}
