@@ -4,6 +4,7 @@ import type { AttivitaDi } from '../../contenuti/schemi';
 import { T, fmt } from '../../config';
 import type { PropsAttivita } from '../registro';
 import { Icona } from '../../componenti/Icone';
+import { reagisci } from '../../avatar2/reazioni';
 import { ACCESA, risolvi, terminali, verificaSfida, type Componente } from './risolvi';
 
 const C = T.attivita.circuito;
@@ -82,10 +83,12 @@ export default function CircuitoElettrico({ attivita, onCompletata, lim }: Props
     if (!motivo) {
       const s = [...new Set([...superate, sfida])];
       setSuperate(s);
+      reagisci('gioia');
       setEsito({ ok: true, testo: `${C.riuscita} ${sfidaCorrente.spiegazione ?? ''}` });
       if (s.length === attivita.sfide.length) onCompletata();
     } else {
       const testi = { corto: C.motivoCorto, accese: C.motivoAccese, serie: C.motivoSerie, parallelo: C.motivoParallelo, interruttore: C.motivoInterruttore };
+      reagisci('stupore');
       setEsito({ ok: false, testo: fmt(C.nonAncora, { motivo: testi[motivo] }) });
     }
   }

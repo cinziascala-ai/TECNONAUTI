@@ -3,6 +3,7 @@ import { useMemo, useState } from 'react';
 import type { AttivitaDi } from '../contenuti/schemi';
 import { T, fmt } from '../config';
 import { mescola, type PropsAttivita } from './registro';
+import { reagisci } from '../avatar2/reazioni';
 
 interface Carta {
   id: number;
@@ -32,6 +33,7 @@ export default function Memory({ attivita, onCompletata }: PropsAttivita<Attivit
       const [x, y] = nuove.map((id) => carte.find((k) => k.id === id)!);
       if (x.coppia === y.coppia) {
         const t = [...trovate, x.coppia];
+        reagisci('gioia', 1200);
         setTrovate(t);
         setGirate([]);
         if (t.length === attivita.coppie.length) onCompletata();

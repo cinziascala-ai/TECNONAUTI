@@ -193,3 +193,51 @@ html[data-stile='B'] .pulsante:not(.pulsante-primario):not(.pulsante-testo), htm
 html[data-stile='B'] .passo.attivo { background: var(--gioco-primario); color: var(--gioco-primario-testo); border-color: var(--gioco-primario-bordo); }
 html[data-stile='B'] .nota-ricostruzione { color: var(--gioco-tenue-esterno); }
 html[data-stile] .passo { box-shadow: 0 2px 0 rgba(59, 47, 42, 0.25), 0 4px 10px rgba(0, 0, 0, 0.12); }
+
+/* ---------- Azioni dell'avatar: saluto, salto di gioia, camminata ---------- */
+.avatar2 .av-braccio-d, .avatar2 .av-braccio-s, .avatar2 .av-corpo-intero, .avatar2 .av-ombra { transform-box: view-box; }
+.avatar2 .av-braccio-d { transform-origin: 133px 104px; }
+.avatar2 .av-braccio-s { transform-origin: 67px 104px; }
+.avatar2 .av-corpo-intero, .avatar2 .av-ombra { transform-origin: 100px 398px; }
+.azione-saluto .av-braccio-d { animation: av-saluto 2.4s ease-in-out 0.3s 1 both; }
+@keyframes av-saluto {
+  0% { transform: rotate(0deg); }
+  18% { transform: rotate(-150deg); }
+  32% { transform: rotate(-128deg); }
+  46% { transform: rotate(-152deg); }
+  60% { transform: rotate(-128deg); }
+  74% { transform: rotate(-148deg); }
+  100% { transform: rotate(0deg); }
+}
+.azione-salto .av-corpo-intero { animation: av-salto 0.85s cubic-bezier(0.3, 0.7, 0.4, 1) 2 both; }
+.azione-salto .av-ombra { animation: av-salto-ombra 0.85s ease-in-out 2 both; }
+.azione-salto .av-braccio-d { animation: av-braccia-su 0.85s ease-in-out 2 both; }
+.azione-salto .av-braccio-s { animation: av-braccia-su-s 0.85s ease-in-out 2 both; }
+@keyframes av-salto {
+  0% { transform: translateY(0) scale(1, 1); }
+  18% { transform: translateY(0) scale(1.05, 0.93); }
+  50% { transform: translateY(-38px) scale(0.97, 1.04); }
+  82% { transform: translateY(0) scale(1.05, 0.95); }
+  100% { transform: translateY(0) scale(1, 1); }
+}
+@keyframes av-salto-ombra { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(0.6); opacity: 0.5; } }
+@keyframes av-braccia-su { 0%, 100% { transform: rotate(0); } 40%, 60% { transform: rotate(-160deg); } }
+@keyframes av-braccia-su-s { 0%, 100% { transform: rotate(0); } 40%, 60% { transform: rotate(160deg); } }
+.azione-cammina .av-corpo-intero { animation: av-cammina 0.45s ease-in-out infinite alternate; }
+.azione-cammina .av-braccio-s { animation: av-oscilla 0.45s ease-in-out infinite alternate; }
+.azione-cammina .av-braccio-d { animation: av-oscilla 0.45s ease-in-out infinite alternate-reverse; }
+@keyframes av-cammina { from { transform: translateY(0) rotate(-2deg); } to { transform: translateY(-6px) rotate(2deg); } }
+@keyframes av-oscilla { from { transform: rotate(10deg); } to { transform: rotate(-10deg); } }
+
+/* ritratto che reagisce durante giochi e prove */
+.avatar-reattivo { float: right; width: 4.6rem; height: 6.2rem; margin: -0.3rem -0.3rem 0.4rem 0.8rem; border-radius: 16px; overflow: hidden; background: radial-gradient(circle at 50% 30%, #fff6e0, #e9d2a8); border: 2px solid var(--gioco-bordo, #cdb998); box-shadow: var(--gioco-ombra); }
+.avatar-reattivo svg { width: 100%; height: 100%; }
+.avatar-reattivo.reazione-gioia { animation: reazione-salto 0.6s cubic-bezier(0.3, 1.6, 0.5, 1); border-color: #e3b24f; box-shadow: 0 0 0 3px rgba(227, 178, 79, 0.45), var(--gioco-ombra); }
+.avatar-reattivo.reazione-stupore { animation: reazione-scossa 0.45s ease; }
+@keyframes reazione-salto { 0% { transform: translateY(0); } 40% { transform: translateY(-8px) scale(1.06); } 100% { transform: none; } }
+@keyframes reazione-scossa { 25% { transform: rotate(-4deg); } 75% { transform: rotate(4deg); } }
+html.lim .avatar-reattivo { width: 6.4rem; height: 8.6rem; }
+
+/* avatar che cammina sulla mappa */
+.avatar-mappa { transition: transform 1.2s cubic-bezier(0.45, 0, 0.3, 1); }
+.avatar-mappa svg { filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.35)); }

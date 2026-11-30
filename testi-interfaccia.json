@@ -60,7 +60,11 @@
       "lunghi": "Lunghi",
       "raccolti": "Raccolti",
       "caschetto": "Caschetto",
-      "rasati": "Rasati"
+      "rasati": "Rasati",
+      "coda": "Coda",
+      "treccia": "Treccia",
+      "ondulati": "Ondulati",
+      "afro": "Afro"
     },
     "formeOcchi": {
       "tondi": "Tondi",
@@ -75,7 +79,17 @@
     "tagli": {
       "pantaloni": "Con pantaloni",
       "veste": "Con veste lunga"
-    }
+    },
+    "lentiggini": "Lentiggini",
+    "fascia": "Fascia o cerchietto",
+    "coloreFascia": "Colore della fascia",
+    "tipiFascia": {
+      "nessuna": "Nessuna",
+      "fascia": "Fascia",
+      "cerchietto": "Cerchietto"
+    },
+    "si": "Sì",
+    "no": "No"
   },
   "mappa": {
     "titolo": "La mappa dei viaggi",
@@ -196,9 +210,18 @@
       "galleggia": "Galleggia nell'acqua?",
       "conduce": "Conduce l'elettricità?",
       "magnetico": "È attratto dalla calamita?",
-      "risultatoGalleggia": ["Affonda", "Galleggia"],
-      "risultatoConduce": ["Non conduce: è un isolante", "Conduce: è un conduttore"],
-      "risultatoMagnetico": ["La calamita non lo attira", "La calamita lo attira"],
+      "risultatoGalleggia": [
+        "Affonda",
+        "Galleggia"
+      ],
+      "risultatoConduce": [
+        "Non conduce: è un isolante",
+        "Conduce: è un conduttore"
+      ],
+      "risultatoMagnetico": [
+        "La calamita non lo attira",
+        "La calamita lo attira"
+      ],
       "previsioneGiusta": "Previsione giusta!",
       "previsioneSbagliata": "Previsione sbagliata: succede spesso agli scienziati!",
       "tabella": "Il tuo quaderno di laboratorio",

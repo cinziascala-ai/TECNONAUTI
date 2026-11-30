@@ -25,17 +25,12 @@ export function Collo({ p, pelle }: { p: Pittore; pelle: string }) {
   );
 }
 
-export function Mani({ p, pelle }: { p: Pittore; pelle: string }) {
-  const mano = 'M51 224 Q49 236 52 245 Q56 252 62 248 Q66 241 65 229 Z';
-  const pollice = 'M64 231 Q69 234 67 241';
+export function Mano({ p, pelle, lato }: { p: Pittore; pelle: string; lato: 's' | 'd' }) {
+  const t = (d: string) => (lato === 'd' ? specchia(d) : d);
   return (
     <g>
-      {[mano, specchia(mano)].map((d, i) => (
-        <path key={i} d={d} fill={p.lin(pelle)} {...p.tratto} />
-      ))}
-      {[pollice, specchia(pollice)].map((d, i) => (
-        <path key={i} d={d} fill="none" {...p.tratto} strokeWidth={1} />
-      ))}
+      <path d={t('M51 224 Q49 236 52 245 Q56 252 62 248 Q66 241 65 229 Z')} fill={p.lin(pelle)} {...p.tratto} />
+      <path d={t('M64 231 Q69 234 67 241')} fill="none" {...p.tratto} strokeWidth={1} />
     </g>
   );
 }
@@ -246,6 +241,20 @@ export function CapelliDietro({ p, avatar }: { p: Pittore; avatar: DatiAvatar })
           <path d="M92 9 Q100 4 108 9 M91 15 Q100 20 109 15" fill="none" stroke={tono(c, -0.3)} strokeWidth="1" />
         </g>
       );
+    case 'coda':
+      return (
+        <g>
+          <path d="M114 22 Q134 30 132 62 Q130 92 124 118 Q120 128 116 118 Q120 90 118 60 Q116 36 106 26 Z" fill={f} {...p.tratto} />
+          <path d="M120 40 Q126 70 120 112" fill="none" stroke={tono(c, -0.3)} strokeWidth="1" />
+          <path d="M77 46 Q75 26 100 16 Q125 26 123 46 Z" fill={tono(c, -0.1)} />
+        </g>
+      );
+    case 'treccia':
+      return <path d="M77 46 Q75 26 100 16 Q125 26 123 46 Z" fill={tono(c, -0.1)} />;
+    case 'ondulati':
+      return <path d="M74 40 Q66 70 72 100 Q78 112 70 122 Q88 128 100 124 Q112 128 130 122 Q122 112 128 100 Q134 70 126 40 Q120 16 100 14 Q80 16 74 40 Z" fill={f} {...p.tratto} />;
+    case 'afro':
+      return <path d="M62 52 Q56 20 80 8 Q100 -2 120 8 Q144 20 138 52 Q142 76 128 86 L72 86 Q58 76 62 52 Z" fill={p.rad(tono(c, -0.1))} {...p.tratto} />;
     case 'ricci':
       return <path d="M70 56 Q63 30 82 17 Q100 5 118 17 Q137 30 130 56 Q133 72 124 79 L76 79 Q67 72 70 56 Z" fill={p.rad(tono(c, -0.12))} {...p.tratto} />;
     default:
@@ -297,6 +306,49 @@ export function CapelliDavanti({ p, avatar }: { p: Pittore; avatar: DatiAvatar }
           <Ciocche p={p} colore={c} linee={['M100 25 Q94 32 86 36', 'M100 25 Q108 30 114 34', 'M79 60 Q77 90 79 130', 'M121 60 Q123 90 121 130']} riflesso="M84 30 Q92 22 100 20" />
         </g>
       );
+    case 'coda':
+      return (
+        <g>
+          <path d="M76 50 Q74 22 100 16 Q126 22 124 50 Q120 34 108 28 Q100 27 92 29 Q80 34 76 50 Z" fill={f} {...p.tratto} />
+          <Ciocche p={p} colore={c} linee={['M82 40 Q90 28 104 22', 'M118 40 Q112 28 104 22', 'M92 32 Q100 24 110 22']} riflesso="M86 28 Q96 20 108 20" />
+          <path d="M111 23 Q115 21 117 25" fill="none" stroke="#c4602f" strokeWidth="3" strokeLinecap="round" />
+        </g>
+      );
+    case 'treccia':
+      return (
+        <g>
+          <path d="M77 48 Q75 22 100 17 Q125 22 123 48 Q118 32 100 29 Q82 32 77 48 Z" fill={f} {...p.tratto} />
+          <path d="M100 17 L100 30" fill="none" stroke={tono(c, -0.35)} strokeWidth="1" />
+          {[0, 1, 2, 3, 4, 5, 6].map((k) => (
+            <ellipse key={k} cx={80 - k * 0.6 + (k % 2 ? 2 : -2)} cy={62 + k * 13} rx="6.5" ry="8" fill={p.rad(c)} {...p.tratto} strokeWidth={0.9} />
+          ))}
+          <path d="M78 150 Q76 160 80 166" fill="none" stroke={tono(c, -0.3)} strokeWidth="2" />
+          <circle cx="79" cy="148" r="3" fill="#c4602f" />
+          <Ciocche p={p} colore={c} linee={['M84 40 Q90 26 100 20', 'M116 40 Q110 26 100 20']} riflesso="M86 30 Q94 22 104 21" />
+        </g>
+      );
+    case 'ondulati':
+      return (
+        <g>
+          <path d="M75 54 Q72 20 100 15 Q128 20 125 54 Q122 40 114 34 Q106 40 98 33 Q90 40 82 38 Q78 44 75 54 Z" fill={f} {...p.tratto} />
+          {['M77 46 Q72 62 78 76 Q82 86 76 96 L84 94 Q88 84 84 74 Q80 60 84 48 Z'].flatMap((d) => [d, specchia(d)]).map((d, i) => (
+            <path key={i} d={d} fill={f} {...p.tratto} />
+          ))}
+          <Ciocche p={p} colore={c} linee={['M88 22 Q94 30 98 33', 'M106 20 Q110 28 114 34', 'M79 60 Q82 70 80 80', 'M121 60 Q118 70 120 80']} riflesso="M84 26 Q98 17 114 21" />
+        </g>
+      );
+    case 'afro': {
+      const ricci: [number, number][] = [];
+      for (let k = 0; k < 13; k++) ricci.push([78 + k * 3.6, 30 + Math.abs(k - 6) * 1.6 + (k % 2) * 3]);
+      return (
+        <g>
+          {ricci.map(([x, y]) => (
+            <circle key={x} cx={x} cy={y} r="5.5" fill={p.rad(c)} stroke={tono(c, -0.35)} strokeWidth="0.7" />
+          ))}
+          <path d="M76 44 Q74 34 80 30 M124 44 Q126 34 120 30" fill="none" stroke={tono(c, -0.35)} strokeWidth="2" />
+        </g>
+      );
+    }
     case 'raccolti':
       return (
         <g>
@@ -333,6 +385,24 @@ export function Occhiali({ p, tipo }: { p: Pittore; tipo: DatiAvatar['occhiali']
       )}
       <path d="M97.5 51 Q100 49.4 102.5 51 M83 50 L77 48 M117 50 L123 48" fill="none" stroke="#2b211d" strokeWidth="1.5" strokeLinecap="round" />
       <path d="M86 48.5 L89 47.5 M105 48.5 L108 47.5" stroke="#fff" strokeWidth="1.2" opacity={p.luce.riflesso * 1.6} strokeLinecap="round" />
+    </g>
+  );
+}
+
+export function Fascia({ p, tipo, colore }: { p: Pittore; tipo: DatiAvatar['fascia']; colore: string }) {
+  if (tipo === 'nessuna') return null;
+  if (tipo === 'cerchietto')
+    return (
+      <g>
+        <path d="M75.5 47 Q76 19 100 15 Q124 19 124.5 47" fill="none" stroke={tono(colore, -0.3)} strokeWidth="4.6" strokeLinecap="round" />
+        <path d="M75.5 47 Q76 19 100 15 Q124 19 124.5 47" fill="none" stroke={colore} strokeWidth="3" strokeLinecap="round" />
+        <path d="M84 24 Q92 18 100 17" fill="none" stroke="#fff" strokeWidth="1.2" opacity={p.luce.riflesso * 1.5} />
+      </g>
+    );
+  return (
+    <g>
+      <path d="M75 39 Q100 28 125 39 L125 46.5 Q100 35.5 75 46.5 Z" fill={p.lin(colore)} {...p.tratto} strokeWidth={0.9} />
+      <path d="M77 41 Q100 31 123 41" fill="none" stroke="#fff" strokeWidth="1" opacity={p.luce.riflesso} />
     </g>
   );
 }

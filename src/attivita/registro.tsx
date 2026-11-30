@@ -10,6 +10,8 @@ import { Icona } from '../componenti/Icone';
 import { segnaAttivita, useProgressi } from '../stato/progressi';
 import { useLim } from '../stato/usi';
 import { mostraAvviso } from '../componenti/Avvisi';
+import { AvatarReattivo, reagisci } from '../avatar2/reazioni';
+import { trovaTappa } from '../contenuti/carica';
 
 export interface PropsAttivita<A extends Attivita = Attivita> {
   attivita: A;
@@ -36,11 +38,13 @@ export function VistaAttivita({ attivita, indice, chiaveTappa }: { attivita: Att
   const refConsegna = useRef<HTMLDivElement>(null);
   const completa = () => {
     if (!completata) mostraAvviso(fmt(T.attivita.completata, { xp: premi.punti.attivita }), 'stella');
+    reagisci('gioia', 2600);
     segnaAttivita(chiaveTappa, indice);
   };
   return (
     <section className="attivita scheda" aria-labelledby={`att-${indice}`}>
       <header className="attivita-testa">
+        <AvatarReattivo outfit={trovaTappa(chiaveTappa)?.tappa?.outfit} riposo="concentrazione" />
         <div className="riga-spazio">
           <h2 id={`att-${indice}`}>{attivita.titolo}</h2>
           {completata && (

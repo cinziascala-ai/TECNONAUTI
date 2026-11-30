@@ -13,6 +13,7 @@ import { leggiElemento, ferma } from '../narrazione/narratore';
 import { Scena } from './Scena';
 import { stileAttivo } from '../stile/stile';
 import type { Espressione } from '../avatar2/corpo';
+import type { AzioneAvatar } from '../avatar2/Avatar2';
 import { disegnoOutfit } from '../avatar/outfit';
 import { tono } from '../avatar/forme';
 
@@ -36,7 +37,7 @@ function aspettoGuida(tappa: Tappa): DatiAvatar {
   };
 }
 
-export function FiguraGuida({ tappa, chiaveTappa, busto, espressione }: { tappa: Tappa; chiaveTappa: string; busto?: boolean; espressione?: Espressione }) {
+export function FiguraGuida({ tappa, chiaveTappa, busto, espressione, azione }: { tappa: Tappa; chiaveTappa: string; busto?: boolean; espressione?: Espressione; azione?: AzioneAvatar }) {
   const g = tappa.guida;
   if (!g) return null;
   const aspetto = aspettoGuida(tappa);
@@ -47,7 +48,7 @@ export function FiguraGuida({ tappa, chiaveTappa, busto, espressione }: { tappa:
       alt={g.nome}
       className="figura-guida-img"
       scontorna
-      segnaposto={<Avatar avatar={aspetto} outfit={tappa.outfit} accessori={[]} titolo={g.nome} className="figura-guida-svg" coloriOutfit={coloriGuida(tappa.outfit)} barba={g.aspetto?.barba} adulto busto={busto} espressione={espressione} />}
+      segnaposto={<Avatar avatar={aspetto} outfit={tappa.outfit} accessori={[]} titolo={g.nome} className="figura-guida-svg" coloriOutfit={coloriGuida(tappa.outfit)} barba={g.aspetto?.barba} adulto busto={busto} espressione={espressione} azione={azione} />}
     />
   );
 }
@@ -75,11 +76,11 @@ export function Arrivo({ tappa, chiaveTappa, onFine }: { tappa: Tappa; chiaveTap
     <div className="arrivo">
       <Scena tappa={tappa} chiaveTappa={chiaveTappa}>
         <div className={`scena-personaggio scena-avatar ${b.chi === 'avatar' ? 'parla' : ''}`}>
-          <Avatar avatar={avatar} outfit={tappa.outfit} espressione={esprAvatar} />
+          <Avatar avatar={avatar} outfit={tappa.outfit} espressione={esprAvatar} azione={i === 0 ? 'saluto' : undefined} />
         </div>
         {tappa.guida && (
           <div className={`scena-personaggio scena-guida ${b.chi === 'guida' ? 'parla' : ''}`}>
-            <FiguraGuida tappa={tappa} chiaveTappa={chiaveTappa} espressione={esprGuida} />
+            <FiguraGuida tappa={tappa} chiaveTappa={chiaveTappa} espressione={esprGuida} azione={i === battute.findIndex((x) => x.chi === 'guida') ? 'saluto' : undefined} />
           </div>
         )}
         <div className="scena-cartiglio">

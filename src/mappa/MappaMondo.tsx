@@ -6,6 +6,9 @@ import { config, T } from '../config';
 import type { Tappa } from '../contenuti/schemi';
 import { Icona } from '../componenti/Icone';
 import { stileAttivo } from '../stile/stile';
+import { Avatar } from '../avatar/Avatar';
+import { useProfilo } from '../stato/profilo';
+import { OUTFIT_PREDEFINITO } from '../contenuti/elenchi';
 
 const TAVOLE = {
   classico: { mare1: '#e4eef1', mare2: '#c9dce3', terra: '#f3e7c9', alone: '#c9b48a', costa: '#6b5a50', reticolo: '#9fb8c2' },
@@ -62,6 +65,16 @@ export function MappaMondo({ segnaposti, selezionata, onSeleziona }: { segnapost
   const svg = useRef<SVGSVGElement>(null);
   const [larghezzaPx, setLarghezzaPx] = useState(800);
   const puntatori = useRef(new Map<number, { x: number; y: number }>());
+  const avatar = useProfilo((s) => s.avatar);
+  const [camminando, setCamminando] = useState(false);
+  const scelto = segnaposti.find((s) => s.chiave === selezionata);
+  const posAvatar = scelto ? posizione(scelto.tappa) : null;
+  useEffect(() => {
+    if (!selezionata) return;
+    setCamminando(true);
+    const t = window.setTimeout(() => setCamminando(false), 1300);
+    return () => window.clearTimeout(t);
+  }, [selezionata]);
   const trascinato = useRef(false);
 
   useEffect(() => {
@@ -243,6 +256,13 @@ export function MappaMondo({ segnaposti, selezionata, onSeleziona }: { segnapost
             </g>
           );
         })}
+        {posAvatar && (
+          <g className="avatar-mappa" style={{ transform: `translate(${posAvatar[0] + raggio * 1.4}px, ${posAvatar[1] - raggio * 4.6}px)` }} pointerEvents="none">
+            <svg width={raggio * 1.6} height={raggio * 5} overflow="visible">
+              <Avatar avatar={avatar} outfit={OUTFIT_PREDEFINITO} azione={camminando ? 'cammina' : undefined} />
+            </svg>
+          </g>
+        )}
       </svg>
     </div>
   );

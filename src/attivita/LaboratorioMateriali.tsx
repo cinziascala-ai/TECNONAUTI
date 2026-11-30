@@ -4,6 +4,7 @@ import { useState } from 'react';
 import type { AttivitaDi } from '../contenuti/schemi';
 import { T, fmt } from '../config';
 import type { PropsAttivita } from './registro';
+import { reagisci } from '../avatar2/reazioni';
 import { Icona } from '../componenti/Icone';
 
 type Materiale = AttivitaDi<'laboratorio-materiali'>['materiali'][number];
@@ -85,6 +86,7 @@ export default function LaboratorioMateriali({ attivita, onCompletata }: PropsAt
     if (previsione === null) return;
     const nuovi: Esiti = { ...esiti, [scelto.id]: { ...esiti[scelto.id], [prova]: { previsione, risultato: scelto[prova] } } };
     setEsiti(nuovi);
+    reagisci(previsione === scelto[prova] ? 'gioia' : 'stupore');
     const n = Object.values(nuovi).reduce((k, e) => k + Object.keys(e).length, 0);
     if (n === totale) onCompletata();
   }

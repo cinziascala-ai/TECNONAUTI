@@ -5,6 +5,7 @@ import { DndContext, PointerSensor, TouchSensor, useDraggable, useDroppable, use
 import type { AttivitaDi } from '../contenuti/schemi';
 import { T, fmt } from '../config';
 import { mescola, type PropsAttivita } from './registro';
+import { reagisci } from '../avatar2/reazioni';
 
 type Oggetto = AttivitaDi<'smista'>['oggetti'][number] & { idx: number };
 
@@ -76,9 +77,11 @@ export default function Smista({ attivita, onCompletata }: PropsAttivita<Attivit
       setPosti(nuovi);
       setMessaggio({ testo: `${T.attivita.smista.giusto} ${o.spiegazione ?? ''}`.trim(), ok: true });
       setScelto(null);
+      reagisci('sorriso', 900);
       if (Object.keys(nuovi).length === iniziali.length) onCompletata();
     } else {
       setErrori((e) => e + 1);
+      reagisci('stupore');
       setScuoti(idx);
       window.setTimeout(() => setScuoti(null), 500);
       setMessaggio({ testo: `${T.attivita.smista.sbagliato}${o.spiegazione ? ' ' + o.spiegazione : ''}`, ok: false });

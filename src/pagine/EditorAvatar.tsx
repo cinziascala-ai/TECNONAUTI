@@ -7,7 +7,9 @@ import { catalogo, premi } from '../contenuti/carica';
 import { descriviCondizione } from '../premi/premi';
 import {
   COLORI_CAPELLI,
+  COLORI_FASCIA,
   COLORI_OCCHI,
+  FASCE,
   FORME_CAPELLI,
   FORME_OCCHI,
   OCCHIALI,
@@ -20,8 +22,6 @@ import {
 import { useDocente, useRiepilogoPremi } from '../stato/usi';
 import { mostraAvviso } from '../componenti/Avvisi';
 import { Icona } from '../componenti/Icone';
-import { stileAttivo } from '../stile/stile';
-import { outfitDisponibile2 } from '../avatar2/Avatar2';
 
 function Scelte<V extends string>({ etichetta, valori, valore, nomi, onScegli }: { etichetta: string; valori: readonly V[]; valore: V; nomi: Record<string, string>; onScegli: (v: V) => void }) {
   return (
@@ -55,6 +55,7 @@ export default function EditorAvatar() {
   const salvato = useProfilo((s) => s.avatar);
   const [a, setA] = useState<DatiAvatar>(salvato);
   const [outfit, setOutfit] = useState<IdOutfit>('contemporaneo-laboratorio');
+  const [salto, setSalto] = useState(0);
   const docente = useDocente();
   const { accessori: sbloccati } = useRiepilogoPremi();
   const cambia = (p: Partial<DatiAvatar>) => setA((v) => ({ ...v, ...p }));
@@ -70,11 +71,11 @@ export default function EditorAvatar() {
       </div>
       <div className="editor-avatar">
         <div className="scheda editor-anteprima">
-          <Avatar avatar={a} outfit={outfit} className="avatar-grande" espressione="sorriso" />
+          <Avatar key={salto} avatar={a} outfit={outfit} className="avatar-grande" espressione="sorriso" azione={salto ? 'salto' : 'saluto'} />
           <label className="campo">
             {T.avatar.provaOutfit}
             <select value={outfit} onChange={(e) => setOutfit(e.target.value as IdOutfit)}>
-              {OUTFIT.filter((o) => !stileAttivo || outfitDisponibile2(o)).map((o) => (
+              {OUTFIT.map((o) => (
                 <option key={o} value={o}>
                   {REGISTRO_OUTFIT[o].nome}
                 </option>
@@ -89,6 +90,7 @@ export default function EditorAvatar() {
             e.preventDefault();
             salvaAvatar({ ...a, nome: a.nome.trim(), accessori: a.accessori.filter(disponibile) });
             mostraAvviso(T.avatar.salvato, 'check');
+            setSalto((n) => n + 1);
           }}
         >
           <label className="campo">
@@ -101,6 +103,9 @@ export default function EditorAvatar() {
           <Colori etichetta={T.avatar.coloreCapelli} valori={COLORI_CAPELLI} valore={a.capelliColore} onScegli={(capelliColore) => cambia({ capelliColore })} />
           <Scelte etichetta={T.avatar.occhi} valori={FORME_OCCHI} valore={a.occhiForma} nomi={T.avatar.formeOcchi} onScegli={(occhiForma) => cambia({ occhiForma })} />
           <Colori etichetta={T.avatar.coloreOcchi} valori={COLORI_OCCHI} valore={a.occhiColore} onScegli={(occhiColore) => cambia({ occhiColore })} />
+          <Scelte etichetta={T.avatar.lentiggini} valori={['no', 'si'] as const} valore={a.lentiggini ? 'si' : 'no'} nomi={{ si: T.avatar.si, no: T.avatar.no }} onScegli={(v) => cambia({ lentiggini: v === 'si' })} />
+          <Scelte etichetta={T.avatar.fascia} valori={FASCE} valore={a.fascia} nomi={T.avatar.tipiFascia} onScegli={(fascia) => cambia({ fascia })} />
+          {a.fascia !== 'nessuna' && <Colori etichetta={T.avatar.coloreFascia} valori={COLORI_FASCIA} valore={a.coloreFascia} onScegli={(coloreFascia) => cambia({ coloreFascia })} />}
           <Scelte etichetta={T.avatar.occhiali} valori={OCCHIALI} valore={a.occhiali} nomi={T.avatar.tipiOcchiali} onScegli={(occhiali) => cambia({ occhiali })} />
           <Scelte etichetta={T.avatar.taglio} valori={TAGLI} valore={a.taglio} nomi={T.avatar.tagli} onScegli={(taglio) => cambia({ taglio })} />
           <fieldset className="gruppo-campo">
