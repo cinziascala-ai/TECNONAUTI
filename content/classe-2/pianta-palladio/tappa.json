@@ -1,0 +1,93 @@
+// Tappa: Disegnare la casa in pianta – Andrea Palladio, Vicenza, 1570 (classe seconda, disegno)
+{
+  "id": "pianta-palladio",
+  "titolo": "Disegnare la casa in pianta",
+  "sottotitolo": "Muri, porte, finestre e arredi in scala",
+  "descrizione": "A Vicenza, con l'architetto Andrea Palladio, impari a leggere e disegnare la pianta di un'abitazione in scala, con i simboli di muri, porte, finestre e arredi, e a ricavare dal disegno le misure reali delle stanze.",
+  "classe": 2,
+  "area": "disegno",
+  "ordine": 90,
+  "luogo": { "nome": "Villa La Rotonda", "citta": "Vicenza", "paese": "Italia", "lat": 45.5313, "lon": 11.5603 },
+  "epoca": { "etichetta": "Rinascimento, 1570", "anno": 1570 },
+  "outfit": "rinascimento",
+  "guida": {
+    "nome": "Andrea Palladio",
+    "ruolo": "Architetto",
+    "immagine": "guida-palladio.png",
+    "storico": true,
+    "aspetto": { "pelle": "#e4b58f", "capelliForma": "corti", "capelliColore": "#7d756b", "barba": true }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Vicenza, 1570. Su una collina sta nascendo una villa perfettamente simmetrica, con quattro facciate uguali. Nello studio dell'architetto, grandi fogli sono coperti di piante e di misure." },
+      { "chi": "guida", "testo": "Benvenuto, {nome}! Sono Andrea Palladio. Quest'anno a Venezia si stampano i miei Quattro libri dell'architettura: dentro ci sono le piante delle mie ville e dei palazzi." },
+      { "chi": "avatar", "testo": "Che cos'è una pianta? Sembra solo un disegno di linee e rettangoli…" },
+      { "chi": "guida", "testo": "È la casa vista dall'alto, come se le togliessi il tetto e la tagliassi all'altezza delle finestre. Con una pianta in scala il capomastro sa dove costruire ogni muro e quanto deve essere lungo. Ti insegno a leggerla." },
+      { "chi": "narratore", "testo": "Esplora lo studio: tocca i punti luminosi per scoprire i segreti della pianta." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 22, "y": 50, "etichetta": "I Quattro libri", "sezione": "palladio-e-le-ville" },
+    { "x": 44, "y": 64, "etichetta": "La pianta sul tavolo", "sezione": "che-cos-e-una-pianta" },
+    { "x": 64, "y": 44, "etichetta": "I simboli disegnati", "sezione": "i-simboli-grafici" },
+    { "x": 84, "y": 62, "etichetta": "Il metro e la squadra", "sezione": "le-misure-degli-arredi" }
+  ],
+  "attivita": [
+    {
+      "tipo": "pianta",
+      "ruolo": "esperimento",
+      "titolo": "La pianta dell'appartamento",
+      "consegna": "Scegli la scala e guarda come cambia la grandezza della pianta sul foglio A4. Con il righello misura sul disegno, poi usa la scala per trovare le misure reali. Togli il righello e tocca mobili, porte e finestre per conoscerne le misure.",
+      "scale": ["1:50", "1:100", "1:200"],
+      "sfide": [
+        { "testo": "Quanto è lungo il lato orizzontale della camera (la parete con la porta)? Rispondi in metri.", "stanza": "camera", "misura": "orizzontale" },
+        { "testo": "Quanto è lungo il lato verticale del bagno? Rispondi in metri.", "stanza": "bagno", "misura": "verticale" },
+        { "testo": "Quanto è lungo il lato orizzontale del soggiorno? Rispondi in metri.", "stanza": "soggiorno", "misura": "orizzontale" },
+        { "testo": "Qual è l'area della cucina? Misura i due lati e moltiplicali. Rispondi in metri quadrati.", "stanza": "cucina", "misura": "area" },
+        { "testo": "Qual è l'area della cameretta, in metri quadrati?", "stanza": "cameretta", "misura": "area" }
+      ]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "gioco",
+      "titolo": "I simboli della pianta",
+      "consegna": "Trova le coppie: ogni simbolo o parola della pianta con il suo significato.",
+      "coppie": [
+        { "a": "Linea spessa", "b": "Muro tagliato dal piano della pianta" },
+        { "a": "Anta e arco tratteggiato", "b": "Porta, con il verso di apertura" },
+        { "a": "Tre linee sottili nel muro", "b": "Finestra" },
+        { "a": "Freccia del Nord", "b": "Indica come è orientata la casa" },
+        { "a": "Quota", "b": "Misura reale scritta sul disegno" },
+        { "a": "Scala 1:100", "b": "1 cm sul disegno vale 1 m nella realtà" },
+        { "a": "Tramezzo", "b": "Muro interno sottile, non portante" },
+        { "a": "Zona notte", "b": "Le camere da letto e il bagno vicino" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "La **Villa La Rotonda** ha quattro facciate uguali, ognuna con un portico a colonne: da qualunque parte arrivi, la villa ti accoglie allo stesso modo.",
+    "Thomas Jefferson, terzo presidente degli Stati Uniti, studiò i libri di Palladio e progettò la sua casa di **Monticello** ispirandosi a lui. Lo stile «palladiano» si diffuse in tutto il mondo.",
+    "Una porta di casa è larga di solito **80-90 cm**: per far passare comodamente una sedia a rotelle serve almeno 80 cm di passaggio libero."
+  ],
+  "ponti": [
+    { "materia": "arte", "testo": "Palladio si ispirava ai templi dell'antica Roma, che studiò e misurò di persona: per questo le sue ville hanno colonne, frontoni e proporzioni armoniose." },
+    { "materia": "matematica", "testo": "L'**area** di una stanza rettangolare si calcola moltiplicando i due lati: una stanza di 4,5 × 3 m ha un'area di 13,5 m²." },
+    { "materia": "storia", "testo": "Nel Cinquecento le famiglie veneziane costruirono ville in campagna per coltivare la terraferma: erano case di villeggiatura e insieme aziende agricole." },
+    { "materia": "geografia", "testo": "Le ville di Palladio in Veneto e la città di Vicenza sono patrimonio mondiale dell'UNESCO." },
+    { "materia": "educazione-civica", "testo": "Una casa **accessibile** permette a tutti, anche a chi ha difficoltà motorie, di muoversi in autonomia: porte larghe, niente gradini, bagno spazioso." }
+  ],
+  "glossario": [
+    { "it": "pianta", "en": "floor plan" },
+    { "it": "muro", "en": "wall" },
+    { "it": "porta", "en": "door" },
+    { "it": "finestra", "en": "window" },
+    { "it": "stanza", "en": "room" },
+    { "it": "camera da letto", "en": "bedroom" },
+    { "it": "soggiorno", "en": "living room" },
+    { "it": "cucina", "en": "kitchen" },
+    { "it": "bagno", "en": "bathroom" },
+    { "it": "architetto", "en": "architect" }
+  ],
+  "timbro": { "simbolo": "pianta" }
+}

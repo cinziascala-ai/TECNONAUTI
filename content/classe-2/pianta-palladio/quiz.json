@@ -1,0 +1,81 @@
+// Prova finale: Disegnare la casa in pianta
+{
+  "titolo": "Prova finale: disegnare la casa in pianta",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cos'è la pianta di un edificio?",
+      "opzioni": [
+        "La vista della facciata",
+        "L'edificio visto dall'alto, tagliato a circa un metro dal pavimento",
+        "Il disegno del giardino",
+        "Lo sviluppo dei muri"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni simbolo al suo significato.",
+      "coppie": [
+        { "sinistra": "Linee spesse", "destra": "Muri" },
+        { "sinistra": "Anta con arco", "destra": "Porta" },
+        { "sinistra": "Tre linee sottili nel muro", "destra": "Finestra" },
+        { "sinistra": "Rettangoli stretti con una freccia", "destra": "Scala" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "In una pianta in scala 1:100 una parete misura 45 mm. Quanto è lunga davvero?",
+      "opzioni": ["45 cm", "4,5 m", "45 m", "450 m"],
+      "corretta": 1,
+      "spiegazione": "45 mm × 100 = 4500 mm = 4,5 m."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Qual è l'area di una stanza di 4,5 m × 3 m?",
+      "opzioni": ["7,5 m²", "13,5 m²", "15 m²", "135 m²"],
+      "corretta": 1
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Un letto matrimoniale misura di solito [[160]] × 200 cm; tra due mobili serve un passaggio di almeno [[80]] cm.",
+      "banca": true,
+      "distrattori": ["90", "300", "20"]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Nella pianta i mobili si disegnano con linee più spesse dei muri.",
+      "corretta": false,
+      "spiegazione": "I muri sono le linee più spesse; i mobili si disegnano con linee sottili."
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni stanza alla sua zona della casa.",
+      "coppie": [
+        { "sinistra": "Soggiorno", "destra": "Zona giorno" },
+        { "sinistra": "Cucina", "destra": "Zona giorno" },
+        { "sinistra": "Camera da letto", "destra": "Zona notte" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale scala si usa di solito per la pianta di un appartamento con gli arredi?",
+      "opzioni": ["1:1", "1:50", "1:5000", "10:1"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "La freccia del Nord indica come è orientata la casa rispetto ai punti cardinali.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Per che cosa è famosa la Villa La Rotonda di Palladio?",
+      "opzioni": ["Per la sua torre altissima", "Per la simmetria perfetta, con quattro facciate uguali", "Per essere costruita in vetro", "Per il suo giardino pensile"],
+      "corretta": 1
+    }
+  ]
+}
