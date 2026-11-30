@@ -1,7 +1,7 @@
 // Schemi dei file dei contenuti (tappa.json, quiz.json, premi.json).
 // Ogni campo ha un commento: è la "regola" che il file deve rispettare.
 import { z } from 'zod';
-import { ACCESSORI, COSTRUZIONI, FIGURE, MATERIE, SIMBOLI_TIMBRO, SOLIDI, VISTE_ASSONOMETRIA } from './elenchi';
+import { ACCESSORI, COSTRUZIONI, FIGURE, MATERIE, SIMBOLI_TIMBRO, SOLIDI, TRASFORMAZIONI, VISTE_ASSONOMETRIA } from './elenchi';
 
 const testo = z.string().trim().min(1, 'non può essere vuoto');
 const percentuale = z.number().min(0, 'deve essere tra 0 e 100').max(100, 'deve essere tra 0 e 100');
@@ -241,7 +241,69 @@ const sviluppo = z
   })
   .strict();
 
-export const schemaAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido, assonometria, sviluppo], {
+const intero = (min: number, max: number) => z.number().int('deve essere un numero intero').min(min).max(max);
+
+const simmetria = z
+  .object({
+    tipo: z.literal('simmetria'),
+    ...baseAttivita,
+    sfide: z
+      .array(
+        z
+          .object({
+            testo: testo.optional(),
+            trasformazione: z.enum(TRASFORMAZIONI),
+            colonne: intero(4, 16).default(10),
+            righe: intero(4, 16).default(10),
+            passo: intero(1, 8).optional(), // solo per la traslazione: larghezza del modulo
+            celle: z.array(z.tuple([intero(0, 15), intero(0, 15)])).min(1), // [colonna, riga], contando da 0
+            colore: testo.optional(),
+          })
+          .strict(),
+      )
+      .min(1),
+    libera: z.boolean().default(true), // modalità «crea il tuo modulo»
+  })
+  .strict();
+
+function controllaSimmetria(a: z.infer<typeof simmetria>, ctx: z.RefinementCtx, base: (string | number)[]) {
+  a.sfide.forEach((s, i) => {
+    if (s.trasformazione === 'rotazione' && s.colonne !== s.righe)
+      ctx.addIssue({ code: 'custom', path: [...base, 'sfide', i], message: 'per la rotazione la griglia deve essere quadrata: "colonne" e "righe" uguali' });
+    s.celle.forEach(([c, r], j) => {
+      if (c >= s.colonne || r >= s.righe)
+        ctx.addIssue({ code: 'custom', path: [...base, 'sfide', i, 'celle', j], message: `la cella [${c}, ${r}] è fuori dalla griglia (${s.colonne} colonne × ${s.righe} righe, contando da 0)` });
+    });
+  });
+}
+
+const scalaTesto = z.string().regex(/^\d+(\.\d+)?:\d+(\.\d+)?$/, 'scrivi la scala così: "1:20" (disegno:realtà)');
+
+const scala = z
+  .object({
+    tipo: z.literal('scala'),
+    ...baseAttivita,
+    oggetti: z
+      .array(z.object({ nome: testo, larghezza: z.number().positive(), profondita: z.number().positive(), icona: testo.optional() }).strict()) // misure reali in cm
+      .min(1),
+    scale: z.array(scalaTesto).min(1),
+    sfide: z
+      .array(
+        z
+          .object({
+            testo,
+            scala: scalaTesto,
+            reale: z.number().positive().optional(), // misura reale in cm: si chiede quella sul disegno (mm)
+            disegno: z.number().positive().optional(), // misura sul disegno in mm: si chiede quella reale (cm)
+          })
+          .strict()
+          .refine((s) => (s.reale === undefined) !== (s.disegno === undefined), 'indica "reale" (in cm) oppure "disegno" (in mm), non tutti e due'),
+      )
+      .default([]),
+  })
+  .strict();
+
+export const schemaAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido, assonometria, sviluppo, simmetria, scala], {
   errorMap: (issue, ctx) =>
     issue.code === 'invalid_union_discriminator'
       ? { message: `"tipo" non valido. Tipi possibili: ${issue.options.join(', ')}` }
@@ -284,6 +346,7 @@ export const schemaTappa = z
     t.attivita.forEach((a, i) => {
       if (a.tipo === 'smista') controllaSmista(a, ctx, ['attivita', i]);
       if (a.tipo === 'circuito-elettrico') controllaCircuito(a, ctx, ['attivita', i]);
+      if (a.tipo === 'simmetria') controllaSimmetria(a, ctx, ['attivita', i]);
     });
   });
 
