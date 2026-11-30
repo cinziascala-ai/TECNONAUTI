@@ -203,10 +203,51 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 - [ ] Pallone da calcio classico come icosaedro troncato (12 pentagoni e 20 esagoni).
 - [ ] Nell'attività, cilindro e cono sono approssimati con 36 strisce o spicchi: lo sviluppo appare come rettangolo e settore circolare.
 
+## Seconde nuove tappe della classe prima
+
+- [ ] **Costumi**: per Ravenna (età bizantina) l'app usa «grecia-antica»; per Como (1850) «ottocento»; per Faenza «rinascimento»; per Parigi (1799) «settecento».
+- [ ] **Guide inventate**: Teresa (Como), Mastro Nicolò (Faenza), Teodoro (Ravenna). Jean-Baptiste Delambre è storico, con dialoghi inventati.
+
+### Le fibre tessili – Como
+
+- [ ] Como come capitale europea della seta nell'Ottocento; il lavoro nelle filande (bacinelle d'acqua calda, lavoro minorile) descritto in modo semplificato.
+- [ ] Lunghezza del filo di un bozzolo («centinaia di metri»; le fonti indicano di solito tra circa 300 e 1500 m).
+- [ ] Telaio Jacquard (1804) e schede perforate come antenati dei computer.
+- [ ] «Migliaia di litri d'acqua per una maglietta di cotone»: valore divulgativo (spesso si cita circa 2700 litri).
+- [ ] Simboli di manutenzione (standard GINETEX / ISO 3758) e obbligo di indicare la composizione (Regolamento UE 1007/2011).
+- [ ] Classificazione: acetato e lyocell tra le artificiali; elastan tra le sintetiche.
+
+### La ceramica – Faenza
+
+- [ ] Temperature di cottura: porose circa 900-1050 °C, gres oltre i 1200 °C, porcellana circa 1300-1400 °C (variano secondo gli impasti).
+- [ ] Origine della parola «faïence» da Faenza.
+- [ ] Ceramiche più antiche (statuine di circa 25 000 anni fa, come la Venere di Dolní Věstonice).
+- [ ] Classificazione del gioco: albarello come maiolica; tubi di scarico in gres; isolatori in porcellana.
+- [ ] I Della Robbia e la terracotta invetriata (XV secolo).
+- [ ] Museo Internazionale delle Ceramiche di Faenza (fondato nel 1908).
+
+### Simmetrie e decorazioni – Ravenna
+
+- [ ] Consacrazione di San Vitale nel **547** (alcune fonti indicano 548); mosaici di Giustiniano e Teodora.
+- [ ] Mausoleo di Galla Placidia (V secolo) con il cielo stellato.
+- [ ] Tessere di vetro con foglia d'oro.
+- [ ] Le figure delle sfide (anfora, montagna, rosone, greca) sono disegni semplificati inventati per l'app, non copie di mosaici reali.
+- [ ] Simmetria della stella marina (ordine 5) e dei fiocchi di neve (ordine 6).
+
+### Misure e scale – Parigi
+
+- [ ] Misura del meridiano Dunkerque–Barcellona di Delambre e Méchain (1792-1798) e deposito del metro e del chilogrammo di platino agli Archivi (22 giugno **1799**).
+- [ ] Definizione attuale del metro tramite la velocità della luce (dal 1983).
+- [ ] Adozione del sistema metrico in tutto il Regno d'Italia nel **1861**.
+- [ ] Mars Climate Orbiter (1999) perso per un errore di conversione tra unità.
+- [ ] Sensibilità degli strumenti (calibro 0,1 o 0,05 mm, micrometro 0,01 mm): valori tipici.
+- [ ] Regole della quotatura (UNI/ISO): semplificate per la scuola media.
+- [ ] Nell'attività la moneta da 1 euro (diametro 23,25 mm) è arrotondata a 2,3 cm; il campo da calcio misura 105 × 68 m.
+
 ## Mappa
 
 - [ ] I contorni dei continenti della mappa disegnata dall'app sono **semplificati a mano**: sono adatti a localizzare le tappe, non a studiare la geografia. Sostituiteli con la vostra `mappa-mondo.png` quando sarà pronta.
-- [ ] Coordinate delle tappe: Murano 45,46 N 12,35 E; Alessandria 31,20 N 29,92 E; Parigi 48,86 N 2,35 E; Como 45,81 N 9,09 E; Fabriano 43,34 N 12,90 E; Arsenale di Venezia 45,44 N 12,35 E; Populonia 42,99 N 10,49 E; Alhambra 37,18 N 3,59 O; Chiaravalle 45,42 N 9,24 E; Massy 48,73 N 2,27 E; Politecnico di Milano 45,48 N 9,23 E; Pantheon 41,90 N 12,48 E; Pisa 43,72 N 10,40 E; Larderello 43,24 N 10,88 E; Villa Griffone 44,43 N 11,25 E; Cambridge 52,20 N 0,11 E; Norimberga 49,45 N 11,08 E.
+- [ ] Coordinate delle tappe: Murano 45,46 N 12,35 E; Alessandria 31,20 N 29,92 E; Parigi 48,86 N 2,35 E; Como 45,81 N 9,09 E; Fabriano 43,34 N 12,90 E; Arsenale di Venezia 45,44 N 12,35 E; Populonia 42,99 N 10,49 E; Alhambra 37,18 N 3,59 O; Chiaravalle 45,42 N 9,24 E; Massy 48,73 N 2,27 E; Politecnico di Milano 45,48 N 9,23 E; Pantheon 41,90 N 12,48 E; Pisa 43,72 N 10,40 E; Larderello 43,24 N 10,88 E; Villa Griffone 44,43 N 11,25 E; Cambridge 52,20 N 0,11 E; Norimberga 49,45 N 11,08 E; Como 45,81 N 9,09 E; Faenza 44,29 N 11,88 E; Ravenna (San Vitale) 44,42 N 12,20 E; Osservatorio di Parigi 48,84 N 2,34 E.
 
 ## Fase 2 – grafica
 
