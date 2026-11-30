@@ -39,11 +39,11 @@ L'app si può usare liberamente per studiare e insegnare. Per copiarla, modifica
 
 | Classe | Teoria | Disegno |
 |---|---|---|
-| 1ª | Il vetro (Murano), La carta (Fabriano), Il legno (Arsenale di Venezia), I metalli (Populonia) | Costruzioni con riga e compasso (Alessandria), I poligoni regolari (Alhambra) |
-| 2ª | L'agricoltura (Chiaravalle), Gli alimenti e la loro conservazione (Appert), Le materie plastiche (Natta), Costruire (Pantheon) | Le proiezioni ortogonali (Monge) |
-| 3ª | L'elettricità (Volta), Magnetismo e motori (Pacinotti), L'energia (Larderello), Le telecomunicazioni (Marconi) | Le assonometrie (Farish), Lo sviluppo dei solidi (Dürer) |
+| 1ª | Il vetro (Murano), La carta (Fabriano), Il legno (Arsenale di Venezia), I metalli (Populonia), Le fibre tessili (Como), La ceramica (Faenza) | Costruzioni con riga e compasso (Alessandria), I poligoni regolari (Alhambra), Simmetrie e decorazioni (Ravenna), Misure e scale (Parigi) |
+| 2ª | L'agricoltura (Chiaravalle), Gli alimenti e la loro conservazione (Appert), Le materie plastiche (Natta), Costruire (Pantheon), L'allevamento (Tratturo Magno), La casa e gli impianti (Pompei) | Le proiezioni ortogonali (Monge), Le sezioni dei solidi (Apollonio), Disegnare la casa in pianta (Palladio) |
+| 3ª | L'elettricità (Volta), Magnetismo e motori (Pacinotti), L'energia (Larderello), Le telecomunicazioni (Marconi), I combustibili fossili (Cortemaggiore), Il computer (Olivetti), Motori e trasporti (Barsanti), Robotica e automazione (Genova) | Le assonometrie (Farish), Lo sviluppo dei solidi (Dürer), La prospettiva (Brunelleschi) |
 
-Tutte le tappe sono visibili agli studenti. Per nascondere una tappa (per esempio finché non la si spiega in classe) basta mettere `"visibileStudenti": false` nel suo `tappa.json`: il docente continua a vederla in modalità docente (vedi COME-AGGIUNGERE-CONTENUTI.md).
+Per nascondere una tappa agli studenti (per esempio finché non la si spiega in classe) basta mettere `"visibileStudenti": false` nel suo `tappa.json`: il docente continua a vederla in modalità docente (vedi COME-AGGIUNGERE-CONTENUTI.md). Le ultime 13 tappe aggiunte partono nascoste.
 
 ## Le guide
 

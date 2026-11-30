@@ -284,10 +284,54 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 - [ ] Misure tipiche degli arredi e dei passaggi (80-90 cm): valori indicativi; le norme sull'accessibilità (DM 236/1989) fissano valori precisi.
 - [ ] L'appartamento dell'attività è un esempio inventato: le misure delle stanze sono prese sull'asse dei muri.
 
+## Seconde nuove tappe della classe terza
+
+- [ ] **Costumi**: «contemporaneo-laboratorio» per Mattei, Perotto e il laboratorio di robotica; «ottocento» per Barsanti; «rinascimento» per Brunelleschi.
+- [ ] **Guide**: Sara (robotica) è inventata. Mattei, Perotto, Barsanti e Brunelleschi sono storici, con dialoghi inventati.
+
+### I combustibili fossili – Cortemaggiore
+
+- [ ] Scoperta del giacimento di Cortemaggiore nel **1949** (gas e petrolio); fondazione dell'ENI nel **1953**; morte di Mattei nel 1962 (Bascapè).
+- [ ] La benzina «Supercortemaggiore» e il cane a sei zampe (logo nato da un concorso del 1952): da verificare il legame esatto tra i due.
+- [ ] Percentuali di carbonio dei tipi di carbone: valori indicativi che variano tra le fonti.
+- [ ] Consumo mondiale di petrolio «circa 100 milioni di barili al giorno» e barile di circa 159 litri.
+- [ ] Ordine delle frazioni nella colonna di distillazione: semplificato.
+
+### Il computer – Olivetti
+
+- [ ] Presentazione della Programma 101 a New York nel **1965** (fiera BEMA); vendite «decine di migliaia» (si cita spesso circa 44 000 esemplari); uso da parte della NASA per le missioni Apollo (affermazione diffusa, presentata come «si racconta»).
+- [ ] Gruppo di progetto (Perotto, De Sandre, Garziera) e design di Mario Bellini; esposizione al MoMA.
+- [ ] Intel 4004 (1971) e Federico Faggin.
+- [ ] Arduino nato a Ivrea nel 2005.
+- [ ] ENIAC (1946, circa 27 tonnellate).
+- [ ] Ivrea «città industriale del XX secolo», patrimonio UNESCO (2018).
+
+### Motori e trasporti – Barsanti e Matteucci
+
+- [ ] Date di Barsanti (1821-1864) e Matteucci (1808-1887); memoria depositata ai Georgofili il **5 giugno 1853**; brevetto inglese del 1854.
+- [ ] Il loro motore usava una miscela di aria e gas illuminante (idrogeno e altri gas): descrizione semplificata; non era esattamente un «quattro tempi».
+- [ ] Nikolaus Otto (1876), Rudolf Diesel (1893), Carl Benz (1886), Henry Ford e la catena di montaggio (1913), James Watt (1769).
+- [ ] «La bici consuma meno energia per chilometro di chi cammina»: affermazione divulgativa comunemente citata.
+
+### Robotica e automazione – Genova
+
+- [ ] Karel Čapek, *R.U.R.* (1920) e l'origine della parola «robot».
+- [ ] Il robot iCub, sviluppato a Genova (progetto europeo RobotCub, dal 2004).
+- [ ] Rover Perseverance su Marte dal 2021.
+- [ ] «Il braccio umano dalla spalla al polso ha sette gradi di libertà»: semplificazione usata in robotica.
+- [ ] Le tre leggi della robotica di Asimov (formulazione semplificata).
+
+### La prospettiva – Brunelleschi
+
+- [ ] Esperimento della tavoletta del Battistero: data incerta (tra il 1413 e il 1425 circa; l'app indica «circa 1415»); descrizione secondo Antonio Manetti.
+- [ ] Alberti, *De pictura* (1435); Masaccio, *Trinità* (circa 1426-1428); Piero della Francesca, *De prospectiva pingendi*.
+- [ ] Aneddoto di Paolo Uccello riportato dal Vasari.
+- [ ] Nell'attività l'osservatore è a 6 unità dal quadro; nella prospettiva accidentale il solido tocca il quadro con lo spigolo più vicino. Le convenzioni (PV per il punto principale, F1 e F2) seguono i libri di testo più diffusi: confrontate con il vostro.
+
 ## Mappa
 
 - [ ] I contorni dei continenti della mappa disegnata dall'app sono **semplificati a mano**: sono adatti a localizzare le tappe, non a studiare la geografia. Sostituiteli con la vostra `mappa-mondo.png` quando sarà pronta.
-- [ ] Coordinate delle tappe: Murano 45,46 N 12,35 E; Alessandria 31,20 N 29,92 E; Parigi 48,86 N 2,35 E; Como 45,81 N 9,09 E; Fabriano 43,34 N 12,90 E; Arsenale di Venezia 45,44 N 12,35 E; Populonia 42,99 N 10,49 E; Alhambra 37,18 N 3,59 O; Chiaravalle 45,42 N 9,24 E; Massy 48,73 N 2,27 E; Politecnico di Milano 45,48 N 9,23 E; Pantheon 41,90 N 12,48 E; Pisa 43,72 N 10,40 E; Larderello 43,24 N 10,88 E; Villa Griffone 44,43 N 11,25 E; Cambridge 52,20 N 0,11 E; Norimberga 49,45 N 11,08 E; Como 45,81 N 9,09 E; Faenza 44,29 N 11,88 E; Ravenna (San Vitale) 44,42 N 12,20 E; Osservatorio di Parigi 48,84 N 2,34 E; Foggia 41,46 N 15,54 E; Pompei 40,75 N 14,49 E; Perga 36,96 N 30,85 E; Villa La Rotonda 45,53 N 11,56 E.
+- [ ] Coordinate delle tappe: Murano 45,46 N 12,35 E; Alessandria 31,20 N 29,92 E; Parigi 48,86 N 2,35 E; Como 45,81 N 9,09 E; Fabriano 43,34 N 12,90 E; Arsenale di Venezia 45,44 N 12,35 E; Populonia 42,99 N 10,49 E; Alhambra 37,18 N 3,59 O; Chiaravalle 45,42 N 9,24 E; Massy 48,73 N 2,27 E; Politecnico di Milano 45,48 N 9,23 E; Pantheon 41,90 N 12,48 E; Pisa 43,72 N 10,40 E; Larderello 43,24 N 10,88 E; Villa Griffone 44,43 N 11,25 E; Cambridge 52,20 N 0,11 E; Norimberga 49,45 N 11,08 E; Como 45,81 N 9,09 E; Faenza 44,29 N 11,88 E; Ravenna (San Vitale) 44,42 N 12,20 E; Osservatorio di Parigi 48,84 N 2,34 E; Foggia 41,46 N 15,54 E; Pompei 40,75 N 14,49 E; Perga 36,96 N 30,85 E; Villa La Rotonda 45,53 N 11,56 E; Cortemaggiore 45,00 N 9,93 E; Ivrea 45,47 N 7,88 E; Firenze 43,77 N 11,26 E; Genova 44,41 N 8,95 E; Battistero di Firenze 43,77 N 11,25 E.
 
 ## Fase 2 – grafica
 
