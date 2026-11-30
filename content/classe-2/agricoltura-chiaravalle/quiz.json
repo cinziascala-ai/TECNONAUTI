@@ -1,0 +1,87 @@
+// Prova finale: L'agricoltura
+{
+  "titolo": "Prova finale: l'agricoltura",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Dove è nata l'agricoltura, circa diecimila anni fa?",
+      "opzioni": ["In Europa del Nord", "Nella Mezzaluna Fertile, in Medio Oriente", "In America", "In Australia"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cos'è l'humus?",
+      "opzioni": [
+        "La sabbia che si trova nel terreno",
+        "La sostanza organica nata dalla decomposizione di foglie, radici e animali",
+        "Un concime chimico",
+        "L'acqua delle risorgive"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine le lavorazioni del campo.",
+      "elementi": ["Aratura", "Erpicatura", "Semina", "Cure colturali", "Raccolta"]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "I legumi arricchiscono il terreno di azoto.",
+      "corretta": true,
+      "spiegazione": "Sulle loro radici vivono batteri che catturano l'azoto dell'aria."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché si fa la rotazione delle colture?",
+      "opzioni": [
+        "Per far girare il trattore",
+        "Per mantenere il terreno fertile e limitare i parassiti",
+        "Per usare più acqua",
+        "Per coltivare sempre la stessa pianta"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni tipo di irrigazione alla sua descrizione.",
+      "coppie": [
+        { "sinistra": "A goccia", "destra": "Tubicini portano l'acqua alle radici" },
+        { "sinistra": "Per sommersione", "destra": "Il campo resta allagato, come le risaie" },
+        { "sinistra": "A pioggia", "destra": "Gli irrigatori spruzzano l'acqua dall'alto" },
+        { "sinistra": "Per scorrimento", "destra": "L'acqua scorre sul campo in solchi o in un velo" }
+      ]
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Nelle [[marcite]] l'acqua dei fontanili scorre sui prati anche d'inverno: è più tiepida dell'aria e impedisce all'erba di [[gelare]].",
+      "banca": true,
+      "distrattori": ["risaie", "seccare", "serre"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale metodo di irrigazione spreca meno acqua?",
+      "opzioni": ["Per sommersione", "Per scorrimento", "A goccia", "A pioggia"],
+      "corretta": 2
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "L'agricoltura biologica usa concimi e fitofarmaci chimici di sintesi.",
+      "corretta": false,
+      "spiegazione": "Usa letame, compost, rotazioni e insetti utili al posto dei prodotti chimici di sintesi."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa fa la mietitrebbia?",
+      "opzioni": [
+        "Rivolta la terra",
+        "Taglia il grano e separa i chicchi dalla paglia",
+        "Spruzza i concimi",
+        "Semina in file ordinate"
+      ],
+      "corretta": 1
+    }
+  ]
+}

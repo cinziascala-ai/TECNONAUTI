@@ -1,0 +1,105 @@
+// Tappa: L'agricoltura – Abbazia di Chiaravalle e le marcite, XIII secolo (classe seconda, teoria)
+{
+  "id": "agricoltura-chiaravalle",
+  "titolo": "L'agricoltura",
+  "sottotitolo": "Dal campo alla tavola",
+  "descrizione": "Con i monaci dell'abbazia di Chiaravalle scopri come l'acqua, le rotazioni e gli attrezzi trasformano una palude in campi fertili, e come funziona l'agricoltura di oggi.",
+  "classe": 2,
+  "area": "teoria",
+  "ordine": 20,
+  "luogo": { "nome": "Abbazia di Chiaravalle", "citta": "Milano", "paese": "Italia", "lat": 45.4167, "lon": 9.2361 },
+  "epoca": { "etichetta": "Medioevo, Duecento", "anno": 1230 },
+  "outfit": "rinascimento",
+  "guida": {
+    "nome": "Fra' Anselmo",
+    "ruolo": "Monaco cistercense e agricoltore",
+    "immagine": "guida-anselmo.png",
+    "storico": false,
+    "aspetto": { "pelle": "#e9c2a0", "capelliForma": "rasati", "capelliColore": "#7a5a3a", "taglio": "veste" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Campagna a sud di Milano, nel Duecento. Dove un tempo c'erano paludi e boschi, ora l'acqua scorre ordinata in canali e rogge, e i prati sono verdi anche d'inverno." },
+      { "chi": "guida", "testo": "Pace a te, {nome}! Io sono fra' Anselmo, monaco di Chiaravalle. La nostra regola dice «prega e lavora»: noi lavoriamo la terra." },
+      { "chi": "avatar", "testo": "Ma come fa l'erba a crescere d'inverno? Qui fa freddissimo!" },
+      { "chi": "guida", "testo": "È il segreto delle marcite: facciamo scorrere sui prati un velo d'acqua di risorgiva, che è più tiepida dell'aria e non gela. Così abbiamo erba fresca per le mucche tutto l'anno. Vieni, ti mostro i campi." },
+      { "chi": "narratore", "testo": "Esplora la grangia dell'abbazia: tocca i punti luminosi per scoprire i segreti dell'agricoltura." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 20, "y": 70, "etichetta": "La marcita", "sezione": "l-acqua-e-l-irrigazione" },
+    { "x": 42, "y": 58, "etichetta": "L'aratro", "sezione": "le-lavorazioni-del-terreno" },
+    { "x": 64, "y": 46, "etichetta": "I campi a strisce", "sezione": "la-rotazione-delle-colture" },
+    { "x": 84, "y": 36, "etichetta": "L'abbazia", "sezione": "i-monaci-di-chiaravalle" }
+  ],
+  "attivita": [
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Che cosa coltiviamo?",
+      "consegna": "Metti ogni pianta nel gruppo giusto: cereali, legumi, ortaggi o piante industriali (coltivate per ricavarne materie prime).",
+      "categorie": [
+        { "id": "cereali", "nome": "Cereali", "colore": "giallo" },
+        { "id": "legumi", "nome": "Legumi", "colore": "verde" },
+        { "id": "ortaggi", "nome": "Ortaggi", "colore": "rosso" },
+        { "id": "industriali", "nome": "Piante industriali", "colore": "blu", "descrizione": "fibre, olio, zucchero" }
+      ],
+      "oggetti": [
+        { "nome": "Frumento", "icona": "🌾", "categoria": "cereali", "spiegazione": "Dal frumento si ottengono farina, pane e pasta." },
+        { "nome": "Riso", "icona": "🍚", "categoria": "cereali", "spiegazione": "In Lombardia e Piemonte il riso cresce in risaie allagate." },
+        { "nome": "Mais", "icona": "🌽", "categoria": "cereali", "spiegazione": "Arrivato dall'America dopo il 1492, oggi si coltiva soprattutto per nutrire gli animali." },
+        { "nome": "Fagioli", "icona": "🫘", "categoria": "legumi", "spiegazione": "I legumi arricchiscono il terreno di azoto: per questo si alternano ai cereali." },
+        { "nome": "Lenticchie", "icona": "🥣", "categoria": "legumi" },
+        { "nome": "Soia", "icona": "🌱", "categoria": "legumi", "spiegazione": "La soia è un legume ricchissimo di proteine e di olio." },
+        { "nome": "Pomodoro", "icona": "🍅", "categoria": "ortaggi" },
+        { "nome": "Carota", "icona": "🥕", "categoria": "ortaggi" },
+        { "nome": "Lattuga", "icona": "🥬", "categoria": "ortaggi" },
+        { "nome": "Cotone", "icona": "☁️", "categoria": "industriali", "spiegazione": "Dai suoi semi nascono fibre per i tessuti." },
+        { "nome": "Barbabietola da zucchero", "icona": "🍬", "categoria": "industriali", "spiegazione": "In Europa lo zucchero si ricava soprattutto dalla barbabietola." },
+        { "nome": "Girasole", "icona": "🌻", "categoria": "industriali", "spiegazione": "Dai semi si ricava l'olio di semi." }
+      ]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "esperimento",
+      "titolo": "Attrezzi di ieri e di oggi",
+      "consegna": "Trova le coppie: ogni attrezzo o macchina agricola con il lavoro che fa.",
+      "coppie": [
+        { "a": "Aratro", "b": "Rivolta la terra e prepara il campo" },
+        { "a": "Erpice", "b": "Sminuzza le zolle dopo l'aratura" },
+        { "a": "Seminatrice", "b": "Deposita i semi in file ordinate" },
+        { "a": "Falce", "b": "Taglia a mano i cereali e l'erba" },
+        { "a": "Mietitrebbia", "b": "Taglia il grano e separa i chicchi dalla paglia" },
+        { "a": "Trattore", "b": "Traina e muove le altre macchine" },
+        { "a": "Irrigatore a pioggia", "b": "Spruzza acqua sul campo come la pioggia" },
+        { "a": "Drone agricolo", "b": "Fotografa i campi dall'alto per controllare le piante" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Il nome **Chiaravalle** viene da Clairvaux, in Francia, l'abbazia di san Bernardo, che nel 1135 fondò il monastero vicino a Milano.",
+    "Sulle marcite si potevano fare fino a **sette o otto tagli d'erba** all'anno, contro i due o tre di un prato normale.",
+    "Un'ape visita migliaia di fiori al giorno: circa tre quarti delle colture alimentari del mondo dipendono almeno in parte dagli **insetti impollinatori**."
+  ],
+  "ponti": [
+    { "materia": "storia", "testo": "Nel Medioevo le **abbazie** erano centri di lavoro e di sapere: i monaci bonificavano le paludi, copiavano libri e sperimentavano nuove tecniche agricole." },
+    { "materia": "scienze", "testo": "Le piante producono il loro nutrimento con la **fotosintesi**: hanno bisogno di luce, acqua, anidride carbonica e sali minerali del terreno." },
+    { "materia": "geografia", "testo": "La **linea dei fontanili** attraversa la Pianura Padana: lì l'acqua sotterranea risale in superficie e forma le risorgive." },
+    { "materia": "educazione-civica", "testo": "Agenda 2030, obiettivo 2 «Sconfiggere la fame»: produrre cibo per tutti senza consumare troppo suolo e acqua è una delle grandi sfide di oggi." },
+    { "materia": "arte", "testo": "Nei calendari medievali scolpiti nelle cattedrali, i **mesi** sono rappresentati dai lavori dei campi: la semina, la mietitura, la vendemmia." }
+  ],
+  "glossario": [
+    { "it": "agricoltura", "en": "agriculture / farming" },
+    { "it": "campo", "en": "field" },
+    { "it": "aratro", "en": "plough / plow" },
+    { "it": "seme", "en": "seed" },
+    { "it": "raccolto", "en": "harvest / crop" },
+    { "it": "frumento", "en": "wheat" },
+    { "it": "irrigazione", "en": "irrigation" },
+    { "it": "concime", "en": "fertiliser / fertilizer" },
+    { "it": "rotazione delle colture", "en": "crop rotation", "definizione": "alternare piante diverse sullo stesso campo negli anni" },
+    { "it": "agricoltura biologica", "en": "organic farming" }
+  ],
+  "timbro": { "simbolo": "spiga" }
+}
