@@ -1,0 +1,105 @@
+// Tappa: I combustibili fossili – Cortemaggiore e il metano italiano, 1949 (classe terza, teoria)
+{
+  "id": "fossili-cortemaggiore",
+  "titolo": "I combustibili fossili",
+  "sottotitolo": "Carbone, petrolio e gas",
+  "descrizione": "A Cortemaggiore, dove nel 1949 si trovarono gas e petrolio nella Pianura Padana, scopri come si sono formati carbone, petrolio e metano, come si estraggono e si raffinano, a che cosa servono e perché bisogna usarne sempre meno.",
+  "classe": 3,
+  "area": "teoria",
+  "ordine": 80,
+  "luogo": { "nome": "Cortemaggiore", "citta": "Piacenza", "paese": "Italia", "lat": 45.0, "lon": 9.9333 },
+  "epoca": { "etichetta": "Dopoguerra, 1949", "anno": 1949 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Enrico Mattei",
+    "ruolo": "Presidente dell'AGIP, poi fondatore dell'ENI",
+    "immagine": "guida-mattei.png",
+    "storico": true,
+    "aspetto": { "pelle": "#eebd9a", "capelliForma": "corti", "capelliColore": "#3a2a20" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Cortemaggiore, nella pianura piacentina, giugno 1949. Accanto a una torre di trivellazione alta come un palazzo, gli operai guardano una fiamma enorme che esce da un tubo." },
+      { "chi": "guida", "testo": "Benvenuto, {nome}! Sono Enrico Mattei. Mi avevano detto di chiudere l'azienda petrolifera dello Stato, perché in Italia non c'era niente da trovare. E invece guarda: metano, e anche petrolio!" },
+      { "chi": "avatar", "testo": "Ma come ci è finito il petrolio sotto un campo di grano?" },
+      { "chi": "guida", "testo": "È una storia di milioni di anni fa, quando qui c'era il mare. Con questo gas l'Italia potrà ricostruirsi dopo la guerra: fabbriche, case, cucine. Ma prima ti spiego da dove viene." },
+      { "chi": "narratore", "testo": "Esplora il cantiere: tocca i punti luminosi per scoprire i segreti dei combustibili fossili." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 20, "y": 66, "etichetta": "La carota di roccia", "sezione": "come-si-sono-formati" },
+    { "x": 42, "y": 36, "etichetta": "La torre di trivellazione", "sezione": "estrazione-e-trasporto" },
+    { "x": 64, "y": 58, "etichetta": "La raffineria lontana", "sezione": "la-raffinazione-del-petrolio" },
+    { "x": 84, "y": 40, "etichetta": "Il fumo nel cielo", "sezione": "l-impatto-sull-ambiente" }
+  ],
+  "attivita": [
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Viene dal petrolio?",
+      "consegna": "Moltissimi oggetti nascono dal petrolio, ma non tutti. Metti ogni prodotto nel gruppo giusto.",
+      "categorie": [
+        { "id": "carburanti", "nome": "Carburanti e combustibili", "colore": "rosso" },
+        { "id": "plastiche", "nome": "Plastiche e fibre sintetiche", "colore": "blu" },
+        { "id": "altri", "nome": "Altri derivati del petrolio", "colore": "grigio" },
+        { "id": "no", "nome": "Non viene dal petrolio", "colore": "verde" }
+      ],
+      "oggetti": [
+        { "nome": "Benzina", "icona": "⛽", "categoria": "carburanti" },
+        { "nome": "Gasolio", "icona": "🚚", "categoria": "carburanti" },
+        { "nome": "Cherosene degli aerei", "icona": "✈️", "categoria": "carburanti" },
+        { "nome": "GPL delle bombole", "icona": "🔥", "categoria": "carburanti" },
+        { "nome": "Bottiglia di PET", "icona": "🧴", "categoria": "plastiche" },
+        { "nome": "Felpa in pile di poliestere", "icona": "🧥", "categoria": "plastiche" },
+        { "nome": "Calze di nylon", "icona": "🧦", "categoria": "plastiche" },
+        { "nome": "Asfalto delle strade", "icona": "🛣️", "categoria": "altri", "spiegazione": "Il bitume è il residuo più pesante della distillazione del petrolio." },
+        { "nome": "Candela di paraffina", "icona": "🕯️", "categoria": "altri" },
+        { "nome": "Olio lubrificante del motore", "icona": "🛢️", "categoria": "altri" },
+        { "nome": "Bicchiere di vetro", "icona": "🥛", "categoria": "no", "spiegazione": "Il vetro si fa con la sabbia." },
+        { "nome": "Maglietta di cotone", "icona": "👕", "categoria": "no" }
+      ]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "esperimento",
+      "titolo": "Dal giacimento alla raffineria",
+      "consegna": "Trova le coppie: ogni parola del petrolio e del carbone con il suo significato.",
+      "coppie": [
+        { "a": "Carbone", "b": "Resti di antiche foreste sepolti per milioni di anni" },
+        { "a": "Petrolio e metano", "b": "Resti di plancton marino trasformati nelle rocce" },
+        { "a": "Roccia serbatoio", "b": "Roccia porosa che contiene petrolio o gas" },
+        { "a": "Trappola", "b": "Strato impermeabile che impedisce al petrolio di risalire" },
+        { "a": "Piattaforma offshore", "b": "Impianto in mare per estrarre petrolio e gas" },
+        { "a": "Gasdotto", "b": "Lunghissimo tubo che trasporta il metano" },
+        { "a": "Distillazione frazionata", "b": "Separa il petrolio in frazioni scaldandolo" },
+        { "a": "Marea nera", "b": "Petrolio versato in mare da una nave o da un pozzo" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Il carbone più antico si è formato circa **300 milioni di anni fa**, nel periodo chiamato appunto **Carbonifero**, quando la Terra era coperta da enormi foreste di felci giganti.",
+    "Per formarsi, il petrolio ha impiegato milioni di anni; noi ne consumiamo nel mondo circa **100 milioni di barili al giorno** (un barile contiene circa 159 litri).",
+    "Dalla scoperta di Cortemaggiore nacque una pubblicità famosa per la benzina italiana «Supercortemaggiore», con il cane a sei zampe che sputa fuoco, ancora oggi simbolo dell'ENI."
+  ],
+  "ponti": [
+    { "materia": "storia", "testo": "Dopo la Seconda guerra mondiale il metano della Pianura Padana aiutò la **ricostruzione** e il «miracolo economico» italiano: arrivò nelle fabbriche e poi nelle case." },
+    { "materia": "scienze", "testo": "Carbone, petrolio e metano sono fatti soprattutto di **carbonio** e **idrogeno** (idrocarburi). Bruciando con l'ossigeno, formano anidride carbonica e acqua e liberano energia." },
+    { "materia": "geografia", "testo": "I maggiori produttori di petrolio sono Stati Uniti, Arabia Saudita e Russia. L'Italia importa la maggior parte del petrolio e del gas che consuma." },
+    { "materia": "educazione-civica", "testo": "Agenda 2030, obiettivo 13 «Lotta contro il cambiamento climatico»: ridurre l'uso dei combustibili fossili è il modo principale per limitare il riscaldamento globale." },
+    { "materia": "matematica", "testo": "Un barile di petrolio contiene circa 159 litri: 100 milioni di barili sono quasi 16 miliardi di litri al giorno." }
+  ],
+  "glossario": [
+    { "it": "combustibile fossile", "en": "fossil fuel" },
+    { "it": "carbone", "en": "coal" },
+    { "it": "petrolio", "en": "crude oil / petroleum" },
+    { "it": "gas naturale", "en": "natural gas" },
+    { "it": "giacimento", "en": "deposit / field" },
+    { "it": "pozzo", "en": "well" },
+    { "it": "raffineria", "en": "refinery" },
+    { "it": "miniera", "en": "mine" },
+    { "it": "gas serra", "en": "greenhouse gas" },
+    { "it": "idrocarburo", "en": "hydrocarbon", "definizione": "sostanza fatta di carbonio e idrogeno" }
+  ],
+  "timbro": { "simbolo": "petrolio" }
+}

@@ -1,0 +1,71 @@
+// Prova finale: I combustibili fossili
+{
+  "titolo": "Prova finale: i combustibili fossili",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Da che cosa si è formato il petrolio?",
+      "opzioni": ["Da antiche foreste", "Dai resti del plancton marino", "Dalla lava dei vulcani", "Dalla sabbia del deserto"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "I combustibili fossili sono fonti di energia rinnovabili.",
+      "corretta": false,
+      "spiegazione": "Si formano in milioni di anni e li consumiamo in pochi decenni: sono non rinnovabili."
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine i tipi di carbone, dal più giovane al più antico.",
+      "elementi": ["Torba", "Lignite", "Litantrace", "Antracite"]
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Petrolio e gas si accumulano nelle rocce [[porose]] e restano bloccati sotto uno strato impermeabile chiamato [[trappola]].",
+      "banca": true,
+      "distrattori": ["vulcaniche", "colonna", "raffineria"]
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni frazione del petrolio al suo uso.",
+      "coppie": [
+        { "sinistra": "Benzina", "destra": "Automobili" },
+        { "sinistra": "Cherosene", "destra": "Aerei" },
+        { "sinistra": "Gasolio", "destra": "Camion e riscaldamento" },
+        { "sinistra": "Bitume", "destra": "Asfalto delle strade" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Come si separa il petrolio greggio nelle sue frazioni?",
+      "opzioni": ["Con la distillazione frazionata", "Con la fotosintesi", "Con l'elettrolisi", "Con il congelamento"],
+      "corretta": 0
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Come si chiama il tubo che trasporta il metano per migliaia di chilometri?",
+      "opzioni": ["Oleodotto", "Gasdotto", "Acquedotto", "Elettrodotto"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale gas prodotto dalla combustione dei fossili è il principale responsabile dell'effetto serra?",
+      "opzioni": ["L'ossigeno", "L'azoto", "L'anidride carbonica", "L'elio"],
+      "corretta": 2
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Dal petrolio si ottengono anche le materie plastiche e le fibre sintetiche.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa si scoprì a Cortemaggiore nel 1949?",
+      "opzioni": ["Una miniera d'oro", "Gas e petrolio nella Pianura Padana", "Una sorgente termale", "Un giacimento di uranio"],
+      "corretta": 1
+    }
+  ]
+}
