@@ -1,0 +1,80 @@
+// Prova finale: Le fibre tessili
+{
+  "titolo": "Prova finale: le fibre tessili",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni fibra alla sua famiglia.",
+      "coppie": [
+        { "sinistra": "Cotone", "destra": "Naturale vegetale" },
+        { "sinistra": "Lana", "destra": "Naturale animale" },
+        { "sinistra": "Viscosa", "destra": "Artificiale" },
+        { "sinistra": "Poliestere", "destra": "Sintetica" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Da che cosa si ricavano le fibre sintetiche?",
+      "opzioni": ["Dalla cellulosa del legno", "Dal petrolio", "Dal pelo degli animali", "Dai semi del cotone"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "La seta è il filo prodotto dal baco da seta per costruire il suo bozzolo.",
+      "corretta": true
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine le fasi della filatura.",
+      "elementi": ["Apertura e pulitura", "Cardatura", "Stiratura", "Torcitura"]
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Sul telaio i fili tesi per il lungo formano l'[[ordito]]; il filo che passa avanti e indietro è la [[trama]].",
+      "banca": true,
+      "distrattori": ["maglia", "filiera", "rocca"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché la lana tiene caldo?",
+      "opzioni": [
+        "Perché produce calore",
+        "Perché le sue fibre arricciate trattengono molta aria ferma",
+        "Perché è sintetica",
+        "Perché è molto pesante"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni simbolo dell'etichetta al suo significato.",
+      "coppie": [
+        { "sinistra": "Tinozza con l'acqua", "destra": "Lavaggio" },
+        { "sinistra": "Triangolo", "destra": "Candeggio" },
+        { "sinistra": "Ferro da stiro", "destra": "Stiratura" },
+        { "sinistra": "Cerchio", "destra": "Lavaggio a secco" }
+      ]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Un simbolo sbarrato da una croce significa che quell'operazione si può fare senza problemi.",
+      "corretta": false,
+      "spiegazione": "La croce significa che quell'operazione non va fatta."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Come si comporta una fibra sintetica avvicinata a una fiamma?",
+      "opzioni": ["Non cambia", "Brucia lasciando cenere soffice", "Fonde formando una pallina dura", "Diventa magnetica"],
+      "corretta": 2
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale tessuto è fatto di un unico filo che forma tante asole intrecciate?",
+      "opzioni": ["La tela", "La maglia", "Il feltro", "La saia"],
+      "corretta": 1
+    }
+  ]
+}

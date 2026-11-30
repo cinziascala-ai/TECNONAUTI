@@ -1,0 +1,105 @@
+// Tappa: Le fibre tessili – Como e la seta, metà dell'Ottocento (classe prima, teoria)
+{
+  "id": "fibre-como",
+  "titolo": "Le fibre tessili",
+  "sottotitolo": "Dal bozzolo alla maglietta",
+  "descrizione": "Nelle filande di Como scopri da dove vengono le fibre dei tuoi vestiti, come diventano filo e tessuto e come si legge l'etichetta di un capo.",
+  "classe": 1,
+  "area": "teoria",
+  "ordine": 70,
+  "luogo": { "nome": "Como", "paese": "Italia", "lat": 45.8081, "lon": 9.0852 },
+  "epoca": { "etichetta": "Metà dell'Ottocento", "anno": 1850 },
+  "outfit": "ottocento",
+  "guida": {
+    "nome": "Teresa",
+    "ruolo": "Filandiera",
+    "immagine": "guida-teresa.png",
+    "storico": false,
+    "aspetto": { "pelle": "#eec19c", "capelliForma": "raccolti", "capelliColore": "#5a3a26", "taglio": "veste" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Como, metà dell'Ottocento. In un grande capannone vicino al lago decine di bacinelle d'acqua calda fumano: dentro galleggiano piccoli bozzoli bianchi." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Io sono Teresa e lavoro in filanda. Ogni bozzolo è fatto da un bruco, il baco da seta, con un unico filo lunghissimo." },
+      { "chi": "avatar", "testo": "Un bruco fa il filo? E noi lo usiamo per i vestiti?" },
+      { "chi": "guida", "testo": "Proprio così! Noi troviamo il capo del filo, lo dipaniamo e uniamo i fili di più bozzoli. Da qui la seta va ai telai, e diventa stoffa per tutta l'Europa. Vieni a vedere." },
+      { "chi": "narratore", "testo": "Esplora la filanda: tocca i punti luminosi per scoprire i segreti delle fibre tessili." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 20, "y": 62, "etichetta": "Le bacinelle con i bozzoli", "sezione": "la-seta-di-como" },
+    { "x": 42, "y": 48, "etichetta": "Le matasse di filo", "sezione": "dalla-fibra-al-filo" },
+    { "x": 64, "y": 56, "etichetta": "Il telaio", "sezione": "dal-filo-al-tessuto" },
+    { "x": 84, "y": 40, "etichetta": "Una maglietta dal futuro", "sezione": "l-etichetta-dei-capi" }
+  ],
+  "attivita": [
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Di che fibra è?",
+      "consegna": "Metti ogni fibra nella sua famiglia: vegetale, animale, artificiale (ottenuta dalla cellulosa) o sintetica (ottenuta dal petrolio).",
+      "categorie": [
+        { "id": "vegetali", "nome": "Fibre naturali vegetali", "colore": "verde" },
+        { "id": "animali", "nome": "Fibre naturali animali", "colore": "marrone" },
+        { "id": "artificiali", "nome": "Fibre artificiali", "colore": "giallo", "descrizione": "dalla cellulosa" },
+        { "id": "sintetiche", "nome": "Fibre sintetiche", "colore": "blu", "descrizione": "dal petrolio" }
+      ],
+      "oggetti": [
+        { "nome": "Cotone", "icona": "☁️", "categoria": "vegetali", "spiegazione": "Si ricava dalla peluria che avvolge i semi della pianta del cotone." },
+        { "nome": "Lino", "icona": "🌾", "categoria": "vegetali", "spiegazione": "Si ricava dal fusto della pianta del lino." },
+        { "nome": "Canapa", "icona": "🌿", "categoria": "vegetali" },
+        { "nome": "Juta", "icona": "🧺", "categoria": "vegetali", "spiegazione": "Si usa per i sacchi e i tappeti." },
+        { "nome": "Lana", "icona": "🐑", "categoria": "animali", "spiegazione": "È il vello delle pecore, tosato una volta all'anno." },
+        { "nome": "Seta", "icona": "🐛", "categoria": "animali", "spiegazione": "È il filo del bozzolo del baco da seta." },
+        { "nome": "Cashmere", "icona": "🐐", "categoria": "animali", "spiegazione": "È il pelo sottilissimo di una capra dell'Asia." },
+        { "nome": "Viscosa", "icona": "👗", "categoria": "artificiali", "spiegazione": "Si ottiene sciogliendo la cellulosa del legno e trasformandola in fili." },
+        { "nome": "Acetato", "icona": "🎀", "categoria": "artificiali" },
+        { "nome": "Poliestere", "icona": "👕", "categoria": "sintetiche", "spiegazione": "È la fibra più usata al mondo; si può ottenere anche dalle bottiglie di PET riciclate." },
+        { "nome": "Nylon (poliammide)", "icona": "🧦", "categoria": "sintetiche" },
+        { "nome": "Elastan (lycra)", "icona": "🩱", "categoria": "sintetiche", "spiegazione": "Si allunga moltissimo e torna come prima: si usa nei costumi e nelle tute sportive." }
+      ]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "esperimento",
+      "titolo": "Telaio ed etichette",
+      "consegna": "Trova le coppie: ogni parola del tessitore o simbolo dell'etichetta con il suo significato.",
+      "coppie": [
+        { "a": "Filatura", "b": "Trasforma le fibre in un filo continuo" },
+        { "a": "Ordito", "b": "Fili tesi per il lungo sul telaio" },
+        { "a": "Trama", "b": "Filo che passa avanti e indietro tra i fili dell'ordito" },
+        { "a": "Maglia", "b": "Tessuto fatto di un filo che forma tante asole intrecciate" },
+        { "a": "Tinozza con l'acqua", "b": "Simbolo del lavaggio" },
+        { "a": "Triangolo", "b": "Simbolo del candeggio" },
+        { "a": "Ferro da stiro", "b": "Simbolo della stiratura" },
+        { "a": "Cerchio", "b": "Simbolo del lavaggio a secco" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Il filo di un solo bozzolo di baco da seta può essere lungo **centinaia di metri**, e il baco lo produce in pochi giorni.",
+    "Il **telaio Jacquard** (1804) era comandato da schede di cartone bucate: è uno degli antenati dei computer, che all'inizio venivano programmati proprio con schede perforate.",
+    "Per fare una maglietta di cotone servono **migliaia di litri d'acqua**, soprattutto per coltivare la pianta: per questo è importante far durare a lungo i vestiti."
+  ],
+  "ponti": [
+    { "materia": "storia", "testo": "La **Via della Seta** collegava la Cina all'Europa: per secoli i Cinesi tennero segreto come si allevano i bachi da seta." },
+    { "materia": "scienze", "testo": "Il **baco da seta** è la larva di una farfalla notturna e si nutre solo di foglie di gelso. Il suo ciclo vitale: uovo, larva, crisalide nel bozzolo, farfalla." },
+    { "materia": "geografia", "testo": "Como, sul lago omonimo, è ancora oggi un centro famoso nel mondo per la stampa e la tessitura della seta." },
+    { "materia": "arte", "testo": "Gli arazzi sono grandi tessuti decorati con scene dipinte con i fili: si tessono a mano, filo per filo." },
+    { "materia": "educazione-civica", "testo": "Agenda 2030, obiettivo 12: comprare meno vestiti e di qualità, scambiarli e portare quelli usati negli appositi contenitori riduce i rifiuti tessili." }
+  ],
+  "glossario": [
+    { "it": "fibra", "en": "fibre / fiber" },
+    { "it": "filo", "en": "thread / yarn" },
+    { "it": "tessuto", "en": "fabric" },
+    { "it": "telaio", "en": "loom" },
+    { "it": "cotone", "en": "cotton" },
+    { "it": "lana", "en": "wool" },
+    { "it": "seta", "en": "silk" },
+    { "it": "lino", "en": "linen" },
+    { "it": "cucire", "en": "to sew" },
+    { "it": "etichetta", "en": "care label", "definizione": "il cartellino cucito nel capo con composizione e istruzioni di lavaggio" }
+  ],
+  "timbro": { "simbolo": "filo" }
+}
