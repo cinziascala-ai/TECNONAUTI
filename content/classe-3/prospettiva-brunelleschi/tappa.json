@@ -1,0 +1,87 @@
+// Tappa: La prospettiva – Filippo Brunelleschi e la tavoletta del Battistero, Firenze, 1415 (classe terza, disegno)
+{
+  "id": "prospettiva-brunelleschi",
+  "titolo": "La prospettiva",
+  "sottotitolo": "Disegnare come vede l'occhio",
+  "descrizione": "Davanti al Battistero di Firenze, con Filippo Brunelleschi e il suo famoso esperimento, impari a disegnare in prospettiva centrale e accidentale: linea d'orizzonte, punto di vista e punti di fuga.",
+  "classe": 3,
+  "area": "disegno",
+  "ordine": 120,
+  "luogo": { "nome": "Battistero di San Giovanni", "citta": "Firenze", "paese": "Italia", "lat": 43.7731, "lon": 11.2548 },
+  "epoca": { "etichetta": "Primo Quattrocento, circa 1415", "anno": 1415 },
+  "outfit": "rinascimento",
+  "guida": {
+    "nome": "Filippo Brunelleschi",
+    "ruolo": "Architetto, orafo e scultore",
+    "immagine": "guida-brunelleschi.png",
+    "storico": true,
+    "aspetto": { "pelle": "#e9c2a0", "capelliForma": "rasati", "capelliColore": "#8c8c8c", "taglio": "veste" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Firenze, intorno al 1415. Davanti alla porta del Duomo un uomo tiene in mano una piccola tavola dipinta, con un forellino al centro, e uno specchio. Davanti a lui c'è il Battistero di San Giovanni." },
+      { "chi": "guida", "testo": "Vieni, {nome}! Sono Filippo Brunelleschi. Metti l'occhio in questo forellino, dal retro della tavola, e guarda nello specchio che tengo davanti." },
+      { "chi": "avatar", "testo": "Ma… vedo il Battistero! È il dipinto o è quello vero? Sembrano identici!" },
+      { "chi": "guida", "testo": "È il mio dipinto, riflesso nello specchio. L'ho disegnato con una regola precisa: tutte le linee che vanno in profondità si incontrano in un solo punto, proprio davanti al tuo occhio. Ti insegno il segreto." },
+      { "chi": "narratore", "testo": "Esplora la piazza: tocca i punti luminosi per scoprire i segreti della prospettiva." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 22, "y": 52, "etichetta": "La tavoletta con il forellino", "sezione": "brunelleschi-e-la-tavoletta" },
+    { "x": 46, "y": 40, "etichetta": "Il Battistero", "sezione": "gli-elementi-della-prospettiva" },
+    { "x": 66, "y": 72, "etichetta": "Il pavimento a scacchi", "sezione": "la-prospettiva-centrale" },
+    { "x": 84, "y": 50, "etichetta": "L'angolo di una casa", "sezione": "la-prospettiva-accidentale" }
+  ],
+  "attivita": [
+    {
+      "tipo": "prospettiva",
+      "ruolo": "esperimento",
+      "titolo": "Il tavolo del prospettico",
+      "consegna": "Scegli la prospettiva centrale o accidentale e un solido. Segui i passi (anche con le frecce della tastiera): linea di terra e d'orizzonte, rette di fuga, spigoli in vista e nascosti. Cambia l'altezza dell'occhio e sposta il solido: guarda come cambia il disegno.",
+      "solidi": ["cubo", "parallelepipedo", "casetta", "prisma-esagonale", "piramide-quadrata", "prisma-triangolare"],
+      "tipi": ["centrale", "accidentale"]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "gioco",
+      "titolo": "Le parole della prospettiva",
+      "consegna": "Trova le coppie: ogni elemento della prospettiva con il suo significato.",
+      "coppie": [
+        { "a": "Quadro", "b": "Il piano verticale su cui si disegna, come un vetro tra noi e l'oggetto" },
+        { "a": "Linea di terra (LT)", "b": "Dove il quadro incontra il terreno" },
+        { "a": "Linea d'orizzonte (LO)", "b": "Linea all'altezza degli occhi dell'osservatore" },
+        { "a": "Punto di vista (PV)", "b": "Punto della LO proprio davanti all'occhio" },
+        { "a": "Punto di fuga", "b": "Dove convergono le rette parallele che si allontanano" },
+        { "a": "Prospettiva centrale", "b": "Un solo punto di fuga: l'oggetto è di fronte" },
+        { "a": "Prospettiva accidentale", "b": "Due punti di fuga: l'oggetto è visto d'angolo" },
+        { "a": "Vista a volo d'uccello", "b": "Linea d'orizzonte molto alta: si vede dall'alto" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Nella tavoletta di Brunelleschi il cielo non era dipinto: era d'**argento brunito**, che rifletteva le vere nuvole che passavano sopra la piazza.",
+    "La **Trinità** di Masaccio, in Santa Maria Novella a Firenze (circa 1426), è considerata il primo grande dipinto costruito con una prospettiva rigorosa: la volta dipinta sembra davvero sfondare il muro.",
+    "Anche i **videogiochi in 3D** usano la prospettiva: il computer calcola, decine di volte al secondo, dove finisce sullo schermo ogni punto della scena."
+  ],
+  "ponti": [
+    { "materia": "arte", "testo": "Leon Battista Alberti descrisse le regole della prospettiva nel trattato **De pictura** (1435); Piero della Francesca scrisse il **De prospectiva pingendi**, un manuale per pittori." },
+    { "materia": "storia", "testo": "La prospettiva è uno dei simboli del **Rinascimento**: l'uomo al centro, che guarda il mondo e lo misura con la ragione." },
+    { "materia": "matematica", "testo": "La prospettiva è una **proiezione centrale**: tutti i raggi partono da un solo punto, l'occhio. Nell'assonometria invece i raggi sono paralleli." },
+    { "materia": "scienze", "testo": "L'occhio funziona come una camera oscura: la luce entra dalla pupilla e forma sulla retina un'immagine piccola e capovolta, che il cervello raddrizza." },
+    { "materia": "inglese", "testo": "In inglese il punto di fuga si chiama **vanishing point**, il «punto dove le cose spariscono»; la linea d'orizzonte è la **horizon line**." }
+  ],
+  "glossario": [
+    { "it": "prospettiva", "en": "perspective" },
+    { "it": "punto di fuga", "en": "vanishing point" },
+    { "it": "linea d'orizzonte", "en": "horizon line" },
+    { "it": "linea di terra", "en": "ground line" },
+    { "it": "quadro", "en": "picture plane" },
+    { "it": "osservatore", "en": "observer / viewer" },
+    { "it": "profondità", "en": "depth" },
+    { "it": "convergere", "en": "to converge" },
+    { "it": "scorcio", "en": "foreshortening", "definizione": "accorciamento apparente di un oggetto visto in profondità" },
+    { "it": "punto di vista", "en": "viewpoint" }
+  ],
+  "timbro": { "simbolo": "prospettiva" }
+}

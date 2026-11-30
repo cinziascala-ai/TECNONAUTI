@@ -1,0 +1,82 @@
+// Prova finale: La prospettiva
+{
+  "titolo": "Prova finale: la prospettiva",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa caratterizza la prospettiva rispetto all'assonometria?",
+      "opzioni": [
+        "I raggi di proiezione sono paralleli",
+        "I raggi partono tutti dall'occhio e gli oggetti lontani appaiono più piccoli",
+        "Si disegna solo dall'alto",
+        "Non ci sono linee di costruzione"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni elemento della prospettiva alla sua descrizione.",
+      "coppie": [
+        { "sinistra": "Linea d'orizzonte (LO)", "destra": "All'altezza degli occhi dell'osservatore" },
+        { "sinistra": "Linea di terra (LT)", "destra": "Dove il quadro incontra il terreno" },
+        { "sinistra": "Quadro", "destra": "Il piano verticale su cui si disegna" },
+        { "sinistra": "Punto di fuga", "destra": "Dove convergono le parallele che si allontanano" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quanti punti di fuga ha la prospettiva accidentale?",
+      "opzioni": ["Nessuno", "Uno", "Due", "Quattro"],
+      "corretta": 2
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Nella prospettiva centrale le rette perpendicolari al quadro convergono nel punto di vista PV.",
+      "corretta": true
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "In prospettiva le rette verticali convergono sempre in un punto di fuga sulla linea d'orizzonte.",
+      "corretta": false,
+      "spiegazione": "Nella prospettiva centrale e accidentale le verticali restano verticali; convergono solo nella prospettiva a tre punti di fuga."
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Ciò che sta sul quadro resta in [[vera grandezza]]; gli oggetti più lontani appaiono più [[piccoli]].",
+      "banca": true,
+      "distrattori": ["grandi", "doppia misura", "storti"]
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine i passi per disegnare un parallelepipedo in prospettiva centrale.",
+      "elementi": [
+        "Traccia LT e LO e segna PV",
+        "Disegna in vera grandezza la faccia sul quadro",
+        "Traccia le rette di fuga verso PV",
+        "Disegna la faccia posteriore",
+        "Ripassa gli spigoli in vista"
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Se la linea d'orizzonte è molto alta, come appare il solido?",
+      "opzioni": ["Visto dal basso", "Visto a volo d'uccello, dall'alto", "Capovolto", "Senza profondità"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale monumento dipinse Brunelleschi nella sua tavoletta prospettica?",
+      "opzioni": ["Il Colosseo", "Il Battistero di San Giovanni a Firenze", "La Torre di Pisa", "Il Pantheon"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale prospettiva è più adatta per disegnare un lungo corridoio visto dal centro?",
+      "opzioni": ["Centrale", "Accidentale", "A tre punti di fuga", "Nessuna"],
+      "corretta": 0
+    }
+  ]
+}
