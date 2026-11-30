@@ -13,6 +13,8 @@ import '@fontsource/opendyslexic/700.css';
 import './stili/base.css';
 import './stili/pagine.css';
 import './stili/stampa.css';
+import './stile/stile';
+import './stili/gioco.css';
 import App from './App';
 import { config } from './config';
 

@@ -4,6 +4,9 @@ import type { DatiAvatar } from '../stato/profilo';
 import type { IdAccessorio } from '../contenuti/elenchi';
 import { REGISTRO_ACCESSORI } from './accessori';
 import { disegnoOutfit, type Colori } from './outfit';
+import { stileAttivo } from '../stile/stile';
+import { Avatar2 } from '../avatar2/Avatar2';
+import type { Espressione } from '../avatar2/corpo';
 import { Barba, CapelliDavanti, CapelliDietro, Collo, Mani, Occhiali, Testa, Viso } from './parti';
 
 interface Props {
@@ -18,9 +21,17 @@ interface Props {
   /** colori dell'outfit diversi da quelli del registro (es. per i personaggi guida) */
   coloriOutfit?: Partial<Colori>;
   barba?: boolean;
+  /** solo nello stile semi-realistico (Fase 2) */
+  espressione?: Espressione;
+  adulto?: boolean;
 }
 
-export function Avatar({ avatar, outfit, accessori, titolo, className, busto, coloriOutfit, barba }: Props) {
+export function Avatar(props: Props) {
+  if (stileAttivo) return <Avatar2 {...props} stile={stileAttivo} />;
+  return <AvatarClassico {...props} />;
+}
+
+function AvatarClassico({ avatar, outfit, accessori, titolo, className, busto, coloriOutfit, barba }: Props) {
   const id = useId().replace(/:/g, '');
   const disegno = disegnoOutfit(outfit);
   const colori = { ...disegno.colori, ...coloriOutfit };
