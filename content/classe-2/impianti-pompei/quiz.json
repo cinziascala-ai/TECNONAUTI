@@ -1,0 +1,76 @@
+// Prova finale: La casa e gli impianti
+{
+  "titolo": "Prova finale: la casa e gli impianti",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "A che cosa serve il sifone sotto il lavandino?",
+      "opzioni": [
+        "A scaldare l'acqua",
+        "A bloccare i cattivi odori della fognatura",
+        "A misurare l'acqua consumata",
+        "A filtrare l'acqua potabile"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni dispositivo dell'impianto elettrico alla sua funzione.",
+      "coppie": [
+        { "sinistra": "Contatore", "destra": "Misura l'energia consumata" },
+        { "sinistra": "Salvavita (differenziale)", "destra": "Stacca la corrente se c'è una dispersione" },
+        { "sinistra": "Magnetotermico", "destra": "Stacca la corrente in caso di sovraccarico" },
+        { "sinistra": "Messa a terra", "destra": "Porta a terra la corrente dispersa" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Qual è la tensione dell'impianto elettrico nelle case italiane?",
+      "opzioni": ["12 volt", "110 volt", "230 volt", "1000 volt"],
+      "corretta": 2
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine il percorso dell'acqua usata dal lavandino al fiume.",
+      "elementi": ["Lavandino", "Sifone", "Colonna di scarico", "Fognatura", "Depuratore"]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Se senti odore di gas in casa devi accendere la luce per vedere meglio.",
+      "corretta": false,
+      "spiegazione": "Una scintilla può far esplodere il gas: apri le finestre, chiudi il rubinetto del gas ed esci."
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Nell'impianto di riscaldamento la [[caldaia]] scalda l'acqua, che circola nei termosifoni; il [[termostato]] mantiene la temperatura scelta.",
+      "banca": true,
+      "distrattori": ["contatore", "sifone", "salvavita"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché al metano si aggiunge una sostanza dall'odore forte?",
+      "opzioni": ["Per farlo bruciare meglio", "Per accorgersi subito delle perdite", "Per renderlo meno costoso", "Per colorare la fiamma"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Di che materiale erano i tubi dell'acqua a Pompei?",
+      "opzioni": ["Di rame", "Di plastica", "Di piombo", "Di vetro"],
+      "corretta": 2
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "La pompa di calore prende il calore dall'aria esterna e lo porta in casa.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di questi gesti fa risparmiare acqua?",
+      "opzioni": ["Fare il bagno invece della doccia", "Lasciare il rubinetto aperto mentre ci si lava i denti", "Usare lo scarico a doppio tasto", "Lavare l'auto con il tubo ogni giorno"],
+      "corretta": 2
+    }
+  ]
+}

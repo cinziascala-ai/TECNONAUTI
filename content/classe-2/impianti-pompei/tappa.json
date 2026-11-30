@@ -1,0 +1,106 @@
+// Tappa: La casa e gli impianti – Pompei e l'acqua nelle case, 79 d.C. (classe seconda, teoria)
+{
+  "id": "impianti-pompei",
+  "titolo": "La casa e gli impianti",
+  "sottotitolo": "Acqua, luce, gas e calore",
+  "descrizione": "A Pompei, dove l'acqua dell'acquedotto arrivava nelle case attraverso tubi di piombo, scopri gli impianti di una casa moderna: idrico, di scarico, elettrico, del gas e di riscaldamento, e come usarli in sicurezza e senza sprechi.",
+  "classe": 2,
+  "area": "teoria",
+  "ordine": 70,
+  "luogo": { "nome": "Pompei", "citta": "Napoli", "paese": "Italia", "lat": 40.7506, "lon": 14.4869 },
+  "epoca": { "etichetta": "Età imperiale romana, 79 d.C.", "anno": 79 },
+  "outfit": "grecia-antica",
+  "guida": {
+    "nome": "Aulo",
+    "ruolo": "Plumbarius, l'idraulico di Pompei",
+    "immagine": "guida-aulo.png",
+    "storico": false,
+    "aspetto": { "pelle": "#d6a27a", "capelliForma": "corti", "capelliColore": "#2a1c14", "taglio": "veste" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Pompei, estate del 79 d.C. In una via lastricata una fontana di pietra versa acqua fresca giorno e notte. Sotto i marciapiedi corrono tubi di piombo." },
+      { "chi": "guida", "testo": "Salve, {nome}! Io sono Aulo, plumbarius: lavoro il piombo e costruisco le tubature. L'acqua arriva dall'acquedotto, entra nel castello delle acque e da lì va alle fontane, alle terme e alle case dei ricchi." },
+      { "chi": "avatar", "testo": "Avete l'acqua in casa già duemila anni fa? E la luce?" },
+      { "chi": "guida", "testo": "La luce viene dalle lucerne a olio, e il calore dai bracieri e dai pavimenti delle terme, scaldati da sotto. Tu mi dici che ai tuoi tempi basta girare una manopola? Raccontami… e io ti mostro come funziona la mia acqua." },
+      { "chi": "narratore", "testo": "Esplora la città: tocca i punti luminosi per scoprire i segreti degli impianti della casa." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 18, "y": 58, "etichetta": "La fontana pubblica", "sezione": "l-acqua-a-pompei" },
+    { "x": 40, "y": 72, "etichetta": "I tubi di piombo", "sezione": "l-impianto-idrico" },
+    { "x": 62, "y": 48, "etichetta": "La lucerna a olio", "sezione": "l-impianto-elettrico" },
+    { "x": 84, "y": 64, "etichetta": "Il braciere", "sezione": "il-riscaldamento" }
+  ],
+  "attivita": [
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "A quale impianto appartiene?",
+      "consegna": "Metti ogni elemento della casa nell'impianto giusto.",
+      "categorie": [
+        { "id": "idrico", "nome": "Impianto idrico", "colore": "azzurro" },
+        { "id": "scarico", "nome": "Impianto di scarico", "colore": "marrone" },
+        { "id": "elettrico", "nome": "Impianto elettrico", "colore": "giallo" },
+        { "id": "gas", "nome": "Impianto del gas", "colore": "blu" },
+        { "id": "riscaldamento", "nome": "Riscaldamento", "colore": "rosso" }
+      ],
+      "oggetti": [
+        { "nome": "Rubinetto", "icona": "🚰", "categoria": "idrico" },
+        { "nome": "Contatore dell'acqua", "icona": "🔢", "categoria": "idrico" },
+        { "nome": "Scaldabagno", "icona": "🛁", "categoria": "idrico", "spiegazione": "Scalda l'acqua sanitaria, quella dei rubinetti e della doccia." },
+        { "nome": "Sifone del lavandino", "icona": "🌀", "categoria": "scarico", "spiegazione": "La curva piena d'acqua blocca i cattivi odori della fognatura." },
+        { "nome": "Tubo di scarico del WC", "icona": "🚽", "categoria": "scarico" },
+        { "nome": "Presa elettrica", "icona": "🔌", "categoria": "elettrico" },
+        { "nome": "Interruttore differenziale (salvavita)", "icona": "⚡", "categoria": "elettrico", "spiegazione": "Interrompe la corrente in una frazione di secondo se c'è una dispersione: protegge le persone." },
+        { "nome": "Quadro elettrico", "icona": "🎛️", "categoria": "elettrico" },
+        { "nome": "Fornello", "icona": "🔥", "categoria": "gas" },
+        { "nome": "Rilevatore di gas", "icona": "🚨", "categoria": "gas" },
+        { "nome": "Termosifone", "icona": "♨️", "categoria": "riscaldamento" },
+        { "nome": "Termostato", "icona": "🌡️", "categoria": "riscaldamento", "spiegazione": "Accende e spegne il riscaldamento per mantenere la temperatura scelta." }
+      ]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "esperimento",
+      "titolo": "Le parole degli impianti",
+      "consegna": "Trova le coppie: ogni elemento degli impianti, di oggi o dell'antica Roma, con la sua funzione.",
+      "coppie": [
+        { "a": "Contatore", "b": "Misura quanta acqua, luce o gas si consuma" },
+        { "a": "Salvavita", "b": "Stacca la corrente se c'è una dispersione pericolosa" },
+        { "a": "Messa a terra", "b": "Filo che scarica a terra la corrente dispersa" },
+        { "a": "Sifone", "b": "Curva piena d'acqua che blocca i cattivi odori" },
+        { "a": "Caldaia", "b": "Scalda l'acqua per i termosifoni e i rubinetti" },
+        { "a": "Pompa di calore", "b": "Prende il calore dall'aria esterna e lo porta in casa" },
+        { "a": "Castello delle acque", "b": "Serbatoio romano che divideva l'acqua dell'acquedotto" },
+        { "a": "Ipocausto", "b": "Pavimento romano scaldato da aria calda che passava sotto" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "La parola inglese **plumber** (idraulico) viene dal latino **plumbum**, piombo: i tubi romani erano di piombo, e il simbolo chimico del piombo è ancora **Pb**.",
+    "A Pompei c'erano decine di **fontane pubbliche** agli incroci delle strade: quasi nessuno abitava a più di 50 metri da una fontana.",
+    "Un rubinetto che gocciola può sprecare **migliaia di litri d'acqua** in un anno: ripararlo è uno dei modi più semplici per risparmiare."
+  ],
+  "ponti": [
+    { "materia": "storia", "testo": "Il 24 agosto (o forse in ottobre) del **79 d.C.** l'eruzione del Vesuvio seppellì Pompei sotto la cenere: per questo oggi possiamo vedere strade, case e tubature quasi intatte." },
+    { "materia": "scienze", "testo": "I Romani usavano il principio dei **vasi comunicanti**: l'acqua scende e risale nei tubi fino al livello da cui parte, così arrivava anche ai piani alti delle case." },
+    { "materia": "geografia", "testo": "L'acquedotto che portava l'acqua a Pompei, l'**Aqua Augusta**, partiva dalle sorgenti di Serino, in Irpinia, e serviva molte città del golfo di Napoli." },
+    { "materia": "educazione-civica", "testo": "Agenda 2030, obiettivo 6 «Acqua pulita»: in molti paesi del mondo l'acqua potabile in casa non c'è ancora. Non sprecarla è un dovere di tutti." },
+    { "materia": "matematica", "testo": "Sulla bolletta l'acqua si misura in **metri cubi**: 1 m³ = 1000 litri." }
+  ],
+  "glossario": [
+    { "it": "impianto", "en": "system / installation" },
+    { "it": "tubo", "en": "pipe" },
+    { "it": "rubinetto", "en": "tap / faucet" },
+    { "it": "scarico", "en": "drain" },
+    { "it": "presa elettrica", "en": "socket / outlet" },
+    { "it": "interruttore", "en": "switch" },
+    { "it": "caldaia", "en": "boiler" },
+    { "it": "termosifone", "en": "radiator" },
+    { "it": "contatore", "en": "meter" },
+    { "it": "acquedotto", "en": "aqueduct", "definizione": "opera che porta l'acqua dalle sorgenti alle città" }
+  ],
+  "timbro": { "simbolo": "rubinetto" }
+}
