@@ -330,7 +330,16 @@ const pianta = z
   })
   .strict();
 
-export const schemaAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido, assonometria, sviluppo, simmetria, scala, sezioneSolido, pianta], {
+const prospettiva = z
+  .object({
+    tipo: z.literal('prospettiva'),
+    ...baseAttivita,
+    solidi: z.array(z.enum(SOLIDI)).min(1),
+    tipi: z.array(z.enum(['centrale', 'accidentale'])).min(1).default(['centrale', 'accidentale']),
+  })
+  .strict();
+
+export const schemaAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido, assonometria, sviluppo, simmetria, scala, sezioneSolido, pianta, prospettiva], {
   errorMap: (issue, ctx) =>
     issue.code === 'invalid_union_discriminator'
       ? { message: `"tipo" non valido. Tipi possibili: ${issue.options.join(', ')}` }

@@ -197,6 +197,7 @@ Ogni attività è un componente riutilizzabile: **cambiando solo il testo nel fi
 | `scala` | `oggetti` (nome, `larghezza` e `profondita` reali in cm), `scale` (es. `"1:20"`, `"2:1"`), `sfide` con `testo`, `scala` e `reale` (cm: si chiede la misura sul disegno in mm) oppure `disegno` (mm: si chiede la misura reale in cm) | scale di riduzione e ingrandimento |
 | `sezione-solido` | `solidi` (come per `solido-3d`) | un piano orizzontale, verticale o inclinato taglia il solido; la sezione si vede in vera forma |
 | `pianta` | `scale` (`1:50`, `1:100`, `1:200`); `sfide` con `testo`, `stanza` (`soggiorno`, `cucina`, `corridoio`, `camera`, `cameretta`, `bagno`) e `misura` (`orizzontale`, `verticale` in m, oppure `area` in m²) | lettura della pianta di un appartamento d'esempio in scala, con righello |
+| `prospettiva` | `solidi` (come per `solido-3d`); `tipi`: `centrale`, `accidentale` (se manca, tutti e due) | prospettiva passo passo con LT, LO, punto di vista e punti di fuga |
 
 Colori per `smista`: `verde`, `blu`, `giallo`, `grigio`, `marrone`, `rosso`, `bianco`, `viola`, `arancione`, `azzurro`.
 

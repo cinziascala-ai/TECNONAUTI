@@ -35,6 +35,7 @@ const COMPONENTI: Record<Attivita['tipo'], LazyExoticComponent<ComponentType<Pro
   scala: lazy(() => import('./scala/ScalaDisegno')),
   'sezione-solido': lazy(() => import('./sezione/SezioneSolido')),
   pianta: lazy(() => import('./pianta/PiantaCasa')),
+  prospettiva: lazy(() => import('./prospettiva/Prospettiva')),
 };
 
 export function VistaAttivita({ attivita, indice, chiaveTappa }: { attivita: Attivita; indice: number; chiaveTappa: string }) {

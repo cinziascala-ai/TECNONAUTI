@@ -416,6 +416,25 @@
       "legendaFinestre": "Finestre: tre linee sottili parallele dentro il muro.",
       "sfide": "Sfide di misura",
       "riprova": "Non ancora: misura con il righello e moltiplica per la scala. Ricorda: 1000 mm = 1 m."
+    },
+    "prospettiva": {
+      "scegliTipo": "Scegli la prospettiva",
+      "centrale": "Prospettiva centrale",
+      "accidentale": "Prospettiva accidentale",
+      "altezza": "Altezza dell'occhio",
+      "rana": "Vista dal basso",
+      "normale": "All'altezza degli occhi",
+      "uccello": "A volo d'uccello",
+      "spostamento": "Sposta il solido",
+      "angolo": "Rotazione del solido: {g}°",
+      "spiegaCentrale": "Una faccia del solido è appoggiata al quadro ed è parallela alla linea di terra: resta in vera grandezza. Gli spigoli che vanno in profondità convergono tutti nel punto di vista PV, sulla linea d'orizzonte.",
+      "spiegaAccidentale": "Il solido è ruotato: tocca il quadro con uno spigolo verticale, che resta in vera grandezza. Gli spigoli orizzontali convergono verso due punti di fuga, F1 e F2, sulla linea d'orizzonte.",
+      "passo1c": "Traccia la linea di terra (LT) e, all'altezza dell'occhio, la linea d'orizzonte (LO). Su LO segna il punto di vista PV, davanti all'osservatore.",
+      "passo2c": "Disegna in vera grandezza la faccia appoggiata al quadro; dai suoi vertici traccia con la matita 2H le rette di fuga verso PV.",
+      "passo1a": "Traccia la linea di terra (LT) e la linea d'orizzonte (LO) all'altezza dell'occhio. Su LO segna i due punti di fuga F1 e F2.",
+      "passo2a": "Disegna in vera grandezza lo spigolo verticale appoggiato al quadro; dai suoi estremi traccia con la matita 2H le rette di fuga verso F1 e verso F2.",
+      "passo3": "Sulle rette di fuga individua la profondità del solido e ripassa con la matita HB gli spigoli in vista.",
+      "passo4": "Gli spigoli nascosti si tratteggiano. Le rette di fuga restano sottili e chiare: mostrano la costruzione."
     }
   },
   "quiz": {
