@@ -1,0 +1,90 @@
+// Prova finale: Le materie plastiche
+{
+  "titolo": "Prova finale: le materie plastiche",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cos'è un polimero?",
+      "opzioni": [
+        "Un metallo leggero",
+        "Una lunga catena formata da tante piccole molecole uguali",
+        "Un tipo di vetro",
+        "Un colorante per la plastica"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Da quale materia prima si ricavano quasi tutte le plastiche?",
+      "opzioni": ["Dal legno", "Dalla sabbia", "Dal petrolio", "Dal ferro"],
+      "corretta": 2
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni famiglia di plastiche al suo comportamento.",
+      "coppie": [
+        { "sinistra": "Termoplastiche", "destra": "Col calore si ammorbidiscono e si possono rimodellare" },
+        { "sinistra": "Termoindurenti", "destra": "Restano rigide per sempre: col calore non si ammorbidiscono" },
+        { "sinistra": "Elastomeri", "destra": "Si allungano e tornano come prima" }
+      ]
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni lavorazione all'oggetto che si ottiene.",
+      "coppie": [
+        { "sinistra": "Soffiaggio", "destra": "Bottiglie e flaconi" },
+        { "sinistra": "Estrusione", "destra": "Tubi e profilati" },
+        { "sinistra": "Stampaggio a iniezione", "destra": "Tappi e giocattoli" },
+        { "sinistra": "Termoformatura", "destra": "Vaschette e vasetti" }
+      ]
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine le fasi che portano dal petrolio ai granuli di plastica.",
+      "elementi": ["Distillazione del petrolio", "Cracking della virgin nafta", "Polimerizzazione dei monomeri", "Produzione dei granuli"]
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Nel 1954 Giulio Natta ottenne al Politecnico di Milano il [[polipropilene]] isotattico. Per questa scoperta ricevette il premio [[Nobel]] per la chimica.",
+      "banca": true,
+      "distrattori": ["polistirolo", "Oscar", "PVC"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa indica il numero 1 con la sigla PET sotto una bottiglia?",
+      "opzioni": [
+        "Che la bottiglia si può usare una volta sola",
+        "Il tipo di plastica, per il riciclo",
+        "Il prezzo della bottiglia",
+        "Che la plastica è biodegradabile"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Un pezzo di PET messo in acqua affonda.",
+      "corretta": true,
+      "spiegazione": "Il PET è più denso dell'acqua; il polietilene e il polipropilene invece galleggiano."
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Le plastiche sono buoni conduttori di elettricità.",
+      "corretta": false,
+      "spiegazione": "Le plastiche sono isolanti: per questo rivestono i fili elettrici."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa sono le microplastiche?",
+      "opzioni": [
+        "Plastiche per i microonde",
+        "Pezzetti piccolissimi di plastica dispersi nell'ambiente",
+        "Plastiche fatte con il mais",
+        "Granuli usati nelle fabbriche per fare gli oggetti"
+      ],
+      "corretta": 1
+    }
+  ]
+}

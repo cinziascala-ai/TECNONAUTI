@@ -1,0 +1,94 @@
+// Tappa: Le materie plastiche – Giulio Natta, Politecnico di Milano, 1954 (classe seconda, teoria)
+{
+  "id": "plastiche-natta",
+  "titolo": "Le materie plastiche",
+  "sottotitolo": "Catene di molecole",
+  "descrizione": "Nel laboratorio di Giulio Natta, premio Nobel per l'invenzione del polipropilene, scopri come nascono le plastiche, come si lavorano, come si riconoscono e come si ricicla ciascuna.",
+  "classe": 2,
+  "area": "teoria",
+  "ordine": 40,
+  "luogo": { "nome": "Politecnico di Milano", "citta": "Milano", "paese": "Italia", "lat": 45.4781, "lon": 9.2275 },
+  "epoca": { "etichetta": "Anni Cinquanta, 1954", "anno": 1954 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Giulio Natta",
+    "ruolo": "Chimico, premio Nobel 1963",
+    "immagine": "guida-natta.png",
+    "storico": true,
+    "aspetto": { "pelle": "#eebd9a", "capelliForma": "corti", "capelliColore": "#7d756b", "occhiali": "tondi" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Milano, marzo 1954. Nei laboratori di chimica del Politecnico c'è un'aria di festa: nel fondo di un recipiente è comparsa una polvere bianca mai vista prima." },
+      { "chi": "guida", "testo": "Benvenuto, {nome}! Sono Giulio Natta. Guarda: questo è polipropilene, ma con le molecole ordinate come i denti di un pettine. È leggero, robusto e resiste al calore!" },
+      { "chi": "avatar", "testo": "Polipropilene? È la plastica dei tappi e dei contenitori che a casa mettiamo nel microonde!" },
+      { "chi": "guida", "testo": "Davvero? Allora un giorno lo useranno proprio tutti… Ogni plastica è fatta di lunghissime catene di piccole molecole. Vieni, ti spiego come si costruiscono." },
+      { "chi": "narratore", "testo": "Esplora il laboratorio: tocca i punti luminosi per scoprire i segreti delle materie plastiche." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 22, "y": 52, "etichetta": "Il modellino di molecola", "sezione": "che-cosa-sono-le-plastiche" },
+    { "x": 44, "y": 66, "etichetta": "Il barile di petrolio", "sezione": "da-dove-vengono" },
+    { "x": 64, "y": 46, "etichetta": "La pressa per stampare", "sezione": "come-si-lavorano" },
+    { "x": 84, "y": 70, "etichetta": "I contenitori con i numeri", "sezione": "riconoscere-e-riciclare-le-plastiche" }
+  ],
+  "attivita": [
+    {
+      "tipo": "laboratorio-materiali",
+      "ruolo": "esperimento",
+      "titolo": "La prova dell'acqua",
+      "consegna": "Negli impianti di riciclo alcune plastiche si separano mettendole in acqua: certe galleggiano, altre affondano. Prevedi che cosa succede, poi verifica. Prova anche se conducono l'elettricità.",
+      "prove": ["galleggia", "conduce"],
+      "materiali": [
+        { "id": "pp", "nome": "Tappo di polipropilene (PP, 5)", "colore": "#e0d6c2", "galleggia": true, "conduce": false, "magnetico": false, "spiegazione": "Il polipropilene è meno denso dell'acqua: galleggia. Come tutte le plastiche, è un isolante." },
+        { "id": "hdpe", "nome": "Pezzo di flacone del detersivo (HDPE, 2)", "colore": "#f4f4f0", "galleggia": true, "conduce": false, "magnetico": false, "spiegazione": "Anche il polietilene galleggia: è più leggero dell'acqua." },
+        { "id": "pet", "nome": "Pezzo di bottiglia dell'acqua (PET, 1)", "colore": "#cfe6ec", "galleggia": false, "conduce": false, "magnetico": false, "spiegazione": "Sorpresa! Una bottiglia vuota e chiusa galleggia per l'aria che contiene, ma un pezzo di PET affonda: è più denso dell'acqua." },
+        { "id": "pvc", "nome": "Pezzo di tubo in PVC (3)", "colore": "#9aa6b2", "galleggia": false, "conduce": false, "magnetico": false, "spiegazione": "Il PVC è denso e affonda. È un ottimo isolante: si usa anche per rivestire i fili elettrici." },
+        { "id": "eps", "nome": "Polistirolo espanso (PS, 6)", "colore": "#ffffff", "galleggia": true, "conduce": false, "magnetico": false, "spiegazione": "Il polistirolo espanso è pieno di bollicine d'aria: galleggia benissimo ed è un ottimo isolante termico." },
+        { "id": "rame", "nome": "Filo di rame", "colore": "#c8743b", "galleggia": false, "conduce": true, "magnetico": false, "spiegazione": "Per confronto: il rame è un metallo, affonda e conduce l'elettricità. Per questo nei cavi il rame è dentro e la plastica fuori." }
+      ]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "gioco",
+      "titolo": "I numeri delle plastiche",
+      "consegna": "Sotto molti oggetti di plastica c'è un triangolo con un numero e una sigla. Trova le coppie: ogni sigla con gli oggetti tipici.",
+      "coppie": [
+        { "a": "1 – PET", "b": "Bottiglie dell'acqua e delle bibite" },
+        { "a": "2 – HDPE", "b": "Flaconi di detersivo e shampoo" },
+        { "a": "3 – PVC", "b": "Tubi, finestre, pavimenti" },
+        { "a": "4 – LDPE", "b": "Sacchetti e pellicole" },
+        { "a": "5 – PP", "b": "Tappi e contenitori per il microonde" },
+        { "a": "6 – PS", "b": "Polistirolo e vaschette" },
+        { "a": "Polimero", "b": "Lunga catena di piccole molecole uguali" },
+        { "a": "Bioplastica", "b": "Plastica ottenuta da piante come il mais" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Il polipropilene di Natta fu prodotto dalla Montecatini dal 1957 con il nome **Moplen**. La pubblicità in televisione lo rese famosissimo: secchi, bacinelle e scolapasta colorati entrarono in tutte le case.",
+    "Con circa **25-30 bottiglie di PET** riciclate si può ottenere la fibra per una felpa in pile.",
+    "Una bottiglia di plastica abbandonata in mare può impiegare **centinaia di anni** a sbriciolarsi, e non sparisce: diventa microplastica."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "Le molecole delle plastiche sono **polimeri**: anche in natura esistono polimeri, come la cellulosa del legno, l'amido delle patate e le proteine." },
+    { "materia": "storia", "testo": "Negli anni Cinquanta e Sessanta, durante il **boom economico**, la plastica cambiò la vita quotidiana degli italiani con oggetti leggeri, colorati ed economici." },
+    { "materia": "arte", "testo": "Molti designer italiani hanno creato oggetti famosi in plastica: sedie, lampade, radio, contenitori colorati esposti oggi nei musei." },
+    { "materia": "educazione-civica", "testo": "Agenda 2030, obiettivo 14 «Vita sott'acqua»: ridurre la plastica usa e getta e raccoglierla bene protegge mari e oceani." },
+    { "materia": "inglese", "testo": "«Reduce, Reuse, Recycle»: le tre R dicono che la cosa migliore è ridurre, poi riutilizzare e solo alla fine riciclare." }
+  ],
+  "glossario": [
+    { "it": "plastica", "en": "plastic" },
+    { "it": "polimero", "en": "polymer", "definizione": "molecola lunghissima formata da tante piccole molecole unite" },
+    { "it": "monomero", "en": "monomer" },
+    { "it": "petrolio", "en": "crude oil / petroleum" },
+    { "it": "stampo", "en": "mould / mold" },
+    { "it": "stampaggio a iniezione", "en": "injection moulding" },
+    { "it": "riciclare", "en": "to recycle" },
+    { "it": "riutilizzare", "en": "to reuse" },
+    { "it": "rifiuto", "en": "waste" },
+    { "it": "microplastiche", "en": "microplastics" }
+  ],
+  "timbro": { "simbolo": "molecola" }
+}
