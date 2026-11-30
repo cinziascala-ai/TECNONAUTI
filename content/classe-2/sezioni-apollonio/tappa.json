@@ -1,0 +1,86 @@
+// Tappa: Le sezioni dei solidi – Apollonio di Perga e le coniche, circa 200 a.C. (classe seconda, disegno)
+{
+  "id": "sezioni-apollonio",
+  "titolo": "Le sezioni dei solidi",
+  "sottotitolo": "Tagliare un solido con un piano",
+  "descrizione": "Con Apollonio di Perga, il matematico delle coniche, scopri che cosa succede quando un piano taglia un prisma, una piramide, un cilindro o un cono, e come si rappresentano le sezioni nel disegno tecnico.",
+  "classe": 2,
+  "area": "disegno",
+  "ordine": 80,
+  "luogo": { "nome": "Perga", "citta": "Antalya", "paese": "Turchia", "lat": 36.9614, "lon": 30.8541 },
+  "epoca": { "etichetta": "Età ellenistica, circa 200 a.C.", "anno": -200 },
+  "outfit": "grecia-antica",
+  "guida": {
+    "nome": "Apollonio di Perga",
+    "ruolo": "Matematico, «il grande geometra»",
+    "immagine": "guida-apollonio.png",
+    "storico": true,
+    "aspetto": { "pelle": "#d9a077", "capelliForma": "ricci", "capelliColore": "#6b6b6b", "barba": true, "taglio": "veste" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Perga, nell'Asia Minore, circa duecento anni prima di Cristo. Nel cortile di una casa, su un tavolo di marmo, ci sono coni di legno tagliati in tanti modi diversi." },
+      { "chi": "guida", "testo": "Benvenuto, {nome}! Sono Apollonio. Guarda: se taglio questo cono in orizzontale, ottengo un cerchio. Se inclino il taglio, il cerchio si allunga…" },
+      { "chi": "avatar", "testo": "…e diventa un ovale! E se lo inclino ancora di più?" },
+      { "chi": "guida", "testo": "Allora la curva si apre e non si chiude più! Ho dato un nome a ognuna: ellisse, parabola, iperbole. Le chiamo «coniche», le figure nate dal cono. Prova anche tu a tagliare." },
+      { "chi": "narratore", "testo": "Esplora il cortile: tocca i punti luminosi per scoprire i segreti delle sezioni." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 22, "y": 60, "etichetta": "Il cono tagliato", "sezione": "le-sezioni-del-cono" },
+    { "x": 44, "y": 48, "etichetta": "Il prisma di legno", "sezione": "le-sezioni-dei-poliedri" },
+    { "x": 64, "y": 64, "etichetta": "La colonna spezzata", "sezione": "le-sezioni-del-cilindro-e-della-sfera" },
+    { "x": 84, "y": 42, "etichetta": "I rotoli delle Coniche", "sezione": "apollonio-e-le-coniche" }
+  ],
+  "attivita": [
+    {
+      "tipo": "sezione-solido",
+      "ruolo": "esperimento",
+      "titolo": "Il taglio",
+      "consegna": "Scegli un solido, inclina il piano e spostalo: guarda come cambia la sezione, sul solido e in vera forma. Trova almeno tre sezioni diverse. Sfida: sul cono trova il cerchio, l'ellisse, la parabola e l'iperbole; sul cubo cerca un triangolo e un esagono.",
+      "solidi": ["cubo", "parallelepipedo", "prisma-triangolare", "prisma-esagonale", "piramide-quadrata", "cilindro", "cono", "casetta"]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "gioco",
+      "titolo": "Il memory delle sezioni",
+      "consegna": "Trova le coppie: ogni taglio con la sezione che si ottiene, ogni parola con il suo significato.",
+      "coppie": [
+        { "a": "Cilindro tagliato in orizzontale", "b": "Cerchio" },
+        { "a": "Cilindro tagliato in verticale lungo l'asse", "b": "Rettangolo" },
+        { "a": "Cono tagliato con un piano obliquo", "b": "Ellisse" },
+        { "a": "Cono tagliato parallelamente al fianco", "b": "Parabola" },
+        { "a": "Sfera tagliata in qualsiasi modo", "b": "Sempre un cerchio" },
+        { "a": "Piramide tagliata parallelamente alla base", "b": "Un poligono simile alla base, più piccolo" },
+        { "a": "Tratteggio a 45°", "b": "Indica nel disegno la superficie tagliata" },
+        { "a": "Traccia del piano", "b": "Linea mista che indica dove passa il taglio" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Se tagli un **cubo** con un piano obliquo che passa per i punti medi di sei spigoli, la sezione è un **esagono regolare**!",
+    "Le orbite dei pianeti intorno al Sole sono **ellissi**, e i getti d'acqua delle fontane disegnano **parabole**: le coniche di Apollonio sono ovunque in natura.",
+    "La **TAC** usata in medicina mostra il corpo «affettato» in tante sezioni sottili, una dopo l'altra, senza bisogno di tagliare nulla."
+  ],
+  "ponti": [
+    { "materia": "matematica", "testo": "Ellisse, parabola e iperbole si possono descrivere anche con equazioni: lo fece **Cartesio** nel Seicento, quasi duemila anni dopo Apollonio." },
+    { "materia": "scienze", "testo": "Keplero scoprì nel 1609 che i pianeti girano intorno al Sole su orbite **ellittiche**, con il Sole in uno dei due fuochi." },
+    { "materia": "arte", "testo": "Nei disegni di architettura la **sezione** mostra l'edificio tagliato in verticale: si vedono i piani, le scale, gli spessori dei muri e dei solai." },
+    { "materia": "storia", "testo": "Molte opere di Apollonio ci sono arrivate grazie ai matematici **arabi**, che tradussero e conservarono i libri greci durante il Medioevo." },
+    { "materia": "geografia", "testo": "Perga era una città greca della Panfilia, nel sud dell'attuale Turchia, vicino ad Antalya: le sue rovine si possono ancora visitare." }
+  ],
+  "glossario": [
+    { "it": "sezione", "en": "section / cross-section" },
+    { "it": "piano", "en": "plane" },
+    { "it": "tagliare", "en": "to cut" },
+    { "it": "cerchio", "en": "circle" },
+    { "it": "ellisse", "en": "ellipse" },
+    { "it": "parabola", "en": "parabola" },
+    { "it": "iperbole", "en": "hyperbola" },
+    { "it": "coniche", "en": "conic sections" },
+    { "it": "tratteggio", "en": "hatching" },
+    { "it": "vera forma", "en": "true shape", "definizione": "la figura disegnata senza deformazioni" }
+  ],
+  "timbro": { "simbolo": "sezione" }
+}

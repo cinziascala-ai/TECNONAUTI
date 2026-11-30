@@ -1,0 +1,76 @@
+// Prova finale: Le sezioni dei solidi
+{
+  "titolo": "Prova finale: le sezioni dei solidi",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cos'è la sezione di un solido?",
+      "opzioni": ["Il suo sviluppo sul piano", "La figura piana che si ottiene tagliandolo con un piano", "La sua vista dall'alto", "Il suo volume"],
+      "corretta": 1
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni taglio alla sezione che si ottiene.",
+      "coppie": [
+        { "sinistra": "Cilindro tagliato in orizzontale", "destra": "Cerchio" },
+        { "sinistra": "Cilindro tagliato in verticale", "destra": "Rettangolo" },
+        { "sinistra": "Cono tagliato parallelamente al fianco", "destra": "Parabola" },
+        { "sinistra": "Sfera tagliata in qualsiasi modo", "destra": "Cerchio" }
+      ]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Una piramide tagliata parallelamente alla base dà una sezione simile alla base, ma più piccola.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che figura si ottiene tagliando un cono con un piano un po' inclinato che attraversa tutto il fianco?",
+      "opzioni": ["Un cerchio", "Un'ellisse", "Una parabola", "Un quadrato"],
+      "corretta": 1
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Nel disegno tecnico la superficie tagliata si riempie con il [[tratteggio]], fatto di linee sottili inclinate di [[45]] gradi.",
+      "banca": true,
+      "distrattori": ["90", "puntinato", "30"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Chi diede i nomi di ellisse, parabola e iperbole alle sezioni del cono?",
+      "opzioni": ["Euclide", "Apollonio di Perga", "Archimede", "Pitagora"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Tagliando un cubo si possono ottenere solo quadrati e rettangoli.",
+      "corretta": false,
+      "spiegazione": "Inclinando il piano si ottengono anche triangoli, pentagoni ed esagoni."
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine i passi per disegnare una sezione nel disegno tecnico.",
+      "elementi": [
+        "Indica la traccia del piano con la linea mista e le lettere A-A",
+        "Disegna la parte che resta dopo il taglio",
+        "Riempi la superficie tagliata con il tratteggio a 45°",
+        "Scrivi sotto il disegno «Sezione A-A»"
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Un prisma tagliato parallelamente alla base dà una sezione…",
+      "opzioni": ["Uguale alla base", "Sempre triangolare", "Sempre circolare", "Più grande della base"],
+      "corretta": 0
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale esame medico mostra il corpo come una serie di sezioni sottili?",
+      "opzioni": ["La radiografia semplice", "La TAC", "La misurazione della pressione", "L'esame della vista"],
+      "corretta": 1
+    }
+  ]
+}
