@@ -1,0 +1,82 @@
+// Prova finale: I metalli
+{
+  "titolo": "Prova finale: i metalli",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale metallo è liquido a temperatura ambiente?",
+      "opzioni": ["Il ferro", "Il mercurio", "Lo stagno", "L'alluminio"],
+      "corretta": 1
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni metallo al minerale da cui si estrae.",
+      "coppie": [
+        { "sinistra": "Ferro", "destra": "Ematite" },
+        { "sinistra": "Alluminio", "destra": "Bauxite" },
+        { "sinistra": "Stagno", "destra": "Cassiterite" },
+        { "sinistra": "Piombo", "destra": "Galena" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Qual è la differenza tra ghisa e acciaio?",
+      "opzioni": [
+        "La ghisa contiene più carbonio ed è più fragile",
+        "L'acciaio non contiene ferro",
+        "La ghisa è una lega di rame",
+        "Non c'è nessuna differenza"
+      ],
+      "corretta": 0,
+      "spiegazione": "La ghisa ha più del 2% di carbonio, l'acciaio meno del 2%."
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni lega alla sua composizione.",
+      "coppie": [
+        { "sinistra": "Bronzo", "destra": "Rame e stagno" },
+        { "sinistra": "Ottone", "destra": "Rame e zinco" },
+        { "sinistra": "Acciaio", "destra": "Ferro e carbonio" }
+      ]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Tutti i metalli sono attratti dalla calamita.",
+      "corretta": false,
+      "spiegazione": "Sono magnetici il ferro, il nichel e il cobalto. Alluminio, rame e oro non lo sono."
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Un metallo [[duttile]] si può tirare in fili sottili; un metallo [[malleabile]] si può ridurre in lamine.",
+      "banca": true,
+      "distrattori": ["fragile", "magnetico", "trasparente"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale lavorazione trasforma un metallo in un filo?",
+      "opzioni": ["La laminazione", "La trafilatura", "La saldatura", "La colata"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Da dove arrivava il minerale di ferro che gli Etruschi fondevano a Populonia?",
+      "opzioni": ["Dalla Sardegna", "Dall'isola d'Elba", "Dalle Alpi", "Dalla Grecia"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "I metalli si possono riciclare infinite volte senza perdere le loro qualità.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di questi oggetti è fatto di un metallo NON ferroso?",
+      "opzioni": ["Un chiodo", "Le rotaie del treno", "Una lattina di bibita", "Una padella di ghisa"],
+      "corretta": 2,
+      "spiegazione": "Le lattine delle bibite sono quasi sempre di alluminio."
+    }
+  ]
+}

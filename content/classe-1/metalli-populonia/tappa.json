@@ -1,0 +1,101 @@
+// Tappa: I metalli – Populonia e il ferro dell'Elba, V secolo a.C. (classe prima, teoria)
+{
+  "id": "metalli-populonia",
+  "titolo": "I metalli",
+  "sottotitolo": "Dal minerale all'acciaio",
+  "descrizione": "A Populonia, la città etrusca del ferro, scopri da dove vengono i metalli, quali proprietà li rendono speciali, come si ottiene l'acciaio e perché i metalli si riciclano all'infinito.",
+  "classe": 1,
+  "area": "teoria",
+  "ordine": 50,
+  "luogo": { "nome": "Populonia", "citta": "Piombino (Livorno)", "paese": "Italia", "lat": 42.99, "lon": 10.49 },
+  "epoca": { "etichetta": "Età etrusca, V secolo a.C.", "anno": -450 },
+  "outfit": "grecia-antica",
+  "guida": {
+    "nome": "Larth",
+    "ruolo": "Fabbro etrusco",
+    "immagine": "guida-larth.png",
+    "storico": false,
+    "aspetto": { "pelle": "#c98d62", "capelliForma": "ricci", "capelliColore": "#2a1c14", "barba": true, "taglio": "veste" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Populonia, sulla costa della Toscana, nel V secolo avanti Cristo. Sulla spiaggia del golfo di Baratti fumano decine di piccoli forni: gli Etruschi fondono il ferro." },
+      { "chi": "guida", "testo": "Salute a te, {nome}! Io sono Larth, fabbro. Le pietre rosse che vedi in quelle ceste arrivano dall'isola d'Elba, là in mezzo al mare: dentro c'è il ferro." },
+      { "chi": "avatar", "testo": "Il ferro è dentro le pietre? E come si fa a tirarlo fuori?" },
+      { "chi": "guida", "testo": "Con il fuoco e il carbone di legna! Nel forno la pietra si trasforma: le scorie colano via e resta una spugna di ferro, che poi batto sull'incudine. Vieni, ti mostro la mia officina." },
+      { "chi": "narratore", "testo": "Esplora l'officina: tocca i punti luminosi per scoprire i segreti dei metalli." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 20, "y": 64, "etichetta": "Le pietre dell'Elba", "sezione": "dai-minerali-ai-metalli" },
+    { "x": 42, "y": 50, "etichetta": "Il forno di fusione", "sezione": "populonia-la-citta-del-ferro" },
+    { "x": 64, "y": 66, "etichetta": "L'incudine del fabbro", "sezione": "le-lavorazioni-dei-metalli" },
+    { "x": 84, "y": 46, "etichetta": "Gli oggetti di bronzo", "sezione": "le-leghe" }
+  ],
+  "attivita": [
+    {
+      "tipo": "laboratorio-materiali",
+      "ruolo": "esperimento",
+      "titolo": "Metalli alla prova",
+      "consegna": "Metti alla prova metalli e altri materiali. Per ogni prova fai prima una previsione: conduce l'elettricità? È attratto dalla calamita? Due materiali ti faranno una sorpresa!",
+      "prove": ["conduce", "magnetico"],
+      "materiali": [
+        { "id": "ferro", "nome": "Chiodo di ferro", "colore": "#8f9399", "galleggia": false, "conduce": true, "magnetico": true, "spiegazione": "Il ferro conduce l'elettricità ed è attratto dalla calamita, come il nichel e il cobalto." },
+        { "id": "rame", "nome": "Filo di rame", "colore": "#c8743b", "galleggia": false, "conduce": true, "magnetico": false, "spiegazione": "Il rame è uno dei migliori conduttori: per questo è dentro i cavi elettrici. Ma la calamita non lo attira." },
+        { "id": "alluminio", "nome": "Blocchetto di alluminio", "colore": "#c4c9cf", "galleggia": false, "conduce": true, "magnetico": false, "spiegazione": "Sorpresa! L'alluminio è un metallo e conduce, ma non è attratto dalla calamita. Per questo nella raccolta si separano le lattine dal ferro con altri sistemi." },
+        { "id": "latta", "nome": "Scatoletta del tonno", "colore": "#a7adb5", "galleggia": false, "conduce": true, "magnetico": true, "spiegazione": "La scatoletta è di banda stagnata: acciaio ricoperto da un velo di stagno. L'acciaio contiene ferro, quindi la calamita la attira." },
+        { "id": "ottone", "nome": "Chiave di ottone", "colore": "#cfa94a", "galleggia": false, "conduce": true, "magnetico": false, "spiegazione": "L'ottone è una lega di rame e zinco: conduce, ma non è magnetico." },
+        { "id": "grafite", "nome": "Mina della matita", "colore": "#3e3f44", "galleggia": false, "conduce": true, "magnetico": false, "spiegazione": "Sorpresa! La grafite non è un metallo, eppure conduce l'elettricità." },
+        { "id": "plastica", "nome": "Righello di plastica", "colore": "#5b9bc0", "galleggia": true, "conduce": false, "magnetico": false, "spiegazione": "La plastica è un isolante e la calamita non la attira." }
+      ]
+    },
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Ferrosi o non ferrosi?",
+      "consegna": "Metti ogni oggetto nella famiglia giusta: i metalli ferrosi contengono ferro, quelli non ferrosi no.",
+      "categorie": [
+        { "id": "ferrosi", "nome": "Metalli ferrosi", "colore": "grigio", "descrizione": "ferro, acciaio, ghisa" },
+        { "id": "nonferrosi", "nome": "Metalli non ferrosi", "colore": "arancione", "descrizione": "alluminio, rame, zinco, stagno, oro…" }
+      ],
+      "oggetti": [
+        { "nome": "Chiodo", "icona": "📌", "categoria": "ferrosi", "spiegazione": "I chiodi sono di acciaio, una lega di ferro e carbonio." },
+        { "nome": "Padella di ghisa", "icona": "🍳", "categoria": "ferrosi", "spiegazione": "La ghisa è una lega di ferro con molto carbonio." },
+        { "nome": "Scatoletta del tonno", "icona": "🥫", "categoria": "ferrosi", "spiegazione": "È di acciaio ricoperto di stagno (banda stagnata)." },
+        { "nome": "Forbici", "icona": "✂️", "categoria": "ferrosi" },
+        { "nome": "Lattina di bibita", "icona": "🥤", "categoria": "nonferrosi", "spiegazione": "Quasi tutte le lattine delle bibite sono di alluminio." },
+        { "nome": "Filo elettrico", "icona": "🔌", "categoria": "nonferrosi", "spiegazione": "Dentro c'è il rame." },
+        { "nome": "Campana", "icona": "🔔", "categoria": "nonferrosi", "spiegazione": "Le campane sono di bronzo, una lega di rame e stagno." },
+        { "nome": "Rubinetto in ottone", "icona": "🚰", "categoria": "nonferrosi", "spiegazione": "L'ottone è una lega di rame e zinco." },
+        { "nome": "Anello d'oro", "icona": "💍", "categoria": "nonferrosi" },
+        { "nome": "Rotaie del treno", "icona": "🛤️", "categoria": "ferrosi", "spiegazione": "Le rotaie sono di acciaio molto resistente." }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Gli antichi Greci chiamavano l'Elba **Aithalia**, cioè «la fumosa», per il fumo dei forni dove si fondeva il ferro.",
+    "A Populonia le scorie del ferro etrusco erano così tante che nel Novecento furono **riutilizzate** come minerale: scavandole, gli archeologi trovarono sotto le tombe degli Etruschi.",
+    "Riciclare una lattina di alluminio richiede solo una piccola parte dell'energia necessaria per produrla dalla bauxite. E l'alluminio si può riciclare **all'infinito**."
+  ],
+  "ponti": [
+    { "materia": "storia", "testo": "La preistoria si divide anche in base ai metalli: **età del rame**, **età del bronzo** ed **età del ferro**. Chi sapeva lavorare i metalli aveva armi e attrezzi migliori." },
+    { "materia": "scienze", "testo": "Il ferro a contatto con l'aria umida si **ossida** e forma la ruggine: è una reazione chimica tra il ferro e l'ossigeno." },
+    { "materia": "arte", "testo": "Gli Etruschi erano bravissimi nel bronzo: la **Chimera di Arezzo** è una celebre statua etrusca di bronzo." },
+    { "materia": "geografia", "testo": "L'isola d'Elba fa parte dell'Arcipelago Toscano. Le sue miniere di ferro sono state usate per quasi tremila anni." },
+    { "materia": "educazione-civica", "testo": "Agenda 2030, obiettivo 12 «Consumo e produzione responsabili»: i metalli sono risorse non rinnovabili, quindi raccoglierli e riciclarli è fondamentale." }
+  ],
+  "glossario": [
+    { "it": "metallo", "en": "metal" },
+    { "it": "ferro", "en": "iron" },
+    { "it": "acciaio", "en": "steel" },
+    { "it": "rame", "en": "copper" },
+    { "it": "alluminio", "en": "aluminium / aluminum" },
+    { "it": "lega", "en": "alloy", "definizione": "miscela di un metallo con altri elementi" },
+    { "it": "minerale", "en": "ore", "definizione": "roccia da cui si estrae un metallo" },
+    { "it": "ruggine", "en": "rust" },
+    { "it": "fondere", "en": "to melt / to smelt" },
+    { "it": "calamita", "en": "magnet" }
+  ],
+  "timbro": { "simbolo": "martello" }
+}
