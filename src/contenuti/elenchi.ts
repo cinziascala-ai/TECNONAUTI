@@ -60,7 +60,29 @@ export type IdCostruzione = (typeof COSTRUZIONI)[number];
 export const FIGURE = ['triedro', 'pila-volta', 'circuito-semplice', 'fornace', 'compasso'] as const;
 export type IdFigura = (typeof FIGURE)[number];
 
-export const SIMBOLI_TIMBRO = ['vetro', 'compasso', 'cubo', 'fulmine', 'ingranaggio', 'foglia', 'casa', 'stella'] as const;
+export const SIMBOLI_TIMBRO = [
+  'vetro',
+  'compasso',
+  'cubo',
+  'fulmine',
+  'ingranaggio',
+  'foglia',
+  'casa',
+  'stella',
+  'carta',
+  'legno',
+  'martello',
+  'poligono',
+  'spiga',
+  'barattolo',
+  'molecola',
+  'arco',
+  'assi',
+  'sole',
+  'onda',
+  'calamita',
+  'sviluppo',
+] as const;
 export type SimboloTimbro = (typeof SIMBOLI_TIMBRO)[number];
 
 export const BLOCCHI_TEORIA = ['chiave', 'definizione', 'mappa', 'sapevi', 'ponte', 'attenzione', 'esempio'] as const;
