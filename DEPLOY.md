@@ -58,6 +58,17 @@ Note per iPad e Safari:
 - l'**effetto profondità** con l'inclinazione del tablet chiede un permesso: nella scena compare il pulsante «📱 Effetto profondità»; se non lo concedete, la scena si muove da sola, piano;
 - la **lettura ad alta voce** usa le voci installate sull'iPad: se non c'è una voce italiana, aggiungetela da *Impostazioni → Accessibilità → Contenuti letti → Voci → Italiano*.
 
+### Scegliere il PIN docente e la chiave di controllo
+
+Il repository è pubblico: per questo il PIN vero **non si scrive** in `configurazione.json` (lì resta un PIN di prova, valido solo sul vostro computer), ma nei **segreti** del repository, che nessun visitatore può leggere.
+
+1. Nel repository: **Settings → Secrets and variables → Actions**.
+2. **New repository secret** → Name: `PIN_DOCENTE` → Secret: il PIN che volete (meglio 6 cifre o più) → **Add secret**.
+3. Di nuovo **New repository secret** → Name: `CHIAVE_CONTROLLO` → Secret: una frase inventata, per esempio `la-fornace-di-murano-2027` → **Add secret**.
+4. **Actions** → l'ultima esecuzione → **Re-run all jobs**: dopo 2-3 minuti il sito usa il nuovo PIN.
+
+Per cambiare il PIN in futuro: stessa pagina, matita accanto a `PIN_DOCENTE`, poi di nuovo **Re-run all jobs**. Se un segreto manca, il sito usa il valore di `configurazione.json`.
+
 ## 4. Invitare il collega
 
 1. Nel repository: **Settings → Collaborators** (può chiedere di nuovo la password).
@@ -126,10 +137,10 @@ Il file `configurazione.json` contiene:
 | Campo | Che cosa è |
 |---|---|
 | `nomeApp`, `nomeBreve`, `sottotitolo`, `descrizione` | nome e descrizione dell'app (anche per l'icona installata) |
-| `pinDocente` | il PIN per l'area docente (cambiatelo!) |
+| `pinDocente` | PIN di prova per l'area docente sul vostro computer; sul sito pubblicato vale il segreto `PIN_DOCENTE` (vedi sezione 3) |
 | `urlScriptRisultati` | indirizzo dello script Google (vedi CONFIGURA-RISULTATI.md); vuoto = funzione spenta |
-| `chiaveControllo` | frase usata per il codice di controllo dei riepiloghi |
+| `chiaveControllo` | frase di prova per il codice di controllo; sul sito pubblicato vale il segreto `CHIAVE_CONTROLLO` (vedi sezione 3) |
 | `mappaImmagine` | i confini geografici della vostra `mappa-mondo.png` |
 | `coloreTema`, `coloreSfondo` | colori dell'app installata |
 
-Ricordate che il repository e il sito sono **pubblici**: il PIN e la chiave possono essere letti da chi guarda il codice. Servono a separare in modo pratico, non a proteggere dati riservati.
+Con i segreti, il PIN e la chiave non si leggono nel repository. Restano però dentro il sito pubblicato, e chi sa esaminare il codice di una pagina web può trovarli: servono a separare in modo pratico, non a proteggere dati riservati.

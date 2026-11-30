@@ -72,7 +72,7 @@ Altri comandi utili:
 ## Dove si trova che cosa
 
 ```
-configurazione.json         nome dell'app, PIN docente, indirizzo dello script dei risultati
+configurazione.json         nome dell'app, PIN di prova, indirizzo dello script dei risultati
 testi-interfaccia.json      tutte le scritte dell'interfaccia
 content/                    i contenuti (tappe, teoria, quiz, immagini, audio, premi)
   _modello/                 tappa modello commentata, da copiare
@@ -88,7 +88,7 @@ tests/                      test automatici
 
 ## Da sapere
 
-- **Il PIN del docente non è una protezione sicura**: separa in modo pratico l'area docente da quella degli studenti, ma chi sa leggere il codice di una pagina web può trovarlo. Allo stesso modo, i contenuti delle tappe nascoste sono comunque scaricati dal sito.
+- **Il PIN del docente non è una protezione sicura**: si sceglie nei segreti del repository, così non compare nei file (vedi DEPLOY.md), ma chi sa leggere il codice di una pagina web può trovarlo nel sito; separa in modo pratico l'area docente da quella degli studenti. Allo stesso modo, i contenuti delle tappe nascoste sono comunque scaricati dal sito.
 - **I progressi restano sul dispositivo** dello studente (nel browser). Cambiando browser o cancellando i dati del sito si perdono.
 - **Nessun account e nessun dato inviato** se il docente non attiva il Foglio Google. Con il Foglio attivo, si inviano solo nome, cognome, classe, tappa, punteggio e risposte. Prima di usarlo, verificate l'uso con la scuola (vedi CONFIGURA-RISULTATI.md).
 - Le illustrazioni mancanti sono sostituite da **segnaposto** nello stesso stile: l'app funziona anche senza immagini.

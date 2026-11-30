@@ -39,6 +39,10 @@ jobs:
 
       - name: Costruisci il sito
         run: npm run build
+        env:
+          # PIN docente e chiave di controllo, dai segreti del repository (vedi DEPLOY.md)
+          VITE_PIN_DOCENTE: ${{ secrets.PIN_DOCENTE }}
+          VITE_CHIAVE_CONTROLLO: ${{ secrets.CHIAVE_CONTROLLO }}
 
       - name: Carica il sito
         uses: actions/upload-pages-artifact@v3

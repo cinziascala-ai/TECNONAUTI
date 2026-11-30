@@ -316,7 +316,7 @@ Nuovi costumi e accessori richiedono un disegno nel codice: si aggiungeranno nel
 
 ## 12. Nome dell'app e testi dell'interfaccia
 
-- `configurazione.json`: nome dell'app, sottotitolo, **PIN docente**, indirizzo dello script dei risultati.
+- `configurazione.json`: nome dell'app, sottotitolo, PIN di prova, indirizzo dello script dei risultati (il **PIN docente** vero si sceglie nei segreti del repository: vedi DEPLOY.md).
 - `testi-interfaccia.json`: tutte le scritte di pulsanti e pagine. Cambiate solo il testo tra virgolette a destra dei due punti; le parole tra graffe come `{nome}` vanno lasciate.
 
 ---

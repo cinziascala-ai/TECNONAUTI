@@ -24,7 +24,7 @@ Tempo necessario: circa 15 minuti, una volta sola.
    ```
    var CHIAVE_CONTROLLO = 'cambia-questa-frase-segreta';
    ```
-   Sostituite la frase tra apici con una frase inventata da voi (es. `'la-fornace-di-murano-2027'`). **Scrivete la stessa frase** anche in `configurazione.json`, nel campo `"chiaveControllo"`.
+   Sostituite la frase tra apici con una frase inventata da voi (es. `'la-fornace-di-murano-2027'`). **Scrivete la stessa frase** nel segreto `CHIAVE_CONTROLLO` del repository (vedi DEPLOY.md, «Scegliere il PIN docente e la chiave di controllo»).
 5. Cliccate l'icona del **dischetto** (Salva).
 
 ## Passo 3 – Preparare i fogli
@@ -55,7 +55,7 @@ Per controllare che funzioni, incollate l'URL nel browser: deve comparire il mes
    ```json
    "urlScriptRisultati": "https://script.google.com/macros/s/……/exec",
    ```
-3. Controllate che `"chiaveControllo"` sia uguale alla frase scritta nello script.
+3. Controllate che il segreto `CHIAVE_CONTROLLO` sia uguale alla frase scritta nello script.
 4. **Commit changes**. Dopo un paio di minuti, alla fine delle prove comparirà il pulsante «Invia al docente».
 
 Se `urlScriptRisultati` è vuoto, il pulsante non compare.
