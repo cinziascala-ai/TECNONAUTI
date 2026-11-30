@@ -110,10 +110,57 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 - [ ] Il **metodo per il quadrato dato il lato** usa l'asse del lato e la circonferenza circoscritta: molti libri usano invece le perpendicolari agli estremi del lato. Il risultato è lo stesso.
 - [ ] Il regno di Granada terminò nel 1492.
 
+## Nuove tappe della classe seconda (nascoste agli studenti finché non le aprite)
+
+- [ ] **Costumi**: per Chiaravalle (Duecento) l'app usa il costume «rinascimento», per il Pantheon (II secolo d.C.) quello «grecia-antica». Per Appert (1810) uso il costume «ottocento», più adatto del «settecento» indicato nel piano.
+- [ ] **Guide inventate**: fra' Anselmo (Chiaravalle) e Quinto (Pantheon). Nicolas Appert e Giulio Natta sono personaggi storici con dialoghi inventati.
+- [ ] **Scene**: tutte e quattro usano la scena dipinta generica finché non aggiungete le illustrazioni (vedi LEGGIMI.md nelle cartelle immagini).
+
+### L'agricoltura – Chiaravalle
+
+- [ ] Fondazione dell'abbazia di Chiaravalle nel **1135** da parte di san Bernardo di Chiaravalle; anno della tappa (1230) indicativo.
+- [ ] Il ruolo dei cistercensi nella diffusione delle **marcite** in Lombardia: è la tradizione più citata, ma alcuni storici la ridimensionano o la datano più tardi.
+- [ ] Temperatura dell'acqua dei fontanili «intorno ai 10 °C» e numero dei tagli d'erba sulle marcite («fino a sette o otto»): valori indicativi.
+- [ ] Nascita dell'agricoltura circa diecimila anni fa nella Mezzaluna Fertile.
+- [ ] Rotazione biennale e triennale: descrizione semplificata.
+- [ ] «L'agricoltura usa circa il 70% dell'acqua dolce prelevata nel mondo» (dato FAO comunemente citato).
+- [ ] «Circa tre quarti delle colture alimentari dipendono almeno in parte dagli impollinatori» (dato FAO/IPBES comunemente citato).
+- [ ] Classificazione delle piante del gioco (la soia tra i legumi, il girasole tra le industriali, il mais tra i cereali).
+
+### Gli alimenti e la loro conservazione – Appert
+
+- [ ] Date di Nicolas Appert (1749-1841), sede a Massy, premio di **12 000 franchi** e libro del **1810**.
+- [ ] Brevetto inglese delle scatole di latta nel 1810 (Peter Durand); l'apriscatole arrivò alcuni decenni dopo.
+- [ ] Pastorizzazione del latte fresco (circa 72 °C per 15 secondi) e UHT (circa 135-140 °C per pochi secondi).
+- [ ] Temperature: frigorifero 0-4 °C, congelatore circa –18 °C; intervallo di crescita dei microrganismi «circa 10-60 °C» semplificato.
+- [ ] Energia: 4 kcal per grammo di carboidrati e proteine, 9 kcal per grammo di grassi.
+- [ ] Contenuto obbligatorio dell'etichetta (Regolamento UE 1169/2011): elenco semplificato.
+- [ ] Dieta mediterranea patrimonio UNESCO dal 2010.
+
+### Le materie plastiche – Natta
+
+- [ ] Data della scoperta del polipropilene isotattico (marzo **1954**), produzione del **Moplen** dal 1957 (Montecatini, Ferrara), Nobel **1963** con Karl Ziegler.
+- [ ] Natta «unico italiano ad aver vinto il Nobel per la chimica»: vero alla data di scrittura, da ricontrollare in futuro.
+- [ ] Bachelite (1907) come prima plastica completamente sintetica.
+- [ ] Densità delle plastiche nella prova dell'acqua: PP e PE galleggiano; PET e PVC affondano; il polistirolo espanso galleggia. Il polistirene compatto (non espanso) affonda di poco.
+- [ ] «25-30 bottiglie di PET per una felpa in pile»: valore indicativo che varia secondo le fonti.
+- [ ] Codici di identificazione delle plastiche da 1 a 7 e oggetti tipici: alcuni oggetti possono essere di plastiche diverse (per esempio i tappi possono essere di PP o di HDPE).
+
+### Costruire – Pantheon
+
+- [ ] Costruzione del Pantheon sotto Adriano **tra il 118 e il 125 d.C. circa** (le date variano tra le fonti); l'anno della tappa (126) è indicativo. Consacrato come chiesa nel 609.
+- [ ] Diametro della cupola circa **43,3 metri** (circa 150 piedi romani), altezza uguale al diametro, oculo di circa 9 metri, muri spessi circa 6 metri.
+- [ ] La cupola come «la più grande del mondo in calcestruzzo non armato».
+- [ ] Materiali sempre più leggeri salendo verso l'oculo (fino alla pomice).
+- [ ] Temperatura di cottura del clinker (circa 1450 °C).
+- [ ] Joseph Monier e il cemento armato (brevetto del 1867).
+- [ ] Brunelleschi e lo studio del Pantheon: è la tradizione, non ci sono documenti precisi.
+- [ ] Piede romano di circa 29,6 cm.
+
 ## Mappa
 
 - [ ] I contorni dei continenti della mappa disegnata dall'app sono **semplificati a mano**: sono adatti a localizzare le tappe, non a studiare la geografia. Sostituiteli con la vostra `mappa-mondo.png` quando sarà pronta.
-- [ ] Coordinate delle tappe: Murano 45,46 N 12,35 E; Alessandria 31,20 N 29,92 E; Parigi 48,86 N 2,35 E; Como 45,81 N 9,09 E; Fabriano 43,34 N 12,90 E; Arsenale di Venezia 45,44 N 12,35 E; Populonia 42,99 N 10,49 E; Alhambra 37,18 N 3,59 O.
+- [ ] Coordinate delle tappe: Murano 45,46 N 12,35 E; Alessandria 31,20 N 29,92 E; Parigi 48,86 N 2,35 E; Como 45,81 N 9,09 E; Fabriano 43,34 N 12,90 E; Arsenale di Venezia 45,44 N 12,35 E; Populonia 42,99 N 10,49 E; Alhambra 37,18 N 3,59 O; Chiaravalle 45,42 N 9,24 E; Massy 48,73 N 2,27 E; Politecnico di Milano 45,48 N 9,23 E; Pantheon 41,90 N 12,48 E.
 
 ## Fase 2 – grafica
 
