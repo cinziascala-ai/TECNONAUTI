@@ -286,3 +286,14 @@ html[data-stile] .timbri .timbro:hover { transform: rotate(0deg) scale(1.06) !im
 
 /* circuito: legenda degli elettroni */
 .filo-attivo path:nth-child(3) { filter: brightness(1.15); }
+
+/* compasso e matita che tracciano davvero */
+.strumento-animato { transform-box: view-box; opacity: 0; }
+.compasso-anim { animation: compasso-gira 1.4s ease forwards, strumento-via 0.35s ease forwards; }
+.matita-anim { animation: matita-scorre 1.4s ease forwards, strumento-via 0.35s ease forwards; }
+@keyframes compasso-gira { 0% { opacity: 1; transform: rotate(0deg); } 100% { opacity: 1; transform: rotate(360deg); } }
+@keyframes matita-scorre { 0% { opacity: 1; transform: translate(0, 0); } 100% { opacity: 1; transform: translate(var(--dx), var(--dy)); } }
+@keyframes strumento-via { from { opacity: 1; } to { opacity: 0; } }
+.foglio-disegno.modo-matita { cursor: crosshair; touch-action: none; }
+.suggerimento-tastiera { display: none; }
+@media (hover: hover) and (pointer: fine) { .suggerimento-tastiera { display: inline; } }

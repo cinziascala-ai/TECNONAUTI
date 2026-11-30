@@ -266,7 +266,10 @@
       "obiettivo": "Obiettivo: {testo}",
       "riuscita": "Costruzione riuscita! Precisione da geometra di Alessandria.",
       "punti": "Punti disponibili",
-      "scegliCostruzione": "Scegli la costruzione"
+      "scegliCostruzione": "Scegli la costruzione",
+      "matita": "Matita libera",
+      "istruzioniMatita": "Matita libera: disegna a mano per fare prove e appunti. Con la penna il segno cambia con la pressione.",
+      "frecce": "Puoi usare anche le frecce ← → della tastiera."
     },
     "solido": {
       "scegli": "Scegli il solido",
