@@ -1,0 +1,67 @@
+// Prova finale: L'intelligenza artificiale
+{
+  "titolo": "Prova finale: l'intelligenza artificiale",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Come impara un'IA con l'apprendimento automatico?",
+      "opzioni": ["Legge un libro di regole", "Ricava le regole da tanti esempi con la risposta giusta", "Copia le risposte da internet", "Non impara mai"],
+      "corretta": 1
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine le fasi dell'apprendimento automatico.",
+      "elementi": ["Raccogliere gli esempi con le etichette", "Allenare il programma", "Ottenere il modello", "Provarlo con esempi nuovi"]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Un'IA capisce davvero il significato di ciò che riconosce, come una persona.",
+      "corretta": false,
+      "spiegazione": "Trova schemi nei dati, ma non capisce e non ha una coscienza."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Un'IA allenata solo con mele rosse vede una mela verde. Che cosa succede probabilmente?",
+      "opzioni": ["La riconosce subito", "Sbaglia, perché nei suoi esempi mancavano le mele verdi", "Si spegne", "Chiede aiuto a un'altra IA"],
+      "corretta": 1
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "La risposta giusta di un esempio si chiama [[etichetta]]; un errore che nasce da dati sbilanciati si chiama [[pregiudizio]].",
+      "banca": true,
+      "distrattori": ["variabile", "algoritmo"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa fa l'IA generativa?",
+      "opzioni": ["Genera elettricità", "Produce contenuti nuovi come testi e immagini", "Ripara i computer", "Conta i frutti"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Un chatbot può dare informazioni false in modo molto convincente.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa NON si deve fare con un chatbot?",
+      "opzioni": ["Controllare le sue risposte", "Condividere password e dati personali", "Usarlo per farsi spiegare un argomento", "Dichiarare di averlo usato"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Come devono essere i dati di allenamento per una buona IA?",
+      "opzioni": ["Pochi e tutti uguali", "Tanti, corretti e vari", "Solo in inglese", "Segreti"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cos'è l'AI Act?",
+      "opzioni": ["Un videogioco", "Una legge europea sull'intelligenza artificiale", "Un robot di Torino", "Un linguaggio di programmazione"],
+      "corretta": 1
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+// Tappa: L'intelligenza artificiale – un laboratorio di ricerca a Torino, oggi (classe terza, teoria)
+{
+  "id": "ia-torino",
+  "titolo": "L'intelligenza artificiale",
+  "sottotitolo": "Macchine che imparano dagli esempi",
+  "descrizione": "In un laboratorio di ricerca di Torino scopri come una macchina può imparare dagli esempi invece di seguire regole scritte a mano, perché i dati di allenamento contano così tanto, che cosa sono i pregiudizi di un'IA e come usarla in modo responsabile.",
+  "classe": 3,
+  "area": "teoria",
+  "ordine": 260,
+  "luogo": { "nome": "Laboratorio di intelligenza artificiale", "citta": "Torino", "paese": "Italia", "lat": 45.0625, "lon": 7.6625 },
+  "epoca": { "etichetta": "Oggi", "anno": 2025 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Davide",
+    "ruolo": "Ricercatore di intelligenza artificiale",
+    "immagine": "guida-davide.png",
+    "storico": false,
+    "aspetto": { "pelle": "#8d5a3b", "capelliForma": "ricci", "capelliColore": "#141010", "barba": true }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Torino, oggi. In un laboratorio pieno di schermi, una telecamera guarda un nastro su cui scorrono frutti. Ogni volta un altoparlante annuncia: «Mela», «Limone», «Arancia»." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Davide, ricercatore. Questo programma riconosce la frutta, ma nessuno gli ha scritto le regole. Gli abbiamo mostrato centinaia di esempi, e ha imparato da solo a distinguerli." },
+      { "chi": "avatar", "testo": "Quindi è intelligente come una persona?" },
+      { "chi": "guida", "testo": "No, non capisce che cosa sia una mela! Ha trovato degli schemi nei dati. E se gli esempi sono sbagliati o incompleti, sbaglierà anche lui. Prova ad allenarne uno tu, e vedrai quanto contano i dati." },
+      { "chi": "narratore", "testo": "Esplora il laboratorio: tocca i punti luminosi per scoprire come impara un'intelligenza artificiale." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 24, "y": 44, "etichetta": "Lo schermo dei risultati", "sezione": "che-cos-e-l-intelligenza-artificiale" },
+    { "x": 50, "y": 66, "etichetta": "Il nastro con la frutta", "sezione": "imparare-dagli-esempi" },
+    { "x": 74, "y": 36, "etichetta": "Il server che ronza", "sezione": "l-ia-generativa" },
+    { "x": 86, "y": 66, "etichetta": "La mela sbagliata", "sezione": "i-pregiudizi-nei-dati" }
+  ],
+  "attivita": [
+    {
+      "tipo": "ia-classificatore",
+      "ruolo": "esperimento",
+      "titolo": "Allena la tua IA",
+      "consegna": "Scegli gli esempi di frutta con cui allenare l'intelligenza artificiale, poi mettila alla prova con frutti nuovi. Guarda le zone colorate: sono le risposte che darà. Se sbaglia, chiediti che cosa mancava nei tuoi esempi."
+    },
+    {
+      "tipo": "crucipuzzle",
+      "ruolo": "gioco",
+      "titolo": "Il crucipuzzle dell'IA",
+      "consegna": "Trova nella griglia le parole dell'intelligenza artificiale.",
+      "parole": [
+        { "parola": "dati", "definizione": "Gli esempi da cui l'IA impara" },
+        { "parola": "algoritmo", "definizione": "La sequenza di istruzioni" },
+        { "parola": "allenamento", "definizione": "La fase in cui l'IA impara" },
+        { "parola": "esempio", "definizione": "Un caso già etichettato" },
+        { "parola": "pregiudizio", "definizione": "Un errore che nasce da dati sbilanciati" },
+        { "parola": "neurone", "definizione": "Ispira le reti neurali" },
+        { "parola": "chatbot", "definizione": "Programma che conversa" },
+        { "parola": "privacy", "definizione": "La protezione dei dati personali" },
+        { "parola": "etichetta", "definizione": "La risposta giusta di un esempio" },
+        { "parola": "modello", "definizione": "Ciò che l'IA costruisce imparando" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Nel **1950** il matematico inglese **Alan Turing** si chiese se una macchina potesse pensare e propose un gioco per scoprirlo, oggi chiamato **test di Turing**.",
+    "Il nome **intelligenza artificiale** nacque nel **1956**, a un convegno di scienziati negli Stati Uniti.",
+    "Nel **2024** l'Unione Europea ha approvato l'**AI Act**, una delle prime leggi al mondo sull'intelligenza artificiale: vieta alcuni usi pericolosi e chiede trasparenza agli altri."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "Le **reti neurali** artificiali si ispirano, molto alla lontana, al cervello: tanti piccoli elementi collegati, i **neuroni**, che si passano segnali più o meno forti." },
+    { "materia": "matematica", "testo": "L'IA dell'esperimento cerca l'esempio **più vicino** nel piano cartesiano: colore sull'asse x, grandezza sull'asse y. È geometria: si calcola la **distanza** tra due punti." },
+    { "materia": "educazione-civica", "testo": "Un'IA può sbagliare o essere ingiusta, e le sue risposte vanno sempre **verificate**. Non si condividono mai dati personali, foto di altri o password con un chatbot." },
+    { "materia": "italiano", "testo": "Un testo scritto da un'IA può sembrare perfetto ma contenere **errori e invenzioni**: va riletto con spirito critico, controllando le fonti, come qualsiasi testo." },
+    { "materia": "inglese", "testo": "Molte parole dell'IA sono inglesi: **machine learning** (apprendimento automatico), **dataset** (insieme di dati), **training** (allenamento), **bias** (pregiudizio)." }
+  ],
+  "glossario": [
+    { "it": "intelligenza artificiale", "en": "artificial intelligence (AI)" },
+    { "it": "apprendimento automatico", "en": "machine learning" },
+    { "it": "insieme di dati", "en": "dataset" },
+    { "it": "allenamento", "en": "training" },
+    { "it": "esempio etichettato", "en": "labelled example" },
+    { "it": "modello", "en": "model" },
+    { "it": "rete neurale", "en": "neural network" },
+    { "it": "pregiudizio", "en": "bias" },
+    { "it": "IA generativa", "en": "generative AI" },
+    { "it": "riconoscimento delle immagini", "en": "image recognition" }
+  ],
+  "timbro": { "simbolo": "cervello" }
+}
