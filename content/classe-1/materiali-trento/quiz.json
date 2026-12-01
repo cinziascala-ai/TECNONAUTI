@@ -1,0 +1,72 @@
+// Prova finale: I materiali del futuro
+{
+  "titolo": "Prova finale: i materiali del futuro",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cos'è un materiale composito?",
+      "opzioni": ["Un materiale fatto di un solo elemento", "Un materiale fatto di due o più materiali diversi che lavorano insieme", "Un materiale che si scioglie in acqua", "Un materiale trasparente"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Anche il cemento armato è un materiale composito.",
+      "corretta": true,
+      "spiegazione": "Il calcestruzzo resiste alla compressione e i tondini d'acciaio alla trazione: lavorano insieme."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa fa una lega a memoria di forma come il nitinol?",
+      "opzioni": ["Cambia colore al sole", "Torna da sola alla forma di partenza quando si scalda", "Produce corrente se la schiacci", "Diventa liquida a temperatura ambiente"],
+      "corretta": 1
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni materiale al suo uso.",
+      "coppie": [
+        { "sinistra": "Fibra di carbonio", "destra": "Telaio di una bici da corsa" },
+        { "sinistra": "Aerogel", "destra": "Isolante per un robot su Marte" },
+        { "sinistra": "Nitinol", "destra": "Stent per le arterie" },
+        { "sinistra": "Lenti fotocromatiche", "destra": "Occhiali che si scuriscono al sole" }
+      ]
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Il grafene è un foglio di [[carbonio]] spesso un solo [[atomo]].",
+      "banca": true,
+      "distrattori": ["ferro", "metro"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quanto è un nanometro?",
+      "opzioni": ["Un millesimo di millimetro", "Un milionesimo di millimetro", "Un centimetro", "Un chilometro"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Esiste un materiale migliore di tutti gli altri per ogni uso.",
+      "corretta": false,
+      "spiegazione": "Ogni materiale è un compromesso: la scelta dipende da che cosa deve fare l'oggetto."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Qual è uno svantaggio della fibra di carbonio?",
+      "opzioni": ["È pesantissima", "Si piega facilmente", "Costa molto ed è difficile da riciclare", "Arrugginisce"],
+      "corretta": 2
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale materiale produce una piccola corrente quando viene schiacciato, come nell'accendino del fornello?",
+      "opzioni": ["Un materiale piezoelettrico", "Un materiale fotocromatico", "L'aerogel", "Il bambù"],
+      "corretta": 0
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Alcune bioplastiche si ricavano dal mais o dalla canna da zucchero.",
+      "corretta": true
+    }
+  ]
+}

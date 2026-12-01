@@ -1,0 +1,87 @@
+// Tappa: I materiali del futuro – un laboratorio di ricerca sui materiali, Trento, oggi (classe prima, teoria)
+{
+  "id": "materiali-trento",
+  "titolo": "I materiali del futuro",
+  "sottotitolo": "Compositi, intelligenti, nanomateriali",
+  "descrizione": "In un laboratorio di ricerca scopri come si progetta un materiale, che cosa sono i compositi come la fibra di carbonio, i materiali intelligenti che cambiano forma da soli, il grafene e l'aerogel, e scegli il materiale giusto per quattro progetti.",
+  "classe": 1,
+  "area": "teoria",
+  "ordine": 210,
+  "luogo": { "nome": "Laboratorio di ricerca sui materiali", "citta": "Trento", "paese": "Italia", "lat": 46.0679, "lon": 11.1211 },
+  "epoca": { "etichetta": "Oggi", "anno": 2025 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Valentina",
+    "ruolo": "Ricercatrice di scienza dei materiali",
+    "immagine": "guida-valentina.png",
+    "storico": false,
+    "aspetto": { "pelle": "#f0c8a8", "capelliForma": "raccolti", "capelliColore": "#c08a4a", "occhiali": "tondi" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Trento, oggi. In un laboratorio pieno di strumenti, tra le montagne, una ricercatrice con il camice bianco tiene tra le dita un blocchetto azzurro, quasi trasparente, che sembra fatto di fumo." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Valentina e studio i materiali. Questo è aerogel: è fatto quasi tutto d'aria, eppure è un solido. Se metti un fiore sopra un blocchetto di aerogel e sotto una fiamma, il fiore non brucia." },
+      { "chi": "avatar", "testo": "Incredibile! E a che cosa serve?" },
+      { "chi": "guida", "testo": "Per esempio a proteggere dal freddo i robot su Marte. Ogni materiale nuovo nasce da un problema da risolvere. Vieni, ti propongo quattro progetti: per ognuno dovrai scegliere il materiale giusto." },
+      { "chi": "narratore", "testo": "Esplora il laboratorio: tocca i punti luminosi per scoprire i materiali del futuro." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 22, "y": 60, "etichetta": "Le schede dei materiali", "sezione": "progettare-un-materiale" },
+    { "x": 44, "y": 44, "etichetta": "Il telaio di carbonio", "sezione": "i-materiali-compositi" },
+    { "x": 66, "y": 66, "etichetta": "Il filo che si raddrizza", "sezione": "i-materiali-intelligenti" },
+    { "x": 84, "y": 40, "etichetta": "Il microscopio", "sezione": "nanomateriali-e-grafene" }
+  ],
+  "attivita": [
+    {
+      "tipo": "materiali-futuro",
+      "ruolo": "esperimento",
+      "titolo": "Il materiale giusto",
+      "consegna": "Per ognuno dei quattro progetti leggi i requisiti e prova i materiali: guarda la loro scheda e scegli quello che soddisfa tutti i requisiti."
+    },
+    {
+      "tipo": "crucipuzzle",
+      "ruolo": "gioco",
+      "titolo": "Il crucipuzzle del laboratorio",
+      "consegna": "Trova nella griglia le parole dei materiali del futuro.",
+      "parole": [
+        { "parola": "grafene", "definizione": "foglio di carbonio spesso un solo atomo" },
+        { "parola": "aerogel", "definizione": "solido fatto quasi tutto d'aria" },
+        { "parola": "composito", "definizione": "materiale fatto di fibre e matrice" },
+        { "parola": "carbonio", "definizione": "elemento delle fibre leggerissime e rigide" },
+        { "parola": "nitinol", "definizione": "lega a memoria di forma" },
+        { "parola": "resina", "definizione": "tiene insieme le fibre di un composito" },
+        { "parola": "lega", "definizione": "unione di un metallo con altri elementi" },
+        { "parola": "fibra", "definizione": "filo sottilissimo che rinforza un composito" },
+        { "parola": "rigido", "definizione": "si dice di un materiale che non si piega" },
+        { "parola": "nanometro", "definizione": "un milionesimo di millimetro" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Il **grafene** è stato isolato per la prima volta nel 2004 a Manchester, staccando strati di grafite con un comune nastro adesivo: la scoperta ha vinto il premio Nobel per la fisica nel 2010.",
+    "Una sonda spaziale ha usato blocchi di **aerogel** come una rete per catturare la polvere di una cometa e riportarla sulla Terra.",
+    "Anche la mina della matita è fatta di **grafite**, cioè di tantissimi strati di grafene uno sopra l'altro: scrivendo, gli strati scivolano e restano sul foglio."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "Grafite, diamante e grafene sono tutti fatti solo di **carbonio**: cambia soltanto il modo in cui gli atomi sono legati tra loro." },
+    { "materia": "matematica", "testo": "La densità si calcola dividendo la massa per il volume: un blocchetto di 10 cm³ di alluminio pesa 27 g, perché la sua densità è **2,7 g/cm³**." },
+    { "materia": "educazione-fisica", "testo": "Le **protesi** a lama in fibra di carbonio permettono ad atleti senza una gamba di correre velocissimi: la lama si piega e restituisce l'energia come una molla." },
+    { "materia": "geografia", "testo": "Il **bambù** cresce soprattutto in Asia: alcune specie crescono di decine di centimetri in un solo giorno." },
+    { "materia": "inglese", "testo": "In inglese il materiale composito è il **composite**, la lega a memoria di forma la **shape memory alloy** e il materiale intelligente lo **smart material**." }
+  ],
+  "glossario": [
+    { "it": "materiale composito", "en": "composite material" },
+    { "it": "fibra di carbonio", "en": "carbon fibre" },
+    { "it": "materiale intelligente", "en": "smart material" },
+    { "it": "lega a memoria di forma", "en": "shape memory alloy" },
+    { "it": "grafene", "en": "graphene" },
+    { "it": "densità", "en": "density" },
+    { "it": "rigidità", "en": "stiffness" },
+    { "it": "resistenza", "en": "strength" },
+    { "it": "isolante termico", "en": "thermal insulator" },
+    { "it": "riciclabile", "en": "recyclable" }
+  ],
+  "timbro": { "simbolo": "grafene" }
+}
