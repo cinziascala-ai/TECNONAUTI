@@ -1,0 +1,84 @@
+// Tappa: La casa ecologica e il risparmio energetico – le «case clima» di Bolzano, anni Duemila (classe seconda, teoria)
+{
+  "id": "casa-bolzano",
+  "titolo": "La casa ecologica",
+  "sottotitolo": "Isolare, scaldare bene, usare il sole",
+  "descrizione": "A Bolzano, dove sono nate le prime «case clima» italiane, scopri dove una casa perde calore, come si isola, quali impianti consumano meno e come si legge la classe energetica.",
+  "classe": 2,
+  "area": "teoria",
+  "ordine": 140,
+  "luogo": { "nome": "Quartiere di case a basso consumo", "citta": "Bolzano", "paese": "Italia", "lat": 46.4983, "lon": 11.3548 },
+  "epoca": { "etichetta": "Dagli anni Duemila a oggi", "anno": 2002 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Sara",
+    "ruolo": "Certificatrice energetica",
+    "immagine": "guida-sara.png",
+    "storico": false,
+    "aspetto": { "pelle": "#efc6a4", "capelliForma": "raccolti", "capelliColore": "#c98d4a" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Bolzano, una mattina di gennaio. Fuori ci sono dieci gradi sotto zero. Una donna punta una strana macchina fotografica verso due case vicine: sullo schermo una è tutta rossa e gialla, l'altra quasi tutta blu." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Sara e misuro quanta energia consumano le case. Questa è una termocamera: fa vedere il calore. La casa rossa perde calore da tutte le parti, quella blu quasi niente." },
+      { "chi": "avatar", "testo": "E la casa blu non ha freddo, con questo gelo?" },
+      { "chi": "guida", "testo": "Anzi! Dentro ci sono venti gradi e consuma un decimo dell'altra. È isolata come un thermos e prende energia dal sole. Vieni, proviamo a trasformare insieme una casa vecchia in una casa ecologica." },
+      { "chi": "narratore", "testo": "Esplora il quartiere: tocca i punti luminosi per scoprire i segreti della casa ecologica." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 26, "y": 50, "etichetta": "La termocamera", "sezione": "dove-si-disperde-il-calore" },
+    { "x": 52, "y": 58, "etichetta": "Il cantiere del cappotto", "sezione": "isolare-la-casa" },
+    { "x": 76, "y": 30, "etichetta": "I pannelli sul tetto", "sezione": "le-energie-rinnovabili-in-casa" },
+    { "x": 80, "y": 66, "etichetta": "La targhetta della classe", "sezione": "la-classe-energetica" }
+  ],
+  "attivita": [
+    {
+      "tipo": "casa-energia",
+      "ruolo": "esperimento",
+      "titolo": "Migliora la casa",
+      "consegna": "Ecco una vecchia casa in classe G: le frecce rosse sono il calore che scappa. Scegli gli interventi e l'impianto e guarda come cambiano i consumi, la bolletta e la classe energetica. Porta la casa almeno in classe B, cercando la strada che costa meno."
+    },
+    {
+      "tipo": "indovina",
+      "ruolo": "gioco",
+      "titolo": "Indovina la parola del risparmio",
+      "consegna": "Leggi la definizione e indovina la parola una lettera alla volta. A ogni parola indovinata il razzo parte!",
+      "parole": [
+        { "parola": "cappotto", "definizione": "Strato isolante che si mette sulle pareti esterne della casa" },
+        { "parola": "isolante", "definizione": "Materiale che non lascia passare il calore" },
+        { "parola": "termocamera", "definizione": "Macchina fotografica che fa vedere il calore" },
+        { "parola": "pompa di calore", "definizione": "Impianto che prende calore dall'aria esterna e lo porta in casa usando l'elettricità" },
+        { "parola": "fotovoltaico", "definizione": "Pannello che trasforma la luce del sole in elettricità" },
+        { "parola": "spiffero", "definizione": "Corrente d'aria fredda che entra da una finestra che chiude male" },
+        { "parola": "termostato", "definizione": "Apparecchio che accende e spegne il riscaldamento alla temperatura scelta" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Una **casa passiva** è così ben isolata che si scalda quasi solo con il sole, con il calore delle persone e degli elettrodomestici: d'inverno può consumare meno di un litro e mezzo di gasolio per metro quadrato all'anno.",
+    "Abbassare il riscaldamento di **un solo grado** fa risparmiare circa il 6-7% di energia.",
+    "Un **ponte termico** è un punto in cui l'isolamento si interrompe, per esempio intorno alle finestre o ai balconi: lì il muro è più freddo e può formarsi la muffa."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "Il calore passa sempre da un corpo più caldo a uno più freddo: per **conduzione** attraverso i muri, per **convezione** con l'aria che si muove, per **irraggiamento** come il calore del sole." },
+    { "materia": "matematica", "testo": "Se una casa di 100 m² consuma 150 kWh/m² all'anno, in tutto consuma 15 000 kWh: con il cappotto, che riduce le perdite delle pareti, il conto cala di migliaia di kWh." },
+    { "materia": "geografia", "testo": "Le case tradizionali di montagna avevano muri spessi e piccole finestre, e la stalla al piano terra: anche il calore degli animali aiutava a scaldare la casa." },
+    { "materia": "educazione-civica", "testo": "Quando si vende o si affitta una casa bisogna mostrare l'**APE**, l'attestato di prestazione energetica, che dice quanto consuma." },
+    { "materia": "inglese", "testo": "In inglese l'isolamento è l'**insulation**, la pompa di calore la **heat pump** e il risparmio energetico l'**energy saving**." }
+  ],
+  "glossario": [
+    { "it": "risparmio energetico", "en": "energy saving" },
+    { "it": "isolamento termico", "en": "thermal insulation" },
+    { "it": "dispersione", "en": "heat loss" },
+    { "it": "pompa di calore", "en": "heat pump" },
+    { "it": "caldaia", "en": "boiler" },
+    { "it": "termosifone", "en": "radiator" },
+    { "it": "finestra a doppio vetro", "en": "double-glazed window" },
+    { "it": "classe energetica", "en": "energy class / rating" },
+    { "it": "bolletta", "en": "bill" },
+    { "it": "ponte termico", "en": "thermal bridge", "definizione": "punto in cui l'isolamento si interrompe e il calore scappa più facilmente" }
+  ],
+  "timbro": { "simbolo": "termometro" }
+}

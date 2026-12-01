@@ -1,0 +1,71 @@
+// Prova finale: La casa ecologica
+{
+  "titolo": "Prova finale: la casa ecologica",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Qual è di solito la voce più grande dei consumi di energia di una casa italiana?",
+      "opzioni": ["Le lampadine", "Il riscaldamento", "Il televisore", "Il frigorifero"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cos'è il cappotto termico?",
+      "opzioni": ["Un tappeto molto spesso", "Uno strato isolante sulle pareti esterne", "Una stufa a legna", "Una tenda pesante"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "La pompa di calore porta in casa più energia termica di quella elettrica che consuma.",
+      "corretta": true
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni intervento a quello che fa.",
+      "coppie": [
+        { "sinistra": "Doppio vetro", "destra": "Riduce le perdite dalle finestre" },
+        { "sinistra": "Solare termico", "destra": "Scalda l'acqua con il sole" },
+        { "sinistra": "Fotovoltaico", "destra": "Produce elettricità con la luce" },
+        { "sinistra": "Valvole termostatiche", "destra": "Scaldano ogni stanza solo quanto serve" }
+      ]
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "La classe energetica migliore è la [[A4]], la peggiore è la [[G]].",
+      "banca": true,
+      "distrattori": ["Z", "B1"]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Per cambiare l'aria d'inverno è meglio lasciare la finestra socchiusa per ore.",
+      "corretta": false,
+      "spiegazione": "È meglio aprire del tutto per pochi minuti: l'aria si cambia in fretta e muri e mobili non si raffreddano."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa fa vedere una termocamera?",
+      "opzioni": ["Il colore delle pareti", "Il calore: le parti calde e quelle fredde", "Le persone dentro la casa", "Il vento"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cos'è un ponte termico?",
+      "opzioni": ["Un ponte riscaldato", "Un punto in cui l'isolamento si interrompe e il calore scappa", "Un tubo dell'acqua calda", "Una stanza molto calda"],
+      "corretta": 1
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine i passi per rendere ecologica una casa, dal più importante.",
+      "elementi": ["Isolare pareti, tetto e finestre", "Scegliere un impianto efficiente", "Aggiungere le energie rinnovabili"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cos'è l'APE?",
+      "opzioni": ["Un insetto che vive nei tetti", "L'attestato che dice quanta energia consuma una casa", "Un tipo di pannello solare", "Una tassa sulla casa"],
+      "corretta": 1
+    }
+  ]
+}
