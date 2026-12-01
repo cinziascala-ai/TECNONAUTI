@@ -1,0 +1,71 @@
+// Prova finale: Batterie e accumulo dell'energia
+{
+  "titolo": "Prova finale: batterie e accumulo dell'energia",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché serve accumulare l'energia del sole e del vento?",
+      "opzioni": ["Perché non producono quando serve, ma quando c'è sole o vento", "Perché inquinano troppo", "Perché costano di più del gas", "Non serve accumularla"],
+      "corretta": 0
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "In una batteria, l'energia elettrica viene conservata come energia…",
+      "opzioni": ["chimica", "nucleare", "sonora", "luminosa"],
+      "corretta": 0
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine il funzionamento di una centrale di pompaggio.",
+      "elementi": ["A mezzogiorno c'è energia in più nella rete", "Le pompe portano l'acqua nel lago in alto", "L'acqua resta conservata nel lago in alto", "La sera l'acqua scende e fa girare le turbine"]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Una centrale di pompaggio restituisce tutta l'energia usata per pompare, senza perdite.",
+      "corretta": false,
+      "spiegazione": "Si recupera circa il 70-80%: una parte dell'energia si perde nelle pompe, nelle turbine e negli attriti."
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Con l'[[elettrolisi]] si scompone l'acqua e si ottiene l'[[idrogeno]], che si può conservare e usare più tardi.",
+      "banca": true,
+      "distrattori": ["fotosintesi", "elio"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Chi costruì la prima pila, nel 1800?",
+      "opzioni": ["Alessandro Volta", "Guglielmo Marconi", "Enrico Fermi", "Leonardo da Vinci"],
+      "corretta": 0
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Una casa ha i pannelli solari ma nessuna batteria. Quando conviene far partire la lavatrice?",
+      "opzioni": ["Alle 2 di notte", "A mezzogiorno, quando c'è il sole", "Alle 21", "Non fa differenza"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Le batterie scariche si devono portare negli appositi contenitori per essere riciclate.",
+      "corretta": true
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni sistema di accumulo alla forma di energia che conserva.",
+      "coppie": [
+        { "sinistra": "Batteria", "destra": "Energia chimica" },
+        { "sinistra": "Centrale di pompaggio", "destra": "Energia potenziale dell'acqua" },
+        { "sinistra": "Volano", "destra": "Energia di movimento" },
+        { "sinistra": "Serbatoio di sali fusi", "destra": "Calore" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa vuol dire autosufficienza per una casa con i pannelli?",
+      "opzioni": ["Quanta parte dei consumi è coperta dal sole", "Quanti pannelli ci sono sul tetto", "Quanto costa la batteria", "Quanta energia si vende alla rete"],
+      "corretta": 0
+    }
+  ]
+}

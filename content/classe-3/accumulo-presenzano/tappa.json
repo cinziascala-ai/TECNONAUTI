@@ -1,0 +1,87 @@
+// Tappa: Batterie e accumulo dell'energia – una centrale di pompaggio a Presenzano, oggi (classe terza, teoria)
+{
+  "id": "accumulo-presenzano",
+  "titolo": "Batterie e accumulo dell'energia",
+  "sottotitolo": "Conservare il sole per la sera",
+  "descrizione": "In una centrale di pompaggio scopri perché l'energia del sole e del vento va conservata, come funzionano le batterie e i due laghi che fanno da «batteria d'acqua», gli altri modi di accumulare energia e come una casa con i pannelli può usare il sole anche di sera.",
+  "classe": 3,
+  "area": "teoria",
+  "ordine": 290,
+  "luogo": { "nome": "Centrale di pompaggio", "citta": "Presenzano", "paese": "Italia", "lat": 41.3786, "lon": 14.0789 },
+  "epoca": { "etichetta": "Oggi", "anno": 2025 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Beatrice",
+    "ruolo": "Ingegnera elettrica",
+    "immagine": "guida-beatrice.png",
+    "storico": false,
+    "aspetto": { "pelle": "#efc6a2", "capelliForma": "caschetto", "capelliColore": "#5a3622", "occhiali": "nessuno" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Presenzano, oggi. In cima a una montagna c'è un lago artificiale; giù, ai piedi del monte, ce n'è un altro. Tra i due scendono grandi tubi d'acciaio. È mezzogiorno, e l'acqua sta salendo." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Beatrice, ingegnera elettrica. Lo sai che stai guardando una batteria gigante? A mezzogiorno, quando i pannelli solari d'Italia producono più energia di quella che serve, usiamo l'energia in più per pompare l'acqua in alto." },
+      { "chi": "avatar", "testo": "E poi che cosa ne fate?" },
+      { "chi": "guida", "testo": "La sera, quando tutti accendono luci e fornelli, la lasciamo scendere nelle turbine e la trasformiamo di nuovo in elettricità. È lo stesso problema di una casa con i pannelli: conservare il sole per la sera. Vieni a provare!" },
+      { "chi": "narratore", "testo": "Esplora la centrale: tocca i punti luminosi per scoprire i segreti dell'accumulo." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 20, "y": 56, "etichetta": "I pannelli sui tetti", "sezione": "perche-accumulare" },
+    { "x": 42, "y": 68, "etichetta": "La batteria di una casa", "sezione": "le-batterie" },
+    { "x": 64, "y": 34, "etichetta": "Il lago in alto", "sezione": "le-centrali-di-pompaggio" },
+    { "x": 84, "y": 62, "etichetta": "Il serbatoio di idrogeno", "sezione": "altri-modi-per-accumulare" }
+  ],
+  "attivita": [
+    {
+      "tipo": "accumulo",
+      "ruolo": "esperimento",
+      "titolo": "Il sole anche di sera",
+      "consegna": "Scegli quanti pannelli mettere sul tetto, quanto è grande la batteria e quando far partire la lavatrice. Guarda il grafico della giornata ora per ora e vinci tutte e due le sfide."
+    },
+    {
+      "tipo": "crucipuzzle",
+      "ruolo": "gioco",
+      "titolo": "Il crucipuzzle dell'energia",
+      "consegna": "Trova nella griglia le parole dell'accumulo dell'energia.",
+      "parole": [
+        { "parola": "batteria", "definizione": "accumula energia in forma chimica" },
+        { "parola": "pompaggio", "definizione": "si porta l'acqua dal lago in basso a quello in alto" },
+        { "parola": "turbina", "definizione": "gira quando l'acqua scende" },
+        { "parola": "litio", "definizione": "metallo delle batterie dei telefoni" },
+        { "parola": "idrogeno", "definizione": "gas che si ottiene dall'acqua con l'elettrolisi" },
+        { "parola": "volano", "definizione": "ruota che conserva energia girando" },
+        { "parola": "carica", "definizione": "si fa quando la batteria è scarica" },
+        { "parola": "elettrodo", "definizione": "il polo positivo o negativo di una cella" },
+        { "parola": "pannello", "definizione": "trasforma la luce del sole in elettricità" },
+        { "parola": "rete", "definizione": "porta l'elettricità in tutte le case" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Il premio Nobel per la chimica del **2019** è stato assegnato agli scienziati che hanno inventato le **batterie agli ioni di litio**, quelle che oggi sono in quasi tutti i telefoni.",
+    "La centrale di **Presenzano** è una delle centrali di pompaggio più potenti d'Italia: i suoi due laghi si trovano a diverse centinaia di metri di dislivello.",
+    "Le batterie delle auto elettriche, quando non sono più abbastanza buone per l'auto, possono avere una **seconda vita** come batterie fisse per le case o per la rete."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "Nella batteria l'energia si conserva come **energia chimica**; nella centrale di pompaggio come **energia potenziale** dell'acqua sollevata. L'energia si trasforma, ma una parte si perde sempre in calore." },
+    { "materia": "storia", "testo": "Nel **1800** Alessandro Volta costruì la prima pila impilando dischi di zinco, di rame e di cartone bagnato in acqua salata." },
+    { "materia": "matematica", "testo": "Se la centrale di pompaggio restituisce il 75% dell'energia, con 100 kWh usati per pompare si recuperano **75 kWh**." },
+    { "materia": "geografia", "testo": "Il **litio** si estrae soprattutto in Australia e nei deserti salati del Sud America, tra Cile, Argentina e Bolivia." },
+    { "materia": "inglese", "testo": "In inglese l'accumulo di energia è l'**energy storage**, la batteria la **battery** e la centrale di pompaggio il **pumped hydro storage**." }
+  ],
+  "glossario": [
+    { "it": "accumulo di energia", "en": "energy storage" },
+    { "it": "batteria", "en": "battery" },
+    { "it": "ricaricabile", "en": "rechargeable" },
+    { "it": "capacità", "en": "capacity" },
+    { "it": "centrale di pompaggio", "en": "pumped storage plant" },
+    { "it": "elettrolisi", "en": "electrolysis" },
+    { "it": "idrogeno", "en": "hydrogen" },
+    { "it": "rete elettrica", "en": "power grid" },
+    { "it": "pannello fotovoltaico", "en": "solar panel" },
+    { "it": "autoconsumo", "en": "self-consumption" }
+  ],
+  "timbro": { "simbolo": "batteria" }
+}
