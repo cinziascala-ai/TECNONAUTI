@@ -1,0 +1,95 @@
+// Tappa: Strutture e ponti – Antonio da Ponte e il Ponte di Rialto, Venezia, 1588-1591 (classe seconda, teoria)
+{
+  "id": "ponti-rialto",
+  "titolo": "Strutture e ponti",
+  "sottotitolo": "Trazione, compressione e i ponti che le domano",
+  "descrizione": "Sul cantiere del Ponte di Rialto a Venezia, con Antonio da Ponte, scopri che cos'è una struttura, come lavorano travi, archi e cavi e quali tipi di ponte esistono.",
+  "classe": 2,
+  "area": "teoria",
+  "ordine": 120,
+  "luogo": { "nome": "Ponte di Rialto", "citta": "Venezia", "paese": "Italia", "lat": 45.438, "lon": 12.3358 },
+  "epoca": { "etichetta": "Fine del Cinquecento, 1588-1591", "anno": 1588 },
+  "outfit": "rinascimento",
+  "guida": {
+    "nome": "Antonio da Ponte",
+    "ruolo": "Architetto e proto (capomastro) della Repubblica di Venezia",
+    "immagine": "guida-antonio.png",
+    "storico": true,
+    "aspetto": { "pelle": "#e4b58f", "capelliForma": "corti", "capelliColore": "#d8d2c4", "barba": true, "taglio": "veste" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Venezia, 1588. Sul Canal Grande, accanto a un vecchio ponte di legno che scricchiola, centinaia di operai piantano pali nel fango e tagliano blocchi di pietra d'Istria." },
+      { "chi": "guida", "testo": "Benvenuto, {nome}! Sono Antonio da Ponte. Il vecchio ponte di legno è crollato più volte: ora la Repubblica vuole un ponte di pietra, con un solo arco, così alto che sotto possano passare le galee." },
+      { "chi": "avatar", "testo": "Un solo arco sopra tutto il canale? E come fa la pietra a non cadere?" },
+      { "chi": "guida", "testo": "È il segreto dell'arco: ogni pietra spinge sulle vicine e tutte insieme lavorano schiacciate, a compressione. E la pietra a compressione è fortissima. Vieni sul banco di prova: mettiamo i carichi sui ponti e vediamo come lavorano." },
+      { "chi": "narratore", "testo": "Esplora il cantiere: tocca i punti luminosi per scoprire i segreti delle strutture." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 50, "y": 40, "etichetta": "L'arco di pietra", "sezione": "il-ponte-di-rialto" },
+    { "x": 22, "y": 66, "etichetta": "I pali nel fango", "sezione": "gli-elementi-delle-strutture" },
+    { "x": 76, "y": 62, "etichetta": "Il vecchio ponte di legno", "sezione": "i-tipi-di-ponte" },
+    { "x": 66, "y": 26, "etichetta": "La gru che solleva le pietre", "sezione": "i-carichi-e-le-forze" }
+  ],
+  "attivita": [
+    {
+      "tipo": "ponte",
+      "ruolo": "esperimento",
+      "titolo": "Il banco dei ponti",
+      "consegna": "Scegli un ponte, sposta il carico e cambiane il peso. I colori ti dicono come lavora ogni parte: blu se è compressa, rossa se è tesa. La deformazione è molto esagerata, per vederla meglio. Tocca un'asta per sapere come si chiama. Prova almeno tre ponti diversi.",
+      "strutture": ["trave", "reticolare", "arco", "sospeso", "strallato"]
+    },
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Tirato, schiacciato o piegato?",
+      "consegna": "Come lavora ogni elemento? Mettilo nel contenitore giusto.",
+      "categorie": [
+        { "id": "trazione", "nome": "Trazione", "colore": "rosso", "descrizione": "è tirato e tende ad allungarsi" },
+        { "id": "compressione", "nome": "Compressione", "colore": "blu", "descrizione": "è schiacciato e tende ad accorciarsi" },
+        { "id": "flessione", "nome": "Flessione", "colore": "giallo", "descrizione": "è caricato di traverso e si piega" }
+      ],
+      "oggetti": [
+        { "nome": "Le corde dell'altalena", "icona": "🪢", "categoria": "trazione" },
+        { "nome": "Il cavo dell'ascensore", "icona": "🛗", "categoria": "trazione" },
+        { "nome": "La catena del lampadario", "icona": "💡", "categoria": "trazione" },
+        { "nome": "I cavi di un ponte sospeso", "icona": "🌉", "categoria": "trazione" },
+        { "nome": "Una colonna del tempio", "icona": "🏛️", "categoria": "compressione" },
+        { "nome": "Le gambe del tavolo", "icona": "🪑", "categoria": "compressione" },
+        { "nome": "Le pietre di un arco", "icona": "🧱", "categoria": "compressione" },
+        { "nome": "Il pilastro di un palazzo", "icona": "🏢", "categoria": "compressione" },
+        { "nome": "La mensola piena di libri", "icona": "📚", "categoria": "flessione" },
+        { "nome": "Il trampolino della piscina", "icona": "🏊", "categoria": "flessione" },
+        { "nome": "La trave di un solaio", "icona": "🏠", "categoria": "flessione" },
+        { "nome": "L'asta del pescatore con il pesce", "icona": "🎣", "categoria": "flessione" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Prima di scegliere Antonio da Ponte, Venezia esaminò i progetti di grandi architetti come **Michelangelo**, **Andrea Palladio** e **Jacopo Sansovino**. Vinse il progetto più semplice e robusto: un solo arco di pietra.",
+    "Il Ponte di Rialto poggia su **migliaia di pali di legno** piantati nel fango della laguna. Sott'acqua e senza ossigeno il legno non marcisce: ancora oggi regge il ponte.",
+    "Il ponte con la campata più lunga del mondo è un ponte sospeso: il **ponte dei Dardanelli** (Çanakkale 1915) in Turchia, con oltre 2 km tra le due torri."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "Anche il nostro **scheletro** è una struttura: le ossa lavorano a compressione e a flessione, i tendini e i muscoli a trazione." },
+    { "materia": "storia", "testo": "Nel Cinquecento Venezia era una delle città più ricche d'Europa: Rialto era il suo centro commerciale, con banchi, botteghe e il mercato." },
+    { "materia": "matematica", "testo": "Il **triangolo** è l'unico poligono che non si deforma se i suoi lati restano lunghi uguali: per questo le travature reticolari sono fatte di triangoli." },
+    { "materia": "arte", "testo": "Il Ponte di Rialto compare in molti quadri, come quelli di **Canaletto**, il pittore veneziano delle vedute del Settecento." },
+    { "materia": "inglese", "testo": "In inglese **tension** è la trazione e **compression** la compressione; il ponte sospeso è il **suspension bridge**." }
+  ],
+  "glossario": [
+    { "it": "struttura", "en": "structure" },
+    { "it": "carico", "en": "load" },
+    { "it": "trazione", "en": "tension" },
+    { "it": "compressione", "en": "compression" },
+    { "it": "flessione", "en": "bending" },
+    { "it": "trave", "en": "beam" },
+    { "it": "pilastro", "en": "pillar / column" },
+    { "it": "arco", "en": "arch" },
+    { "it": "campata", "en": "span", "definizione": "il tratto di ponte tra due appoggi" },
+    { "it": "fondazioni", "en": "foundations" }
+  ],
+  "timbro": { "simbolo": "ponte" }
+}

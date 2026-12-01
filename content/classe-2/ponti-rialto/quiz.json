@@ -1,0 +1,76 @@
+// Prova finale: Strutture e ponti
+{
+  "titolo": "Prova finale: strutture e ponti",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni sollecitazione alla sua descrizione.",
+      "coppie": [
+        { "sinistra": "Trazione", "destra": "L'elemento è tirato e si allunga" },
+        { "sinistra": "Compressione", "destra": "L'elemento è schiacciato e si accorcia" },
+        { "sinistra": "Flessione", "destra": "L'elemento si piega" },
+        { "sinistra": "Torsione", "destra": "L'elemento viene attorcigliato" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "In una trave appoggiata che si piega sotto un carico, come lavorano le fibre di sotto?",
+      "opzioni": ["Sono compresse", "Sono tese", "Non lavorano", "Sono attorcigliate"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "L'arco trasforma i carichi in compressione: per questo si può costruire in pietra.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché le travature reticolari sono fatte di triangoli?",
+      "opzioni": ["Perché sono più belle", "Perché il triangolo non si deforma", "Perché servono meno bulloni", "Perché i triangoli sono più pesanti"],
+      "corretta": 1
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni ponte a una sua caratteristica.",
+      "coppie": [
+        { "sinistra": "Ponte sospeso", "destra": "Cavi portanti sulle torri e pendini" },
+        { "sinistra": "Ponte strallato", "destra": "Cavi dritti dalla torre all'impalcato" },
+        { "sinistra": "Ponte ad arco", "destra": "Spinge sulle spalle" },
+        { "sinistra": "Ponte reticolare", "destra": "Traliccio di aste a triangoli" }
+      ]
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Il peso proprio è un carico [[permanente]]; la neve e le persone sono carichi [[variabili]].",
+      "banca": true,
+      "distrattori": ["elastici", "interni"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Nel ponte sospeso, come lavorano le torri?",
+      "opzioni": ["A trazione", "A compressione", "A torsione", "Non lavorano"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Il calcestruzzo resiste bene alla trazione, per questo non ha bisogno di barre d'acciaio.",
+      "corretta": false,
+      "spiegazione": "Il calcestruzzo resiste a compressione ma poco a trazione: le barre d'acciaio del cemento armato lavorano proprio a trazione."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Di che materiale è il Ponte di Rialto costruito alla fine del Cinquecento?",
+      "opzioni": ["Legno", "Ferro", "Pietra", "Cemento armato"],
+      "corretta": 2
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Su che cosa poggiano le spalle del Ponte di Rialto?",
+      "opzioni": ["Su rocce affioranti", "Su migliaia di pali di legno piantati nel fango", "Su barche ancorate", "Su colonne di marmo"],
+      "corretta": 1
+    }
+  ]
+}
