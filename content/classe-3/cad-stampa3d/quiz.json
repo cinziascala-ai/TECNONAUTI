@@ -1,0 +1,81 @@
+// Prova finale: CAD e stampa 3D
+{
+  "titolo": "Prova finale: CAD e stampa 3D",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa vuol dire CAD?",
+      "opzioni": ["Calcolo automatico dei dati", "Progettazione assistita dal computer", "Costruzione a distanza", "Codice di avvio digitale"],
+      "corretta": 1
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine i passi per stampare un oggetto in 3D.",
+      "elementi": [
+        "Disegnare il modello 3D con il CAD",
+        "Salvare il file STL",
+        "Tagliare il modello a strati con lo slicer",
+        "Stampare strato dopo strato",
+        "Togliere i supporti"
+      ]
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni operazione booleana al suo risultato.",
+      "coppie": [
+        { "sinistra": "Unione", "destra": "Due solidi diventano uno solo" },
+        { "sinistra": "Sottrazione", "destra": "Un solido scava l'altro" },
+        { "sinistra": "Intersezione", "destra": "Resta solo la parte in comune" }
+      ]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "La stampa 3D è una lavorazione sottrattiva: si toglie materiale da un blocco.",
+      "corretta": false,
+      "spiegazione": "La stampa 3D è additiva: si aggiunge materiale strato dopo strato, solo dove serve."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché servono i supporti?",
+      "opzioni": [
+        "Per rendere l'oggetto più pesante",
+        "Perché la stampante non può depositare il materiale nel vuoto, sotto le parti a sbalzo",
+        "Per colorare l'oggetto",
+        "Per raffreddare l'ugello"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Lo [[slicer]] taglia il modello a strati; la plastica fusa esce dall'[[ugello]] caldo.",
+      "banca": true,
+      "distrattori": ["mouse", "schermo"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Da che cosa si ricava la plastica PLA?",
+      "opzioni": ["Dal petrolio greggio", "Da piante come il mais o la canna da zucchero", "Dalla sabbia", "Dal ferro"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Dal modello 3D il programma CAD può ricavare da solo le proiezioni ortogonali e le assonometrie.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di queste macchine lavora togliendo materiale?",
+      "opzioni": ["La stampante 3D a filamento", "La fresa a controllo numerico", "La stampante a resina", "La stampante per case in terra cruda"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Con che materiale è stata stampata la casa Gaia a Massa Lombarda?",
+      "opzioni": ["Acciaio", "Terra cruda, paglia e calce", "Plastica PLA", "Vetro"],
+      "corretta": 1
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+// Tappa: Il disegno al computer e la stampa 3D – un laboratorio di fabbricazione digitale e le case stampate in terra cruda, Massa Lombarda (Ravenna), oggi (classe terza, disegno)
+{
+  "id": "cad-stampa3d",
+  "titolo": "CAD e stampa 3D",
+  "sottotitolo": "Dal disegno al computer all'oggetto, strato dopo strato",
+  "descrizione": "In un laboratorio della Romagna dove si stampano persino case di terra cruda, scopri il disegno al computer (CAD), la modellazione 3D e come funziona una stampante 3D.",
+  "classe": 3,
+  "area": "disegno",
+  "ordine": 170,
+  "luogo": { "nome": "Laboratorio di stampa 3D", "citta": "Massa Lombarda (Ravenna)", "paese": "Italia", "lat": 44.4483, "lon": 11.8186 },
+  "epoca": { "etichetta": "Oggi", "anno": 2025 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Nico",
+    "ruolo": "Maker e progettista",
+    "immagine": "guida-nico.png",
+    "storico": false,
+    "aspetto": { "pelle": "#d9a077", "capelliForma": "ricci", "capelliColore": "#2a1c14", "occhiali": "rettangolari" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Romagna, oggi. In un capannone in mezzo ai campi, un enorme braccio meccanico si muove avanti e indietro e deposita, strato dopo strato, una pasta di terra e paglia: sta costruendo i muri di una casa." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Nico e progetto oggetti da stampare in 3D. Questa stampante gigante costruisce una casetta di terra cruda, ma il principio è lo stesso di quella piccola sul mio tavolo." },
+      { "chi": "avatar", "testo": "Ma come fa la stampante a sapere che forma deve fare?" },
+      { "chi": "guida", "testo": "Gliel'abbiamo disegnata al computer, in 3D! Poi un programma l'ha tagliata a fette sottilissime, e la stampante le costruisce una sopra l'altra. Vieni, progettiamo e stampiamo il tuo primo oggetto." },
+      { "chi": "narratore", "testo": "Esplora il laboratorio: tocca i punti luminosi per scoprire il mondo della fabbricazione digitale." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 24, "y": 50, "etichetta": "Il computer con il modello 3D", "sezione": "dal-disegno-a-mano-al-cad" },
+    { "x": 50, "y": 60, "etichetta": "La stampante sul tavolo", "sezione": "come-funziona-una-stampante-3d" },
+    { "x": 78, "y": 40, "etichetta": "La stampante gigante", "sezione": "la-casa-stampata-in-terra-cruda" },
+    { "x": 62, "y": 24, "etichetta": "Lo scaffale degli oggetti stampati", "sezione": "dove-si-usa-la-stampa-3d" }
+  ],
+  "attivita": [
+    {
+      "tipo": "stampa-3d",
+      "ruolo": "esperimento",
+      "titolo": "La stampante 3D",
+      "consegna": "Costruisci un oggetto a cubetti toccando le caselle del piano di stampa, oppure parti da un modello pronto. Poi premi «Stampa» e guarda la stampante che lo costruisce strato per strato. Prova anche l'arco: che cosa succede alle parti a sbalzo?",
+      "griglia": 6
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "gioco",
+      "titolo": "Il memory del maker",
+      "consegna": "Trova le coppie: ogni parola della fabbricazione digitale con il suo significato.",
+      "coppie": [
+        { "a": "CAD", "b": "Disegno e progettazione con il computer" },
+        { "a": "Modello 3D", "b": "L'oggetto disegnato al computer, che si può ruotare e guardare da ogni lato" },
+        { "a": "File STL", "b": "Il formato che descrive la superficie dell'oggetto con tanti triangoli" },
+        { "a": "Slicer", "b": "Il programma che taglia il modello a strati e prepara le istruzioni" },
+        { "a": "Ugello", "b": "La punta calda da cui esce il filo di plastica fusa" },
+        { "a": "PLA", "b": "Plastica ricavata dal mais o dalla canna da zucchero, molto usata nelle stampanti" },
+        { "a": "Supporti", "b": "Sostegni provvisori sotto le parti a sbalzo, da togliere alla fine" },
+        { "a": "Fabbricazione additiva", "b": "Si costruisce aggiungendo materiale, invece di toglierlo" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Nel **2014** sulla Stazione spaziale internazionale è stato stampato in 3D il primo oggetto fuori dalla Terra: una piccola placca di plastica. In futuro gli astronauti potranno stampare i pezzi di ricambio invece di aspettarli.",
+    "Con la stampa 3D si fanno **protesi** su misura per ogni paziente, partendo dalla TAC: mani, denti, perfino pezzi di osso in titanio.",
+    "Le stampanti 3D più diffuse fondono il filo di plastica a circa **200 °C** e lo depositano in strati sottili come un foglio di carta, di pochi decimi di millimetro."
+  ],
+  "ponti": [
+    { "materia": "matematica", "testo": "Nei file STL la superficie di ogni oggetto, anche il più curvo, è approssimata con migliaia di piccoli **triangoli**." },
+    { "materia": "arte", "testo": "Designer e artisti usano la stampa 3D per creare gioielli, sculture e lampade dalle forme impossibili da ottenere a mano." },
+    { "materia": "scienze", "testo": "La casa di **terra cruda** stampata in 3D usa il materiale del posto: terra, paglia e acqua. Non consuma energia per la cottura e alla fine può tornare terra." },
+    { "materia": "storia", "testo": "Il primo programma di disegno al computer, **Sketchpad**, fu creato nel 1963 da Ivan Sutherland: si disegnava sullo schermo con una penna luminosa." },
+    { "materia": "inglese", "testo": "La stampa 3D in inglese è **3D printing** o **additive manufacturing**; chi ama costruire e inventare è un **maker**." }
+  ],
+  "glossario": [
+    { "it": "disegno assistito dal computer", "en": "computer-aided design (CAD)" },
+    { "it": "modello tridimensionale", "en": "3D model" },
+    { "it": "stampa 3D", "en": "3D printing" },
+    { "it": "strato", "en": "layer" },
+    { "it": "ugello", "en": "nozzle" },
+    { "it": "filamento", "en": "filament" },
+    { "it": "supporto", "en": "support" },
+    { "it": "fabbricazione additiva", "en": "additive manufacturing" },
+    { "it": "prototipo", "en": "prototype" },
+    { "it": "taglio laser", "en": "laser cutting" }
+  ],
+  "timbro": { "simbolo": "stampante" }
+}
