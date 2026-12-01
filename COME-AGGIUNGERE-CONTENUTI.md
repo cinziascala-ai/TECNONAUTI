@@ -215,6 +215,9 @@ Ogni attività è un componente riutilizzabile: **cambiando solo il testo nel fi
 | `etichetta-alimentare` | nessun campo in più | «leggere l'etichetta»: quattro prodotti con l'etichetta completa e sei domande per confrontarli |
 | `rilievo` | nessun campo in più | «misura e disegna»: rilievo di un'aula con il metro, schizzo quotato e disegno in scala 1:50 |
 | `solido-ruotato` | `solidi` (come per `solido-3d`) | «ruota il solido»: le tre viste di un solido ruotato e inclinato, con tre sfide |
+| `centrale` | `centrale`: `termoelettrica`, `idroelettrica`, `eolica`, `solare` oppure `rifiuti` | «la centrale»: la catena delle trasformazioni, i parametri da regolare e una sfida per ogni tipo |
+| `coding` | nessun campo in più | «programma il robot»: coding a blocchi (avanti, gira, ripeti) in quattro labirinti |
+| `ia-classificatore` | nessun campo in più | «allena la tua IA»: si scelgono gli esempi, si mette alla prova l'IA e si scopre il pregiudizio nei dati |
 
 Colori per `smista`: `verde`, `blu`, `giallo`, `grigio`, `marrone`, `rosso`, `bianco`, `viola`, `arancione`, `azzurro`.
 

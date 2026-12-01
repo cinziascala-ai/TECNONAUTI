@@ -534,3 +534,38 @@ html[data-stile] .scheda .tenue { color: #574639; }
 
 /* solido ruotato */
 .solido-ruotato { display: grid; gap: 0.7rem; }
+
+/* la centrale */
+.centrale { display: grid; gap: 0.7rem; }
+.foglio-centrale { width: 100%; display: block; border-radius: 10px; }
+.foglio-centrale .flusso { animation: flusso 1s linear infinite; }
+@keyframes flusso { to { stroke-dashoffset: -18; } }
+.ridotte .foglio-centrale .flusso { animation: none; }
+.centrale-uscita { display: grid; gap: 0.2rem; font-weight: 600; }
+
+/* coding */
+.coding { display: grid; gap: 0.7rem; }
+.coding-banco { display: grid; grid-template-columns: minmax(12rem, 1fr) minmax(0, 1.3fr); gap: 1rem; align-items: start; }
+@media (max-width: 760px) { .coding-banco { grid-template-columns: minmax(0, 1fr); } }
+.foglio-coding { width: 100%; max-width: 22rem; display: block; border-radius: 8px; }
+.coding-editor { display: grid; gap: 0.5rem; }
+.programma { list-style: none; margin: 0; padding: 0 0 0 0.6rem; display: grid; gap: 0.3rem; border-left: 3px solid var(--bordo); }
+.blocco { border-radius: 8px; padding: 0.2rem 0.4rem; background: #e8f0f6; }
+.blocco-ripeti { background: #f6ecd8; }
+.blocco.selezionato { outline: 3px solid var(--ocra); }
+.blocco-testa { display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; }
+.blocco-nome { background: none; border: 0; font: inherit; font-weight: 700; cursor: pointer; padding: 0.2rem; color: inherit; }
+.blocco-volte { display: inline-flex; align-items: center; gap: 0.3rem; }
+.blocco-volte button, .blocco-togli { width: 1.8rem; height: 1.8rem; border-radius: 6px; border: 1.5px solid var(--inchiostro); background: #fff; cursor: pointer; font-weight: 800; }
+.blocco-togli { margin-left: auto; }
+
+/* intelligenza artificiale */
+.ia { display: grid; gap: 0.7rem; }
+.ia-banco { display: grid; grid-template-columns: minmax(14rem, 1fr) minmax(0, 1.4fr); gap: 1rem; align-items: start; }
+@media (max-width: 760px) { .ia-banco { grid-template-columns: minmax(0, 1fr); } }
+.ia-banco h4 { margin: 0 0 0.3rem; }
+.ia-carte { display: grid; grid-template-columns: repeat(auto-fill, minmax(5.5rem, 1fr)); gap: 0.4rem; margin: 0.4rem 0; }
+.ia-carta { display: grid; justify-items: center; gap: 0.1rem; padding: 0.4rem; border-radius: 10px; border: 1.5px dashed var(--bordo); background: #fff; cursor: pointer; font: inherit; opacity: 0.6; }
+.ia-carta > span:first-child { font-size: 1.6rem; }
+.ia-carta.scelta-ia { border-style: solid; border-color: var(--inchiostro); opacity: 1; background: #fff8e6; }
+.foglio-ia { width: 100%; display: block; border-radius: 10px; }

@@ -2,7 +2,7 @@
 // Ogni campo ha un commento: è la "regola" che il file deve rispettare.
 import { z } from 'zod';
 import { creaCruciverba, creaCrucipuzzle, normalizzaParola } from '../attivita/parole/parole';
-import { ACCESSORI, COSTRUZIONI, FIGURE, MATERIE, MOTORI_TERMICI, SIMBOLI_TIMBRO, SOLIDI, STANZE, STRUTTURE_PONTE, TAVOLE_QUOTATURA, TRASFORMAZIONI, VISTE_ASSONOMETRIA } from './elenchi';
+import { ACCESSORI, COSTRUZIONI, FIGURE, MATERIE, MOTORI_TERMICI, TIPI_CENTRALE, SIMBOLI_TIMBRO, SOLIDI, STANZE, STRUTTURE_PONTE, TAVOLE_QUOTATURA, TRASFORMAZIONI, VISTE_ASSONOMETRIA } from './elenchi';
 
 const testo = z.string().trim().min(1, 'non può essere vuoto');
 const percentuale = z.number().min(0, 'deve essere tra 0 e 100').max(100, 'deve essere tra 0 e 100');
@@ -445,7 +445,11 @@ const solidoRuotato = z
   .object({ tipo: z.literal('solido-ruotato'), ...baseAttivita, solidi: z.array(z.enum(SOLIDI)).min(1).default(['parallelepipedo', 'cubo', 'casetta', 'prisma-esagonale']) })
   .strict();
 
-const unioneAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido, assonometria, sviluppo, simmetria, scala, sezioneSolido, pianta, prospettiva, ponte, quotatura, leva, stampa3d, reazioneNucleare, motoreTermico, cruciverba, collega, crucipuzzle, indovina, casaEnergia, visteSolido, progettoDesign, foglioDisegno, etichetta, rilievo, solidoRuotato], {
+const centrale = z.object({ tipo: z.literal('centrale'), ...baseAttivita, centrale: z.enum(TIPI_CENTRALE) }).strict();
+const coding = z.object({ tipo: z.literal('coding'), ...baseAttivita }).strict();
+const iaClassificatore = z.object({ tipo: z.literal('ia-classificatore'), ...baseAttivita }).strict();
+
+const unioneAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido, assonometria, sviluppo, simmetria, scala, sezioneSolido, pianta, prospettiva, ponte, quotatura, leva, stampa3d, reazioneNucleare, motoreTermico, cruciverba, collega, crucipuzzle, indovina, casaEnergia, visteSolido, progettoDesign, foglioDisegno, etichetta, rilievo, solidoRuotato, centrale, coding, iaClassificatore], {
   errorMap: (issue, ctx) =>
     issue.code === 'invalid_union_discriminator'
       ? { message: `"tipo" non valido. Tipi possibili: ${issue.options.join(', ')}` }
