@@ -1291,7 +1291,7 @@
         "spesa": "La spesa al mercato, in due",
         "gita": "La gita della domenica, in quattro"
       },
-      "dettagli": "{km} km, {v} viaggi alla settimana, {p} persone. Tempo massimo: {m} minuti.",
+      "dettagli": "{km} km · {v} viaggi alla settimana · persone: {p} · tempo massimo: {m} minuti.",
       "mezzi": {
         "piedi": "A piedi",
         "bici": "In bici",

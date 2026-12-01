@@ -49,9 +49,9 @@ export default function Mobilita({ onCompletata }: PropsAttivita<AttivitaDi<'mob
             <fieldset key={t.id} className={`mobilita-tragitto ${lento ? 'lento' : ''}`}>
               <legend>{K.tragitti[t.id as keyof typeof K.tragitti]}</legend>
               <p className="tenue piccolo">{fmt(K.dettagli, { km: t.km, v: t.volte, p: t.persone, m: t.maxMinuti })}</p>
-              <div className="gruppo-scelte" role="radiogroup" aria-label={K.tragitti[t.id as keyof typeof K.tragitti]}>
+              <div className="gruppo-scelte" role="group" aria-label={K.tragitti[t.id as keyof typeof K.tragitti]}>
                 {t.mezzi.map((m) => (
-                  <button key={m} type="button" role="radio" aria-checked={scelte[t.id] === m} className="scelta" onClick={() => setScelte((s) => ({ ...s, [t.id]: m }))}>
+                  <button key={m} type="button" aria-pressed={scelte[t.id] === m} className="scelta" onClick={() => setScelte((s) => ({ ...s, [t.id]: m }))}>
                     {ICONE[m]} {K.mezzi[m]}
                   </button>
                 ))}
