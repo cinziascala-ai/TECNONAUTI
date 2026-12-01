@@ -1,0 +1,84 @@
+// Tappa: Il colore e i pigmenti – la bottega di un vendecolori, Venezia, 1560 (classe prima, disegno)
+{
+  "id": "colore-venezia",
+  "titolo": "Il colore e i pigmenti",
+  "sottotitolo": "Luci, inchiostri e colori",
+  "descrizione": "Nella bottega di un vendecolori della Venezia del Rinascimento scopri da dove vengono i colori, perché le luci e gli inchiostri si mescolano in modo opposto, come si usa il cerchio cromatico e qual è la differenza tra pigmenti e coloranti.",
+  "classe": 1,
+  "area": "disegno",
+  "ordine": 195,
+  "luogo": { "nome": "Bottega di un vendecolori", "citta": "Venezia", "paese": "Italia", "lat": 45.4372, "lon": 12.3262 },
+  "epoca": { "etichetta": "1560", "anno": 1560 },
+  "outfit": "rinascimento",
+  "guida": {
+    "nome": "Mastro Vettor",
+    "ruolo": "Vendecolori",
+    "immagine": "guida-vettor.png",
+    "storico": false,
+    "aspetto": { "pelle": "#e0b48e", "capelliForma": "corti", "capelliColore": "#7a7068", "barba": true }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Venezia, 1560. In una bottega vicino a un canale, su scaffali di legno, ci sono vasetti pieni di polveri: gialle, rosse, verdi e di un blu intensissimo. Un uomo con il grembiule macchiato di colore pesta una pietra azzurra in un mortaio." },
+      { "chi": "guida", "testo": "Benvenuto, {nome}! Sono Mastro Vettor, vendecolori. I pittori della città, anche i più famosi, comprano qui i loro colori: terre, minerali, insetti e piante che arrivano con le navi da mezzo mondo." },
+      { "chi": "avatar", "testo": "Quella pietra blu diventa un colore?" },
+      { "chi": "guida", "testo": "È lapislazzuli: macinato e purificato diventa il blu oltremare, che vale quasi come l'oro! Ma per capire davvero i colori devi sapere un segreto: le luci e i colori sulla carta non si mescolano allo stesso modo. Vieni a provare." },
+      { "chi": "narratore", "testo": "Esplora la bottega: tocca i punti luminosi per scoprire i segreti del colore." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 22, "y": 40, "etichetta": "La luce dalla finestra", "sezione": "che-cos-e-il-colore" },
+    { "x": 46, "y": 64, "etichetta": "Le ciotole dei colori", "sezione": "i-colori-primari-e-secondari" },
+    { "x": 70, "y": 46, "etichetta": "Il quadro sul cavalletto", "sezione": "il-cerchio-dei-colori" },
+    { "x": 84, "y": 68, "etichetta": "Il mortaio e le polveri", "sezione": "pigmenti-e-coloranti" }
+  ],
+  "attivita": [
+    {
+      "tipo": "colore",
+      "ruolo": "esperimento",
+      "titolo": "Mescolare i colori",
+      "consegna": "Prima accendi tre fari di luce rossa, verde e blu e ottieni i colori richiesti. Poi fai lo stesso con tre inchiostri ciano, magenta e giallo su un foglio bianco. Scopri perché le luci e gli inchiostri si comportano in modo opposto."
+    },
+    {
+      "tipo": "collega",
+      "ruolo": "gioco",
+      "titolo": "Le parole del colore",
+      "consegna": "Collega ogni parola al suo significato.",
+      "coppie": [
+        { "sinistra": "Primari", "destra": "colori che non si ottengono mescolando altri colori" },
+        { "sinistra": "Complementari", "destra": "colori che stanno uno di fronte all'altro nel cerchio cromatico" },
+        { "sinistra": "Pigmento", "destra": "polvere colorata che non si scioglie" },
+        { "sinistra": "Legante", "destra": "sostanza che tiene attaccato il pigmento alla superficie" },
+        { "sinistra": "Colorante", "destra": "sostanza colorata che si scioglie nel liquido" },
+        { "sinistra": "RGB", "destra": "i tre colori delle luci degli schermi" },
+        { "sinistra": "CMYK", "destra": "i quattro inchiostri della stampante" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Il **blu oltremare** si chiama così perché il lapislazzuli arrivava «da oltre il mare», dalle montagne dell'Afghanistan, ed era uno dei colori più costosi del Rinascimento.",
+    "Il rosso della **cocciniglia** si ricava da piccoli insetti che vivono sui fichi d'India: ancora oggi si usa per colorare alcuni alimenti, con la sigla E120.",
+    "Avvicinando una lente d'ingrandimento allo schermo di un telefono si vedono i minuscoli puntini **rossi, verdi e blu** che formano tutti i colori."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "Nell'occhio ci sono cellule chiamate **coni**, sensibili alla luce rossa, verde e blu: per questo bastano tre luci per farci vedere tutti i colori." },
+    { "materia": "arte", "testo": "I pittori veneziani come **Tiziano** e **Veronese** erano famosi per l'uso del colore, steso a velature sottili con i colori a olio." },
+    { "materia": "storia", "testo": "Venezia commerciava con l'Oriente: nel suo porto arrivavano spezie, sete e anche i **pigmenti preziosi** venduti poi in tutta Europa." },
+    { "materia": "matematica", "testo": "Nel computer ogni colore è fatto di tre numeri da 0 a 255, uno per il rosso, uno per il verde e uno per il blu: in tutto 256 × 256 × 256, più di **16 milioni** di colori." },
+    { "materia": "inglese", "testo": "In inglese i colori primari sono i **primary colours**, i complementari i **complementary colours** e la tavolozza la **palette**." }
+  ],
+  "glossario": [
+    { "it": "colore", "en": "colour" },
+    { "it": "colori primari", "en": "primary colours" },
+    { "it": "colori complementari", "en": "complementary colours" },
+    { "it": "cerchio cromatico", "en": "colour wheel" },
+    { "it": "pigmento", "en": "pigment" },
+    { "it": "colorante", "en": "dye" },
+    { "it": "tavolozza", "en": "palette" },
+    { "it": "luce", "en": "light" },
+    { "it": "inchiostro", "en": "ink" },
+    { "it": "sfumatura", "en": "shade" }
+  ],
+  "timbro": { "simbolo": "tavolozza" }
+}
