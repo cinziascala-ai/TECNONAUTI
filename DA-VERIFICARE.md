@@ -476,10 +476,25 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 - [ ] Piero della Francesca (circa 1412-1492); il *Libellus de quinque corporibus regularibus* scritto negli ultimi anni; il *De prospectiva pingendi* con pianta e alzato; il *Trattato d'abaco*.
 - [ ] **Dalle viste al solido**: il profilo è quello da sinistra, disegnato a destra del prospetto (metodo europeo); nella pianta il davanti del solido è in basso.
 
+## Quarte nuove tappe della classe terza
+
+### L'esplorazione spaziale – San Marco 1
+
+- [ ] **Costume**: «contemporaneo-laboratorio» (1964). **Guida**: Luigi Broglio (1911-2001), storico, con dialoghi inventati.
+- [ ] Lancio del San Marco 1 il **15 dicembre 1964** da Wallops Island con un razzo americano Scout; l'Italia «tra i primi Paesi al mondo» con un proprio satellite (si dice spesso «terzo Paese», dopo URSS e USA: la classifica dipende da come si conta); la piattaforma San Marco al largo del Kenya.
+- [ ] Velocità della Stazione spaziale (circa 28 000 km/h), 16 albe al giorno, quota di circa 400 km; abitata dal 2000; orbita geostazionaria a circa 36 000 km.
+- [ ] Samantha Cristoforetti, missione 2014-2015 di quasi 200 giorni e il caffè espresso in orbita; Voyager lanciate nel 1977.
+
+### Il design – Bruno Munari
+
+- [ ] **Costume**: «contemporaneo-laboratorio». **Guida**: Bruno Munari (1907-1998), storico, con dialoghi inventati.
+- [ ] Premio Compasso d'Oro nato a Milano nel **1954**; Munari premiato più volte; *Da cosa nasce cosa* (1981) e le fasi del metodo progettuale (semplificate); le «macchine inutili» e i «libri illeggibili»; la moka del 1933.
+- [ ] **Progetta una lampada**: punteggi e costi sono inventati per far ragionare sui compromessi; i test controllano che ogni incarico abbia almeno una soluzione e che nessuna lampada vada bene per tutti e tre i clienti.
+
 ## Mappa
 
 - [ ] I contorni dei continenti della mappa disegnata dall'app sono **semplificati a mano**: sono adatti a localizzare le tappe, non a studiare la geografia. Sostituiteli con la vostra `mappa-mondo.png` quando sarà pronta.
-- [ ] Coordinate delle tappe: Murano 45,46 N 12,35 E; Alessandria 31,20 N 29,92 E; Parigi 48,86 N 2,35 E; Como 45,81 N 9,09 E; Fabriano 43,34 N 12,90 E; Arsenale di Venezia 45,44 N 12,35 E; Populonia 42,99 N 10,49 E; Alhambra 37,18 N 3,59 O; Chiaravalle 45,42 N 9,24 E; Massy 48,73 N 2,27 E; Politecnico di Milano 45,48 N 9,23 E; Pantheon 41,90 N 12,48 E; Pisa 43,72 N 10,40 E; Larderello 43,24 N 10,88 E; Villa Griffone 44,43 N 11,25 E; Cambridge 52,20 N 0,11 E; Norimberga 49,45 N 11,08 E; Como 45,81 N 9,09 E; Faenza 44,29 N 11,88 E; Ravenna (San Vitale) 44,42 N 12,20 E; Osservatorio di Parigi 48,84 N 2,34 E; Foggia 41,46 N 15,54 E; Pompei 40,75 N 14,49 E; Perga 36,96 N 30,85 E; Villa La Rotonda 45,53 N 11,56 E; Cortemaggiore 45,00 N 9,93 E; Ivrea 45,47 N 7,88 E; Firenze 43,77 N 11,26 E; Genova 44,41 N 8,95 E; Battistero di Firenze 43,77 N 11,25 E; Campidoglio 41,89 N 12,48 E; Corte Vecchia di Milano 45,46 N 9,19 E; Prato 43,88 N 11,10 E; Capannori 43,84 N 10,57 E; Acquedotto Claudio 41,86 N 12,56 E; Pienza 43,08 N 11,68 E; Rialto 45,44 N 12,34 E; Siracusa 37,06 N 15,29 E; Trezzo sull'Adda 45,61 N 9,52 E; via Panisperna 41,90 N 12,49 E; CNR di Pisa 43,72 N 10,42 E; Massa Lombarda 44,45 N 11,82 E.
+- [ ] Coordinate delle tappe: Murano 45,46 N 12,35 E; Alessandria 31,20 N 29,92 E; Parigi 48,86 N 2,35 E; Como 45,81 N 9,09 E; Fabriano 43,34 N 12,90 E; Arsenale di Venezia 45,44 N 12,35 E; Populonia 42,99 N 10,49 E; Alhambra 37,18 N 3,59 O; Chiaravalle 45,42 N 9,24 E; Massy 48,73 N 2,27 E; Politecnico di Milano 45,48 N 9,23 E; Pantheon 41,90 N 12,48 E; Pisa 43,72 N 10,40 E; Larderello 43,24 N 10,88 E; Villa Griffone 44,43 N 11,25 E; Cambridge 52,20 N 0,11 E; Norimberga 49,45 N 11,08 E; Como 45,81 N 9,09 E; Faenza 44,29 N 11,88 E; Ravenna (San Vitale) 44,42 N 12,20 E; Osservatorio di Parigi 48,84 N 2,34 E; Foggia 41,46 N 15,54 E; Pompei 40,75 N 14,49 E; Perga 36,96 N 30,85 E; Villa La Rotonda 45,53 N 11,56 E; Cortemaggiore 45,00 N 9,93 E; Ivrea 45,47 N 7,88 E; Firenze 43,77 N 11,26 E; Genova 44,41 N 8,95 E; Battistero di Firenze 43,77 N 11,25 E; Campidoglio 41,89 N 12,48 E; Corte Vecchia di Milano 45,46 N 9,19 E; Prato 43,88 N 11,10 E; Capannori 43,84 N 10,57 E; Acquedotto Claudio 41,86 N 12,56 E; Pienza 43,08 N 11,68 E; Rialto 45,44 N 12,34 E; Siracusa 37,06 N 15,29 E; Trezzo sull'Adda 45,61 N 9,52 E; via Panisperna 41,90 N 12,49 E; CNR di Pisa 43,72 N 10,42 E; Massa Lombarda 44,45 N 11,82 E; Milano (fabbrica di gomma) 45,48 N 9,20 E; Bolzano 46,50 N 11,35 E; Lumezzane 45,65 N 10,26 E; Scuola centrale dei Vigili del fuoco (Roma) 41,85 N 12,57 E; Sansepolcro 43,57 N 12,14 E; Wallops Island 37,84 N 75,49 O; Milano (studio di design) 45,47 N 9,18 E.
 
 ## Fase 2 – grafica
 
