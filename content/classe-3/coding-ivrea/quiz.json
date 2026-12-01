@@ -1,0 +1,67 @@
+// Prova finale: Il coding
+{
+  "titolo": "Prova finale: il coding",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cos'è un algoritmo?",
+      "opzioni": ["Un tipo di computer", "Una sequenza ordinata di istruzioni precise per risolvere un problema", "Un videogioco", "Un errore nel programma"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di queste istruzioni NON va bene per un computer perché è ambigua?",
+      "opzioni": ["Vai avanti di 3 passi", "Gira a destra di 90°", "Aggiungi un po' di sale", "Ripeti 4 volte"],
+      "corretta": 2
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Il robot deve fare «avanti» 6 volte. Qual è il programma più corto?",
+      "opzioni": ["avanti, avanti, avanti, avanti, avanti, avanti", "ripeti 6 volte: avanti", "ripeti 3 volte: avanti, avanti, gira a destra", "gira a sinistra, avanti"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Nelle istruzioni di un programma l'ordine non conta.",
+      "corretta": false,
+      "spiegazione": "L'ordine conta: il computer esegue le istruzioni una dopo l'altra, nella sequenza scritta."
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Nel diagramma di flusso la domanda con due uscite si disegna con il [[rombo]]; un errore nel programma si chiama [[bug]].",
+      "banca": true,
+      "distrattori": ["cerchio", "chip"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "«Se c'è un muro davanti, gira a destra, altrimenti vai avanti» è un esempio di:",
+      "opzioni": ["sequenza", "ripetizione", "condizione", "variabile"],
+      "corretta": 2
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa fa una variabile in un programma?",
+      "opzioni": ["Conserva un valore che può cambiare, come il punteggio", "Spegne il computer", "Disegna il diagramma di flusso", "Traduce in inglese"],
+      "corretta": 0
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Scratch è un linguaggio di programmazione a blocchi.",
+      "corretta": true
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine i passi del debug.",
+      "elementi": ["Eseguo il programma", "Vedo che il risultato è sbagliato", "Cerco il punto in cui nasce l'errore", "Correggo l'istruzione sbagliata", "Provo di nuovo il programma"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Il robot guarda a est. Esegue: avanti, gira a sinistra, avanti. Dove guarda alla fine?",
+      "opzioni": ["Est", "Nord", "Sud", "Ovest"],
+      "corretta": 1
+    }
+  ]
+}

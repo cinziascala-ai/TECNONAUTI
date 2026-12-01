@@ -1,0 +1,84 @@
+// Tappa: Il coding – algoritmi e programmi in un laboratorio di Ivrea, oggi (classe terza, teoria)
+{
+  "id": "coding-ivrea",
+  "titolo": "Il coding",
+  "sottotitolo": "Algoritmi, programmi e linguaggi",
+  "descrizione": "In un laboratorio di programmazione di Ivrea, la città dei primi computer italiani, scopri che cos'è un algoritmo, come si scrive un programma con sequenze, ripetizioni e condizioni, come si rappresenta con un diagramma di flusso e come si trovano e correggono gli errori.",
+  "classe": 3,
+  "area": "teoria",
+  "ordine": 250,
+  "luogo": { "nome": "Laboratorio di programmazione", "citta": "Ivrea", "paese": "Italia", "lat": 45.458, "lon": 7.889 },
+  "epoca": { "etichetta": "Oggi", "anno": 2025 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Marta",
+    "ruolo": "Programmatrice",
+    "immagine": "guida-marta.png",
+    "storico": false,
+    "aspetto": { "pelle": "#f2cfb3", "capelliForma": "caschetto", "capelliColore": "#c0392b", "occhiali": "rettangolari" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Ivrea, oggi. Nei vecchi edifici di mattoni rossi dove un tempo si costruivano macchine per scrivere e calcolatori, ora ci sono schermi, cavi e piccoli robot che corrono sul pavimento." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Marta, programmatrice. Questo robottino sa fare solo tre cose: andare avanti di un passo, girare a sinistra e girare a destra. Eppure, con le istruzioni giuste, può uscire da qualsiasi labirinto." },
+      { "chi": "avatar", "testo": "E chi gliele dà, le istruzioni?" },
+      { "chi": "guida", "testo": "Tu! Un computer non pensa: esegue un programma, cioè una lista di istruzioni precise, una dopo l'altra. Scrivere programmi si chiama coding. Vieni, ti insegno a pensare come un programmatore." },
+      { "chi": "narratore", "testo": "Esplora il laboratorio: tocca i punti luminosi per scoprire i segreti della programmazione." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 26, "y": 46, "etichetta": "La lavagna con la ricetta", "sezione": "che-cos-e-un-algoritmo" },
+    { "x": 50, "y": 70, "etichetta": "Il robot sul pavimento", "sezione": "sequenza-ripetizione-condizione" },
+    { "x": 72, "y": 40, "etichetta": "Gli schermi con il codice", "sezione": "i-linguaggi-di-programmazione" },
+    { "x": 86, "y": 64, "etichetta": "Il robot bloccato", "sezione": "errori-e-debug" }
+  ],
+  "attivita": [
+    {
+      "tipo": "coding",
+      "ruolo": "esperimento",
+      "titolo": "Programma il robot",
+      "consegna": "Componi il programma con i blocchi: avanti, gira a sinistra, gira a destra e ripeti. Premi Esegui e guarda il robot. Se sbatte contro un muro, trova l'errore e correggilo. Negli ultimi livelli hai pochi blocchi: usa il blocco Ripeti!"
+    },
+    {
+      "tipo": "collega",
+      "ruolo": "gioco",
+      "titolo": "Le parole del programmatore",
+      "consegna": "Collega ogni parola al suo significato.",
+      "coppie": [
+        { "sinistra": "Algoritmo", "destra": "sequenza ordinata di passi per risolvere un problema" },
+        { "sinistra": "Programma", "destra": "algoritmo scritto in un linguaggio che il computer capisce" },
+        { "sinistra": "Ciclo", "destra": "ripete un gruppo di istruzioni più volte" },
+        { "sinistra": "Condizione", "destra": "sceglie che cosa fare: se... allora... altrimenti" },
+        { "sinistra": "Variabile", "destra": "una scatola con un nome che contiene un valore" },
+        { "sinistra": "Bug", "destra": "un errore nel programma" },
+        { "sinistra": "Debug", "destra": "trovare e correggere gli errori" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "La parola **algoritmo** viene dal nome del matematico persiano **al-Khwarizmi**, vissuto a Baghdad più di mille anni fa.",
+    "Nel **1843** la matematica inglese **Ada Lovelace** scrisse quello che è considerato il primo programma della storia, per una macchina calcolatrice che non fu mai costruita.",
+    "Si racconta che nel **1947** un vero insetto (in inglese *bug*), una falena, bloccò un computer americano: da allora gli errori nei programmi si chiamano **bug**."
+  ],
+  "ponti": [
+    { "materia": "matematica", "testo": "Anche le procedure di matematica sono algoritmi: la divisione in colonna, il calcolo del **massimo comun divisore**, la costruzione di un triangolo con riga e compasso." },
+    { "materia": "italiano", "testo": "Un programma ha una **sintassi**, come una lingua: se manca una parentesi o una virgola il computer non lo capisce, anche se l'idea è giusta." },
+    { "materia": "storia", "testo": "A **Ivrea** l'Olivetti costruì nel **1965** la Programma 101, uno dei primi computer da scrivania programmabili al mondo." },
+    { "materia": "inglese", "testo": "Quasi tutti i linguaggi di programmazione usano parole inglesi: **if** (se), **else** (altrimenti), **repeat** (ripeti), **while** (finché)." },
+    { "materia": "educazione-civica", "testo": "Gli algoritmi scelgono quali video ti vengono proposti e quali notizie leggi: capire come funzionano aiuta a usarli in modo **consapevole**." }
+  ],
+  "glossario": [
+    { "it": "algoritmo", "en": "algorithm" },
+    { "it": "programma", "en": "program" },
+    { "it": "programmare", "en": "to code / to program" },
+    { "it": "istruzione", "en": "instruction" },
+    { "it": "sequenza", "en": "sequence" },
+    { "it": "ciclo", "en": "loop" },
+    { "it": "condizione", "en": "condition" },
+    { "it": "variabile", "en": "variable" },
+    { "it": "errore", "en": "bug" },
+    { "it": "diagramma di flusso", "en": "flowchart" }
+  ],
+  "timbro": { "simbolo": "codice" }
+}
