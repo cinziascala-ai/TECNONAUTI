@@ -1666,6 +1666,162 @@
       "avanti": "Prossima prova",
       "tutte": "Ottimo! Hai trovato tutte le ombre: con il sole i raggi sono paralleli, con la lampada partono da un punto.",
       "spiega": "L'ombra propria è la parte dell'oggetto che non riceve luce; l'ombra portata è quella che l'oggetto proietta sul terreno. Per disegnarla si traccia il raggio di luce che passa per ogni spigolo dell'oggetto, fino a dove incontra il terreno."
+    },
+    "bolletta": {
+      "sfidaMeta": "Sfida 1: porta i consumi della casa al massimo al {q}% di quelli di partenza.",
+      "sfidaEconomica": "Sfida 2: risparmia almeno {k} kWh all'anno spendendo al massimo {e} € per gli acquisti.",
+      "apparecchi": {
+        "frigorifero": {
+          "nome": "Frigorifero",
+          "uso": "Acceso giorno e notte, tutto l'anno.",
+          "opzioni": {
+            "vecchio": "Quello vecchio, di 20 anni",
+            "classeE": "Nuovo, classe E",
+            "classeA": "Nuovo, classe A"
+          }
+        },
+        "luci": {
+          "nome": "Lampadine",
+          "uso": "10 lampadine accese circa 3 ore al giorno.",
+          "opzioni": {
+            "incandescenza": "A incandescenza (60 W)",
+            "alogene": "Alogene (42 W)",
+            "led": "LED (8 W)"
+          }
+        },
+        "lavatrice": {
+          "nome": "Lavatrice",
+          "uso": "4 lavaggi alla settimana.",
+          "opzioni": {
+            "l90": "A 90 °C",
+            "l60": "A 60 °C",
+            "l40": "A 40 °C",
+            "l30": "A 30 °C"
+          }
+        },
+        "lavastoviglie": {
+          "nome": "Lavastoviglie",
+          "uso": "5 lavaggi alla settimana.",
+          "opzioni": {
+            "intensivo": "Programma intensivo",
+            "eco": "Programma eco"
+          }
+        },
+        "standby": {
+          "nome": "Apparecchi in standby",
+          "uso": "Televisore, decoder, console e caricabatterie sempre collegati.",
+          "opzioni": {
+            "acceso": "Sempre in standby",
+            "ciabatta": "Ciabatta con interruttore spenta la notte"
+          }
+        },
+        "acquaCalda": {
+          "nome": "Acqua calda",
+          "uso": "Docce e lavandini di una famiglia di quattro persone.",
+          "opzioni": {
+            "boiler": "Scaldabagno elettrico",
+            "pompaCalore": "Scaldabagno a pompa di calore"
+          }
+        }
+      },
+      "riga": "{k} kWh all'anno, circa {e} €.",
+      "acquisto": "Da comprare: {e} €.",
+      "totale": "Consumo dell'anno: {k} kWh, contro {i} kWh di partenza ({p}%).",
+      "barra": "Il consumo è il {p}% di quello di partenza.",
+      "conti": "Bolletta: circa {e} € all'anno · CO₂: circa {c} kg · Spesa per gli acquisti: {s} € · Risparmio: {r} € all'anno.",
+      "ripaga": "Gli acquisti si ripagano con il risparmio in circa {a} anni.",
+      "spiega": "Ogni kWh costa circa 0,30 € e, con l'elettricità prodotta in Italia, porta con sé circa 250 g di CO₂. Gli apparecchi che restano accesi a lungo, come il frigorifero, lo scaldabagno e le luci, sono quelli dove si risparmia di più. I numeri sono indicativi."
+    },
+    "accumulo": {
+      "sfidaAutonomia": "Sfida 1: copri con l'energia del sole almeno l'{p}% dei consumi della giornata, spendendo al massimo {e} €.",
+      "sfidaSenza": "Sfida 2: senza batteria, copri con l'energia del sole almeno il {p}% dei consumi.",
+      "pannelli": "Pannelli fotovoltaici sul tetto",
+      "kwp": "{p} kW",
+      "batteria": "Batteria",
+      "kwh": "{b} kWh",
+      "nessuna": "Nessuna",
+      "lavatrice": "Quando parte la lavatrice?",
+      "quando": {
+        "sera": "La sera",
+        "mezzogiorno": "A mezzogiorno"
+      },
+      "costo": "Costo dell'impianto: circa {e} €.",
+      "graficoDescrizione": "Grafico della giornata ora per ora: le barre sono i consumi della casa, verdi se coperti dal sole o dalla batteria e rosse se serve l'energia della rete; la curva gialla è la produzione dei pannelli; la linea blu tratteggiata è la carica della batteria.",
+      "asseOre": "ore del giorno",
+      "legenda": "Barre: consumi della casa (verdi = coperti dal sole o dalla batteria, rosse = serve la rete). Curva gialla: produzione dei pannelli. Linea blu: carica della batteria (in alto = piena).",
+      "risultato": "La casa consuma {c} kWh al giorno: il sole ne copre il {s}%.",
+      "dettagli": "I pannelli producono {p} kWh; dalla rete si prendono {r} kWh e alla rete si cedono {i} kWh che in casa non servono.",
+      "spiega": "Il sole produce di giorno, ma in casa si consuma soprattutto la mattina presto e la sera. La batteria conserva l'energia di mezzogiorno per la sera; spostare i consumi nelle ore di sole, come la lavatrice, aiuta anche senza batteria. I prezzi sono indicativi."
+    },
+    "sicurezzaRete": {
+      "parte1": "1. La password robusta",
+      "sfida1": "Sfida: inventa una password di almeno {m} caratteri, senza parole comuni, che un computer potente impiegherebbe almeno {a} anni a indovinare.",
+      "attenzione": "Attenzione: non scrivere una tua password vera! Inventane una solo per questa prova. L'app non la salva e non la invia a nessuno.",
+      "etichetta": "Prova una password",
+      "vuota": "Scrivi qualcosa per vedere quanto resisterebbe.",
+      "tempo": "Un computer che prova 10 miliardi di password al secondo la indovinerebbe in: {t}.",
+      "tempi": {
+        "subito": "meno di un secondo",
+        "secondi": "{n} secondi",
+        "minuti": "{n} minuti",
+        "ore": "{n} ore",
+        "giorni": "{n} giorni",
+        "anni": "{n} anni",
+        "milioni": "{n} milioni di anni",
+        "universo": "più dell'età dell'universo"
+      },
+      "controlli": {
+        "lunghezza": "Almeno {m} caratteri (ora: {n})",
+        "maiuscole": "Lettere maiuscole e minuscole",
+        "cifre": "Almeno un numero",
+        "simboli": "Almeno un simbolo o uno spazio",
+        "comune": "Nessuna parola facile da indovinare (come password, ciao, il nome di una squadra)",
+        "schemi": "Nessuna sequenza (1234, abcd, aaa) e nessun anno"
+      },
+      "consiglio": "Suggerimento: la lunghezza conta più di tutto. Prova una frase di quattro parole a caso, con qualche maiuscola e un simbolo.",
+      "robusta": "Ottimo, questa password è robusta! Ricorda: una password diversa per ogni sito e, se puoi, la verifica in due passaggi.",
+      "parte2": "2. Truffa o messaggio affidabile?",
+      "sfida2": "Sfida: leggi i messaggi e decidi se sono una truffa o se sono affidabili.",
+      "giudizi": {
+        "truffa": "È una truffa",
+        "affidabile": "Sembra affidabile"
+      },
+      "messaggi": {
+        "banca": {
+          "da": "SMS da un numero sconosciuto",
+          "testo": "BANCA: il tuo conto è stato BLOCCATO! Entro 1 ora clicca qui e inserisci il tuo codice PIN per sbloccarlo: http://sblocca-conto.example",
+          "perche": "È phishing: la fretta, il link strano e la richiesta del PIN sono i segnali tipici. Una banca non chiede mai il PIN per messaggio."
+        },
+        "scuola": {
+          "da": "Notifica nell'app del registro elettronico della scuola",
+          "testo": "È stato assegnato un nuovo compito di tecnologia per giovedì.",
+          "perche": "Arriva dentro l'app ufficiale che usi sempre, non chiede dati né soldi e non ha link strani."
+        },
+        "pacco": {
+          "da": "Email da «Consegne Veloci»",
+          "testo": "Il tuo pacco è fermo in magazzino. Per riceverlo paga subito 1,99 € di spese di spedizione con la tua carta: clicca qui.",
+          "perche": "È una truffa diffusa: se non aspetti un pacco, non pagare niente. La piccola cifra serve a farsi dare i dati della carta."
+        },
+        "gemme": {
+          "da": "Chat di un videogioco, da un giocatore sconosciuto",
+          "testo": "Ciao!! Ti regalo 10.000 gemme gratis, mi serve solo la password del tuo account per caricarle 😉",
+          "perche": "Nessuno ha bisogno della tua password per farti un regalo: chi la chiede vuole rubarti l'account."
+        },
+        "aggiornamento": {
+          "da": "Impostazioni del telefono",
+          "testo": "È disponibile un aggiornamento del sistema operativo che corregge alcuni problemi di sicurezza.",
+          "perche": "Gli aggiornamenti che trovi nelle impostazioni del telefono sono importanti: chiudono le falle di sicurezza."
+        },
+        "amico": {
+          "da": "Messaggio da un tuo amico",
+          "testo": "Ahahah guarda questo video, ci sei TU!!! 😱 http://video-divertente.example",
+          "perche": "Spesso è l'account dell'amico che è stato rubato: il messaggio è insolito e il link è sospetto. Meglio chiedere all'amico in un altro modo."
+        }
+      },
+      "riprova": "Rileggilo con attenzione: chi lo manda? Ti mette fretta? Chiede dati, soldi o password? Ha un link strano?",
+      "contatore": "Messaggi giusti: {n} su {t}.",
+      "tutti": "Ottimo! Hai riconosciuto tutte le truffe. Se un messaggio ti mette fretta o ti chiede dati personali, fermati e chiedi a un adulto.",
+      "spiega": "Il tempo per indovinare la password è una stima semplificata: chi attacca prova prima le parole comuni, i nomi e le date. Le truffe online, chiamate phishing, cercano di farti cliccare in fretta su un link o di farti dare dati, soldi o password."
     }
   },
   "quiz": {

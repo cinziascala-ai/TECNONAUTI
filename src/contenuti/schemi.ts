@@ -467,7 +467,11 @@ const frantoio = z.object({ tipo: z.literal('frantoio'), ...baseAttivita }).stri
 const pasti = z.object({ tipo: z.literal('pasti'), ...baseAttivita }).strict();
 const ombre = z.object({ tipo: z.literal('ombre'), ...baseAttivita }).strict();
 
-const unioneAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido, assonometria, sviluppo, simmetria, scala, sezioneSolido, pianta, prospettiva, ponte, quotatura, leva, stampa3d, reazioneNucleare, motoreTermico, cruciverba, collega, crucipuzzle, indovina, casaEnergia, visteSolido, progettoDesign, foglioDisegno, etichetta, rilievo, solidoRuotato, centrale, coding, iaClassificatore, lettering, tassellazione, lievitazione, trattamentoLatte, pescaSostenibile, curveLivello, mobilita, colore, concia, materialiFuturo, frantoio, pasti, ombre], {
+const bolletta = z.object({ tipo: z.literal('bolletta'), ...baseAttivita }).strict();
+const accumulo = z.object({ tipo: z.literal('accumulo'), ...baseAttivita }).strict();
+const sicurezzaRete = z.object({ tipo: z.literal('sicurezza-rete'), ...baseAttivita }).strict();
+
+const unioneAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido, assonometria, sviluppo, simmetria, scala, sezioneSolido, pianta, prospettiva, ponte, quotatura, leva, stampa3d, reazioneNucleare, motoreTermico, cruciverba, collega, crucipuzzle, indovina, casaEnergia, visteSolido, progettoDesign, foglioDisegno, etichetta, rilievo, solidoRuotato, centrale, coding, iaClassificatore, lettering, tassellazione, lievitazione, trattamentoLatte, pescaSostenibile, curveLivello, mobilita, colore, concia, materialiFuturo, frantoio, pasti, ombre, bolletta, accumulo, sicurezzaRete], {
   errorMap: (issue, ctx) =>
     issue.code === 'invalid_union_discriminator'
       ? { message: `"tipo" non valido. Tipi possibili: ${issue.options.join(', ')}` }

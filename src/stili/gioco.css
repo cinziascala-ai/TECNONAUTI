@@ -661,3 +661,13 @@ html[data-stile] .scheda .tenue { color: #574639; }
 /* dove cade l'ombra */
 .ombre { display: grid; gap: 0.7rem; }
 .foglio-ombre { width: 100%; max-width: 40rem; display: block; border-radius: 8px; border: 1.5px solid var(--bordo); touch-action: manipulation; cursor: crosshair; }
+
+/* il sole anche di sera: nessuno stile in più */
+
+/* difenditi in rete */
+.sicurezza { display: grid; gap: 1rem; }
+.sicurezza section { display: grid; gap: 0.5rem; }
+.sicurezza-messaggi { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.6rem; }
+.sicurezza-messaggi li { border: 1.5px solid var(--bordo); border-radius: 12px; padding: 0.5rem 0.7rem; display: grid; gap: 0.35rem; }
+.sicurezza-messaggi p { margin: 0; }
+.sicurezza-fumetto { background: #f3ede1; border-radius: 12px 12px 12px 3px; padding: 0.5rem 0.7rem; font-family: system-ui, sans-serif; }

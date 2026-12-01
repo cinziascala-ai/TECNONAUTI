@@ -209,6 +209,8 @@ const PERCORSI: Record<string, ReactNode> = {
   oliva: <path d="M12 4c-4 0-7 3.5-7 8s3 8 7 8 7-3.5 7-8-3-8-7-8zM12 4c1-1.5 2.5-2 4-2M9.5 9.5c.8-1 2-1.5 3-1.5" />,
   piatto: <path d="M12 4a8 8 0 1 0 0 16a8 8 0 1 0 0-16M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8M2.5 4v5c0 1 .7 1.5 1.5 1.5S5.5 10 5.5 9V4M4 10.5V20M21 4c-1.5 0-2.5 2-2.5 5s1 3 2.5 3V20" />,
   ombra: <path d="M8 4v12M3 20h18M8 16l9 4M4 4l4 4.5" />,
+  presa: <path d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M9 9v3M15 9v3M9.5 15.5c1.5 1 3.5 1 5 0" />,
+  batteria: <path d="M4 7h14v10H4zM18 10h2v4h-2M7 10v4M10 10v4M13 10v4" />,
 };
 
 export type NomeIcona = keyof typeof PERCORSI | string;

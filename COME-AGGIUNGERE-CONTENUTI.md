@@ -76,7 +76,7 @@ Consiglio: tenete `"visibileStudenti": false` finché la tappa non è pronta. Vo
 | `curiosita` | i box «Lo sapevi?» |
 | `ponti` | collegamenti con le altre materie |
 | `glossario` | le parole italiano–inglese |
-| `timbro` | il simbolo del timbro: `vetro`, `compasso`, `cubo`, `fulmine`, `ingranaggio`, `foglia`, `casa`, `stella`, `carta`, `legno`, `martello`, `poligono`, `spiga`, `barattolo`, `molecola`, `arco`, `assi`, `sole`, `onda`, `calamita`, `sviluppo`, `filo`, `vaso`, `simmetria`, `metro`, `pecora`, `rubinetto`, `sezione`, `pianta`, `petrolio`, `chip`, `motore`, `robot`, `prospettiva`, `ovale`, `ciclo`, `molla`, `bidone`, `acquedotto`, `citta`, `ponte`, `quota`, `leva`, `eolica`, `atomo`, `rete`, `stampante`, `pneumatico`, `termometro`, `tornio`, `cartello`, `blocchi`, `razzo`, `lampada`, `selce`, `squadra`, `casco`, `etichetta`, `sismografo`, `rilievo`, `rotazione`, `ciminiera`, `diga`, `mulino`, `pannello`, `fiamma`, `codice`, `cervello`, `scalpello`, `pennino`, `tassello`, `pagnotta`, `pesce`, `formaggio`, `livello`, `bicicletta`, `tavolozza`, `scarpa`, `grafene`, `oliva`, `piatto`, `ombra` |
+| `timbro` | il simbolo del timbro: `vetro`, `compasso`, `cubo`, `fulmine`, `ingranaggio`, `foglia`, `casa`, `stella`, `carta`, `legno`, `martello`, `poligono`, `spiga`, `barattolo`, `molecola`, `arco`, `assi`, `sole`, `onda`, `calamita`, `sviluppo`, `filo`, `vaso`, `simmetria`, `metro`, `pecora`, `rubinetto`, `sezione`, `pianta`, `petrolio`, `chip`, `motore`, `robot`, `prospettiva`, `ovale`, `ciclo`, `molla`, `bidone`, `acquedotto`, `citta`, `ponte`, `quota`, `leva`, `eolica`, `atomo`, `rete`, `stampante`, `pneumatico`, `termometro`, `tornio`, `cartello`, `blocchi`, `razzo`, `lampada`, `selce`, `squadra`, `casco`, `etichetta`, `sismografo`, `rilievo`, `rotazione`, `ciminiera`, `diga`, `mulino`, `pannello`, `fiamma`, `codice`, `cervello`, `scalpello`, `pennino`, `tassello`, `pagnotta`, `pesce`, `formaggio`, `livello`, `bicicletta`, `tavolozza`, `scarpa`, `grafene`, `oliva`, `piatto`, `ombra`, `presa`, `batteria`, `lucchetto` |
 
 ### I punti da esplorare
 
@@ -231,6 +231,9 @@ Ogni attività è un componente riutilizzabile: **cambiando solo il testo nel fi
 | `frantoio` | nessun campo in più | «al frantoio»: si sceglie quando raccogliere le olive, quanto aspettare e a che temperatura gramolare, per avere tanto olio extravergine oppure un olio di alta qualità |
 | `pasti` | nessun campo in più | «la giornata a tavola»: si scelgono i cinque pasti di una giornata rispettando energia, nutrienti, frutta e verdura |
 | `ombre` | nessun campo in più | «dove cade l'ombra?»: si tocca il terreno dove finisce l'ombra di un palo o di un cubo, con il sole e con una lampada |
+| `bolletta` | nessun campo in più | «la bolletta di casa»: si riducono i kWh di un anno scegliendo elettrodomestici, lampadine e abitudini, guardando anche quanto costa cambiare |
+| `accumulo` | nessun campo in più | «il sole anche di sera»: si scelgono pannelli, batteria e orario della lavatrice per coprire i consumi di una giornata con l'energia del sole |
+| `sicurezza-rete` | nessun campo in più | «difenditi in rete»: si inventa una password robusta e si riconoscono i messaggi truffa |
 
 Colori per `smista`: `verde`, `blu`, `giallo`, `grigio`, `marrone`, `rosso`, `bianco`, `viola`, `arancione`, `azzurro`.
 
