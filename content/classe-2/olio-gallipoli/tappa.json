@@ -1,0 +1,85 @@
+// Tappa: L'olio d'oliva – un frantoio del Salento, Gallipoli, oggi (classe seconda, teoria)
+{
+  "id": "olio-gallipoli",
+  "titolo": "L'olio d'oliva",
+  "sottotitolo": "Dalle olive al frantoio",
+  "descrizione": "In un frantoio del Salento segui il viaggio delle olive dall'albero alla bottiglia: la raccolta, la frangitura, la gramolatura e l'estrazione, la differenza tra olio extravergine, vergine e lampante, e come si riutilizzano gli scarti.",
+  "classe": 2,
+  "area": "teoria",
+  "ordine": 230,
+  "luogo": { "nome": "Frantoio", "citta": "Gallipoli", "paese": "Italia", "lat": 40.0559, "lon": 17.9925 },
+  "epoca": { "etichetta": "Oggi", "anno": 2025 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Rocco",
+    "ruolo": "Frantoiano",
+    "immagine": "guida-rocco.png",
+    "storico": false,
+    "aspetto": { "pelle": "#c98f66", "capelliForma": "corti", "capelliColore": "#2a201a", "barba": false }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Gallipoli, novembre. Fuori dal frantoio arrivano trattori carichi di cassette di olive verdi e nere. Dentro, tra il rumore delle macchine, un filo di olio verde e torbido scende in un grande contenitore d'acciaio." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Rocco, il frantoiano. In questi mesi lavoriamo giorno e notte: le olive non possono aspettare. Assaggia questo olio appena fatto: senti come pizzica in gola?" },
+      { "chi": "avatar", "testo": "Pizzica davvero! È normale?" },
+      { "chi": "guida", "testo": "È il segno di un olio buono, ricco di polifenoli. Ma fare un grande olio non è facile: bisogna scegliere quando raccogliere, quanto in fretta portare le olive qui e a che temperatura lavorarle. Prova anche tu!" },
+      { "chi": "narratore", "testo": "Esplora il frantoio: tocca i punti luminosi per scoprire i segreti dell'olio." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 20, "y": 62, "etichetta": "Le cassette di olive", "sezione": "l-olivo-e-le-olive" },
+    { "x": 44, "y": 48, "etichetta": "Il frangitore e la gramola", "sezione": "al-frantoio" },
+    { "x": 66, "y": 64, "etichetta": "Le bottiglie in assaggio", "sezione": "le-categorie-dell-olio" },
+    { "x": 86, "y": 70, "etichetta": "Il mucchio di sansa", "sezione": "gli-scarti-del-frantoio" }
+  ],
+  "attivita": [
+    {
+      "tipo": "frantoio",
+      "ruolo": "esperimento",
+      "titolo": "Al frantoio",
+      "consegna": "Scegli quando raccogliere le olive, dopo quanto tempo portarle al frantoio e a che temperatura lavorare la pasta. Guarda quanto olio ottieni, la sua acidità e i polifenoli, e vinci tutte e due le sfide."
+    },
+    {
+      "tipo": "cruciverba",
+      "ruolo": "gioco",
+      "titolo": "Il cruciverba del frantoio",
+      "consegna": "Leggi le definizioni e completa il cruciverba dell'olio.",
+      "parole": [
+        { "parola": "oliva", "definizione": "Il frutto da cui si spreme l'olio" },
+        { "parola": "frantoio", "definizione": "Il luogo dove si fa l'olio" },
+        { "parola": "frangitura", "definizione": "Le olive vengono schiacciate e ridotte in pasta" },
+        { "parola": "gramolatura", "definizione": "La pasta di olive viene rimescolata lentamente" },
+        { "parola": "decanter", "definizione": "La centrifuga che separa l'olio" },
+        { "parola": "sansa", "definizione": "Bucce, polpa e noccioli che restano dopo l'estrazione" },
+        { "parola": "polifenoli", "definizione": "Danno all'olio il gusto amaro e piccante" },
+        { "parola": "lampante", "definizione": "Olio che un tempo si bruciava per fare luce" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Sotto il centro storico di **Gallipoli** ci sono decine di **frantoi ipogei**, scavati nella roccia: tra il Seicento e l'Ottocento da qui partivano navi cariche di olio lampante per illuminare le strade delle città d'Europa.",
+    "Alcuni **olivi millenari** della Puglia hanno il tronco così largo e contorto che servono diverse persone, mano nella mano, per abbracciarlo.",
+    "Gli antichi Greci premiavano i vincitori delle gare di Atene con anfore piene di olio d'oliva."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "L'olio non si mescola con l'acqua e galleggia, perché è **meno denso**: è proprio così che il decanter e i separatori riescono a dividerli." },
+    { "materia": "storia", "testo": "Gli antichi Romani trasportavano l'olio in anfore in tutto l'impero: a Roma il **Monte Testaccio** è una collina fatta di milioni di cocci di anfore da olio." },
+    { "materia": "geografia", "testo": "La **Puglia** è la regione italiana che produce più olio d'oliva; nel mondo i maggiori produttori sono i Paesi che si affacciano sul Mediterraneo, come Spagna, Italia, Grecia e Tunisia." },
+    { "materia": "matematica", "testo": "Se la resa è del 15%, da 100 kg di olive si ottengono **15 kg** di olio. Poiché un litro di olio pesa circa 0,92 kg, sono circa **16 litri**." },
+    { "materia": "inglese", "testo": "In inglese l'olio extravergine è l'**extra virgin olive oil**, il frantoio l'**olive mill** e la raccolta delle olive l'**olive harvest**." }
+  ],
+  "glossario": [
+    { "it": "olio d'oliva", "en": "olive oil" },
+    { "it": "olivo", "en": "olive tree" },
+    { "it": "frantoio", "en": "olive mill" },
+    { "it": "raccolta", "en": "harvest" },
+    { "it": "frangitura", "en": "crushing" },
+    { "it": "gramolatura", "en": "malaxation" },
+    { "it": "estratto a freddo", "en": "cold extracted" },
+    { "it": "acidità", "en": "acidity" },
+    { "it": "resa", "en": "yield" },
+    { "it": "sansa", "en": "olive pomace" }
+  ],
+  "timbro": { "simbolo": "oliva" }
+}

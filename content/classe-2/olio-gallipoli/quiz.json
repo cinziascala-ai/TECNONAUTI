@@ -1,0 +1,69 @@
+// Prova finale: L'olio d'oliva
+{
+  "titolo": "Prova finale: l'olio d'oliva",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine le fasi della produzione dell'olio.",
+      "elementi": ["Raccolta", "Lavaggio", "Frangitura", "Gramolatura", "Estrazione con il decanter", "Filtrazione"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Qual è l'acidità massima dell'olio extravergine di oliva?",
+      "opzioni": ["0,8%", "2%", "8%", "20%"],
+      "corretta": 0
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Le olive possono aspettare una settimana prima di andare al frantoio senza problemi.",
+      "corretta": false,
+      "spiegazione": "Le olive ammucchiate si ammaccano e fermentano: l'acidità sale e l'olio peggiora."
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Un olio si dice «estratto a freddo» se la pasta di olive non supera i [[27]] °C; il gusto amaro e piccante viene dai [[polifenoli]].",
+      "banca": true,
+      "distrattori": ["100", "zuccheri"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa succede alla pasta durante la gramolatura?",
+      "opzioni": ["Viene rimescolata lentamente perché le gocce d'olio si uniscano", "Viene bollita", "Viene lasciata seccare al sole", "Viene mescolata con l'acqua di mare"],
+      "corretta": 0
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Da 100 kg di olive quanto olio si ottiene di solito?",
+      "opzioni": ["Circa 1 kg", "Tra 12 e 20 kg", "Circa 50 kg", "Circa 90 kg"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Le olive più mature danno più olio, ma con meno polifenoli.",
+      "corretta": true
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni scarto del frantoio al suo possibile uso.",
+      "coppie": [
+        { "sinistra": "Sansa", "destra": "Olio di sansa, concime o biogas" },
+        { "sinistra": "Nocciolino", "destra": "Combustibile per le stufe" },
+        { "sinistra": "Acque di vegetazione", "destra": "Recupero dei polifenoli, dopo il trattamento" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Come si conserva meglio l'olio?",
+      "opzioni": ["In una bottiglia trasparente al sole", "Al buio, al fresco e ben chiuso", "Vicino ai fornelli", "In una ciotola aperta"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "L'olio lampante si chiama così perché un tempo si bruciava nelle lampade.",
+      "corretta": true
+    }
+  ]
+}
