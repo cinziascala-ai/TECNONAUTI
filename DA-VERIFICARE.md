@@ -538,10 +538,52 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 - [ ] Scuola politecnica fondata nel **1794**; Monge tra i fondatori; la geometria descrittiva tenuta a lungo riservata per usi militari; Monge nella spedizione d'Egitto con Napoleone.
 - [ ] **Ruota il solido**: la rotazione è attorno all'asse verticale passante per il centro del solido e l'inclinazione in avanti attorno a un asse orizzontale; il solido resta appoggiato al piano orizzontale.
 
+## Quinte nuove tappe della classe terza
+
+- [ ] **Costumi**: «ottocento» per Giuseppe Colombo (1883); «contemporaneo-laboratorio» per tutte le altre guide. **Guide**: Giuseppe Colombo è un personaggio reale, con parole immaginate; Elena, Rosalia, Giorgio, Matteo, Marta e Davide sono inventati.
+- [ ] **Ordine**: le sette tappe hanno ordine da 200 a 260, dopo il design (190).
+- [ ] **Esperimento «centrale»**: i modelli sono semplificati e i numeri sono indicativi. Una casa consuma 2700 kWh di elettricità all'anno e 10 000 kWh di calore; le ore equivalenti di lavoro in un anno sono 6000 per la termoelettrica, 3500 per l'idroelettrica, 2000 per l'eolica, 1300 per il solare e 7500 per i rifiuti. Rendimenti: carbone e olio 38%, gas 40%, ciclo combinato 58%; CO₂ per kWh elettrico: carbone 0,9 kg, olio 0,75 kg, gas 0,5 kg, ciclo combinato 0,35 kg. Idroelettrico con rendimento 0,9; eolico con coefficiente 0,4, rotori da 40, 80 e 120 m (0,5, 2 e 4,5 MW), fermo sotto i 3 m/s e sopra i 25 m/s; pannelli da 400 W, irraggiamento massimo 0,75 d'estate e 0,4 d'inverno, est e ovest all'80%, nord al 45%; rifiuti: città di 200 000 abitanti, 500 kg a testa all'anno, 3 kWh per kg, elettricità al 25% (20% con il teleriscaldamento), calore al 50%, ceneri al 20%; pompaggio con recupero del 75%.
+- [ ] **Coding**: i livelli del robot sono inventati; il robot parte sempre guardando a est.
+- [ ] **Allena la tua IA**: i frutti sono descritti solo da colore e grandezza, con valori inventati; l'IA usa il metodo del «vicino più vicino»; la soglia della sfida è l'85%.
+
+### Le centrali elettriche – Santa Radegonda, Milano
+
+- [ ] Centrale di Santa Radegonda in funzione nel **1883**, «una delle prime d'Europa», voluta da **Giuseppe Colombo** (1836-1921), professore al Politecnico; dinamo Edison costruite negli Stati Uniti; la sede in un ex teatro vicino al Duomo; illuminazione della Galleria e del **teatro alla Scala** dal **26 dicembre 1883**.
+- [ ] Rendimento delle termoelettriche tradizionali **38-40%**, ciclo combinato **quasi 60%**; corrente nelle case a **230 V**; in Italia l'elettricità prodotta soprattutto con gas naturale e rinnovabili, con una parte importata.
+
+### La centrale idroelettrica – Entracque
+
+- [ ] Centrale di Entracque (Valle Gesso, Cuneo, nel Parco delle Alpi Marittime), «una delle più grandi centrali a pompaggio d'Europa», con le turbine **in caverna**; lago del **Chiotas** con diga ad arco in alto e lago della **Piastra** in basso. Controllate i nomi dei laghi e se la Piastra è davvero il bacino inferiore dell'impianto principale.
+- [ ] Rendimento delle centrali idroelettriche «intorno al 90%»; ambito d'uso delle turbine Pelton, Francis e Kaplan; disastro del **Vajont** (9 ottobre 1963, Longarone, «quasi 2000 vittime»); «carbone bianco».
+
+### Energia dal vento – Trapani
+
+- [ ] Mulini delle saline di Trapani e Marsala usati per pompare l'acqua e macinare il sale, alcuni restaurati e funzionanti; Sicilia e Puglia prime regioni per eolico, con Campania, Basilicata e Sardegna.
+- [ ] Turbine ferme sotto 3-4 m/s e sopra 25 m/s; rendimento pratico «40-45%»; pale «oltre 80 metri»; torri «anche più di 100 metri»; mulini a vento arrivati in Europa nel Medioevo.
+
+### Energia dal sole – Priolo Gargallo
+
+- [ ] Centrale **Archimede** di Priolo Gargallo inaugurata nel **2010**, «la prima al mondo» a usare i sali fusi in una centrale di questo tipo, su un'idea di **Carlo Rubbia**, collegata a una centrale a gas a ciclo combinato.
+- [ ] Irraggiamento circa **1000 W/m²** a mezzogiorno con il cielo sereno; rendimento dei pannelli circa **20%**; orientamento a sud con inclinazione di circa 30°; pannelli che durano 25-30 anni; prime celle pratiche nel **1954**; la luce del Sole arriva in circa 8 minuti; «in un'ora arriva più energia di quella consumata dall'umanità in un anno»; la leggenda degli specchi di Archimede.
+
+### Energia dai rifiuti – Brescia
+
+- [ ] Termovalorizzatore di Brescia in funzione dal **1998**, collegato a «una delle reti di teleriscaldamento più estese d'Italia» che scalda «una gran parte» delle case della città.
+- [ ] Circa **500 kg** di rifiuti a testa all'anno in Italia; combustione «a più di 850 °C»; ceneri «circa un quinto del peso»; «1 kg di rifiuti ≈ un terzo di litro di gasolio»; obiettivo del **65%** di raccolta differenziata; gerarchia europea dei rifiuti.
+
+### Il coding – Ivrea
+
+- [ ] Origine della parola algoritmo da **al-Khwarizmi**; primo programma di **Ada Lovelace** (1843); la falena del **1947** (aneddoto famoso: la parola *bug* era già usata prima); **Programma 101** dell'Olivetti presentata nel **1965**.
+
+### L'intelligenza artificiale – Torino
+
+- [ ] **Turing** e il suo articolo del **1950**; nome «intelligenza artificiale» nato nel **1956** (convegno di Dartmouth); **AI Act** europeo approvato nel **2024**.
+- [ ] Il laboratorio di Torino è immaginato: non rappresenta un centro di ricerca reale. Gli esempi sui pregiudizi (riconoscimento dei volti, selezione del personale) sono semplificati: conviene parlarne in classe con delicatezza.
+
 ## Mappa
 
 - [ ] I contorni dei continenti della mappa disegnata dall'app sono **semplificati a mano**: sono adatti a localizzare le tappe, non a studiare la geografia. Sostituiteli con la vostra `mappa-mondo.png` quando sarà pronta.
-- [ ] Coordinate delle tappe: Murano 45,46 N 12,35 E; Alessandria 31,20 N 29,92 E; Parigi 48,86 N 2,35 E; Como 45,81 N 9,09 E; Fabriano 43,34 N 12,90 E; Arsenale di Venezia 45,44 N 12,35 E; Populonia 42,99 N 10,49 E; Alhambra 37,18 N 3,59 O; Chiaravalle 45,42 N 9,24 E; Massy 48,73 N 2,27 E; Politecnico di Milano 45,48 N 9,23 E; Pantheon 41,90 N 12,48 E; Pisa 43,72 N 10,40 E; Larderello 43,24 N 10,88 E; Villa Griffone 44,43 N 11,25 E; Cambridge 52,20 N 0,11 E; Norimberga 49,45 N 11,08 E; Como 45,81 N 9,09 E; Faenza 44,29 N 11,88 E; Ravenna (San Vitale) 44,42 N 12,20 E; Osservatorio di Parigi 48,84 N 2,34 E; Foggia 41,46 N 15,54 E; Pompei 40,75 N 14,49 E; Perga 36,96 N 30,85 E; Villa La Rotonda 45,53 N 11,56 E; Cortemaggiore 45,00 N 9,93 E; Ivrea 45,47 N 7,88 E; Firenze 43,77 N 11,26 E; Genova 44,41 N 8,95 E; Battistero di Firenze 43,77 N 11,25 E; Campidoglio 41,89 N 12,48 E; Corte Vecchia di Milano 45,46 N 9,19 E; Prato 43,88 N 11,10 E; Capannori 43,84 N 10,57 E; Acquedotto Claudio 41,86 N 12,56 E; Pienza 43,08 N 11,68 E; Rialto 45,44 N 12,34 E; Siracusa 37,06 N 15,29 E; Trezzo sull'Adda 45,61 N 9,52 E; via Panisperna 41,90 N 12,49 E; CNR di Pisa 43,72 N 10,42 E; Massa Lombarda 44,45 N 11,82 E; Milano (fabbrica di gomma) 45,48 N 9,20 E; Bolzano 46,50 N 11,35 E; Lumezzane 45,65 N 10,26 E; Scuola centrale dei Vigili del fuoco (Roma) 41,85 N 12,57 E; Sansepolcro 43,57 N 12,14 E; Wallops Island 37,84 N 75,49 O; Milano (studio di design) 45,47 N 9,18 E.
+- [ ] Coordinate delle tappe: Murano 45,46 N 12,35 E; Alessandria 31,20 N 29,92 E; Parigi 48,86 N 2,35 E; Como 45,81 N 9,09 E; Fabriano 43,34 N 12,90 E; Arsenale di Venezia 45,44 N 12,35 E; Populonia 42,99 N 10,49 E; Alhambra 37,18 N 3,59 O; Chiaravalle 45,42 N 9,24 E; Massy 48,73 N 2,27 E; Politecnico di Milano 45,48 N 9,23 E; Pantheon 41,90 N 12,48 E; Pisa 43,72 N 10,40 E; Larderello 43,24 N 10,88 E; Villa Griffone 44,43 N 11,25 E; Cambridge 52,20 N 0,11 E; Norimberga 49,45 N 11,08 E; Como 45,81 N 9,09 E; Faenza 44,29 N 11,88 E; Ravenna (San Vitale) 44,42 N 12,20 E; Osservatorio di Parigi 48,84 N 2,34 E; Foggia 41,46 N 15,54 E; Pompei 40,75 N 14,49 E; Perga 36,96 N 30,85 E; Villa La Rotonda 45,53 N 11,56 E; Cortemaggiore 45,00 N 9,93 E; Ivrea 45,47 N 7,88 E; Firenze 43,77 N 11,26 E; Genova 44,41 N 8,95 E; Battistero di Firenze 43,77 N 11,25 E; Campidoglio 41,89 N 12,48 E; Corte Vecchia di Milano 45,46 N 9,19 E; Prato 43,88 N 11,10 E; Capannori 43,84 N 10,57 E; Acquedotto Claudio 41,86 N 12,56 E; Pienza 43,08 N 11,68 E; Rialto 45,44 N 12,34 E; Siracusa 37,06 N 15,29 E; Trezzo sull'Adda 45,61 N 9,52 E; via Panisperna 41,90 N 12,49 E; CNR di Pisa 43,72 N 10,42 E; Massa Lombarda 44,45 N 11,82 E; Milano (fabbrica di gomma) 45,48 N 9,20 E; Bolzano 46,50 N 11,35 E; Lumezzane 45,65 N 10,26 E; Scuola centrale dei Vigili del fuoco (Roma) 41,85 N 12,57 E; Sansepolcro 43,57 N 12,14 E; Wallops Island 37,84 N 75,49 O; Milano (studio di design) 45,47 N 9,18 E; Val Senales (Ötzi) 46,77 N 10,84 E; Parma 44,80 N 10,33 E; Messina 38,19 N 15,55 E; Santa Radegonda (Milano) 45,47 N 9,19 E; Entracque 44,24 N 7,40 E; Saline di Trapani 37,99 N 12,50 E; Priolo Gargallo 37,14 N 15,20 E; Brescia 45,52 N 10,21 E; Ivrea (coding) 45,46 N 7,89 E; Torino (IA) 45,06 N 7,66 E.
 
 ## Fase 2 – grafica
 
