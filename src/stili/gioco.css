@@ -414,3 +414,9 @@ html[data-stile] .scheda .tenue { color: #574639; }
 .stampa-cella { aspect-ratio: 1; border: 1.5px solid var(--bordo); border-radius: 6px; background: #fff; font-weight: 800; font-size: 1rem; cursor: pointer; min-height: 2.4rem; }
 .stampa-cella:disabled { cursor: default; opacity: 0.8; }
 .foglio-stampa { width: 100%; display: block; border-radius: 10px; max-height: 56vh; }
+
+/* reattore e plasma */
+.nucleare { display: grid; gap: 0.7rem; }
+.tela-nucleare { width: 100%; aspect-ratio: 600 / 360; display: block; border-radius: 10px; max-height: 58vh; object-fit: contain; }
+.legenda-nucleare { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; margin: 0; }
+.legenda-nucleare i { display: inline-block; width: 0.8rem; height: 0.8rem; border-radius: 50%; vertical-align: middle; margin-right: 0.3rem; border: 1px solid #3b2f2a; }

@@ -422,6 +422,7 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 - [ ] Nobel a Fermi nel **1938** e trasferimento negli Stati Uniti; Chicago Pile-1 il **2 dicembre 1942**.
 - [ ] «Un chilogrammo di uranio equivale a circa due milioni di chilogrammi di carbone»: ordine di grandezza divulgativo, varia molto con il tipo di reattore.
 - [ ] Referendum italiani del 1987 e del 2011; incidenti di Černobyl' (1986) e Fukushima (2011); ITER in Francia.
+- [ ] **Esperimenti del reattore e del plasma**: sono modelli molto semplificati. Nel reattore le probabilità di cattura, la velocità dei neutroni e la quantità di uranio-235 (regolabile dal 10 al 100%) sono scelte per far vedere la reazione a catena, non sono quelle reali (in una centrale l'uranio-235 è circa il 3-5%). Nel plasma la fusione diventa frequente sopra i 100 milioni di gradi; l'energia per evento (200 MeV per la fissione, 17,6 MeV per la fusione deuterio-trizio) è quella reale.
 
 ### Internet e le reti – Pisa
 

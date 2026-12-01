@@ -40,6 +40,7 @@ const COMPONENTI: Record<Attivita['tipo'], LazyExoticComponent<ComponentType<Pro
   quotatura: lazy(() => import('./quotatura/Quotatura')),
   leva: lazy(() => import('./leva/Leva')),
   'stampa-3d': lazy(() => import('./stampa3d/Stampa3D')),
+  'reazione-nucleare': lazy(() => import('./nucleare/ReazioneNucleare')),
 };
 
 export function VistaAttivita({ attivita, indice, chiaveTappa }: { attivita: Attivita; indice: number; chiaveTappa: string }) {
