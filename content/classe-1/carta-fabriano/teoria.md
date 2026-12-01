@@ -22,7 +22,7 @@ Prima della carta si scriveva su tavolette di argilla, su **papiro** (ricavato d
 
 - La carta nasce in **Cina**: la tradizione racconta che fu il funzionario **Cai Lun**, all'inizio del II secolo d.C., a perfezionarne la ricetta con corteccia, canapa e stracci.
 - Per secoli i Cinesi tennero segreto il procedimento. Poi lo impararono gli **Arabi**, che costruirono cartiere a Samarcanda, a Baghdad, a Damasco.
-- Attraverso la Spagna e la Sicilia arabe la carta arrivò in **Europa**, intorno all'XI-XII secolo.
+- Attraverso il mondo arabo la carta arrivò in **Europa**: le prime cartiere europee nacquero nella Spagna araba, nel XII secolo.
 - Nel Duecento a **Fabriano** la produzione della carta fece un grande salto di qualità.
 
 :::ponte storia

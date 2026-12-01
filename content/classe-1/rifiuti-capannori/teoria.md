@@ -1,6 +1,6 @@
 # I rifiuti e il riciclo
 
-Ogni giorno, a casa e a scuola, buttiamo via qualcosa: un imballaggio, una buccia, un foglio, una penna scarica. In Italia ogni persona produce in media quasi **mezza tonnellata** di rifiuti all'anno. Dove vanno a finire? Possono diventare qualcosa di nuovo? In questa tappa impari a separare i rifiuti e scopri la loro seconda vita.
+Ogni giorno, a casa e a scuola, buttiamo via qualcosa: un imballaggio, una buccia, un foglio, una penna scarica. In Italia ogni persona produce in media circa **mezza tonnellata** di rifiuti all'anno. Dove vanno a finire? Possono diventare qualcosa di nuovo? In questa tappa impari a separare i rifiuti e scopri la loro seconda vita.
 
 ## Che cosa sono i rifiuti
 

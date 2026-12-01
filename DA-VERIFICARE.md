@@ -2,6 +2,8 @@
 
 Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla scuola media, ma qui sotto elenco **ogni dato, data o affermazione su cui non sono del tutto sicuro**, o che può variare a seconda delle fonti o del libro di testo. Spuntate le voci man mano che le controllate.
 
+> **Verifica sul web della classe prima (dicembre 2026).** Ho cercato fonti affidabili per le voci di fatto della classe prima. Le voci spuntate sono confermate o corrette, con le fonti accanto. Quelle segnate «Controllato in parte» o «Non trovato nelle fonti» hanno ancora qualcosa da guardare. Le «Scelte didattiche» non si verificano con le fonti e restano a voi. Anche le fonti sul web possono sbagliare: per le date più importanti vale la pena confrontarle con il libro di testo.
+
 ## Generale
 
 - [ ] **Dialoghi dei personaggi storici**: sono ricostruzioni inventate (l'app lo dichiara). Le frasi non sono citazioni.
@@ -10,30 +12,30 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 
 ## Il vetro – Murano
 
-- [ ] Composizione del vetro sodico-calcico: circa 70% silice, 15% soda, 10% calce (le percentuali variano tra le fonti).
-- [ ] Temperatura di fusione nei forni moderni: circa 1500 °C; la silice pura fonde oltre i 1700 °C.
-- [ ] Colorazione: ferro → verde, cobalto → blu.
-- [ ] **1291**: decreto del Maggior Consiglio di Venezia che trasferisce le fornaci a Murano per il rischio di incendi.
-- [ ] I vetrai di Murano avevano privilegi ma non potevano lasciare la Repubblica (la severità del divieto cambiò nel tempo).
-- [ ] **Angelo Barovier** e il «cristallo veneziano» verso la metà del Quattrocento (spesso si indica circa 1450–1455; Barovier morì nel 1460). L'anno della tappa (1455) è indicativo.
-- [ ] Il vetro float (lastre su bagno di stagno fuso) e la lana di vetro / fibre ottiche ottenute per filatura.
-- [ ] Vetro temprato e stratificato: descrizione semplificata.
-- [ ] **Moneta da 1 centesimo di euro**: acciaio ricoperto di rame, quindi attratta dalla calamita (vale anche per 2 e 5 centesimi).
-- [ ] Tappi di plastica in polipropilene che galleggiano (alcuni tappi sono di altre plastiche).
-- [ ] **Raccolta differenziata**: ceramica, specchi, pirofile in vetro, lampadine e cristallo NON vanno nel vetro. **Le regole e i colori dei contenitori cambiano da comune a comune**: confrontate con le regole del vostro comune (in alcuni comuni, per esempio, plastica e metalli sono separati).
-- [ ] «Il vetro si ricicla infinite volte senza perdere qualità»: è l'affermazione comunemente usata dai consorzi del riciclo.
-- [ ] Ossidiana come vetro vulcanico usato nella preistoria per punte taglienti.
+- [x] Composizione del vetro sodico-calcico: circa 70% silice, 15% soda, 10% calce (le percentuali variano tra le fonti). — **Verificato** (dicembre 2026): silice 70-72%, soda circa 15%, calce circa 10%. Fonti: [Università di Trieste](https://moodle2.units.it/pluginfile.php/799395/mod_resource/content/1/Tema_19_Vetro.pdf), [Museo del Vetro di Murano](https://museovetro.visitmuve.it/wp-content/uploads/2020/12/DOWNLOADS-APPROFONDIMENTI-CHE-COSE-IL-VETRO-ITA.pdf).
+- [x] Temperatura di fusione nei forni moderni: circa 1500 °C; la silice pura fonde oltre i 1700 °C. — **Verificato** (dicembre 2026): circa 1500 °C; la silice pura fonde a circa 1720 °C. Fonti: [Università di Trieste](https://moodle2.units.it/pluginfile.php/799395/mod_resource/content/1/Tema_19_Vetro.pdf).
+- [x] Colorazione: ferro → verde, cobalto → blu. — **Verificato** (dicembre 2026): il cobalto dà il blu; il ferro, presente come impurità, dà le tinte verdi-azzurre delle bottiglie comuni. Fonti: [Università di Ferrara](https://www.unife.it/interfacolta/lm.preistoria/insegnamenti/archeotecnologia-dei-materiali/materiale-didattico/parte_3_vetro_matec.pdf/), [Museo del Vetro di Murano](https://museovetro.visitmuve.it/wp-content/uploads/2020/12/DOWNLOADS-APPROFONDIMENTI-CHE-COSE-IL-VETRO-ITA.pdf).
+- [x] **1291**: decreto del Maggior Consiglio di Venezia che trasferisce le fornaci a Murano per il rischio di incendi. — **Verificato** (dicembre 2026): il decreto è dell'8 novembre 1291. Fonti: [Touring Club](https://www.touringclub.it/destinazioni/murano), [Insula](https://www.insula.it/images/pdf/resource/quadernipdf/Q19-02.pdf).
+- [x] I vetrai di Murano avevano privilegi ma non potevano lasciare la Repubblica (la severità del divieto cambiò nel tempo). — **Verificato** (dicembre 2026). Fonti: [Finestre sull'Arte](https://www.finestresullarte.info/opere-e-artisti/breve-storia-del-vetro-di-murano).
+- [x] **Angelo Barovier** e il «cristallo veneziano» verso la metà del Quattrocento (spesso si indica circa 1450–1455; Barovier morì nel 1460). L'anno della tappa (1455) è indicativo. — **Verificato** (dicembre 2026): cristallo verso il 1450, privilegio verso il 1455, morte nel 1460 (una fonte muranese dice febbraio 1461). Fonti: [Wikipedia](https://en.wikipedia.org/wiki/Angelo_Barovier).
+- [ ] Il vetro float (lastre su bagno di stagno fuso) e la lana di vetro / fibre ottiche ottenute per filatura. — **Controllato in parte** (dicembre 2026): il vetro float è confermato (idea di Pilkington del 1952, annunciato nel 1959); lana di vetro e fibre ottiche non controllate. Fonti: [Pilkington](https://www.pilkington.com/en/gbl/about-us/pilkington-history/invention-of-float-glass).
+- [ ] Vetro temprato e stratificato: descrizione semplificata. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [x] **Moneta da 1 centesimo di euro**: acciaio ricoperto di rame, quindi attratta dalla calamita (vale anche per 2 e 5 centesimi). — **Verificato** (dicembre 2026). Fonti: [Focus](https://www.focus.it/tecnologia/innovazione/soldi-di-cosa-sono-fatte-le-monete).
+- [ ] Tappi di plastica in polipropilene che galleggiano (alcuni tappi sono di altre plastiche). — **Non trovato nelle fonti** (dicembre 2026): la densità del polipropilene è di solito circa 0,9 g/cm³: da controllare sul libro di testo.
+- [x] **Raccolta differenziata**: ceramica, specchi, pirofile in vetro, lampadine e cristallo NON vanno nel vetro. **Le regole e i colori dei contenitori cambiano da comune a comune**: confrontate con le regole del vostro comune (in alcuni comuni, per esempio, plastica e metalli sono separati). — **Verificato** (dicembre 2026): per il vetro; le regole dei contenitori restano quelle del vostro comune. Fonti: [CoReVe](https://coreve.it/wp-content/uploads/2024/11/Coreve_Dispensa_I-falsi-amici-del-vetro.pdf).
+- [x] «Il vetro si ricicla infinite volte senza perdere qualità»: è l'affermazione comunemente usata dai consorzi del riciclo. — **Verificato** (dicembre 2026). Fonti: [CoReVe](https://coreve.it/wp-content/uploads/2024/11/Coreve_Dispensa_I-falsi-amici-del-vetro.pdf).
+- [x] Ossidiana come vetro vulcanico usato nella preistoria per punte taglienti. — **Verificato** (dicembre 2026). Fonti: [Geopop](https://www.geopop.it/ossidiana-cose-come-si-forma-caratteristiche/).
 
 ## Costruzioni con riga e compasso – Alessandria
 
-- [ ] Euclide visse ad Alessandria **intorno al 300 a.C.**; della sua vita si sa pochissimo.
-- [ ] Gli Elementi in **13 libri**; la **prima proposizione del Libro I** è la costruzione del triangolo equilatero; il Libro IV contiene l'esagono inscritto.
-- [ ] La formulazione dei due postulati («tra due punti si può tracciare una retta», «si può tracciare un cerchio con qualunque centro e raggio») è semplificata.
-- [ ] Uso di tavolette coperte di sabbia o polvere per disegnare figure nell'antichità.
-- [ ] Alessandria fondata da Alessandro Magno nel **331 a.C.**; il Faro come una delle sette meraviglie.
-- [ ] Non costruibilità dell'ettagono regolare con riga e compasso (studi di Gauss, 1796, e Wantzel, 1837).
-- [ ] **Squadratura del foglio**: la distanza della cornice dal bordo (1 cm) e la forma del cartiglio cambiano da scuola a scuola: adattate alle vostre consuetudini.
-- [ ] Sigle delle matite H (hard) e B (black).
+- [x] Euclide visse ad Alessandria **intorno al 300 a.C.**; della sua vita si sa pochissimo. — **Verificato** (dicembre 2026). Fonti: [Università di Bari](https://www.dm.uniba.it/it/members/barile/homepage/storia-e-fondamenti-della-matematica-seconda-parte/6c-grecia_euclide.pdf).
+- [x] Gli Elementi in **13 libri**; la **prima proposizione del Libro I** è la costruzione del triangolo equilatero; il Libro IV contiene l'esagono inscritto. — **Verificato** (dicembre 2026): l'esagono inscritto è la proposizione 15 del Libro IV. Fonti: [Università di Bari](https://www.dm.uniba.it/it/members/barile/homepage/storia-e-fondamenti-della-matematica-seconda-parte/6c-grecia_euclide.pdf), [Euclide, Libro IV (ed. Heath)](https://www.maths.tcd.ie/~dwilkins/Euclid/Elements_Heath1925/BooksItoIV_PDF/EuclidElementsBookIVPropositions.pdf).
+- [ ] La formulazione dei due postulati («tra due punti si può tracciare una retta», «si può tracciare un cerchio con qualunque centro e raggio») è semplificata. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] Uso di tavolette coperte di sabbia o polvere per disegnare figure nell'antichità. — **Non trovato nelle fonti** (dicembre 2026): da controllare sul libro di testo.
+- [x] Alessandria fondata da Alessandro Magno nel **331 a.C.**; il Faro come una delle sette meraviglie. — **Verificato** (dicembre 2026): alcune fonti indicano il 332-331 a.C.. Fonti: [World History Encyclopedia](https://www.worldhistory.org/trans/it/1-17205/faro-di-alessandria/).
+- [x] Non costruibilità dell'ettagono regolare con riga e compasso (studi di Gauss, 1796, e Wantzel, 1837). — **Verificato** (dicembre 2026). Fonti: [Sapienza Università di Roma](https://www.mat.uniroma1.it/sites/default/files/evento/node-639/seminario_7_febbraio-costruzione_poligoni_regolari_ultimaversione-2.pdf).
+- [ ] **Squadratura del foglio**: la distanza della cornice dal bordo (1 cm) e la forma del cartiglio cambiano da scuola a scuola: adattate alle vostre consuetudini. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] Sigle delle matite H (hard) e B (black). — **Non trovato nelle fonti** (dicembre 2026): da controllare sul libro di testo.
 
 ## Le proiezioni ortogonali – Monge
 
@@ -62,53 +64,53 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 
 ## Nuove tappe della classe prima
 
-- [ ] **Costumi**: per Fabriano (Duecento), Populonia (età etrusca) e l'Alhambra (Trecento, regno nasride) l'app usa i costumi più vicini che ha («rinascimento» e «grecia-antica»). Non sono abiti dell'epoca.
-- [ ] **Guide inventate**: Mastro Bartolo (Fabriano), Mastro Zuane (Arsenale), Larth (Populonia), Ibrahim (Alhambra) sono personaggi inventati; l'app lo dichiara.
-- [ ] **Scene**: le quattro tappe usano la scena dipinta generica finché non aggiungete le illustrazioni (vedi il file LEGGIMI.md nella cartella immagini di ogni tappa). I punti da esplorare sono posizionati pensando alle scene descritte lì.
+- [ ] **Costumi**: per Fabriano (Duecento), Populonia (età etrusca) e l'Alhambra (Trecento, regno nasride) l'app usa i costumi più vicini che ha («rinascimento» e «grecia-antica»). Non sono abiti dell'epoca. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] **Guide inventate**: Mastro Bartolo (Fabriano), Mastro Zuane (Arsenale), Larth (Populonia), Ibrahim (Alhambra) sono personaggi inventati; l'app lo dichiara. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] **Scene**: le quattro tappe usano la scena dipinta generica finché non aggiungete le illustrazioni (vedi il file LEGGIMI.md nella cartella immagini di ogni tappa). I punti da esplorare sono posizionati pensando alle scene descritte lì. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ### La carta – Fabriano
 
-- [ ] **1264**: l'anno è quello indicato spesso come il primo documento sui cartai di Fabriano; le fonti danno date un po' diverse (seconda metà del Duecento).
-- [ ] Cai Lun e l'invenzione della carta all'inizio del II secolo d.C. (105 d.C. secondo la tradizione; reperti archeologici indicano carte ancora più antiche).
-- [ ] Le tre innovazioni di Fabriano (pila a magli multipli, collatura con gelatina animale, filigrana): così le presenta il Museo della Carta e della Filigrana; la data della filigrana più antica (fine Duecento) varia secondo le fonti.
-- [ ] Arrivo della carta in Europa attraverso la Spagna e la Sicilia arabe intorno all'XI-XII secolo.
-- [ ] **Limiti di grammatura** carta / cartoncino / cartone (150 e 400 g/m²): sono valori indicativi; alcuni libri di testo usano 150 e 450 g/m², o altri limiti.
-- [ ] Grammature degli oggetti del gioco (fazzoletto 20, giornale 45, foglio da disegno 120 g/m²…): valori tipici.
-- [ ] Fibre riciclabili «circa 5-7 volte»: valore comunemente citato.
-- [ ] Banconote in euro di fibra di cotone con filigrana.
-- [ ] **Raccolta della carta**: scontrini (carta termica) nell'indifferenziato, fazzoletti e tovaglioli usati spesso nell'organico, carta unta esclusa. Le regole cambiano da comune a comune.
+- [x] **1264**: l'anno è quello indicato spesso come il primo documento sui cartai di Fabriano; le fonti danno date un po' diverse (seconda metà del Duecento). — **Verificato** (dicembre 2026): è un atto notarile di Matelica del 1264. Fonti: [Museo della Carta di Fabriano](https://museodellacarta.com/en/paper_and_paper_mill.html), [Fabriano](https://fabriano.com/en/history).
+- [x] Cai Lun e l'invenzione della carta all'inizio del II secolo d.C. (105 d.C. secondo la tradizione; reperti archeologici indicano carte ancora più antiche). — **Verificato** (dicembre 2026): i frammenti di Fangmatan sono più antichi di circa un secolo. Fonti: [Università di Oxford](https://www.cabinet.ox.ac.uk/node/7013).
+- [x] Le tre innovazioni di Fabriano (pila a magli multipli, collatura con gelatina animale, filigrana): così le presenta il Museo della Carta e della Filigrana; la data della filigrana più antica (fine Duecento) varia secondo le fonti. — **Verificato** (dicembre 2026). Fonti: [Museo della Carta di Fabriano](https://museodellacarta.com/en/paper_and_paper_mill.html).
+- [x] Arrivo della carta in Europa attraverso la Spagna e la Sicilia arabe intorno all'XI-XII secolo. — **Corretto** (dicembre 2026): la prima produzione europea è nella Spagna araba (Xàtiva, verso il 1150), mentre il ruolo della Sicilia è discusso dagli storici: ho tolto la Sicilia dalla teoria. Fonti: [Università di Oxford, sulla Sicilia](https://ora.ox.ac.uk/objects/uuid:87951394-3444-4672-b0b9-aed11c0aa6d3/files/srb68xf23r).
+- [ ] **Limiti di grammatura** carta / cartoncino / cartone (150 e 400 g/m²): sono valori indicativi; alcuni libri di testo usano 150 e 450 g/m², o altri limiti. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] Grammature degli oggetti del gioco (fazzoletto 20, giornale 45, foglio da disegno 120 g/m²…): valori tipici. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] Fibre riciclabili «circa 5-7 volte»: valore comunemente citato. — **Non trovato nelle fonti** (dicembre 2026): «fino a 7 volte» compare solo in un articolo di stampa, non nei documenti di Comieco: da controllare sul libro di testo.
+- [x] Banconote in euro di fibra di cotone con filigrana. — **Verificato** (dicembre 2026). Fonti: [Banca d'Italia](https://www.bancaditalia.it/bancomonete/bdp-app/it/modulo1/02-unidade2/01-papel.htm).
+- [ ] **Raccolta della carta**: scontrini (carta termica) nell'indifferenziato, fazzoletti e tovaglioli usati spesso nell'organico, carta unta esclusa. Le regole cambiano da comune a comune. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ### Il legno – Arsenale di Venezia
 
-- [ ] Numero degli arsenalotti nel Cinquecento («migliaia»: le stime vanno da circa 2000 a oltre 3000 nei momenti di punta).
-- [ ] La galea montata durante il banchetto per Enrico III (1574): è un racconto tradizionale, l'app lo presenta come «si racconta».
-- [ ] Boschi riservati della Serenissima: Cadore (abeti e larici, fluitazione sul Piave), Cansiglio (faggio per i remi), Montello (rovere). Date e regole delle riserve sono semplificate.
-- [ ] Legni usati per le parti della nave (rovere per lo scafo, larice e abete per alberi e fasciame, faggio per i remi): semplificazione.
-- [ ] Dante, Inferno, canto XXI: l'Arsenale dei Veneziani con la pece che bolle d'inverno.
-- [ ] Classificazione legni teneri / duri: il larice è a volte indicato come semiduro.
-- [ ] **Ebano che affonda**: la densità dell'ebano è di solito superiore a 1 g/cm³; il rovere (circa 0,7) galleggia.
-- [ ] Le parti del tronco (libro, cambio, alburno, durame, midollo) con le funzioni semplificate.
+- [ ] Numero degli arsenalotti nel Cinquecento («migliaia»: le stime vanno da circa 2000 a oltre 3000 nei momenti di punta). — **Non trovato nelle fonti** (dicembre 2026): nessuna stima trovata: da controllare sul libro di testo.
+- [ ] La galea montata durante il banchetto per Enrico III (1574): è un racconto tradizionale, l'app lo presenta come «si racconta». — **Controllato in parte** (dicembre 2026): la visita di Enrico III nel 1574 e il banchetto sono confermati, la galea montata durante il banchetto no: va bene presentarla come «si racconta». Fonti: [Palazzo Ducale](https://palazzoducale.visitmuve.it/wp-content/uploads/2015/02/Scheda-Cibo-a-Regola-darte-2015_Banchetto-Enrico-III_Sala-delle-4porte_Palazzo-Ducale.pdf).
+- [x] Boschi riservati della Serenissima: Cadore (abeti e larici, fluitazione sul Piave), Cansiglio (faggio per i remi), Montello (rovere). Date e regole delle riserve sono semplificate. — **Verificato** (dicembre 2026). Fonti: [FAI](https://fondoambiente.it/luoghi/la-faggeta-da-remi-del-cansiglio-o-boschi-della-serenissima), [Università di Padova](https://research.unipd.it/bitstream/11577/3258068/1/1494918415003_Boschi_vetusti_e_riserve_forestali.pdf).
+- [x] Legni usati per le parti della nave (rovere per lo scafo, larice e abete per alberi e fasciame, faggio per i remi): semplificazione. — **Verificato** (dicembre 2026): faggio per i remi, rovere per gli scafi, abete e larice. Fonti: [FAI](https://fondoambiente.it/luoghi/la-faggeta-da-remi-del-cansiglio-o-boschi-della-serenissima), [Università di Padova](https://research.unipd.it/bitstream/11577/3258068/1/1494918415003_Boschi_vetusti_e_riserve_forestali.pdf).
+- [x] Dante, Inferno, canto XXI: l'Arsenale dei Veneziani con la pece che bolle d'inverno. — **Verificato** (dicembre 2026). Fonti: [Digital Dante](https://digitaldante.columbia.edu/dante/divine-comedy/inferno/inferno-21/).
+- [ ] Classificazione legni teneri / duri: il larice è a volte indicato come semiduro. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] **Ebano che affonda**: la densità dell'ebano è di solito superiore a 1 g/cm³; il rovere (circa 0,7) galleggia. — **Non trovato nelle fonti** (dicembre 2026): da controllare sul libro di testo.
+- [ ] Le parti del tronco (libro, cambio, alburno, durame, midollo) con le funzioni semplificate. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ### I metalli – Populonia
 
-- [ ] Populonia come unica grande città etrusca sul mare e centro della lavorazione del ferro dell'Elba (soprattutto VI-III secolo a.C.); l'anno della tappa (450 a.C.) è indicativo.
-- [ ] «Aithalia» («la fumosa»), nome greco dell'Elba.
-- [ ] Recupero delle scorie etrusche nel Novecento (anni Venti-Cinquanta) e scoperta delle necropoli.
-- [ ] Limite tra ghisa e acciaio al 2% di carbonio (spesso si indica 2,06% o 2,1%).
-- [ ] Temperature di fusione: stagno circa 232 °C, ferro circa 1538 °C.
-- [ ] In Italia la maggior parte dell'acciaio si produce da rottame nel forno elettrico.
-- [ ] **Materiali del laboratorio**: alluminio e ottone non magnetici; la scatoletta in banda stagnata magnetica; la mina della matita (grafite) che conduce. Le mine colorate o molto morbide possono condurre meno.
-- [ ] Raccolta dei metalli insieme alla plastica: dipende dal comune.
-- [ ] Chimera di Arezzo come bronzo etrusco (V-IV secolo a.C.).
+- [x] Populonia come unica grande città etrusca sul mare e centro della lavorazione del ferro dell'Elba (soprattutto VI-III secolo a.C.); l'anno della tappa (450 a.C.) è indicativo. — **Verificato** (dicembre 2026). Fonti: [Wikipedia](https://en.wikipedia.org/wiki/Populonia), [Visit Tuscany](https://www.visittuscany.com/it/idee/alla-scoperta-degli-etruschi-nel-golfo-di-baratti/).
+- [ ] «Aithalia» («la fumosa»), nome greco dell'Elba. — **Non trovato nelle fonti** (dicembre 2026): da controllare sul libro di testo.
+- [x] Recupero delle scorie etrusche nel Novecento (anni Venti-Cinquanta) e scoperta delle necropoli. — **Verificato** (dicembre 2026): le scorie furono scavate tra il 1916 e il 1957. Fonti: [Wikipedia](https://en.wikipedia.org/wiki/Populonia).
+- [x] Limite tra ghisa e acciaio al 2% di carbonio (spesso si indica 2,06% o 2,1%). — **Verificato** (dicembre 2026): 2,06% nei testi scolastici, 2,11% in altri. Fonti: [Università di Trieste](https://moodle2.units.it/pluginfile.php/315912/mod_resource/content/1/Tecnologia%20dei%20Materiali%202019-2020%20-%20Codan%20-%20Lezione%207.pdf).
+- [ ] Temperature di fusione: stagno circa 232 °C, ferro circa 1538 °C. — **Non trovato nelle fonti** (dicembre 2026): valori comunemente riportati: da controllare sul libro di testo.
+- [x] In Italia la maggior parte dell'acciaio si produce da rottame nel forno elettrico. — **Verificato** (dicembre 2026): circa il 90%. Fonti: [Camera dei deputati, 2026](https://documenti.camera.it/leg19/documentiAcquisiti/COM10/Audizioni/leg19.com10.Audizioni.Memoria.PUBBLICO.ideGes.86696.09-04-2026-13-05-44.814.pdf).
+- [ ] **Materiali del laboratorio**: alluminio e ottone non magnetici; la scatoletta in banda stagnata magnetica; la mina della matita (grafite) che conduce. Le mine colorate o molto morbide possono condurre meno. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] Raccolta dei metalli insieme alla plastica: dipende dal comune. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [x] Chimera di Arezzo come bronzo etrusco (V-IV secolo a.C.). — **Verificato** (dicembre 2026): è datata all'inizio del IV secolo a.C.. Fonti: [Finestre sull'Arte](https://www.finestresullarte.info/opere-e-artisti/chimera-di-arezzo-storia-e-significato-bronzo-etrusco).
 
 ### I poligoni regolari – Alhambra
 
-- [ ] Alhambra costruita soprattutto nel Trecento dai sultani nasridi (Yusuf I e Muhammad V); l'anno della tappa (1360) è indicativo.
-- [ ] Significato del nome «la rossa» e la tecnica dell'alicatado (piastrelle tagliate a mano).
-- [ ] M. C. Escher visitò l'Alhambra (1922 e 1936) e ne fu ispirato.
-- [ ] Il **metodo per il pentagono** è quello classico (di Tolomeo); i libri di testo propongono a volte anche un metodo dato il lato.
-- [ ] Il **metodo per il quadrato dato il lato** usa l'asse del lato e la circonferenza circoscritta: molti libri usano invece le perpendicolari agli estremi del lato. Il risultato è lo stesso.
-- [ ] Il regno di Granada terminò nel 1492.
+- [x] Alhambra costruita soprattutto nel Trecento dai sultani nasridi (Yusuf I e Muhammad V); l'anno della tappa (1360) è indicativo. — **Verificato** (dicembre 2026). Fonti: [Wikipedia](https://wikipedia.com/wiki/Nasrid_period).
+- [ ] Significato del nome «la rossa» e la tecnica dell'alicatado (piastrelle tagliate a mano). — **Controllato in parte** (dicembre 2026): «la rossa» è confermato (al-Qal'a al-Hamra, «la cittadella rossa»); l'alicatado non è stato controllato. Fonti: [Wikipedia](https://wikipedia.com/wiki/Nasrid_period).
+- [x] M. C. Escher visitò l'Alhambra (1922 e 1936) e ne fu ispirato. — **Verificato** (dicembre 2026). Fonti: [AramcoWorld](https://www.aramcoworld.com/articles/2023/escher-alhambra-infinity).
+- [ ] Il **metodo per il pentagono** è quello classico (di Tolomeo); i libri di testo propongono a volte anche un metodo dato il lato. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] Il **metodo per il quadrato dato il lato** usa l'asse del lato e la circonferenza circoscritta: molti libri usano invece le perpendicolari agli estremi del lato. Il risultato è lo stesso. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [x] Il regno di Granada terminò nel 1492. — **Verificato** (dicembre 2026). Fonti: [Wikipedia](https://wikipedia.com/wiki/Nasrid_period).
 
 ## Nuove tappe della classe seconda
 
@@ -205,44 +207,44 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 
 ## Seconde nuove tappe della classe prima
 
-- [ ] **Costumi**: per Ravenna (età bizantina) l'app usa «grecia-antica»; per Como (1850) «ottocento»; per Faenza «rinascimento»; per Parigi (1799) «settecento».
-- [ ] **Guide inventate**: Teresa (Como), Mastro Nicolò (Faenza), Teodoro (Ravenna). Jean-Baptiste Delambre è storico, con dialoghi inventati.
+- [ ] **Costumi**: per Ravenna (età bizantina) l'app usa «grecia-antica»; per Como (1850) «ottocento»; per Faenza «rinascimento»; per Parigi (1799) «settecento». — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] **Guide inventate**: Teresa (Como), Mastro Nicolò (Faenza), Teodoro (Ravenna). Jean-Baptiste Delambre è storico, con dialoghi inventati. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ### Le fibre tessili – Como
 
-- [ ] Como come capitale europea della seta nell'Ottocento; il lavoro nelle filande (bacinelle d'acqua calda, lavoro minorile) descritto in modo semplificato.
-- [ ] Lunghezza del filo di un bozzolo («centinaia di metri»; le fonti indicano di solito tra circa 300 e 1500 m).
-- [ ] Telaio Jacquard (1804) e schede perforate come antenati dei computer.
-- [ ] «Migliaia di litri d'acqua per una maglietta di cotone»: valore divulgativo (spesso si cita circa 2700 litri).
-- [ ] Simboli di manutenzione (standard GINETEX / ISO 3758) e obbligo di indicare la composizione (Regolamento UE 1007/2011).
-- [ ] Classificazione: acetato e lyocell tra le artificiali; elastan tra le sintetiche.
+- [ ] Como come capitale europea della seta nell'Ottocento; il lavoro nelle filande (bacinelle d'acqua calda, lavoro minorile) descritto in modo semplificato. — **Non trovato nelle fonti** (dicembre 2026): da controllare sul libro di testo.
+- [x] Lunghezza del filo di un bozzolo («centinaia di metri»; le fonti indicano di solito tra circa 300 e 1500 m). — **Verificato** (dicembre 2026): le fonti danno da circa 300 a 1500 m. Fonti: [Università di Milano](https://riviste.unimi.it/index.php/bzab/article/download/25495/21780/73243).
+- [x] Telaio Jacquard (1804) e schede perforate come antenati dei computer. — **Verificato** (dicembre 2026). Fonti: [Columbia University](https://www.columbia.edu/cu/computinghistory/jacquard.html).
+- [x] «Migliaia di litri d'acqua per una maglietta di cotone»: valore divulgativo (spesso si cita circa 2700 litri). — **Verificato** (dicembre 2026): il dato di 2700 litri è del WWF. Fonti: [WWF](https://www.wwf.it/uploads/A4_Rivista_FW_DEF_low.pdf).
+- [x] Simboli di manutenzione (standard GINETEX / ISO 3758) e obbligo di indicare la composizione (Regolamento UE 1007/2011). — **Verificato** (dicembre 2026). Fonti: [Wikipedia, simboli di lavaggio](https://en.wikipedia.org/wiki/Laundry_symbol), [EUR-Lex](https://eur-lex.europa.eu/IT/legal-content/summary/textile-products-textile-fibre-names-and-labelling.html).
+- [ ] Classificazione: acetato e lyocell tra le artificiali; elastan tra le sintetiche. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ### La ceramica – Faenza
 
-- [ ] Temperature di cottura: porose circa 900-1050 °C, gres oltre i 1200 °C, porcellana circa 1300-1400 °C (variano secondo gli impasti).
-- [ ] Origine della parola «faïence» da Faenza.
-- [ ] Ceramiche più antiche (statuine di circa 25 000 anni fa, come la Venere di Dolní Věstonice).
-- [ ] Classificazione del gioco: albarello come maiolica; tubi di scarico in gres; isolatori in porcellana.
-- [ ] I Della Robbia e la terracotta invetriata (XV secolo).
-- [ ] Museo Internazionale delle Ceramiche di Faenza (fondato nel 1908).
+- [x] Temperature di cottura: porose circa 900-1050 °C, gres oltre i 1200 °C, porcellana circa 1300-1400 °C (variano secondo gli impasti). — **Verificato** (dicembre 2026): le fonti danno intervalli simili, che cambiano con l'impasto. Fonti: [Università di Bologna](https://corsi.unibo.it/laurea/ChimicaMateriali/bacheca/2013-10-seminario-il-ciclo-di-cottura-in-campo-ceramico/6af297a46212431387359802feda7ff1).
+- [x] Origine della parola «faïence» da Faenza. — **Verificato** (dicembre 2026). Fonti: [Britannica](https://www.britannica.com/art/faience).
+- [x] Ceramiche più antiche (statuine di circa 25 000 anni fa, come la Venere di Dolní Věstonice). — **Corretto** (dicembre 2026): la Venere di Dolní Věstonice ha circa 29 000-31 000 anni: nella curiosità ho scritto «quasi 30 000 anni fa». Fonti: [Wikipedia](https://en.wikipedia.org/wiki/Venus_of_Doln%C3%AD_V%C4%9Bstonice).
+- [ ] Classificazione del gioco: albarello come maiolica; tubi di scarico in gres; isolatori in porcellana. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [x] I Della Robbia e la terracotta invetriata (XV secolo). — **Verificato** (dicembre 2026). Fonti: [Britannica](https://www.britannica.com/art/pottery/Majolica).
+- [x] Museo Internazionale delle Ceramiche di Faenza (fondato nel 1908). — **Verificato** (dicembre 2026). Fonti: [Regione Emilia-Romagna](https://bbcc.regione.emilia-romagna.it/samira/api/print/card/26867).
 
 ### Simmetrie e decorazioni – Ravenna
 
-- [ ] Consacrazione di San Vitale nel **547** (alcune fonti indicano 548); mosaici di Giustiniano e Teodora.
-- [ ] Mausoleo di Galla Placidia (V secolo) con il cielo stellato.
-- [ ] Tessere di vetro con foglia d'oro.
-- [ ] Le figure delle sfide (anfora, montagna, rosone, greca) sono disegni semplificati inventati per l'app, non copie di mosaici reali.
-- [ ] Simmetria della stella marina (ordine 5) e dei fiocchi di neve (ordine 6).
+- [x] Consacrazione di San Vitale nel **547** (alcune fonti indicano 548); mosaici di Giustiniano e Teodora. — **Verificato** (dicembre 2026): 547 nella maggior parte delle fonti. Fonti: [Wikipedia](https://EN.wikipedia.com/wiki/San_Vitale,_Ravenna).
+- [x] Mausoleo di Galla Placidia (V secolo) con il cielo stellato. — **Verificato** (dicembre 2026). Fonti: [Wikipedia](https://en.wikipedia.com/wiki/Mausoleum_of_Galla_Placidia).
+- [ ] Tessere di vetro con foglia d'oro. — **Non trovato nelle fonti** (dicembre 2026): da controllare sul libro di testo.
+- [ ] Le figure delle sfide (anfora, montagna, rosone, greca) sono disegni semplificati inventati per l'app, non copie di mosaici reali. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] Simmetria della stella marina (ordine 5) e dei fiocchi di neve (ordine 6). — **Non trovato nelle fonti** (dicembre 2026): da controllare sul libro di testo.
 
 ### Misure e scale – Parigi
 
-- [ ] Misura del meridiano Dunkerque–Barcellona di Delambre e Méchain (1792-1798) e deposito del metro e del chilogrammo di platino agli Archivi (22 giugno **1799**).
-- [ ] Definizione attuale del metro tramite la velocità della luce (dal 1983).
-- [ ] Adozione del sistema metrico in tutto il Regno d'Italia nel **1861**.
-- [ ] Mars Climate Orbiter (1999) perso per un errore di conversione tra unità.
-- [ ] Sensibilità degli strumenti (calibro 0,1 o 0,05 mm, micrometro 0,01 mm): valori tipici.
-- [ ] Regole della quotatura (UNI/ISO): semplificate per la scuola media.
-- [ ] Nell'attività la moneta da 1 euro (diametro 23,25 mm) è arrotondata a 2,3 cm; il campo da calcio misura 105 × 68 m.
+- [x] Misura del meridiano Dunkerque–Barcellona di Delambre e Méchain (1792-1798) e deposito del metro e del chilogrammo di platino agli Archivi (22 giugno **1799**). — **Verificato** (dicembre 2026). Fonti: [Wikipedia](https://en.wikipedia.com/wiki/Meridian_arc_of_Delambre_and_M%C3%A9chain), [Università di Valencia](https://www.uv.es/ten/metro.htm).
+- [x] Definizione attuale del metro tramite la velocità della luce (dal 1983). — **Verificato** (dicembre 2026): nel 2019 la definizione è stata riscritta, ma il metro è rimasto lo stesso. Fonti: [BIPM](https://www.bipm.org/committees/cg/cgpm/17-1983/resolution-1).
+- [x] Adozione del sistema metrico in tutto il Regno d'Italia nel **1861**. — **Verificato** (dicembre 2026): legge n. 132 del 28 luglio 1861; nel 1890 un'altra legge rese il sistema metrico l'unico legale. Fonti: [Wikipedia](https://en.wikipedia.org/wiki/Italian_units_of_measurement), [Normattiva, legge del 1890](https://www.normattiva.it/eli/id/1890/07/30/090U6991/CONSOLIDATED/20091216).
+- [x] Mars Climate Orbiter (1999) perso per un errore di conversione tra unità. — **Verificato** (dicembre 2026). Fonti: [NASA JPL](https://www.jpl.nasa.gov/news/mars-climate-orbiter-team-finds-likely-cause-of-loss/).
+- [ ] Sensibilità degli strumenti (calibro 0,1 o 0,05 mm, micrometro 0,01 mm): valori tipici. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] Regole della quotatura (UNI/ISO): semplificate per la scuola media. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] Nell'attività la moneta da 1 euro (diametro 23,25 mm) è arrotondata a 2,3 cm; il campo da calcio misura 105 × 68 m. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ## Seconde nuove tappe della classe seconda
 
@@ -331,38 +333,38 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 
 ## Terze nuove tappe della classe prima
 
-- [ ] **Costumi**: «rinascimento» per Michelangelo e Leonardo; «contemporaneo-laboratorio» per Marta (Prato) e Luca (Capannori).
-- [ ] **Guide**: Marta e Luca sono inventati. Michelangelo e Leonardo sono storici, con dialoghi inventati.
-- [ ] **Attività**: nelle due tappe sul ciclo di vita e sui rifiuti ci sono due giochi (smista e memory) e nessun esperimento: compaiono tutti e due nel passo «Gioco».
+- [ ] **Costumi**: «rinascimento» per Michelangelo e Leonardo; «contemporaneo-laboratorio» per Marta (Prato) e Luca (Capannori). — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] **Guide**: Marta e Luca sono inventati. Michelangelo e Leonardo sono storici, con dialoghi inventati. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] **Attività**: nelle due tappe sul ciclo di vita e sui rifiuti ci sono due giochi (smista e memory) e nessun esperimento: compaiono tutti e due nel passo «Gioco». — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ### Le curve policentriche – Campidoglio
 
-- [ ] Progetto di Michelangelo per la piazza dal 1536-1538 circa; trasferimento della statua di Marco Aurelio nel **1538**; pavimento con la stella a dodici punte realizzato nel **1940** seguendo l'incisione di Étienne Dupérac (1568).
-- [ ] Costruzioni dell'ovale (asse maggiore diviso in tre parti; asse minore con centri in C, D, E, F), dell'ovolo e della spirale a due centri: sono i metodi più comuni nei libri di testo, ma alcuni libri usano varianti (per esempio l'ovale dato l'asse maggiore con i quattro centri su un rombo). Confrontate con il vostro.
-- [ ] Le volute dei capitelli ionici costruite con spirali a più centri (metodo attribuito a Vitruvio e ai trattatisti del Rinascimento).
+- [x] Progetto di Michelangelo per la piazza dal 1536-1538 circa; trasferimento della statua di Marco Aurelio nel **1538**; pavimento con la stella a dodici punte realizzato nel **1940** seguendo l'incisione di Étienne Dupérac (1568). — **Verificato** (dicembre 2026): l'incisione di Dupérac è del 1567 o del 1568, secondo le fonti. Fonti: [Musei Capitolini](https://museicapitolini.org/en/node/2494).
+- [ ] Costruzioni dell'ovale (asse maggiore diviso in tre parti; asse minore con centri in C, D, E, F), dell'ovolo e della spirale a due centri: sono i metodi più comuni nei libri di testo, ma alcuni libri usano varianti (per esempio l'ovale dato l'asse maggiore con i quattro centri su un rombo). Confrontate con il vostro. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] Le volute dei capitelli ionici costruite con spirali a più centri (metodo attribuito a Vitruvio e ai trattatisti del Rinascimento). — **Non trovato nelle fonti** (dicembre 2026): da controllare sul libro di testo.
 
 ### Le proprietà dei materiali – Leonardo
 
-- [ ] La prova di resistenza dei fili di ferro descritta nel **Codice Atlantico** (cesto, sabbia da un imbuto, molla che chiude l'imbuto): la data «circa 1495» è indicativa. L'osservazione che i fili più lunghi si rompono prima è quella riportata negli studi sul «Leonardo e l'effetto scala».
-- [ ] Temperature di fusione: stagno circa 232 °C, ferro circa 1538 °C.
-- [ ] L'Ultima Cena dipinta a Milano tra il 1495 e il 1498 con una tecnica sperimentale a secco.
-- [ ] Nel laboratorio virtuale la mina della matita «conduce»: vero per la grafite, ma con la pila e la lampadina della scuola la luce può essere debole.
+- [x] La prova di resistenza dei fili di ferro descritta nel **Codice Atlantico** (cesto, sabbia da un imbuto, molla che chiude l'imbuto): la data «circa 1495» è indicativa. L'osservazione che i fili più lunghi si rompono prima è quella riportata negli studi sul «Leonardo e l'effetto scala». — **Verificato** (dicembre 2026): il numero del foglio cambia tra le fonti. Fonti: [Frattura ed Integrità Strutturale](https://ww3.fracturae.com/index.php/fis/article/download/17/14/56), [Lombardia Beni Culturali](https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/ST070-00011).
+- [ ] Temperature di fusione: stagno circa 232 °C, ferro circa 1538 °C. — **Non trovato nelle fonti** (dicembre 2026): valori comunemente riportati: da controllare sul libro di testo.
+- [x] L'Ultima Cena dipinta a Milano tra il 1495 e il 1498 con una tecnica sperimentale a secco. — **Verificato** (dicembre 2026). Fonti: [Museo del Cenacolo Vinciano](https://cenacolovinciano.org/wp-content/uploads/2023/07/Museo-del-Cenacolo-Vinciano.pdf).
+- [ ] Nel laboratorio virtuale la mina della matita «conduce»: vero per la grafite, ma con la pila e la lampadina della scuola la luce può essere debole. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ### Il ciclo di vita dei materiali – Prato
 
-- [ ] Lana rigenerata a Prato dalla metà dell'Ottocento; i «cenciaioli»; riconoscimento della lana bruciandone un filo.
-- [ ] La regola delle 5R nella versione Riduci, Riusa, Ripara, Ricicla, Recupera (alcuni libri usano «Rifiuta» al posto di «Ripara»: è scritto nella teoria).
-- [ ] Earth Overshoot Day e bonus riparazione (per esempio in Austria e in Francia).
-- [ ] Agenda 2030, obiettivo 12 «Consumo e produzione responsabili».
+- [ ] Lana rigenerata a Prato dalla metà dell'Ottocento; i «cenciaioli»; riconoscimento della lana bruciandone un filo. — **Controllato in parte** (dicembre 2026): la tradizione dalla metà dell'Ottocento è confermata (un'altra fonte dice fine Ottocento); il riconoscimento della lana bruciandone un filo non è stato controllato. Fonti: [Il Sole 24 Ore](https://en.ilsole24ore.com/art/nel-distretto-prato-futuro-e-cashmere-riciclato-AE3GFue).
+- [ ] La regola delle 5R nella versione Riduci, Riusa, Ripara, Ricicla, Recupera (alcuni libri usano «Rifiuta» al posto di «Ripara»: è scritto nella teoria). — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [x] Earth Overshoot Day e bonus riparazione (per esempio in Austria e in Francia). — **Verificato** (dicembre 2026). Fonti: [Global Footprint Network](https://overshoot.footprintnetwork.org/), [Euronews](https://it.euronews.com/2023/05/03/laustria-paga-le-riparazioni-per-contrastare-i-rifiuti-di-apparecchiature-elettroniche).
+- [x] Agenda 2030, obiettivo 12 «Consumo e produzione responsabili». — **Verificato** (dicembre 2026). Fonti: [UNRIC](https://unric.org/it/agenda-2030-i-17-obiettivi-di-sviluppo-sostenibile/obiettivo-12-consumo-e-produzione-responsabili/).
 
 ### I rifiuti e il riciclo – Capannori
 
-- [ ] Capannori primo comune italiano ad aderire a «Rifiuti zero» nel **2007**; tariffa puntuale, centro del riuso e centro di ricerca sui rifiuti.
-- [ ] Rifiuti urbani in Italia «quasi mezza tonnellata a persona all'anno» (dati ISPRA, circa 490-500 kg).
-- [ ] Risparmio di energia riciclando l'alluminio «circa il 95%»; vetro e alluminio riciclabili all'infinito.
-- [ ] «Circa 37 bottiglie per una felpa in pile» (numero divulgativo che varia molto tra le fonti).
-- [ ] Tempi di degradazione indicativi (banana, giornale, lattina, bottiglia di plastica).
-- [ ] Le regole della raccolta differenziata (cartoni per bevande nella carta, plastica e metalli insieme) cambiano da comune a comune: nel gioco è scritto.
+- [ ] Capannori primo comune italiano ad aderire a «Rifiuti zero» nel **2007**; tariffa puntuale, centro del riuso e centro di ricerca sui rifiuti. — **Controllato in parte** (dicembre 2026): l'adesione a «Rifiuti zero» nel 2007 è confermata; tariffa puntuale, centro del riuso e centro di ricerca non controllati. Fonti: [Zero Waste Europe](https://www.zerowasteeurope.eu/2013/09/the-story-of-capannori-a-zero-waste-champion).
+- [x] Rifiuti urbani in Italia «quasi mezza tonnellata a persona all'anno» (dati ISPRA, circa 490-500 kg). — **Corretto** (dicembre 2026): nel 2024 sono stati circa 508 kg a persona: nella teoria ho scritto «circa mezza tonnellata». Fonti: [ISPRA](https://www.isprambiente.gov.it/it/istituto-informa/comunicati-stampa/anno-2025/rifiuti-urbani-nel-2024).
+- [x] Risparmio di energia riciclando l'alluminio «circa il 95%»; vetro e alluminio riciclabili all'infinito. — **Verificato** (dicembre 2026). Fonti: [CIAL](https://www.cial.it/wp-content/uploads/2025/10/CIAL-_-REPORT-DI-SOSTENIBILITA-_-OTTOBRE-2025.pdf), [CoReVe](https://coreve.it/wp-content/uploads/2024/11/Coreve_Dispensa_I-falsi-amici-del-vetro.pdf).
+- [x] «Circa 37 bottiglie per una felpa in pile» (numero divulgativo che varia molto tra le fonti). — **Corretto** (dicembre 2026): non ho trovato una fonte affidabile per il numero: nella curiosità l'ho tolto.
+- [ ] Tempi di degradazione indicativi (banana, giornale, lattina, bottiglia di plastica). — **Controllato in parte** (dicembre 2026): le stime variano molto; ISPRA indica giornali circa 10 anni, lattine 10-100 anni, bottiglie di plastica 100-1000 anni, bucce di banana oltre 2 anni: confrontatele con quelle della tappa. Fonti: [ISPRA](https://www.isprambiente.gov.it/contentfiles/00001100/1124-rifiuti.pdf).
+- [ ] Le regole della raccolta differenziata (cartoni per bevande nella carta, plastica e metalli insieme) cambiano da comune a comune: nel gioco è scritto. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ## Terze nuove tappe della classe seconda
 
@@ -442,12 +444,12 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 
 ### La gomma – Milano, 1872
 
-- [ ] **Costume**: «ottocento». **Guida**: Giovanni Battista Pirelli (1848-1932), storico, con dialoghi inventati. La tappa nomina la fabbrica come fatto storico; nelle immagini non vanno marchi.
-- [ ] Fondazione della fabbrica a Milano nel **1872**; i primi prodotti (tubi, cinghie, guarnizioni), poi i cavi isolati (anche sottomarini) e gli pneumatici.
-- [ ] Vulcanizzazione scoperta da Charles Goodyear nel **1839**; pneumatico di John Boyd Dunlop nel **1888**.
-- [ ] «Più di metà della gomma usata nel mondo è sintetica» (le stime variano, circa il 55-60%).
-- [ ] La gomma naturale pura galleggia (densità circa 0,92 g/cm³); le palle di gomma dei Maya e degli Aztechi; l'origine della parola «caucciù» («albero che piange», etimologia popolare).
-- [ ] Nel laboratorio la gomma per cancellare e il pezzo di pneumatico affondano: dipende dai materiali aggiunti.
+- [ ] **Costume**: «ottocento». **Guida**: Giovanni Battista Pirelli (1848-1932), storico, con dialoghi inventati. La tappa nomina la fabbrica come fatto storico; nelle immagini non vanno marchi. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] Fondazione della fabbrica a Milano nel **1872**; i primi prodotti (tubi, cinghie, guarnizioni), poi i cavi isolati (anche sottomarini) e gli pneumatici. — **Controllato in parte** (dicembre 2026): la fondazione il 28 gennaio 1872 è confermata; i primi prodotti e i cavi sottomarini non sono stati controllati. Fonti: [Pirelli](https://corporate.pirelli.com/corporate/en-ww/aboutus/history).
+- [x] Vulcanizzazione scoperta da Charles Goodyear nel **1839**; pneumatico di John Boyd Dunlop nel **1888**. — **Verificato** (dicembre 2026). Fonti: [Goodyear](https://corporate.goodyear.com/us/en/company/history), [Science Museum](https://collection.sciencemuseumgroup.org.uk/people/cp2472).
+- [ ] «Più di metà della gomma usata nel mondo è sintetica» (le stime variano, circa il 55-60%). — **Non trovato nelle fonti** (dicembre 2026): dai dati del 2021-2022 la gomma sintetica risulta circa la metà del totale: da controllare sul libro di testo.
+- [ ] La gomma naturale pura galleggia (densità circa 0,92 g/cm³); le palle di gomma dei Maya e degli Aztechi; l'origine della parola «caucciù» («albero che piange», etimologia popolare). — **Non trovato nelle fonti** (dicembre 2026): da controllare sul libro di testo.
+- [ ] Nel laboratorio la gomma per cancellare e il pezzo di pneumatico affondano: dipende dai materiali aggiunti. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ## Quarte nuove tappe della classe seconda
 
@@ -493,24 +495,24 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 
 ## Quinte nuove tappe della classe prima
 
-- [ ] **Costumi**: per Ötzi uso «grecia-antica» (manca un costume preistorico: è il più vicino); «contemporaneo-laboratorio» per Lucia e Giorgia. **Guide**: Lucia e Giorgia sono inventate; Ötzi è un personaggio reale ricostruito, con parole immaginate (lo dice il narratore).
-- [ ] **Ordine**: la tappa sulla preistoria ha ordine 1 e quella sul foglio ordine 5, così vengono prima delle altre della classe prima.
+- [ ] **Costumi**: per Ötzi uso «grecia-antica» (manca un costume preistorico: è il più vicino); «contemporaneo-laboratorio» per Lucia e Giorgia. **Guide**: Lucia e Giorgia sono inventate; Ötzi è un personaggio reale ricostruito, con parole immaginate (lo dice il narratore). — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] **Ordine**: la tappa sulla preistoria ha ordine 1 e quella sul foglio ordine 5, così vengono prima delle altre della classe prima. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ### Gli strumenti della preistoria – Ötzi
 
-- [ ] Ritrovamento il **19 settembre 1991** sul ghiacciaio del Similaun (Giogo di Tisa), a oltre 3200 m, vicino al confine tra Italia e Austria; età circa **5300 anni** (3350-3100 a.C. circa); conservato a Bolzano a circa −6 °C.
-- [ ] Equipaggiamento: ascia di rame quasi puro con manico di tasso, arco di tasso incompiuto, faretra di pelle di camoscio, pugnale di selce con manico di frassino, contenitori di corteccia di betulla, funghi (esca e poliporo della betulla), mantello d'erba, berretto di pelliccia d'orso, scarpe con suola di pelle d'orso e imbottitura di fieno; più di sessanta tatuaggi; morte per una freccia alla spalla.
-- [ ] Le date dei periodi della preistoria nella tabella sono semplificate.
+- [x] Ritrovamento il **19 settembre 1991** sul ghiacciaio del Similaun (Giogo di Tisa), a oltre 3200 m, vicino al confine tra Italia e Austria; età circa **5300 anni** (3350-3100 a.C. circa); conservato a Bolzano a circa −6 °C. — **Verificato** (dicembre 2026). Fonti: [Museo Archeologico dell'Alto Adige](https://www.iceman.it/en/the-discovery/), [cella a −6 °C](https://www.iceman.it/en/news/otzi-the-iceman-to-receive-a-new-cooling-system_23890).
+- [x] Equipaggiamento: ascia di rame quasi puro con manico di tasso, arco di tasso incompiuto, faretra di pelle di camoscio, pugnale di selce con manico di frassino, contenitori di corteccia di betulla, funghi (esca e poliporo della betulla), mantello d'erba, berretto di pelliccia d'orso, scarpe con suola di pelle d'orso e imbottitura di fieno; più di sessanta tatuaggi; morte per una freccia alla spalla. — **Corretto** (dicembre 2026): la faretra è di pelle di cervo, non di camoscio: l'ho corretto nel gioco. Arco di tasso incompiuto, 61 tatuaggi e freccia nella spalla sinistra sono confermati; la suola di pelle d'orso compare solo su Wikipedia. Fonti: [equipaggiamento](https://www.iceman.it/en/oetzi/equipment), [Wikipedia](https://www.wikipedia.org/wiki/Otzi).
+- [ ] Le date dei periodi della preistoria nella tabella sono semplificate. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ### Il foglio e gli strumenti
 
-- [ ] Squadratura a **10 mm** dai bordi e cartiglio in basso a destra: è la convenzione più diffusa a scuola, ma molti insegnanti usano misure o cartigli diversi. Confrontate con la vostra.
-- [ ] Formati UNI della serie A (A0 di 841 × 1189 mm, un metro quadrato) e tipi di linee secondo le norme (in forma semplice).
+- [ ] Squadratura a **10 mm** dai bordi e cartiglio in basso a destra: è la convenzione più diffusa a scuola, ma molti insegnanti usano misure o cartigli diversi. Confrontate con la vostra. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [x] Formati UNI della serie A (A0 di 841 × 1189 mm, un metro quadrato) e tipi di linee secondo le norme (in forma semplice). — **Verificato** (dicembre 2026). Fonti: [Università di Cambridge](https://www.cl.cam.ac.uk/~mgk25/iso-paper.html).
 
 ### I mestieri della tecnologia
 
-- [ ] Luogo: un salone dell'orientamento a Verona (non nominato).
-- [ ] Emma Strada, prima ingegnera italiana, laureata al Politecnico di Torino nel **1908**; gli ITS Academy; i licei e gli indirizzi degli istituti tecnici (semplificati).
+- [ ] Luogo: un salone dell'orientamento a Verona (non nominato). — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] Emma Strada, prima ingegnera italiana, laureata al Politecnico di Torino nel **1908**; gli ITS Academy; i licei e gli indirizzi degli istituti tecnici (semplificati). — **Controllato in parte** (dicembre 2026): la laurea del 1908 è confermata; ITS Academy e indirizzi delle scuole non controllati. Fonti: [Politecnico di Torino](https://didattica.polito.it/avvisi/pdf/Emma_STRADA.pdf).
 
 ## Quinte nuove tappe della classe seconda
 
@@ -582,22 +584,22 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 
 ## Seste nuove tappe della classe prima
 
-- [ ] **Costumi**: «rinascimento» per Michelangelo (1505) e per Cosma (1231: manca un costume medievale, è il più vicino); «settecento» per Bodoni (circa 1790). **Guide**: Michelangelo, Bodoni e Cosma (dei Cosmati) sono personaggi reali, con parole immaginate.
-- [ ] **Stampatello tecnico**: l'alfabeto dell'esperimento è disegnato su una griglia di 4 × 6 quadretti con le curve smussate a 45°: è una semplificazione didattica, non lo stampatello della norma sulla scrittura tecnica. Spessore del tratto «circa un decimo dell'altezza» e inclinazione di 15°: controllate con la norma che usate in classe.
-- [ ] **Tassellazioni**: i profili del modulo («punta», «gradino», «onda») e l'altezza delle sporgenze sono inventati.
+- [ ] **Costumi**: «rinascimento» per Michelangelo (1505) e per Cosma (1231: manca un costume medievale, è il più vicino); «settecento» per Bodoni (circa 1790). **Guide**: Michelangelo, Bodoni e Cosma (dei Cosmati) sono personaggi reali, con parole immaginate. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] **Stampatello tecnico**: l'alfabeto dell'esperimento è disegnato su una griglia di 4 × 6 quadretti con le curve smussate a 45°: è una semplificazione didattica, non lo stampatello della norma sulla scrittura tecnica. Spessore del tratto «circa un decimo dell'altezza» e inclinazione di 15°: controllate con la norma che usate in classe. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] **Tassellazioni**: i profili del modulo («punta», «gradino», «onda») e l'altezza delle sporgenze sono inventati. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ### Pietra e marmo – Carrara
 
-- [ ] Michelangelo a Carrara nel **1505** per il marmo della tomba di Giulio II; il blocco del David già cominciato e abbandonato da altri scultori; il marmo di Luni usato dai Romani; la lizzatura; il filo diamantato; la «marmettola»; il carbonato di calcio ricavato dagli scarti.
-- [ ] Classificazione delle rocce dell'esperimento (porfido e pomice magmatiche, travertino sedimentaria, ardesia e gneiss metamorfiche).
+- [ ] Michelangelo a Carrara nel **1505** per il marmo della tomba di Giulio II; il blocco del David già cominciato e abbandonato da altri scultori; il marmo di Luni usato dai Romani; la lizzatura; il filo diamantato; la «marmettola»; il carbonato di calcio ricavato dagli scarti. — **Controllato in parte** (dicembre 2026): confermati il 1505, il blocco del David (Agostino di Duccio nel 1464, Rossellino nel 1476), il marmo lunense, la lizzatura, il filo diamantato e la marmettola; il carbonato di calcio dagli scarti non è stato controllato. Fonti: [Wikipedia](https://en.wikipedia.org/wiki/Tomb_of_Pope_Julius_II), [Britannica](https://www.Britannica.Com/story/how-a-rejected-block-of-marble-became-the-worlds-most-famous-statue), [ISPRA](https://www.isprambiente.gov.it/it/attivita/museo/collezioni-litomineralogiche/lito-reperti/marmo-lunense), [Carrara Marble Tour](https://carraramarbletour.it/en/culture/il-marmo-le-tecniche-di-movimentazione-e-trasporto), [Il Post](https://www.ilpost.it/2024/03/22/marmo-cave-ambiente-carrara/).
+- [ ] Classificazione delle rocce dell'esperimento (porfido e pomice magmatiche, travertino sedimentaria, ardesia e gneiss metamorfiche). — **Non trovato nelle fonti** (dicembre 2026): da controllare sul libro di testo.
 
 ### Lettering e caratteri – Parma
 
-- [ ] Bodoni (Saluzzo 1740 – Parma 1813) alla guida della stamperia ducale per più di quarant'anni; il **Manuale tipografico** pubblicato dalla moglie Margherita nel **1818**; la Bibbia di Gutenberg verso il **1455**; il punto tipografico «circa un terzo di millimetro»; le cassette alta e bassa (*upper case* e *lower case*).
+- [ ] Bodoni (Saluzzo 1740 – Parma 1813) alla guida della stamperia ducale per più di quarant'anni; il **Manuale tipografico** pubblicato dalla moglie Margherita nel **1818**; la Bibbia di Gutenberg verso il **1455**; il punto tipografico «circa un terzo di millimetro»; le cassette alta e bassa (*upper case* e *lower case*). — **Controllato in parte** (dicembre 2026): confermati le date di Bodoni, il Manuale del 1818 pubblicato dalla vedova, la Bibbia di Gutenberg verso il 1455 e il punto Didot di 0,376 mm; le cassette alta e bassa non sono state controllate. Fonti: [Biblioteca Angelica](https://bibliotecaangelica.cultura.gov.it/en/giambattista-bodoni/), [Library of Congress](https://www.loc.gov/item/02018918), [Britannica](https://britannica.com/biography/Johannes-Gutenberg/Printing-of-the-Bible), [Università di Barcellona](https://www.ub.edu/artsgrafiques/node/180).
 
 ### Tassellazioni e moduli – Anagni
 
-- [ ] Pavimento della **cripta della cattedrale di Anagni** del **1231** e attribuzione al maestro **Cosma** (famiglia dei Cosmati); il riuso dei marmi antichi; lo «schiaffo di Anagni» del 1303; Escher che visse a lungo in Italia; l'esagono che a parità di area usa meno cera.
+- [x] Pavimento della **cripta della cattedrale di Anagni** del **1231** e attribuzione al maestro **Cosma** (famiglia dei Cosmati); il riuso dei marmi antichi; lo «schiaffo di Anagni» del 1303; Escher che visse a lungo in Italia; l'esagono che a parità di area usa meno cera. — **Verificato** (dicembre 2026): il pavimento è datato tra il 1226 e il 1231 e l'iscrizione nomina Cosma con i figli; lo schiaffo è del 7 settembre 1303, anche se lo schiaffo vero e proprio è forse una leggenda; Escher visse a Roma dal 1923 al 1935; il vantaggio dell'esagono è stato dimostrato da Hales. Fonti: [Catalogo ICCD](https://sigecweb.beniculturali.it/sigec/item/print/ICCD4568516), [Wikipedia](https://en.wikipedia.org/wiki/Cosmati), [Ministero della Cultura](https://biblioteche.cultura.gov.it/it/documenti/Profilo_Bonifacio_VIII.pdf), [Turismo Roma](https://turismoroma.it/it/eventi/escher), [Wikipedia](https://en.wikipedia.org/wiki/Honeycomb_theorem).
 
 ## Seste nuove tappe della classe seconda
 
@@ -633,22 +635,22 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 
 ## Settime nuove tappe della classe prima
 
-- [ ] **Guide**: Mastro Vettor, Simone e Valentina sono inventati. **Costumi**: «rinascimento» per Venezia (1560), «contemporaneo-laboratorio» per le altre due.
-- [ ] **Mescolare i colori**: le luci e gli inchiostri sono ideali (ciano, magenta e giallo «puri»); con colori reali il nero di tre inchiostri è un marrone scurissimo e i colori ottenuti sono meno brillanti.
-- [ ] **Dalla pelle al cuoio**: le sei fasi sono semplificate (mancano per esempio decalcinazione, macerazione, piclaggio, pressatura, rasatura e riconcia). La scelta della concia per i prodotti è indicativa: esistono anche suole e cinture al cromo e cuoi a concia mista.
-- [ ] **Il materiale giusto**: i punteggi da 1 a 5 (resistenza, rigidità, isolamento, costo) sono inventati; le densità sono indicative (acciaio 7,9; alluminio 2,7; titanio 4,5; fibra di carbonio 1,6; polipropilene 0,9; bambù 0,7; nitinol 6,5; aerogel circa 0,1 g/cm³). L'aerogel è considerato «non riciclabile» per semplicità.
+- [ ] **Guide**: Mastro Vettor, Simone e Valentina sono inventati. **Costumi**: «rinascimento» per Venezia (1560), «contemporaneo-laboratorio» per le altre due. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] **Mescolare i colori**: le luci e gli inchiostri sono ideali (ciano, magenta e giallo «puri»); con colori reali il nero di tre inchiostri è un marrone scurissimo e i colori ottenuti sono meno brillanti. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] **Dalla pelle al cuoio**: le sei fasi sono semplificate (mancano per esempio decalcinazione, macerazione, piclaggio, pressatura, rasatura e riconcia). La scelta della concia per i prodotti è indicativa: esistono anche suole e cinture al cromo e cuoi a concia mista. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] **Il materiale giusto**: i punteggi da 1 a 5 (resistenza, rigidità, isolamento, costo) sono inventati; le densità sono indicative (acciaio 7,9; alluminio 2,7; titanio 4,5; fibra di carbonio 1,6; polipropilene 0,9; bambù 0,7; nitinol 6,5; aerogel circa 0,1 g/cm³). L'aerogel è considerato «non riciclabile» per semplicità. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ### Il colore e i pigmenti – Venezia
 
-- [ ] Le botteghe dei **vendecolori** nella Venezia del Cinquecento; il blu oltremare dal lapislazzuli dell'Afghanistan «prezioso quasi come l'oro» e pagato a parte nei contratti; Newton e il prisma nel Seicento; la cocciniglia con la sigla E120; i coni dell'occhio sensibili a rosso, verde e blu.
+- [ ] Le botteghe dei **vendecolori** nella Venezia del Cinquecento; il blu oltremare dal lapislazzuli dell'Afghanistan «prezioso quasi come l'oro» e pagato a parte nei contratti; Newton e il prisma nel Seicento; la cocciniglia con la sigla E120; i coni dell'occhio sensibili a rosso, verde e blu. — **Controllato in parte** (dicembre 2026): confermati i vendecolori, il lapislazzuli dal Badakhshan e il suo prezzo altissimo, Newton e il prisma (1666), la cocciniglia E120 e i tre tipi di coni; l'oltremare «pagato a parte nei contratti» non è stato trovato. Fonti: [National Gallery of Art](https://www.nga.gov/research/casva/research-projects/research-reports-archive/matthew-2011-2012.html), [Pinacoteca di Brera](https://pinacotecabrera.org/wp-content/uploads/2024/11/Colori-Venuti-da-lontano.pdf), [Museo Galileo](https://catalogue.museogalileo.it/multimedia/PrismExperimentBis.html), [Altroconsumo](https://www.altroconsumo.it/alimentazione/sicurezza-alimentare/calcola-risparmia/banca-dati-additivi-alimentari/dettaglio/E120), [Wikipedia](https://Www.wikipedia.org/wiki/Cone_cell).
 
 ### Il cuoio e la concia – Santa Croce sull'Arno
 
-- [ ] La tradizione conciaria di Santa Croce e del distretto toscano; la concia al cromo «nata nell'Ottocento» e oggi la più diffusa; tannini da castagno, quebracho e mimosa; durata della concia vegetale (settimane) e al cromo (circa un giorno); le scarpe di Ötzi con suola di pelle d'orso e tomaia di pelle di cervo; i distretti conciari in Toscana, Veneto e Campania; i materiali alternativi dagli scarti di mela e uva.
+- [ ] La tradizione conciaria di Santa Croce e del distretto toscano; la concia al cromo «nata nell'Ottocento» e oggi la più diffusa; tannini da castagno, quebracho e mimosa; durata della concia vegetale (settimane) e al cromo (circa un giorno); le scarpe di Ötzi con suola di pelle d'orso e tomaia di pelle di cervo; i distretti conciari in Toscana, Veneto e Campania; i materiali alternativi dagli scarti di mela e uva. — **Controllato in parte** (dicembre 2026): confermati la concia al cromo dell'Ottocento (Knapp 1858, brevetto Schultz 1884), oggi usata per oltre l'85% del cuoio, i tannini, i tempi delle due conce e i distretti di Santa Croce, Arzignano e Solofra; le scarpe di Ötzi con la suola d'orso compaiono solo su Wikipedia; i materiali da mela e uva non sono stati controllati. Fonti: [Dizionario del cuoio](https://leather-dictionary.com/index.php/FOC), [Collagen and Leather, 2024](https://jlse.springeropen.com/counter/pdf/10.1186/s42825-024-00171-9.pdf), [Il Sole 24 Ore](https://en.ilsole24ore.com/art/impianti-depurazione-partnership-la-toscana-ACmuu7k), [Wikipedia](https://www.wikipedia.org/wiki/Otzi).
 
 ### I materiali del futuro – Trento
 
-- [ ] Il grafene isolato a Manchester nel **2004** con il nastro adesivo e il Nobel per la fisica del **2010**; l'aerogel usato da una sonda per catturare la polvere di una cometa e per isolare i rover su Marte; l'aerogel «95-99% d'aria»; un capello largo «circa 80 000 nanometri»; il nitinol per stent e apparecchi per i denti; i materiali piezoelettrici nell'accendino del fornello.
+- [ ] Il grafene isolato a Manchester nel **2004** con il nastro adesivo e il Nobel per la fisica del **2010**; l'aerogel usato da una sonda per catturare la polvere di una cometa e per isolare i rover su Marte; l'aerogel «95-99% d'aria»; un capello largo «circa 80 000 nanometri»; il nitinol per stent e apparecchi per i denti; i materiali piezoelettrici nell'accendino del fornello. — **Controllato in parte** (dicembre 2026): confermati il grafene (2004, Nobel 2010), l'aerogel della sonda Stardust e dei rover (Sojourner nel 1997, poi Spirit e Opportunity), l'aerogel dal 95 al 99,8% d'aria, il capello di 50-100 micrometri, il nitinol negli stent e l'accendino piezoelettrico; gli apparecchi per i denti non sono stati controllati. Fonti: [Premio Nobel](https://nobelprize.org/prizes/physics/2010/popular-information), [NASA](https://solarsystem.nasa.gov/stardust/tech/aerogel.html), [NASA JPL](https://www.jpl.nasa.gov/news/pathfinder-rover-will-be-insulated-with-novel-substance/), [Wikipedia](https://Www.wikipedia.org/wiki/Aerogel), [Wikipedia](https://en.wikipedia.org/wiki/Micrometre).
 
 ## Settime nuove tappe della classe seconda
 
