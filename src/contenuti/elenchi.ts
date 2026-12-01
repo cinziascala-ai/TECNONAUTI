@@ -126,6 +126,13 @@ export const SIMBOLI_TIMBRO = [
   'atomo',
   'rete',
   'stampante',
+  'pneumatico',
+  'termometro',
+  'tornio',
+  'cartello',
+  'blocchi',
+  'razzo',
+  'lampada',
 ] as const;
 export type SimboloTimbro = (typeof SIMBOLI_TIMBRO)[number];
 

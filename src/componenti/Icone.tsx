@@ -174,6 +174,13 @@ const PERCORSI: Record<string, ReactNode> = {
   atomo: <path d="M10.5 12a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0-3 0M3 12a9 3.6 0 1 0 18 0a9 3.6 0 1 0-18 0M7.5 4.2a9 3.6 60 1 0 9 15.6a9 3.6 60 1 0-9-15.6M16.5 4.2a9 3.6 120 1 0-9 15.6a9 3.6 120 1 0 9-15.6" />,
   rete: <path d="M10 5a2 2 0 1 0 4 0a2 2 0 1 0-4 0M3 18a2 2 0 1 0 4 0a2 2 0 1 0-4 0M17 18a2 2 0 1 0 4 0a2 2 0 1 0-4 0M12 7v4.5M12 11.5l-5.6 5M12 11.5l5.6 5M7 18h10" />,
   stampante: <path d="M4 3.5h16v17H4zM4 7.5h16M11 7.5v3h2v-3M12 10.5v2M8 20.5v-3h8v3M9 15h6" />,
+  pneumatico: <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0M8 12a4 4 0 1 0 8 0a4 4 0 1 0-8 0M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4" />,
+  termometro: <path d="M10 14.5V5a2 2 0 0 1 4 0v9.5a3.5 3.5 0 1 1-4 0zM12 9v7M16.5 6h3M16.5 9h2M16.5 12h3" />,
+  tornio: <path d="M3 19.5h18M5 19.5V9h4v10.5M9 12h6M15 10.5h3.5v3H15zM18.5 12H21M6 6.5h2" />,
+  cartello: <path d="M12 3.5l9 16H3zM12 9.5v5M12 17.2v.3" />,
+  blocchi: <path d="M4 13.5l4-2 4 2v5l-4 2-4-2zM12 13.5l4-2 4 2v5l-4 2-4-2zM8 6.5l4-2 4 2v5l-4 2-4-2z" />,
+  razzo: <path d="M12 2.5c3 2.5 4 6 3.5 11h-7C8 8.5 9 5 12 2.5zM8.5 13.5l-3 3.5h4M15.5 13.5l3 3.5h-4M10.5 17.5l1.5 4 1.5-4M10.5 8.5a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0-3 0" />,
+  lampada: <path d="M9 20.5h6M10 17.5h4M12 17.5v-3M8 9a4 4 0 1 1 8 0c0 2-1.5 3-2 4.5h-4C9.5 12 8 11 8 9z" />,
 };
 
 export type NomeIcona = keyof typeof PERCORSI | string;
