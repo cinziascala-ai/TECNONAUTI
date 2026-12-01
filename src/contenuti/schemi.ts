@@ -1,7 +1,7 @@
 // Schemi dei file dei contenuti (tappa.json, quiz.json, premi.json).
 // Ogni campo ha un commento: è la "regola" che il file deve rispettare.
 import { z } from 'zod';
-import { ACCESSORI, COSTRUZIONI, FIGURE, MATERIE, SIMBOLI_TIMBRO, SOLIDI, STANZE, STRUTTURE_PONTE, TAVOLE_QUOTATURA, TRASFORMAZIONI, VISTE_ASSONOMETRIA } from './elenchi';
+import { ACCESSORI, COSTRUZIONI, FIGURE, MATERIE, MOTORI_TERMICI, SIMBOLI_TIMBRO, SOLIDI, STANZE, STRUTTURE_PONTE, TAVOLE_QUOTATURA, TRASFORMAZIONI, VISTE_ASSONOMETRIA } from './elenchi';
 
 const testo = z.string().trim().min(1, 'non può essere vuoto');
 const percentuale = z.number().min(0, 'deve essere tra 0 e 100').max(100, 'deve essere tra 0 e 100');
@@ -379,7 +379,15 @@ const reazioneNucleare = z
   })
   .strict();
 
-export const schemaAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido, assonometria, sviluppo, simmetria, scala, sezioneSolido, pianta, prospettiva, ponte, quotatura, leva, stampa3d, reazioneNucleare], {
+const motoreTermico = z
+  .object({
+    tipo: z.literal('motore-termico'),
+    ...baseAttivita,
+    motori: z.array(z.enum(MOTORI_TERMICI)).min(1).default([...MOTORI_TERMICI]),
+  })
+  .strict();
+
+export const schemaAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido, assonometria, sviluppo, simmetria, scala, sezioneSolido, pianta, prospettiva, ponte, quotatura, leva, stampa3d, reazioneNucleare, motoreTermico], {
   errorMap: (issue, ctx) =>
     issue.code === 'invalid_union_discriminator'
       ? { message: `"tipo" non valido. Tipi possibili: ${issue.options.join(', ')}` }

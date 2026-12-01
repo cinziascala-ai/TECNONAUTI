@@ -134,3 +134,4 @@ export type TipoBlocco = (typeof BLOCCHI_TEORIA)[number];
 
 export const STRUTTURE_PONTE = ['trave', 'reticolare', 'arco', 'sospeso', 'strallato'] as const;
 export const TAVOLE_QUOTATURA = ['piastra', 'squadra', 'perno'] as const;
+export const MOTORI_TERMICI = ['due-tempi', 'quattro-tempi-benzina', 'quattro-tempi-diesel'] as const;

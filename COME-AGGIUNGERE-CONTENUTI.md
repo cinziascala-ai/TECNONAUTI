@@ -203,6 +203,7 @@ Ogni attività è un componente riutilizzabile: **cambiando solo il testo nel fi
 | `leva` | `carrucole`: `true` o `false` (se manca, `true`) | cinque sfide di equilibrio della leva (P × bP = R × bR), leva libera con i tre generi e, se attive, le carrucole (fissa, mobile, paranco) |
 | `stampa-3d` | `griglia`: lato del piano di stampa, da 4 a 8 caselle (se manca, 6) | si costruisce un oggetto a cubetti e lo si vede stampare strato per strato, con i supporti sotto le parti a sbalzo |
 | `reazione-nucleare` | `reazione`: `fissione` (reattore con uranio-235 e 238, moderatore e barre di controllo) oppure `fusione` (plasma di deuterio e trizio, temperatura e campo magnetico) | simulazione della reazione a catena o della fusione |
+| `motore-termico` | `motori`: `due-tempi`, `quattro-tempi-benzina`, `quattro-tempi-diesel` (se manca, tutti) | motore in sezione animato: pistone, biella, albero, valvole o luci, candela o iniettore, fase per fase |
 
 Colori per `smista`: `verde`, `blu`, `giallo`, `grigio`, `marrone`, `rosso`, `bianco`, `viola`, `arancione`, `azzurro`.
 

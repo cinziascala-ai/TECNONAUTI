@@ -311,6 +311,7 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 - [ ] Date di Barsanti (1821-1864) e Matteucci (1808-1887); memoria depositata ai Georgofili il **5 giugno 1853**; brevetto inglese del 1854.
 - [ ] Il loro motore usava una miscela di aria e gas illuminante (idrogeno e altri gas): descrizione semplificata; non era esattamente un «quattro tempi».
 - [ ] Nikolaus Otto (1876), Rudolf Diesel (1893), Carl Benz (1886), Henry Ford e la catena di montaggio (1913), James Watt (1769).
+- [ ] **Motore in sezione**: le fasi sono semplificate. Nel quattro tempi le valvole si aprono esattamente ai punti morti (nei motori veri c'è anticipo e ritardo, e le due valvole sono per un attimo aperte insieme); nel due tempi la luce di scarico si apre a 110° e quella di travaso a 135° dopo il punto morto superiore, con la valvola lamellare sul carter. Temperatura dell'aria compressa nel Diesel «oltre 500 °C».
 - [ ] «La bici consuma meno energia per chilometro di chi cammina»: affermazione divulgativa comunemente citata.
 
 ### Robotica e automazione – Genova

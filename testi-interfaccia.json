@@ -613,6 +613,77 @@
       "elio": "elio (prodotto)",
       "neutrone": "neutrone",
       "descrizioneFusione": "Simulazione di un plasma di deuterio e trizio tenuto da un campo magnetico."
+    },
+    "motore": {
+      "scegli": "Scegli il motore",
+      "nomi": {
+        "due-tempi": "Due tempi",
+        "quattro-tempi-benzina": "Quattro tempi a benzina",
+        "quattro-tempi-diesel": "Quattro tempi Diesel"
+      },
+      "avvia": "▶ Fai girare il motore",
+      "ferma": "⏸ Ferma",
+      "successiva": "Fase successiva ⏭",
+      "velocita": "Velocità",
+      "angolo": "albero a {g}°",
+      "tempoAttivo": "tempo attivo",
+      "giro": "Giro dell'albero motore: {n} di {tot}.",
+      "spiegaCiclo": {
+        "due-tempi": "Nel due tempi il ciclo si compie in due corse del pistone, cioè in un solo giro dell'albero: c'è uno scoppio a ogni giro. Non ci sono valvole: il pistone stesso apre e chiude le luci nella parete del cilindro.",
+        "quattro-tempi-benzina": "Nel quattro tempi il ciclo si compie in quattro corse del pistone, cioè in due giri dell'albero: c'è uno scoppio ogni due giri. Le valvole si aprono e si chiudono comandate dall'albero a camme.",
+        "quattro-tempi-diesel": "Il Diesel ha gli stessi quattro tempi del motore a benzina, ma aspira solo aria e non ha la candela: l'aria compressa diventa così calda che il gasolio spruzzato dall'iniettore si accende da solo."
+      },
+      "visti": "Motori osservati per un ciclo completo: {n} di {tot}.",
+      "fasi": {
+        "aspirazione": {
+          "nome": "Aspirazione",
+          "testo": "La valvola di aspirazione è aperta e il pistone scende: nel cilindro entra la miscela di aria e benzina (azzurra)."
+        },
+        "compressione": {
+          "nome": "Compressione",
+          "testo": "Le valvole sono chiuse e il pistone sale: la miscela viene schiacciata nella camera di scoppio."
+        },
+        "scoppio": {
+          "nome": "Scoppio ed espansione",
+          "testo": "La candela fa scoccare una scintilla: la miscela brucia in un attimo, i gas caldissimi si espandono e spingono giù il pistone. È il tempo attivo, l'unico che produce lavoro."
+        },
+        "scarico": {
+          "nome": "Scarico",
+          "testo": "Si apre la valvola di scarico e il pistone risale: spinge fuori i gas bruciati (grigi) verso il tubo di scappamento."
+        },
+        "aspirazioneAria": {
+          "nome": "Aspirazione",
+          "testo": "La valvola di aspirazione è aperta e il pistone scende: nel cilindro entra solo aria, senza carburante."
+        },
+        "compressioneAria": {
+          "nome": "Compressione",
+          "testo": "Le valvole sono chiuse e il pistone sale: l'aria viene compressa moltissimo, molto più che nel motore a benzina, e si scalda fino a superare i 500 °C."
+        },
+        "iniezione": {
+          "nome": "Iniezione e combustione",
+          "testo": "L'iniettore spruzza il gasolio nell'aria caldissima: si accende da solo, senza scintilla (autoaccensione). I gas che bruciano spingono giù il pistone: è il tempo attivo."
+        },
+        "espansione2": {
+          "nome": "Scoppio ed espansione",
+          "testo": "Sopra il pistone la candela accende la miscela e i gas spingono giù il pistone (tempo attivo). Sotto, nel carter, il pistone che scende comprime la miscela fresca."
+        },
+        "scarico2": {
+          "nome": "Scarico",
+          "testo": "Il pistone scende e scopre la luce di scarico nella parete del cilindro: i gas bruciati cominciano a uscire."
+        },
+        "travaso": {
+          "nome": "Travaso e lavaggio",
+          "testo": "Il pistone scopre anche la luce di travaso: la miscela fresca, compressa nel carter, sale nel cilindro e spinge fuori i gas bruciati. Un po' di miscela esce con loro: per questo il due tempi consuma e inquina di più."
+        },
+        "fineScarico": {
+          "nome": "Fine dello scarico",
+          "testo": "Il pistone risale e chiude la luce di travaso; la luce di scarico resta aperta ancora un poco."
+        },
+        "compressione2": {
+          "nome": "Compressione e aspirazione",
+          "testo": "Sopra il pistone la miscela viene compressa. Sotto, nel carter, il pistone che sale crea una depressione e la valvola lamellare lascia entrare nuova miscela."
+        }
+      }
     }
   },
   "quiz": {
