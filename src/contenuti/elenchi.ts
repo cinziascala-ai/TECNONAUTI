@@ -61,6 +61,10 @@ export const COSTRUZIONI = [
   'bisettrice-angolo',
   'quadrato-lato',
   'pentagono-regolare',
+  'ovale-asse-maggiore',
+  'ovale-asse-minore',
+  'ovolo',
+  'spirale-due-centri',
   'ottagono-regolare',
 ] as const;
 export type IdCostruzione = (typeof COSTRUZIONI)[number];
@@ -109,6 +113,19 @@ export const SIMBOLI_TIMBRO = [
   'motore',
   'robot',
   'prospettiva',
+  'ovale',
+  'ciclo',
+  'molla',
+  'bidone',
+  'acquedotto',
+  'citta',
+  'ponte',
+  'quota',
+  'leva',
+  'eolica',
+  'atomo',
+  'rete',
+  'stampante',
 ] as const;
 export type SimboloTimbro = (typeof SIMBOLI_TIMBRO)[number];
 

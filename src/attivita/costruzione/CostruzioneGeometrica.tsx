@@ -7,7 +7,7 @@ import type { PropsAttivita } from '../registro';
 import { Icona } from '../../componenti/Icone';
 import { ZoomPan } from '../../componenti/ZoomPan';
 import { COSTRUZIONI_DISPONIBILI, type Costruzione } from './costruzioni';
-import { dist, puntiDisponibili, type Oggetto, type P } from './geometria';
+import { angolo, dist, puntiDisponibili, type Oggetto, type P } from './geometria';
 
 const K = T.attivita.costruzione;
 const TOLLERANZA = 4;
@@ -39,6 +39,27 @@ function Disegno({ o, nuovo, evidenzia, ritardo = 0 }: { o: Oggetto; nuovo?: boo
   if (o.tipo === 'cerchio') {
     // linea di costruzione: matita 2H, sottile, chiara e continua
     return <circle cx={o.c.x} cy={o.c.y} r={o.r} fill="none" stroke="#a3a9b1" strokeWidth="0.9" className={nuovo ? 'traccia' : ''} style={stile} pathLength={1} strokeDasharray={nuovo ? 1 : undefined} />;
+  }
+  if (o.tipo === 'arco') {
+    // arco in senso antiorario sul foglio: nell'SVG (asse y in giù) è sweep-flag 0
+    const giro = Math.PI * 2;
+    const ampiezza = (((o.a - o.da) % giro) + giro) % giro;
+    const p0 = { x: o.c.x + o.r * Math.cos(o.da), y: o.c.y - o.r * Math.sin(o.da) };
+    const p1 = { x: o.c.x + o.r * Math.cos(o.a), y: o.c.y - o.r * Math.sin(o.a) };
+    return (
+      <path
+        d={`M${p0.x} ${p0.y} A${o.r} ${o.r} 0 ${ampiezza > Math.PI ? 1 : 0} 0 ${p1.x} ${p1.y}`}
+        fill="none"
+        stroke={evidenzia ? '#9a4a26' : '#a3a9b1'}
+        strokeWidth={evidenzia ? 3.2 : 0.9}
+        strokeLinecap="round"
+        filter={evidenzia ? 'url(#grafite)' : undefined}
+        className={nuovo ? 'traccia' : ''}
+        style={stile}
+        pathLength={1}
+        strokeDasharray={nuovo ? 1 : undefined}
+      />
+    );
   }
   return (
     <line
@@ -147,6 +168,7 @@ function Guarda({ c, lim, onFine }: { c: Costruzione; lim: boolean; onFine?: () 
     s.azioni.forEach((a) => {
       if (a.tipo === 'compasso') elementi.push({ o: { tipo: 'cerchio', c: P[a.centro], r: dist(P[a.centro], P[a.per]) }, passo: i, ritardo: k++ * DURATA });
       if (a.tipo === 'riga') elementi.push({ o: { tipo: 'segmento', a: P[a.da], b: P[a.a] }, passo: i, evidenzia: a.evidenzia, ritardo: k++ * DURATA });
+      if (a.tipo === 'arco') elementi.push({ o: { tipo: 'arco', c: P[a.centro], r: dist(P[a.centro], P[a.da]), da: angolo(P[a.centro], P[a.da]), a: angolo(P[a.centro], P[a.a]) }, passo: i, evidenzia: a.evidenzia, ritardo: k++ * DURATA });
       if (a.tipo === 'punti') a.nomi.forEach((n) => nomiVisibili.add(n));
     });
   });
@@ -165,9 +187,9 @@ function Guarda({ c, lim, onFine }: { c: Costruzione; lim: boolean; onFine?: () 
         {nuovi.map((e, i) =>
           e.o.tipo === 'cerchio' ? (
             <CompassoAnimato key={`s${passo}-${i}`} c={e.o.c} r={e.o.r} ritardo={e.ritardo} />
-          ) : (
+          ) : e.o.tipo === 'segmento' ? (
             <MatitaAnimata key={`s${passo}-${i}`} a={e.o.a} b={e.o.b} ritardo={e.ritardo} />
-          ),
+          ) : null,
         )}
       </svg>
       </ZoomPan>
@@ -197,7 +219,7 @@ interface Tratto {
   punti: { x: number; y: number; p: number }[];
 }
 
-function ProvaTu({ c, onRiuscita }: { c: Costruzione; onRiuscita: () => void }) {
+function ProvaTu({ c, onRiuscita }: { c: Costruzione & { obiettivo: NonNullable<Costruzione['obiettivo']> }; onRiuscita: () => void }) {
   const [strumento, setStrumento] = useState<'compasso' | 'riga' | 'matita'>('compasso');
   const [oggetti, setOggetti] = useState<Oggetto[]>([]);
   const [tratti, setTratti] = useState<Tratto[]>([]);
@@ -374,6 +396,8 @@ export default function CostruzioneGeometrica({ attivita, onCompletata, lim }: P
   const [modo, setModo] = useState<'guarda' | 'prova'>('guarda');
   const [riuscite, setRiuscite] = useState<IdCostruzione[]>([]);
   const c = useMemo(() => COSTRUZIONI_DISPONIBILI[scelta](), [scelta]);
+  // le curve policentriche non hanno la modalità «prova tu»: si completano guardando tutti i passi
+  const prova = attivita.provaTu && !!c.obiettivo;
   return (
     <div className="costruzione">
       {attivita.costruzioni.length > 1 && (
@@ -386,7 +410,7 @@ export default function CostruzioneGeometrica({ attivita, onCompletata, lim }: P
         </div>
       )}
       <h3>{c.titolo}</h3>
-      {attivita.provaTu && (
+      {prova && (
         <div className="gruppo-scelte">
           <button type="button" className="scelta" aria-pressed={modo === 'guarda'} onClick={() => setModo('guarda')}>
             <Icona nome="occhio" dimensione={18} /> {K.guarda}
@@ -396,12 +420,12 @@ export default function CostruzioneGeometrica({ attivita, onCompletata, lim }: P
           </button>
         </div>
       )}
-      {modo === 'guarda' ? (
-        <Guarda key={scelta} c={c} lim={lim} onFine={attivita.provaTu ? undefined : onCompletata} />
+      {modo === 'guarda' || !c.obiettivo ? (
+        <Guarda key={scelta} c={c} lim={lim} onFine={prova ? undefined : onCompletata} />
       ) : (
         <ProvaTu
           key={scelta}
-          c={c}
+          c={{ ...c, obiettivo: c.obiettivo }}
           onRiuscita={() => {
             const r = [...new Set([...riuscite, scelta])];
             setRiuscite(r);
@@ -409,7 +433,7 @@ export default function CostruzioneGeometrica({ attivita, onCompletata, lim }: P
           }}
         />
       )}
-      {!attivita.provaTu && <p className="tenue piccolo">{T.attivita.limPassoPasso}</p>}
+      {!prova && <p className="tenue piccolo">{T.attivita.limPassoPasso}</p>}
     </div>
   );
 }

@@ -4,7 +4,18 @@ export interface P {
   x: number;
   y: number;
 }
-export type Oggetto = { tipo: 'cerchio'; c: P; r: number } | { tipo: 'segmento'; a: P; b: P };
+/** Arco: da e a sono angoli in radianti (0 = destra, verso antiorario sul foglio); l'arco va da "da" ad "a" in senso antiorario. */
+export type Oggetto = { tipo: 'cerchio'; c: P; r: number } | { tipo: 'segmento'; a: P; b: P } | { tipo: 'arco'; c: P; r: number; da: number; a: number };
+
+const GIRO = Math.PI * 2;
+const norm = (t: number) => ((t % GIRO) + GIRO) % GIRO;
+/** Angolo del punto p visto dal centro c (0 = destra, 90° = in alto: l'asse y del foglio va in giù). */
+export const angolo = (c: P, p: P) => Math.atan2(-(p.y - c.y), p.x - c.x);
+function sullArco(o: { c: P; da: number; a: number }, p: P) {
+  let t = norm(angolo(o.c, p) - o.da);
+  if (t > GIRO - 1e-4) t = 0;
+  return t <= norm(o.a - o.da) + 1e-4;
+}
 
 export const dist = (a: P, b: P) => Math.hypot(a.x - b.x, a.y - b.y);
 
@@ -38,6 +49,11 @@ function segmentoSegmento(a: P, b: P, c: P, d: P): P[] {
 }
 
 export function intersezioni(o1: Oggetto, o2: Oggetto): P[] {
+  // un arco si interseca come la sua circonferenza, tenendo solo i punti che stanno sull'arco
+  if (o1.tipo === 'arco' || o2.tipo === 'arco') {
+    const cerchio = (o: Oggetto): Oggetto => (o.tipo === 'arco' ? { tipo: 'cerchio', c: o.c, r: o.r } : o);
+    return intersezioni(cerchio(o1), cerchio(o2)).filter((p) => (o1.tipo !== 'arco' || sullArco(o1, p)) && (o2.tipo !== 'arco' || sullArco(o2, p)));
+  }
   if (o1.tipo === 'cerchio' && o2.tipo === 'cerchio') return cerchioCerchio(o1.c, o1.r, o2.c, o2.r);
   if (o1.tipo === 'segmento' && o2.tipo === 'cerchio') return segmentoCerchio(o1.a, o1.b, o2.c, o2.r);
   if (o1.tipo === 'cerchio' && o2.tipo === 'segmento') return segmentoCerchio(o2.a, o2.b, o1.c, o1.r);

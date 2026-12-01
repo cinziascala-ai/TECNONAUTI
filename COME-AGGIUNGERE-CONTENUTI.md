@@ -76,7 +76,7 @@ Consiglio: tenete `"visibileStudenti": false` finché la tappa non è pronta. Vo
 | `curiosita` | i box «Lo sapevi?» |
 | `ponti` | collegamenti con le altre materie |
 | `glossario` | le parole italiano–inglese |
-| `timbro` | il simbolo del timbro: `vetro`, `compasso`, `cubo`, `fulmine`, `ingranaggio`, `foglia`, `casa`, `stella`, `carta`, `legno`, `martello`, `poligono`, `spiga`, `barattolo`, `molecola`, `arco`, `assi`, `sole`, `onda`, `calamita`, `sviluppo`, `filo`, `vaso`, `simmetria`, `metro`, `pecora`, `rubinetto`, `sezione`, `pianta`, `petrolio`, `chip`, `motore`, `robot`, `prospettiva` |
+| `timbro` | il simbolo del timbro: `vetro`, `compasso`, `cubo`, `fulmine`, `ingranaggio`, `foglia`, `casa`, `stella`, `carta`, `legno`, `martello`, `poligono`, `spiga`, `barattolo`, `molecola`, `arco`, `assi`, `sole`, `onda`, `calamita`, `sviluppo`, `filo`, `vaso`, `simmetria`, `metro`, `pecora`, `rubinetto`, `sezione`, `pianta`, `petrolio`, `chip`, `motore`, `robot`, `prospettiva`, `ovale`, `ciclo`, `molla`, `bidone`, `acquedotto`, `citta`, `ponte`, `quota`, `leva`, `eolica`, `atomo`, `rete`, `stampante` |
 
 ### I punti da esplorare
 
@@ -189,7 +189,7 @@ Ogni attività è un componente riutilizzabile: **cambiando solo il testo nel fi
 | `memory` | `coppie` (`a`, `b`), da 2 a 12 | termine–definizione, strumento–uso |
 | `laboratorio-materiali` | `prove` (`galleggia`, `conduce`, `magnetico`) e `materiali` con `true`/`false` per ogni prova | confronto tra materiali |
 | `circuito-elettrico` | `componenti` (pila, lampadina, interruttore, prova), `materialiProva`, `sfide` | serie, parallelo, conduttori |
-| `costruzione-geometrica` | `costruzioni`: `asse-segmento`, `bisettrice-angolo`, `triangolo-equilatero`, `quadrato-lato`, `pentagono-regolare`, `esagono-regolare`, `ottagono-regolare`; `provaTu` | disegno geometrico |
+| `costruzione-geometrica` | `costruzioni`: `asse-segmento`, `bisettrice-angolo`, `triangolo-equilatero`, `quadrato-lato`, `pentagono-regolare`, `esagono-regolare`, `ottagono-regolare` e le curve policentriche `ovale-asse-maggiore`, `ovale-asse-minore`, `ovolo`, `spirale-due-centri` (queste solo passo passo, senza «prova tu»); `provaTu` | disegno geometrico |
 | `solido-3d` | `solidi`: `cubo`, `parallelepipedo`, `prisma-triangolare`, `prisma-esagonale`, `piramide-quadrata`, `cilindro`, `cono`, `casetta`; `ribaltamento` | proiezioni ortogonali |
 | `assonometria` | `solidi` (come sopra); `viste`: `isometrica`, `cavaliera`, `monometrica` (se manca, tutte e tre) | assonometrie passo passo con assi, parallelepipedo d'ingombro, spigoli in vista e nascosti |
 | `sviluppo-solido` | `solidi` (come sopra) | il solido si apre fino allo sviluppo piano e si richiude |

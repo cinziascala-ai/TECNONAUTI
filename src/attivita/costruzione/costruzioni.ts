@@ -6,6 +6,8 @@ import { dist, type P } from './geometria';
 export type Azione =
   | { tipo: 'compasso'; centro: string; per: string }
   | { tipo: 'riga'; da: string; a: string; evidenzia?: boolean }
+  /** arco di circonferenza di centro "centro", dal punto "da" al punto "a" in senso antiorario (il raggio è centro–da) */
+  | { tipo: 'arco'; centro: string; da: string; a: string; evidenzia?: boolean }
   | { tipo: 'punti'; nomi: string[] };
 
 export interface Costruzione {
@@ -16,7 +18,8 @@ export interface Costruzione {
   /** segmenti già disegnati all'inizio */
   segmentiDati: [string, string][];
   passi: { testo: string; azioni: Azione[] }[];
-  obiettivo: { testo: string; segmenti: [string, string][] };
+  /** obiettivo della modalità «prova tu» (solo per le costruzioni fatte di segmenti) */
+  obiettivo?: { testo: string; segmenti: [string, string][] };
 }
 
 const r3 = Math.sqrt(3);
@@ -210,7 +213,98 @@ function ottagono(): Costruzione {
   };
 }
 
+// ---------- Curve policentriche: archi di circonferenza raccordati ----------
+
+/** Punto a distanza l da a, sulla semiretta che va da a verso b (serve per prolungare le rette dei centri). */
+const oltre = (a: P, b: P, l: number): P => {
+  const d = dist(a, b);
+  return { x: a.x + ((b.x - a.x) / d) * l, y: a.y + ((b.y - a.y) / d) * l };
+};
+
+function ovaleAsseMaggiore(): Costruzione {
+  const A = { x: 120, y: 225 }, B = { x: 480, y: 225 };
+  const O1 = { x: 240, y: 225 }, O2 = { x: 360, y: 225 };
+  const h = Math.sqrt(120 * 120 - 60 * 60);
+  const O3 = { x: 300, y: 225 - h }, O4 = { x: 300, y: 225 + h };
+  // punti di raccordo: dove le rette dei centri tagliano le circonferenze piccole
+  const T1 = oltre(O4, O1, 240), T2 = oltre(O4, O2, 240), T3 = oltre(O3, O1, 240), T4 = oltre(O3, O2, 240);
+  return {
+    titolo: "Ovale dato l'asse maggiore AB",
+    punti: { A, B, O1, O2, O3, O4, T1, T2, T3, T4, R1: oltre(O4, O1, 270), R2: oltre(O4, O2, 270), R3: oltre(O3, O1, 270), R4: oltre(O3, O2, 270) },
+    dati: ['A', 'B', 'O1', 'O2'],
+    segmentiDati: [['A', 'B']],
+    passi: [
+      { testo: "L'asse maggiore AB è diviso in tre parti uguali dai punti O1 e O2 (puoi farlo con il righello). Punta il compasso in O1 con apertura O1A e traccia la circonferenza; fai lo stesso in O2 con apertura O2B. Le due circonferenze si incontrano in O3 e O4.", azioni: [{ tipo: 'compasso', centro: 'O1', per: 'A' }, { tipo: 'compasso', centro: 'O2', per: 'B' }, { tipo: 'punti', nomi: ['O3', 'O4'] }] },
+      { testo: "O1, O2, O3 e O4 sono i quattro centri dell'ovale. Con la riga traccia le rette che partono da O4 e passano per O1 e per O2, e quelle che partono da O3 e passano per O1 e per O2: tagliano le circonferenze nei punti di raccordo T1, T2, T3 e T4.", azioni: [{ tipo: 'riga', da: 'O4', a: 'R1' }, { tipo: 'riga', da: 'O4', a: 'R2' }, { tipo: 'riga', da: 'O3', a: 'R3' }, { tipo: 'riga', da: 'O3', a: 'R4' }, { tipo: 'punti', nomi: ['T1', 'T2', 'T3', 'T4'] }] },
+      { testo: "Punta il compasso in O4 con apertura O4T1 e traccia l'arco grande in alto, da T2 a T1. Punta in O3 con la stessa apertura e traccia l'arco grande in basso, da T3 a T4.", azioni: [{ tipo: 'arco', centro: 'O4', da: 'T2', a: 'T1', evidenzia: true }, { tipo: 'arco', centro: 'O3', da: 'T3', a: 'T4', evidenzia: true }] },
+      { testo: "Ripassa gli archi piccoli: con centro O1 da T1 a T3 e con centro O2 da T4 a T2. Nei punti di raccordo gli archi si toccano senza spigoli, perché i loro centri stanno sulla stessa retta: ecco l'ovale.", azioni: [{ tipo: 'arco', centro: 'O1', da: 'T1', a: 'T3', evidenzia: true }, { tipo: 'arco', centro: 'O2', da: 'T4', a: 'T2', evidenzia: true }] },
+    ],
+  };
+}
+
+function ovaleAsseMinore(): Costruzione {
+  const O = { x: 300, y: 225 }, r = 95;
+  const C = { x: 300, y: 225 - r }, D = { x: 300, y: 225 + r };
+  const E = { x: 300 - r, y: 225 }, F = { x: 300 + r, y: 225 };
+  const l = 2 * r;
+  const T1 = oltre(D, E, l), T2 = oltre(D, F, l), T3 = oltre(C, E, l), T4 = oltre(C, F, l);
+  return {
+    titolo: "Ovale dato l'asse minore CD",
+    punti: { O, C, D, E, F, T1, T2, T3, T4, H1: { x: 70, y: 225 }, H2: { x: 530, y: 225 }, R1: oltre(D, E, l + 30), R2: oltre(D, F, l + 30), R3: oltre(C, E, l + 30), R4: oltre(C, F, l + 30) },
+    dati: ['O', 'C', 'D'],
+    segmentiDati: [['C', 'D'], ['H1', 'H2']],
+    passi: [
+      { testo: "CD è l'asse minore e la retta orizzontale passa per il suo punto medio O. Punta il compasso in O con apertura OC e traccia la circonferenza: taglia la retta in E e in F.", azioni: [{ tipo: 'compasso', centro: 'O', per: 'C' }, { tipo: 'punti', nomi: ['E', 'F'] }] },
+      { testo: 'C, D, E e F sono i quattro centri. Traccia le rette che partono da D e passano per E e per F, e quelle che partono da C e passano per E e per F. Prolungale oltre la circonferenza.', azioni: [{ tipo: 'riga', da: 'D', a: 'R1' }, { tipo: 'riga', da: 'D', a: 'R2' }, { tipo: 'riga', da: 'C', a: 'R3' }, { tipo: 'riga', da: 'C', a: 'R4' }] },
+      { testo: "Punta in D con apertura DC e traccia l'arco grande in alto, da una retta all'altra: trovi T2 e T1. Punta in C con apertura CD e traccia l'arco grande in basso: trovi T3 e T4.", azioni: [{ tipo: 'arco', centro: 'D', da: 'T2', a: 'T1', evidenzia: true }, { tipo: 'arco', centro: 'C', da: 'T3', a: 'T4', evidenzia: true }, { tipo: 'punti', nomi: ['T1', 'T2', 'T3', 'T4'] }] },
+      { testo: "Chiudi l'ovale con gli archi piccoli: centro E da T1 a T3 e centro F da T4 a T2. L'asse minore CD è l'altezza dell'ovale.", azioni: [{ tipo: 'arco', centro: 'E', da: 'T1', a: 'T3', evidenzia: true }, { tipo: 'arco', centro: 'F', da: 'T4', a: 'T2', evidenzia: true }] },
+    ],
+  };
+}
+
+function ovolo(): Costruzione {
+  const O = { x: 300, y: 190 }, r = 110;
+  const A = { x: O.x - r, y: O.y }, B = { x: O.x + r, y: O.y };
+  const C = { x: O.x, y: O.y + r };
+  const l = 2 * r;
+  const E = oltre(A, C, l), F = oltre(B, C, l);
+  return {
+    titolo: "Ovolo dato l'asse AB",
+    punti: { O, A, B, C, E, F, V1: { x: 300, y: 40 }, V2: { x: 300, y: 430 }, R1: oltre(A, C, l + 30), R2: oltre(B, C, l + 30) },
+    dati: ['O', 'A', 'B'],
+    segmentiDati: [['A', 'B'], ['V1', 'V2']],
+    passi: [
+      { testo: "AB è l'asse orizzontale e la retta verticale è perpendicolare nel punto medio O. Punta il compasso in O con apertura OA e traccia la circonferenza: taglia la retta verticale in basso nel punto C.", azioni: [{ tipo: 'compasso', centro: 'O', per: 'A' }, { tipo: 'punti', nomi: ['C'] }] },
+      { testo: 'Traccia le rette che partono da A e da B e passano per C. Prolungale verso il basso.', azioni: [{ tipo: 'riga', da: 'A', a: 'R1' }, { tipo: 'riga', da: 'B', a: 'R2' }] },
+      { testo: "Punta in A con apertura AB e traccia l'arco da E (sulla retta AC) fino a B. Punta in B con apertura BA e traccia l'arco da A fino a F (sulla retta BC).", azioni: [{ tipo: 'arco', centro: 'A', da: 'E', a: 'B', evidenzia: true }, { tipo: 'arco', centro: 'B', da: 'A', a: 'F', evidenzia: true }, { tipo: 'punti', nomi: ['E', 'F'] }] },
+      { testo: "Punta in C con apertura CE e chiudi la punta con il piccolo arco da F a E. Infine ripassa la mezza circonferenza di centro O da B ad A: ecco l'ovolo, la forma dell'uovo.", azioni: [{ tipo: 'arco', centro: 'C', da: 'F', a: 'E', evidenzia: true }, { tipo: 'arco', centro: 'O', da: 'B', a: 'A', evidenzia: true }] },
+    ],
+  };
+}
+
+function spirale(): Costruzione {
+  const d = 36, y = 225;
+  const O1 = { x: 282, y }, O2 = { x: O1.x + d, y };
+  const P1 = { x: O1.x - d, y }, P2 = { x: O2.x + 2 * d, y }, P3 = { x: O1.x - 3 * d, y }, P4 = { x: O2.x + 4 * d, y }, P5 = { x: O1.x - 5 * d, y };
+  return {
+    titolo: 'Spirale a due centri',
+    punti: { O1, O2, P1, P2, P3, P4, P5, H1: { x: 60, y }, H2: { x: 540, y } },
+    dati: ['O1', 'O2'],
+    segmentiDati: [['H1', 'H2']],
+    passi: [
+      { testo: 'I due centri O1 e O2 stanno su una retta. Punta il compasso in O1 con apertura O1O2 e traccia la mezza circonferenza in alto, da O2 fino alla retta: trovi P1.', azioni: [{ tipo: 'arco', centro: 'O1', da: 'O2', a: 'P1', evidenzia: true }, { tipo: 'punti', nomi: ['P1'] }] },
+      { testo: 'Punta in O2 con apertura O2P1 e traccia la mezza circonferenza in basso, da P1 fino alla retta: trovi P2.', azioni: [{ tipo: 'arco', centro: 'O2', da: 'P1', a: 'P2', evidenzia: true }, { tipo: 'punti', nomi: ['P2'] }] },
+      { testo: 'Torna in O1 con apertura O1P2: mezza circonferenza in alto fino a P3. Poi in O2 con apertura O2P3: mezza circonferenza in basso fino a P4.', azioni: [{ tipo: 'arco', centro: 'O1', da: 'P2', a: 'P3', evidenzia: true }, { tipo: 'punti', nomi: ['P3'] }, { tipo: 'arco', centro: 'O2', da: 'P3', a: 'P4', evidenzia: true }, { tipo: 'punti', nomi: ['P4'] }] },
+      { testo: 'Ancora una volta in O1, con apertura O1P4, fino a P5. A ogni mezzo giro il raggio cresce della distanza O1O2: la spirale si allarga sempre allo stesso modo.', azioni: [{ tipo: 'arco', centro: 'O1', da: 'P4', a: 'P5', evidenzia: true }, { tipo: 'punti', nomi: ['P5'] }] },
+    ],
+  };
+}
+
 export const COSTRUZIONI_DISPONIBILI: Record<IdCostruzione, () => Costruzione> = {
+  'ovale-asse-maggiore': ovaleAsseMaggiore,
+  'ovale-asse-minore': ovaleAsseMinore,
+  ovolo,
+  'spirale-due-centri': spirale,
   'quadrato-lato': quadrato,
   'pentagono-regolare': pentagono,
   'ottagono-regolare': ottagono,

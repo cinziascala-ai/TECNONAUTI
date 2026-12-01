@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { risolvi, verificaSfida, type Componente } from '../src/attivita/circuito/risolvi';
 import { codiceControllo, correggi, cyrb53, type DatiRiepilogo } from '../src/quiz/valutazione';
-import { dist, puntiDisponibili, type Oggetto } from '../src/attivita/costruzione/geometria';
+import { angolo, dist, puntiDisponibili, type Oggetto } from '../src/attivita/costruzione/geometria';
 import { COSTRUZIONI_DISPONIBILI } from '../src/attivita/costruzione/costruzioni';
 import { SOLIDI_DISPONIBILI, lineeVista } from '../src/attivita/solido/solidi';
 import { schemaTappa } from '../src/contenuti/schemi';
@@ -81,6 +81,12 @@ describe('costruzioni geometriche', () => {
         for (const az of passo.azioni) {
           if (az.tipo === 'compasso') oggetti.push({ tipo: 'cerchio', c: c.punti[az.centro], r: dist(c.punti[az.centro], c.punti[az.per]) });
           if (az.tipo === 'riga') oggetti.push({ tipo: 'segmento', a: c.punti[az.da], b: c.punti[az.a] });
+          if (az.tipo === 'arco') {
+            const ce = c.punti[az.centro], r = dist(ce, c.punti[az.da]);
+            // l'arco deve arrivare proprio sul punto finale
+            expect(Math.abs(dist(ce, c.punti[az.a]) - r), `${id}: arco ${az.centro} ${az.da}-${az.a}`).toBeLessThan(0.5);
+            oggetti.push({ tipo: 'arco', c: ce, r, da: angolo(ce, c.punti[az.da]), a: angolo(ce, c.punti[az.a]) });
+          }
           if (az.tipo === 'punti') {
             const disponibili = puntiDisponibili(c.dati.map((n) => c.punti[n]), oggetti);
             for (const n of az.nomi) expect(disponibili.some((p) => dist(p, c.punti[n]) < 1), `${id}: punto ${n}`).toBe(true);
@@ -92,7 +98,7 @@ describe('costruzioni geometriche', () => {
   it('i poligoni regolari hanno tutti i lati uguali', () => {
     for (const id of ['quadrato-lato', 'pentagono-regolare', 'ottagono-regolare'] as const) {
       const c = COSTRUZIONI_DISPONIBILI[id]();
-      const lati = (id === 'quadrato-lato' ? [['A', 'B'], ...c.obiettivo.segmenti] : c.obiettivo.segmenti).map(([a, b]) => dist(c.punti[a], c.punti[b]));
+      const lati = (id === 'quadrato-lato' ? [['A', 'B'], ...c.obiettivo!.segmenti] : c.obiettivo!.segmenti).map(([a, b]) => dist(c.punti[a], c.punti[b]));
       for (const l of lati) expect(Math.abs(l - lati[0])).toBeLessThan(0.5);
     }
   });
@@ -137,5 +143,29 @@ describe('script Google Apps Script', () => {
     };
     const codice = codiceControllo(r, 'chiave-di-prova');
     expect(codiceGs(datiDaInviare(r, codice))).toBe(codice);
+  });
+});
+
+describe('curve policentriche', () => {
+  // nei punti di raccordo i due archi hanno la stessa tangente: il punto, il centro dell'uno e quello dell'altro sono allineati
+  const allineati = (p: { x: number; y: number }, a: { x: number; y: number }, b: { x: number; y: number }) =>
+    Math.abs((a.x - p.x) * (b.y - p.y) - (a.y - p.y) * (b.x - p.x)) / (dist(p, a) * dist(p, b));
+  it('ovali e ovolo: archi raccordati senza spigoli', () => {
+    for (const id of ['ovale-asse-maggiore', 'ovale-asse-minore', 'ovolo'] as const) {
+      const c = COSTRUZIONI_DISPONIBILI[id]();
+      const archi = c.passi.flatMap((p) => p.azioni).filter((a) => a.tipo === 'arco');
+      // la curva è chiusa: ogni arco finisce dove ne comincia un altro
+      for (const a of archi) {
+        const dopo = archi.find((b) => b.da === a.a);
+        expect(dopo, `${id}: dopo ${a.a}`).toBeDefined();
+        if (dopo && dopo.centro !== a.centro) expect(allineati(c.punti[a.a], c.punti[a.centro], c.punti[dopo.centro])).toBeLessThan(1e-6);
+      }
+    }
+  });
+  it('spirale: ogni mezzo giro il raggio cresce di O1O2', () => {
+    const c = COSTRUZIONI_DISPONIBILI['spirale-due-centri']();
+    const raggi = c.passi.flatMap((p) => p.azioni).filter((a) => a.tipo === 'arco').map((a) => dist(c.punti[a.centro], c.punti[a.da]));
+    const d = dist(c.punti.O1, c.punti.O2);
+    raggi.forEach((r, i) => expect(r).toBeCloseTo(d * (i + 1)));
   });
 });
