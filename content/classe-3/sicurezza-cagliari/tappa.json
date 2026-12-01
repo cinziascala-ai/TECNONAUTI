@@ -1,0 +1,83 @@
+// Tappa: Sicurezza in rete e cittadinanza digitale – un'aula di scuola media a Cagliari, oggi (classe terza, teoria)
+{
+  "id": "sicurezza-cagliari",
+  "titolo": "Sicurezza in rete",
+  "sottotitolo": "Cittadinanza digitale",
+  "descrizione": "In un'aula di oggi scopri come proteggere i tuoi dati personali, come si inventa una password robusta, come si riconoscono le truffe online e i programmi dannosi, e come usare la rete con rispetto, contro il cyberbullismo e le notizie false.",
+  "classe": 3,
+  "area": "teoria",
+  "ordine": 300,
+  "luogo": { "nome": "Una scuola media", "citta": "Cagliari", "paese": "Italia", "lat": 39.2238, "lon": 9.1217 },
+  "epoca": { "etichetta": "Oggi", "anno": 2025 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Elisa",
+    "ruolo": "Esperta di sicurezza informatica",
+    "immagine": "guida-elisa.png",
+    "storico": false,
+    "aspetto": { "pelle": "#e2b28a", "capelliForma": "lunghi", "capelliColore": "#1c1410", "occhiali": "rettangolari" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Cagliari, oggi. In un'aula con la lavagna interattiva, una classe di terza media aspetta un'ospite speciale. Sullo schermo compare un messaggio: «Hai vinto un telefono nuovo! Clicca qui entro 5 minuti»." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Elisa e il mio lavoro è difendere i computer delle aziende dagli attacchi informatici. Quel messaggio sullo schermo l'ho messo io: chi di voi avrebbe cliccato?" },
+      { "chi": "avatar", "testo": "Beh... un telefono nuovo fa gola a tutti!" },
+      { "chi": "guida", "testo": "Ed è proprio su questo che contano i truffatori! In rete bisogna avere due difese: una password che nessuno possa indovinare e un occhio allenato a riconoscere le trappole. Alleniamoli insieme." },
+      { "chi": "narratore", "testo": "Esplora l'aula: tocca i punti luminosi per scoprire i segreti della sicurezza in rete." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 20, "y": 62, "etichetta": "Lo zaino con il telefono", "sezione": "i-nostri-dati" },
+    { "x": 42, "y": 46, "etichetta": "Il lucchetto sullo schermo", "sezione": "le-password" },
+    { "x": 62, "y": 34, "etichetta": "Il messaggio sulla lavagna", "sezione": "le-truffe-online" },
+    { "x": 84, "y": 64, "etichetta": "Il cartellone della classe", "sezione": "rispetto-e-informazione" }
+  ],
+  "attivita": [
+    {
+      "tipo": "sicurezza-rete",
+      "ruolo": "esperimento",
+      "titolo": "Difenditi in rete",
+      "consegna": "Prima inventa una password robusta e guarda quanto tempo servirebbe a un computer per indovinarla: non usare una tua password vera! Poi leggi sei messaggi e decidi quali sono truffe e quali sono affidabili."
+    },
+    {
+      "tipo": "indovina",
+      "ruolo": "gioco",
+      "titolo": "Indovina la parola della rete",
+      "consegna": "Leggi la definizione e indovina la parola, una lettera alla volta.",
+      "parole": [
+        { "parola": "phishing", "definizione": "Truffa con messaggi finti per rubare dati" },
+        { "parola": "password", "definizione": "La chiave segreta di un account" },
+        { "parola": "backup", "definizione": "La copia di sicurezza dei file" },
+        { "parola": "aggiornamento", "definizione": "Chiude le falle di sicurezza delle app" },
+        { "parola": "malware", "definizione": "Programma dannoso" },
+        { "parola": "cyberbullismo", "definizione": "Prendere di mira qualcuno in rete" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Tra le password più usate al mondo ci sono ancora **123456** e **password**: un computer le indovina in meno di un secondo.",
+    "La parola **phishing** viene dall'inglese *fishing*, «pescare»: i truffatori lanciano un'esca e aspettano che qualcuno abbocchi.",
+    "Il primo programma capace di copiarsi da un computer all'altro attraverso una rete fu creato nel **1971** come esperimento: mostrava solo un messaggio scherzoso."
+  ],
+  "ponti": [
+    { "materia": "matematica", "testo": "Con 26 lettere minuscole le password di 4 lettere sono 26⁴ ≈ 457 000; quelle di 12 lettere sono 26¹² ≈ **95 000 miliardi**. Ogni carattere in più moltiplica le combinazioni." },
+    { "materia": "educazione-civica", "testo": "In Italia la **legge 71 del 2017** protegge i ragazzi dal cyberbullismo: chi ha più di 14 anni può chiedere direttamente di cancellare i contenuti offensivi che lo riguardano." },
+    { "materia": "storia", "testo": "Durante la Seconda guerra mondiale i matematici di **Bletchley Park**, tra cui Alan Turing, riuscirono a decifrare i messaggi segreti della macchina Enigma." },
+    { "materia": "italiano", "testo": "Molte parole della rete vengono dall'inglese: **link**, **chat**, **post**, **spam**. Spesso esiste anche la parola italiana: collegamento, conversazione, messaggio, posta indesiderata." },
+    { "materia": "inglese", "testo": "In inglese la sicurezza informatica è la **cybersecurity**, la verifica in due passaggi la **two-factor authentication** e le notizie false le **fake news**." }
+  ],
+  "glossario": [
+    { "it": "sicurezza informatica", "en": "cybersecurity" },
+    { "it": "dati personali", "en": "personal data" },
+    { "it": "parola d'ordine", "en": "password" },
+    { "it": "verifica in due passaggi", "en": "two-factor authentication" },
+    { "it": "truffa", "en": "scam" },
+    { "it": "programma dannoso", "en": "malware" },
+    { "it": "aggiornamento", "en": "update" },
+    { "it": "copia di sicurezza", "en": "backup" },
+    { "it": "notizia falsa", "en": "fake news" },
+    { "it": "impronta digitale", "en": "digital footprint" }
+  ],
+  "timbro": { "simbolo": "lucchetto" }
+}

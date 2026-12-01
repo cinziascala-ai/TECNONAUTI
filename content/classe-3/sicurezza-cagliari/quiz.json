@@ -1,0 +1,71 @@
+// Prova finale: Sicurezza in rete
+{
+  "titolo": "Prova finale: sicurezza in rete",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di queste password è la più robusta?",
+      "opzioni": ["123456", "marco2011", "Gatto!Viola7Blu", "password"],
+      "corretta": 2
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Conviene usare la stessa password per tutti i siti, così è più facile ricordarla.",
+      "corretta": false,
+      "spiegazione": "Se un sito viene violato, chi ruba la password può entrare anche in tutti gli altri account."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cos'è il phishing?",
+      "opzioni": ["Un gioco online sulla pesca", "Una truffa con messaggi finti per rubare dati e password", "Un tipo di antivirus", "Un modo per velocizzare internet"],
+      "corretta": 1
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni parola al suo significato.",
+      "coppie": [
+        { "sinistra": "Malware", "destra": "Programma dannoso" },
+        { "sinistra": "Backup", "destra": "Copia di sicurezza dei file" },
+        { "sinistra": "Ransomware", "destra": "Blocca i file e chiede un riscatto" },
+        { "sinistra": "Fake news", "destra": "Notizia falsa costruita per sembrare vera" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Ti arriva un SMS: «Il tuo conto è bloccato, clicca qui e inserisci il PIN entro un'ora». Che cosa fai?",
+      "opzioni": ["Clicco subito", "Rispondo con il PIN", "Non clicco, non rispondo e ne parlo con un adulto", "Lo inoltro a tutti i contatti"],
+      "corretta": 2
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "La verifica in [[due]] passaggi chiede anche un codice che arriva sul telefono; gli [[aggiornamenti]] del sistema chiudono le falle di sicurezza.",
+      "banca": true,
+      "distrattori": ["dieci", "sfondi"]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Prima di pubblicare la foto di un amico bisogna chiedergli il permesso.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa conviene fare prima di condividere una notizia sorprendente?",
+      "opzioni": ["Condividerla subito, prima degli altri", "Controllare la fonte, la data e cercarla su altri siti affidabili", "Aggiungere qualche dettaglio", "Niente: se è online è vera"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Chi ride o condivide un messaggio che prende in giro un compagno partecipa al cyberbullismo.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Da dove conviene scaricare le app?",
+      "opzioni": ["Da qualsiasi sito che le offre gratis", "Dagli store ufficiali", "Da un link ricevuto da uno sconosciuto", "Da un allegato email inatteso"],
+      "corretta": 1
+    }
+  ]
+}
