@@ -1,0 +1,84 @@
+// Tappa: Ombre e chiaroscuro – una scuola serale di disegno per artigiani, Bergamo, 1890 (classe seconda, disegno)
+{
+  "id": "ombre-bergamo",
+  "titolo": "Ombre e chiaroscuro",
+  "sottotitolo": "Disegnare la luce",
+  "descrizione": "In una scuola serale di disegno dell'Ottocento scopri la differenza tra ombra propria e ombra portata, perché le ombre del sole e quelle di una lampada sono diverse, come si costruisce un'ombra con il raggio di luce e come si sfuma il chiaroscuro.",
+  "classe": 2,
+  "area": "disegno",
+  "ordine": 225,
+  "luogo": { "nome": "Scuola serale di disegno", "citta": "Bergamo", "paese": "Italia", "lat": 45.7037, "lon": 9.6626 },
+  "epoca": { "etichetta": "1890", "anno": 1890 },
+  "outfit": "ottocento",
+  "guida": {
+    "nome": "Maestro Fiorenzo",
+    "ruolo": "Insegnante di disegno",
+    "immagine": "guida-fiorenzo.png",
+    "storico": false,
+    "aspetto": { "pelle": "#e6bf9c", "capelliForma": "corti", "capelliColore": "#9a8c7c", "barba": true, "occhiali": "tondi" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Bergamo, 1890. È sera. In un'aula con lunghi banchi di legno, falegnami, fabbri e scalpellini, dopo il lavoro, disegnano un cubo di gesso illuminato da una lampada a petrolio. Sulle pareti sono appese tavole con ombre geometriche." },
+      { "chi": "guida", "testo": "Buonasera, {nome}! Sono il maestro Fiorenzo. I miei allievi lavorano di giorno e studiano disegno la sera, per leggere e fare i progetti. E oggi studiamo le ombre." },
+      { "chi": "avatar", "testo": "Le ombre? Basta guardarle e copiarle!" },
+      { "chi": "guida", "testo": "Ah, l'occhio inganna! Le ombre seguono la geometria: basta un raggio di luce tracciato con la riga per sapere dove cadono. Prova a trovarle, prima con il sole e poi con la lampada." },
+      { "chi": "narratore", "testo": "Esplora l'aula: tocca i punti luminosi per scoprire i segreti delle ombre." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 24, "y": 46, "etichetta": "La finestra sul tramonto", "sezione": "luce-e-ombra" },
+    { "x": 46, "y": 58, "etichetta": "La lampada a petrolio", "sezione": "due-tipi-di-luce" },
+    { "x": 66, "y": 40, "etichetta": "Le tavole sulla parete", "sezione": "costruire-un-ombra" },
+    { "x": 84, "y": 66, "etichetta": "Il cubo di gesso", "sezione": "il-chiaroscuro" }
+  ],
+  "attivita": [
+    {
+      "tipo": "ombre",
+      "ruolo": "esperimento",
+      "titolo": "Dove cade l'ombra?",
+      "consegna": "Guarda la sorgente di luce e l'oggetto e tocca il terreno nel punto in cui finisce l'ombra portata. Usa il righello sul terreno: ogni quadretto vale un'unità. Ci sono cinque prove, con il sole e con la lampada."
+    },
+    {
+      "tipo": "collega",
+      "ruolo": "gioco",
+      "titolo": "Le parole dell'ombra",
+      "consegna": "Collega ogni parola al suo significato.",
+      "coppie": [
+        { "sinistra": "Ombra propria", "destra": "la parte dell'oggetto che non riceve luce" },
+        { "sinistra": "Ombra portata", "destra": "l'ombra che l'oggetto proietta sul terreno" },
+        { "sinistra": "Raggi paralleli", "destra": "arrivano dal sole, lontanissimo" },
+        { "sinistra": "Raggi divergenti", "destra": "partono da una lampada vicina e si allargano" },
+        { "sinistra": "Chiaroscuro", "destra": "il passaggio graduale dal chiaro allo scuro" },
+        { "sinistra": "Tratteggio", "destra": "linee parallele più o meno fitte per fare le ombre" },
+        { "sinistra": "Gnomone", "destra": "l'asta della meridiana che fa ombra" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Nell'Ottocento in molte città italiane nacquero **scuole serali e domenicali di disegno** per gli artigiani: chi sapeva disegnare poteva leggere i progetti e diventare capo bottega.",
+    "Lo scienziato greco **Eratostene**, più di 2000 anni fa, misurò la circonferenza della Terra confrontando le ombre del sole in due città lontane.",
+    "Nei film d'animazione al computer, per calcolare le ombre e i riflessi di una sola immagine si possono tracciare **milioni di raggi di luce**."
+  ],
+  "ponti": [
+    { "materia": "matematica", "testo": "Il palo, la sua ombra e il raggio di luce formano un **triangolo rettangolo**. Con il sole, pali di altezza doppia fanno ombre di lunghezza doppia: i triangoli sono **simili**." },
+    { "materia": "scienze", "testo": "La luce si propaga in **linea retta**: per questo un corpo opaco blocca i raggi e dietro di sé forma un'ombra." },
+    { "materia": "arte", "testo": "**Caravaggio** era famoso per i contrasti forti tra luce e ombra: le sue figure escono dal buio come illuminate da un faro." },
+    { "materia": "geografia", "testo": "Durante l'anno il sole a mezzogiorno è più alto d'estate e più basso d'inverno: per questo **d'inverno le ombre sono più lunghe**." },
+    { "materia": "inglese", "testo": "In inglese l'ombra portata è la **cast shadow**, l'ombra propria la **form shadow** e il chiaroscuro lo **shading**." }
+  ],
+  "glossario": [
+    { "it": "ombra", "en": "shadow" },
+    { "it": "ombra portata", "en": "cast shadow" },
+    { "it": "ombra propria", "en": "form shadow" },
+    { "it": "sorgente di luce", "en": "light source" },
+    { "it": "raggio di luce", "en": "light ray" },
+    { "it": "chiaroscuro", "en": "shading" },
+    { "it": "tratteggio", "en": "hatching" },
+    { "it": "opaco", "en": "opaque" },
+    { "it": "riflesso", "en": "highlight" },
+    { "it": "meridiana", "en": "sundial" }
+  ],
+  "timbro": { "simbolo": "ombra" }
+}

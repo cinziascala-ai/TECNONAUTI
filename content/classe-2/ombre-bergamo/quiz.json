@@ -1,0 +1,66 @@
+// Prova finale: Ombre e chiaroscuro
+{
+  "titolo": "Prova finale: ombre e chiaroscuro",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cos'è l'ombra portata?",
+      "opzioni": ["La parte dell'oggetto che non riceve luce", "L'ombra che l'oggetto proietta sul terreno o su un altro oggetto", "Il riflesso bianco sui punti lucidi", "Un tipo di matita"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "I raggi del sole arrivano praticamente paralleli.",
+      "corretta": true
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Con una lampada vicina, i raggi di luce sono paralleli.",
+      "corretta": false,
+      "spiegazione": "I raggi di una lampada partono da un punto e si allargano: sono divergenti."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Con il sole a 45° sull'orizzonte, quanto è lunga l'ombra di un palo alto 3 m?",
+      "opzioni": ["1,5 m", "3 m", "6 m", "Non ha ombra"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quando sono più lunghe le ombre?",
+      "opzioni": ["A mezzogiorno d'estate", "Quando il sole è basso, al mattino presto o al tramonto", "Quando piove", "Non cambiano mai"],
+      "corretta": 1
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine i passi per costruire l'ombra di un palo.",
+      "elementi": ["Si individua la cima del palo", "Si traccia il raggio di luce che passa per la cima", "Si trova dove il raggio incontra il terreno", "Si unisce il piede del palo con quel punto"]
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Il passaggio graduale dal chiaro allo scuro si chiama [[chiaroscuro]]; per scurire di più si usano le matite [[morbide]], con la sigla B.",
+      "banca": true,
+      "distrattori": ["prospettiva", "dure"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Come si chiama l'asta che fa ombra in una meridiana?",
+      "opzioni": ["Gnomone", "Compasso", "Squadra", "Pennello"],
+      "corretta": 0
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Con il sole, due pali alti uguali fanno ombre lunghe uguali e nella stessa direzione.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché gli architetti studiano le ombre degli edifici?",
+      "opzioni": ["Per capire quanto sole arriva nelle case e nelle strade", "Per scegliere il colore delle tende", "Per decidere il prezzo degli appartamenti", "Non le studiano mai"],
+      "corretta": 0
+    }
+  ]
+}
