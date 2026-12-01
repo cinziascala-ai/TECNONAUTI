@@ -396,10 +396,50 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 - [ ] Le regole della quotatura (UNI EN ISO 129-1) in forma semplificata: distanza della linea di misura dal contorno (8-10 mm), cifre leggibili dal basso o da destra, quota ausiliaria tra parentesi. Confrontate con il libro di testo.
 - [ ] Nella caccia all'errore ogni tavola ha tre errori; le quote giuste hanno una nota che spiega perché lo sono.
 
+## Terze nuove tappe della classe terza
+
+- [ ] **Costumi**: «grecia-antica» per Archimede; «ottocento» per Giuseppe (1906) e per Fermi (1934: manca un costume degli anni Trenta, è il più vicino); «contemporaneo-laboratorio» per Giulia (1986) e Nico (oggi).
+- [ ] **Guide**: Giuseppe, Giulia e Nico sono inventati. Archimede e Fermi sono storici, con dialoghi inventati.
+- [ ] **Attività**: nelle tappe su rinnovabili, nucleare e Internet ci sono due giochi (smista e memory) e nessun esperimento.
+
+### Le macchine semplici – Archimede
+
+- [ ] Archimede (circa 287-212 a.C.); la frase «Datemi un punto d'appoggio e solleverò il mondo» (attribuita); il varo della nave del re Gerone con le carrucole (racconto di Plutarco); la vite di Archimede; la morte nel 212 a.C.
+- [ ] Nomi dei generi di leva (interfissa, interresistente, interpotente) e classificazione degli esempi: alcuni libri classificano diversamente oggetti come il remo o la pinzatrice (per questo non sono nel gioco).
+- [ ] Leve del corpo umano (testa, piede in punta, avambraccio).
+- [ ] **Banco di Archimede**: i pesi sono in kg e le distanze in «tacche»; la potenza è considerata una forza espressa in kg (kg-peso), come in molti libri di scuola media.
+
+### Le energie rinnovabili – Trezzo sull'Adda
+
+- [ ] Centrale Taccani costruita nel **1906** per Cristoforo Benigno Crespi; nome dell'ingegnere Adolfo Taccani; architetto Gaetano Moretti; ancora in funzione e visitabile; Crespi d'Adda patrimonio UNESCO (1995).
+- [ ] «Carbone bianco» come nome dell'energia idroelettrica; prevalenza dell'idroelettrico in Italia fino agli anni Sessanta.
+- [ ] «Il Sole invia in un'ora più energia di quella che l'umanità usa in un anno» (affermazione divulgativa diffusa).
+- [ ] Accordo di Parigi (2015).
+
+### L'energia nucleare – via Panisperna
+
+- [ ] Scoperta dei neutroni lenti nell'**ottobre 1934**; prova nella fontana dei pesci rossi del giardino dell'istituto; componenti del gruppo (Amaldi, Rasetti, Segrè, Pontecorvo, D'Agostino, Majorana).
+- [ ] Nobel a Fermi nel **1938** e trasferimento negli Stati Uniti; Chicago Pile-1 il **2 dicembre 1942**.
+- [ ] «Un chilogrammo di uranio equivale a circa due milioni di chilogrammi di carbone»: ordine di grandezza divulgativo, varia molto con il tipo di reattore.
+- [ ] Referendum italiani del 1987 e del 2011; incidenti di Černobyl' (1986) e Fukushima (2011); ITER in Francia.
+
+### Internet e le reti – Pisa
+
+- [ ] Prima connessione italiana a Internet il **30 aprile 1986** dal CNUCE del CNR di Pisa, via satellite verso una stazione negli Stati Uniti (Roaring Creek, Pennsylvania); il registro dei domini .it nato a Pisa poco dopo (1987).
+- [ ] Primo messaggio ARPANET «LO» del 29 ottobre 1969; il Web di Tim Berners-Lee al CERN (1989-1991) e il primo sito ancora consultabile.
+- [ ] Età di **14 anni** per il consenso ai servizi online in Italia (Codice della privacy, art. 2-quinquies).
+
+### CAD e stampa 3D – Massa Lombarda
+
+- [ ] Sketchpad di Ivan Sutherland (1963).
+- [ ] Le case stampate in terra cruda a Massa Lombarda: **Gaia** (2018) e **TECLA** (2021); l'ispirazione alla vespa vasaio. Nel testo l'azienda non è nominata.
+- [ ] Prima stampa 3D nello spazio sulla Stazione spaziale internazionale (2014); temperatura dell'ugello (circa 200 °C per il PLA) e spessore degli strati (0,1-0,3 mm).
+- [ ] **Stampante 3D a cubetti**: il tempo di stampa stimato è indicativo (circa 45 secondi per cubetto); i supporti sono calcolati solo in verticale, sotto i cubetti che non hanno niente sotto.
+
 ## Mappa
 
 - [ ] I contorni dei continenti della mappa disegnata dall'app sono **semplificati a mano**: sono adatti a localizzare le tappe, non a studiare la geografia. Sostituiteli con la vostra `mappa-mondo.png` quando sarà pronta.
-- [ ] Coordinate delle tappe: Murano 45,46 N 12,35 E; Alessandria 31,20 N 29,92 E; Parigi 48,86 N 2,35 E; Como 45,81 N 9,09 E; Fabriano 43,34 N 12,90 E; Arsenale di Venezia 45,44 N 12,35 E; Populonia 42,99 N 10,49 E; Alhambra 37,18 N 3,59 O; Chiaravalle 45,42 N 9,24 E; Massy 48,73 N 2,27 E; Politecnico di Milano 45,48 N 9,23 E; Pantheon 41,90 N 12,48 E; Pisa 43,72 N 10,40 E; Larderello 43,24 N 10,88 E; Villa Griffone 44,43 N 11,25 E; Cambridge 52,20 N 0,11 E; Norimberga 49,45 N 11,08 E; Como 45,81 N 9,09 E; Faenza 44,29 N 11,88 E; Ravenna (San Vitale) 44,42 N 12,20 E; Osservatorio di Parigi 48,84 N 2,34 E; Foggia 41,46 N 15,54 E; Pompei 40,75 N 14,49 E; Perga 36,96 N 30,85 E; Villa La Rotonda 45,53 N 11,56 E; Cortemaggiore 45,00 N 9,93 E; Ivrea 45,47 N 7,88 E; Firenze 43,77 N 11,26 E; Genova 44,41 N 8,95 E; Battistero di Firenze 43,77 N 11,25 E.
+- [ ] Coordinate delle tappe: Murano 45,46 N 12,35 E; Alessandria 31,20 N 29,92 E; Parigi 48,86 N 2,35 E; Como 45,81 N 9,09 E; Fabriano 43,34 N 12,90 E; Arsenale di Venezia 45,44 N 12,35 E; Populonia 42,99 N 10,49 E; Alhambra 37,18 N 3,59 O; Chiaravalle 45,42 N 9,24 E; Massy 48,73 N 2,27 E; Politecnico di Milano 45,48 N 9,23 E; Pantheon 41,90 N 12,48 E; Pisa 43,72 N 10,40 E; Larderello 43,24 N 10,88 E; Villa Griffone 44,43 N 11,25 E; Cambridge 52,20 N 0,11 E; Norimberga 49,45 N 11,08 E; Como 45,81 N 9,09 E; Faenza 44,29 N 11,88 E; Ravenna (San Vitale) 44,42 N 12,20 E; Osservatorio di Parigi 48,84 N 2,34 E; Foggia 41,46 N 15,54 E; Pompei 40,75 N 14,49 E; Perga 36,96 N 30,85 E; Villa La Rotonda 45,53 N 11,56 E; Cortemaggiore 45,00 N 9,93 E; Ivrea 45,47 N 7,88 E; Firenze 43,77 N 11,26 E; Genova 44,41 N 8,95 E; Battistero di Firenze 43,77 N 11,25 E; Campidoglio 41,89 N 12,48 E; Corte Vecchia di Milano 45,46 N 9,19 E; Prato 43,88 N 11,10 E; Capannori 43,84 N 10,57 E; Acquedotto Claudio 41,86 N 12,56 E; Pienza 43,08 N 11,68 E; Rialto 45,44 N 12,34 E; Siracusa 37,06 N 15,29 E; Trezzo sull'Adda 45,61 N 9,52 E; via Panisperna 41,90 N 12,49 E; CNR di Pisa 43,72 N 10,42 E; Massa Lombarda 44,45 N 11,82 E.
 
 ## Fase 2 – grafica
 
