@@ -1,0 +1,81 @@
+// Prova finale: Internet e le reti
+{
+  "titolo": "Prova finale: Internet e le reti",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che differenza c'è tra Internet e il Web?",
+      "opzioni": [
+        "Sono la stessa cosa",
+        "Internet è la rete che collega le reti; il Web è uno dei servizi che la usano",
+        "Il Web è più antico di Internet",
+        "Internet serve solo per la posta elettronica"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine il viaggio di un messaggio in Internet.",
+      "elementi": [
+        "Il messaggio viene diviso in pacchetti",
+        "Ogni pacchetto riceve l'indirizzo IP del destinatario",
+        "I router fanno passare i pacchetti di rete in rete",
+        "All'arrivo i pacchetti vengono rimessi in ordine"
+      ]
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni parola al suo significato.",
+      "coppie": [
+        { "sinistra": "Router", "destra": "Smista i dati tra reti diverse" },
+        { "sinistra": "DNS", "destra": "Traduce i nomi dei siti in indirizzi IP" },
+        { "sinistra": "Browser", "destra": "Programma per navigare nel Web" },
+        { "sinistra": "LAN", "destra": "Rete locale di una casa o di una scuola" }
+      ]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Se un messaggio ti chiede la password per «verificare l'account», è giusto rispondere.",
+      "corretta": false,
+      "spiegazione": "È phishing: nessun servizio serio chiede la password per messaggio o per email."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa indica il lucchetto (HTTPS) vicino all'indirizzo di un sito?",
+      "opzioni": ["Che il sito è gratuito", "Che la comunicazione con il sito è protetta", "Che il sito è italiano", "Che il sito è vietato ai minori"],
+      "corretta": 1
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Il World Wide Web fu inventato da Tim [[Berners-Lee]] al CERN di [[Ginevra]].",
+      "banca": true,
+      "distrattori": ["Gates", "Roma"]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Offendere un compagno in una chat di gruppo è cyberbullismo.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale password è più sicura?",
+      "opzioni": ["123456", "Il tuo nome", "Una frase lunga con parole, numeri e simboli, diversa per ogni sito", "password"],
+      "corretta": 2
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quando si è collegata per la prima volta a Internet l'Italia?",
+      "opzioni": ["Nel 1969, da Roma", "Il 30 aprile 1986, da Pisa", "Nel 1991, da Ginevra", "Nel 2000, da Milano"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "In un cavo in fibra ottica, come viaggiano i dati?",
+      "opzioni": ["Come corrente elettrica", "Come impulsi di luce", "Come onde sonore", "Come bolle d'aria"],
+      "corretta": 1
+    }
+  ]
+}

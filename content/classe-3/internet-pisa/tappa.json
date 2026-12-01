@@ -1,0 +1,103 @@
+// Tappa: Internet e le reti – la prima connessione italiana a Internet, Pisa, 30 aprile 1986 (classe terza, teoria)
+{
+  "id": "internet-pisa",
+  "titolo": "Internet e le reti",
+  "sottotitolo": "Come viaggiano le informazioni, e come navigare sicuri",
+  "descrizione": "A Pisa, il giorno in cui l'Italia si collega per la prima volta a Internet, scopri come funzionano le reti di computer, Internet e il Web, e come proteggerti e comportarti bene in rete.",
+  "classe": 3,
+  "area": "teoria",
+  "ordine": 160,
+  "luogo": { "nome": "Centro di calcolo del CNR", "citta": "Pisa", "paese": "Italia", "lat": 43.7184, "lon": 10.4234 },
+  "epoca": { "etichetta": "30 aprile 1986", "anno": 1986 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Giulia",
+    "ruolo": "Ricercatrice informatica",
+    "immagine": "guida-giulia.png",
+    "storico": false,
+    "aspetto": { "pelle": "#efc6a4", "capelliForma": "lunghi", "capelliColore": "#6b4a2e", "occhiali": "tondi" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Pisa, 30 aprile 1986. In una sala piena di armadi di computer e terminali dallo schermo verde, un gruppo di ricercatori aspetta con il fiato sospeso davanti a un monitor." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Giulia e lavoro in questo centro di calcolo. Il nostro computer sta mandando un segnale via satellite negli Stati Uniti. Se risponde, l'Italia sarà collegata a Internet, la rete delle reti!" },
+      { "chi": "avatar", "testo": "E se risponde, che cosa potremo fare?" },
+      { "chi": "guida", "testo": "Scambiare messaggi e dati con università di tutto il mondo in pochi secondi! Oggi siamo in pochi, un giorno ci saranno miliardi di persone. Vieni, ti spiego come viaggiano le informazioni, e come si usa la rete con la testa." },
+      { "chi": "narratore", "testo": "Esplora il centro di calcolo: tocca i punti luminosi per scoprire i segreti di Internet." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 50, "y": 44, "etichetta": "Il terminale con lo schermo verde", "sezione": "la-prima-connessione-italiana" },
+    { "x": 24, "y": 56, "etichetta": "Gli armadi dei computer", "sezione": "che-cos-e-una-rete-di-computer" },
+    { "x": 78, "y": 30, "etichetta": "L'antenna per il satellite", "sezione": "internet-la-rete-delle-reti" },
+    { "x": 72, "y": 64, "etichetta": "Il cartello con il lucchetto", "sezione": "sicurezza-in-rete" }
+  ],
+  "attivita": [
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Sicuro o rischioso?",
+      "consegna": "Ogni comportamento online è sicuro e rispettoso, oppure rischioso? Mettilo nel contenitore giusto.",
+      "categorie": [
+        { "id": "sicuro", "nome": "Sicuro", "colore": "verde", "descrizione": "protegge te e gli altri" },
+        { "id": "rischioso", "nome": "Rischioso", "colore": "rosso", "descrizione": "può farti male o fare male ad altri" }
+      ],
+      "oggetti": [
+        { "nome": "Usare una password lunga, diversa per ogni sito", "icona": "🔐", "categoria": "sicuro" },
+        { "nome": "Attivare la verifica in due passaggi", "icona": "📲", "categoria": "sicuro" },
+        { "nome": "Controllare che l'indirizzo del sito inizi con https", "icona": "🔒", "categoria": "sicuro" },
+        { "nome": "Chiedere il permesso prima di pubblicare la foto di un amico", "icona": "📸", "categoria": "sicuro" },
+        { "nome": "Verificare una notizia su più fonti prima di condividerla", "icona": "📰", "categoria": "sicuro" },
+        { "nome": "Aggiornare il sistema e le app", "icona": "🔄", "categoria": "sicuro" },
+        { "nome": "Cliccare il link di un messaggio che dice «hai vinto un premio»", "icona": "🎁", "categoria": "rischioso", "spiegazione": "È il classico phishing: un trucco per rubare dati e password." },
+        { "nome": "Dire la password al compagno di banco", "icona": "🗣️", "categoria": "rischioso" },
+        { "nome": "Accettare l'amicizia di sconosciuti", "icona": "👤", "categoria": "rischioso" },
+        { "nome": "Scrivere online il proprio indirizzo di casa", "icona": "🏠", "categoria": "rischioso" },
+        { "nome": "Prendere in giro un compagno in una chat di gruppo", "icona": "💬", "categoria": "rischioso", "spiegazione": "È cyberbullismo: fa male come a voce, e resta scritto." },
+        { "nome": "Scaricare app da siti sconosciuti", "icona": "📥", "categoria": "rischioso" }
+      ]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "gioco",
+      "titolo": "Le parole della rete",
+      "consegna": "Trova le coppie: ogni parola della rete con il suo significato.",
+      "coppie": [
+        { "a": "Indirizzo IP", "b": "Il numero che identifica ogni dispositivo collegato a Internet" },
+        { "a": "Router", "b": "Il dispositivo che smista i pacchetti di dati tra le reti" },
+        { "a": "Pacchetto", "b": "Un piccolo pezzo di un messaggio, che viaggia da solo nella rete" },
+        { "a": "DNS", "b": "La «rubrica» che traduce i nomi dei siti in indirizzi IP" },
+        { "a": "Browser", "b": "Il programma per navigare nel Web" },
+        { "a": "Link", "b": "Il collegamento che porta da una pagina all'altra" },
+        { "a": "Phishing", "b": "Un messaggio falso che cerca di rubarti dati e password" },
+        { "a": "Fibra ottica", "b": "Un cavo di vetro sottilissimo in cui i dati viaggiano come luce" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Il primo messaggio tra due computer della rete **ARPANET**, il 29 ottobre **1969**, doveva essere «LOGIN»: il sistema si bloccò dopo le prime due lettere, e arrivò solo «LO».",
+    "Il primo sito web della storia, creato da **Tim Berners-Lee** al CERN di Ginevra, è ancora online e spiega che cos'è il World Wide Web.",
+    "Sotto gli oceani corrono **centinaia di cavi** in fibra ottica: trasportano quasi tutto il traffico di Internet tra i continenti, molto più dei satelliti."
+  ],
+  "ponti": [
+    { "materia": "educazione-civica", "testo": "In Italia la legge prevede regole speciali per proteggere i minori in rete: per esempio, sotto i **14 anni** per iscriversi a un social serve il consenso dei genitori." },
+    { "materia": "storia", "testo": "Internet nasce dalla rete ARPANET, creata negli Stati Uniti alla fine degli anni Sessanta per collegare università e centri di ricerca." },
+    { "materia": "matematica", "testo": "Un indirizzo IPv4 è fatto di 4 numeri da 0 a 255: in tutto ci sono circa **4 miliardi** di combinazioni, troppo poche oggi. Per questo è nato l'IPv6." },
+    { "materia": "italiano", "testo": "Molte parole della rete vengono dall'inglese: **navigare**, **chattare**, **postare**, **scaricare** (to download)." },
+    { "materia": "inglese", "testo": "**WWW** significa **World Wide Web**, la «ragnatela grande come il mondo»; **HTTP** è l'**HyperText Transfer Protocol**." }
+  ],
+  "glossario": [
+    { "it": "rete", "en": "network" },
+    { "it": "indirizzo IP", "en": "IP address" },
+    { "it": "pacchetto", "en": "packet" },
+    { "it": "collegamento", "en": "link" },
+    { "it": "sito web", "en": "website" },
+    { "it": "posta elettronica", "en": "e-mail" },
+    { "it": "password", "en": "password" },
+    { "it": "truffa online", "en": "phishing / online scam" },
+    { "it": "dati personali", "en": "personal data" },
+    { "it": "cyberbullismo", "en": "cyberbullying" }
+  ],
+  "timbro": { "simbolo": "rete" }
+}
