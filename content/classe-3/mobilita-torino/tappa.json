@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#e8b994", "capelliForma": "lunghi", "capelliColore": "#8a5a34", "occhiali": "rettangolari" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Torino, oggi. Sul tetto di una vecchia fabbrica di automobili c'è ancora la pista dove si provavano le auto. Sotto, nelle strade, passano tram, biciclette, autobus elettrici e una lunga coda di macchine ferme al semaforo." },

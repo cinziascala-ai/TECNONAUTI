@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#d9a982", "capelliForma": "corti", "capelliColore": "#8d8a85", "barba": true }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Altamura, prima dell'alba. Nella via stretta si sente un profumo caldo di crosta. Dentro il forno a legna, grandi pagnotte dorate a forma di cappello stanno finendo di cuocere." },

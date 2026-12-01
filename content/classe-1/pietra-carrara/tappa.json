@@ -17,7 +17,7 @@
     "storico": true,
     "aspetto": { "pelle": "#d9a982", "capelliForma": "ricci", "capelliColore": "#2b1d14", "barba": true }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Alpi Apuane, 1505. Le montagne sembrano coperte di neve, ma è marmo: bianco, abbagliante. Uomini con le corde fanno scendere a valle un blocco enorme su una slitta di legno, mentre i martelli risuonano da una parete all'altra." },

@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#c99068", "capelliForma": "lunghi", "capelliColore": "#2a1b12" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Mazara del Vallo, all'alba. I pescherecci rientrano in porto seguiti dai gabbiani. Sulle banchine si scaricano casse di gamberi rossi, triglie e naselli coperti di ghiaccio, e nel mercato del pesce cominciano le aste." },

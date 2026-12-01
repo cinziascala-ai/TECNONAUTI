@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#f0c8a8", "capelliForma": "caschetto", "capelliColore": "#3a2a1e", "occhiali": "tondi" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Firenze, oggi. In un antico palazzo, accanto a grandi cassettiere piene di carte geografiche, alcuni cartografi lavorano davanti a schermi che mostrano montagne fatte di linee sottili." },

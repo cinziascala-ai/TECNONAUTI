@@ -17,7 +17,7 @@
     "storico": true,
     "aspetto": { "pelle": "#d6a27a", "capelliForma": "corti", "capelliColore": "#4a3324", "barba": true }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Anagni, 1231. Nella cripta della cattedrale, alla luce delle candele, alcuni artigiani sistemano migliaia di piccoli pezzi di marmo colorato: rossi, verdi, bianchi. Pian piano compaiono stelle, ruote, triangoli e quadrati che si ripetono." },
