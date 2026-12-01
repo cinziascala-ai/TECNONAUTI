@@ -1,0 +1,75 @@
+// Prova finale: Il rilievo dal vero
+{
+  "titolo": "Prova finale: il rilievo dal vero",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine le fasi del rilievo.",
+      "elementi": ["Osservare e fare lo schizzo", "Misurare e scrivere le quote sullo schizzo", "Fare il disegno in scala"]
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni strumento al suo uso.",
+      "coppie": [
+        { "sinistra": "Metro a nastro", "destra": "Misurare le pareti di una stanza" },
+        { "sinistra": "Calibro", "destra": "Misurare il diametro di una vite" },
+        { "sinistra": "Livella", "destra": "Controllare se un piano è orizzontale" },
+        { "sinistra": "Distanziometro laser", "destra": "Misurare una distanza con la luce" }
+      ]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Lo schizzo quotato si fa a mano libera e non è in scala, ma deve essere proporzionato.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "In scala 1:50, quanto è lunga sul foglio una parete di 500 cm?",
+      "opzioni": ["50 cm", "10 cm", "5 cm", "25 cm"],
+      "corretta": 1
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Per passare dalla misura reale a quella del disegno in scala 1:100 si [[divide|divide per 100]] per 100; sul disegno si scrivono le misure [[reali]].",
+      "banca": false,
+      "distrattori": []
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Come si controlla che un rilievo sia giusto?",
+      "opzioni": [
+        "Si guarda il disegno da lontano",
+        "Si controlla che la somma delle parti sia uguale alla misura totale",
+        "Si misura una volta sola, velocemente",
+        "Si chiede a un compagno"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Nella pianta di un edificio, come si disegna una porta?",
+      "opzioni": ["Con un cerchio pieno", "Con un'apertura nel muro e un arco che mostra l'apertura dell'anta", "Con una croce", "Non si disegna"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Il metro va tenuto teso e parallelo a ciò che si misura.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale scala si usa di solito per disegnare la pianta di una singola stanza?",
+      "opzioni": ["1:5", "1:50", "1:25 000", "2:1"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Per disegnare grande un oggetto piccolo, come una vite, quale scala si usa?",
+      "opzioni": ["Una scala di riduzione, come 1:50", "Una scala di ingrandimento, come 2:1", "Nessuna scala", "La scala 1:1000"],
+      "corretta": 1
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+// Tappa: Il rilievo dal vero – misurare l'aula e disegnarla in scala, oggi (classe seconda, disegno)
+{
+  "id": "rilievo-aula",
+  "titolo": "Il rilievo dal vero",
+  "sottotitolo": "Misurare, fare lo schizzo quotato, disegnare in scala",
+  "descrizione": "Con un geometra misuri la tua aula: impari a usare gli strumenti di misura, a fare lo schizzo quotato a mano libera e a trasformarlo in un disegno in scala.",
+  "classe": 2,
+  "area": "disegno",
+  "ordine": 185,
+  "luogo": { "nome": "La tua aula", "citta": "Una scuola media", "paese": "Italia", "lat": 44.4949, "lon": 11.3426 },
+  "epoca": { "etichetta": "Oggi", "anno": 2025 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Paolo",
+    "ruolo": "Geometra",
+    "immagine": "guida-paolo.png",
+    "storico": false,
+    "aspetto": { "pelle": "#e4b58f", "capelliForma": "corti", "capelliColore": "#7d756b", "barba": true }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "In classe entra un uomo con un metro a nastro alla cintura, un blocco di fogli e una matita dietro l'orecchio. Tira fuori dalla tasca anche un piccolo apparecchio che emette un puntino rosso." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Paolo, geometra. Il Comune vuole rifare la vostra aula e io devo misurarla: si chiama fare il rilievo. Mi aiuti?" },
+      { "chi": "avatar", "testo": "Certo! Ma non basta guardare e disegnarla?" },
+      { "chi": "guida", "testo": "Ci vogliono le misure giuste, al centimetro! Prima si fa uno schizzo a mano libera e ci si scrivono sopra le misure, poi a tavolino si disegna tutto in scala. Prendi il metro: cominciamo dagli angoli." },
+      { "chi": "narratore", "testo": "Esplora l'aula: tocca i punti luminosi per scoprire i segreti del rilievo." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 24, "y": 56, "etichetta": "Il metro a nastro", "sezione": "gli-strumenti-di-misura" },
+    { "x": 50, "y": 40, "etichetta": "Lo schizzo sul blocco", "sezione": "lo-schizzo-quotato" },
+    { "x": 76, "y": 56, "etichetta": "La porta e le finestre", "sezione": "i-simboli-della-pianta" },
+    { "x": 64, "y": 24, "etichetta": "Il disegno in scala", "sezione": "dal-rilievo-al-disegno-in-scala" }
+  ],
+  "attivita": [
+    {
+      "tipo": "rilievo",
+      "ruolo": "esperimento",
+      "titolo": "Misura e disegna",
+      "consegna": "Misura l'aula con il metro: tocca un punto rosso e poi un altro e leggi la misura. Scrivi le sei misure nello schizzo quotato, poi premi «Disegna in scala 1:50» e controlla il tuo disegno."
+    },
+    {
+      "tipo": "indovina",
+      "ruolo": "gioco",
+      "titolo": "Indovina lo strumento",
+      "consegna": "Leggi la definizione e indovina la parola, una lettera alla volta. A ogni parola indovinata il razzo parte!",
+      "parole": [
+        { "parola": "metro", "definizione": "Nastro o asta graduata per misurare le lunghezze" },
+        { "parola": "calibro", "definizione": "Strumento per misurare con precisione piccoli oggetti, anche al decimo di millimetro" },
+        { "parola": "livella", "definizione": "Con una bollicina d'aria dice se una superficie è orizzontale" },
+        { "parola": "distanziometro", "definizione": "Misura le distanze con un raggio laser" },
+        { "parola": "schizzo", "definizione": "Disegno a mano libera fatto durante il rilievo" },
+        { "parola": "scala", "definizione": "Rapporto tra le misure del disegno e quelle reali" },
+        { "parola": "rilievo", "definizione": "L'insieme delle misure prese dal vero per disegnare qualcosa" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "I **distanziometri laser** misurano una stanza in un istante: calcolano il tempo che la luce impiega ad andare fino al muro e tornare indietro.",
+    "Oggi gli edifici storici si rilevano anche con i **laser scanner** e i **droni**, che raccolgono milioni di punti e ne fanno un modello 3D precisissimo.",
+    "L'unità di misura del **metro** fu definita alla fine del Settecento in Francia, come la decimilionesima parte della distanza dal Polo Nord all'Equatore."
+  ],
+  "ponti": [
+    { "materia": "matematica", "testo": "Per disegnare in scala si fa una **divisione**: in scala 1:50 una parete di 640 cm diventa 640 ÷ 50 = 12,8 cm sul foglio." },
+    { "materia": "geografia", "testo": "Anche le **carte geografiche** sono disegni in scala, ma con rapporti molto più piccoli: 1:25 000 per le carte dei sentieri, 1:1 000 000 per un'intera regione." },
+    { "materia": "arte", "testo": "Gli artisti del Rinascimento misuravano gli edifici antichi di Roma per studiarne le proporzioni: i loro schizzi quotati sono ancora oggi preziosi." },
+    { "materia": "scienze", "testo": "Ogni misura ha un piccolo **errore**: per questo si misura due volte e si controlla che la somma delle parti sia uguale al totale." },
+    { "materia": "inglese", "testo": "In inglese il rilievo è il **survey**, il metro a nastro il **tape measure** e lo schizzo lo **sketch**." }
+  ],
+  "glossario": [
+    { "it": "rilievo", "en": "survey" },
+    { "it": "misurare", "en": "to measure" },
+    { "it": "metro a nastro", "en": "tape measure" },
+    { "it": "calibro", "en": "caliper" },
+    { "it": "schizzo", "en": "sketch" },
+    { "it": "quota", "en": "dimension" },
+    { "it": "scala", "en": "scale" },
+    { "it": "pianta", "en": "floor plan" },
+    { "it": "parete", "en": "wall" },
+    { "it": "geometra", "en": "surveyor" }
+  ],
+  "timbro": { "simbolo": "rilievo" }
+}
