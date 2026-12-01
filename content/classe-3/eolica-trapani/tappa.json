@@ -1,0 +1,85 @@
+// Tappa: Energia dal vento – dai mulini delle saline di Trapani alle pale eoliche, oggi (classe terza, teoria)
+{
+  "id": "eolica-trapani",
+  "titolo": "Energia dal vento",
+  "sottotitolo": "Mulini, aerogeneratori e parchi eolici",
+  "descrizione": "Tra i mulini a vento delle saline di Trapani e le grandi pale sulle colline siciliane scopri come il vento fa girare un aerogeneratore, perché la sua potenza dipende tanto dalla velocità del vento e dove conviene costruire un parco eolico.",
+  "classe": 3,
+  "area": "teoria",
+  "ordine": 220,
+  "luogo": { "nome": "Saline di Trapani e Paceco", "citta": "Trapani", "paese": "Italia", "lat": 37.9908, "lon": 12.5033 },
+  "epoca": { "etichetta": "Oggi", "anno": 2025 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Rosalia",
+    "ruolo": "Ingegnera eolica",
+    "immagine": "guida-rosalia.png",
+    "storico": false,
+    "aspetto": { "pelle": "#c99068", "capelliForma": "ricci", "capelliColore": "#2a1b12", "occhiali": "tondi" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Trapani, oggi. Le vasche delle saline brillano rosa e bianche sotto il sole. Un vecchio mulino a vento gira piano, e lontano, sulle colline, decine di pale bianche ruotano tutte insieme." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Rosalia, ingegnera. Questo mulino da secoli usa il vento per pompare l'acqua del mare nelle vasche e macinare il sale. Le pale sulle colline fanno la stessa cosa, ma producono elettricità." },
+      { "chi": "avatar", "testo": "Quanto vento serve per farle girare?" },
+      { "chi": "guida", "testo": "Basta una brezza per partire, ma ecco il segreto: se il vento va al doppio della velocità, la potenza diventa otto volte più grande! Per questo si cercano i posti più ventosi. Vieni, te lo faccio provare." },
+      { "chi": "narratore", "testo": "Esplora le saline: tocca i punti luminosi per scoprire i segreti del vento." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 26, "y": 46, "etichetta": "Il mulino delle saline", "sezione": "dai-mulini-agli-aerogeneratori" },
+    { "x": 62, "y": 30, "etichetta": "Le pale sulle colline", "sezione": "com-e-fatto-un-aerogeneratore" },
+    { "x": 44, "y": 18, "etichetta": "Il vento che soffia", "sezione": "la-potenza-del-vento" },
+    { "x": 84, "y": 56, "etichetta": "Il mare aperto", "sezione": "dove-costruire-un-parco-eolico" }
+  ],
+  "attivita": [
+    {
+      "tipo": "centrale",
+      "ruolo": "esperimento",
+      "titolo": "L'aerogeneratore",
+      "consegna": "Scegli la grandezza del rotore, quanti aerogeneratori costruire e regola la velocità del vento. Guarda come cambia la potenza e che cosa succede con il vento troppo debole o troppo forte. Poi prova la sfida.",
+      "centrale": "eolica"
+    },
+    {
+      "tipo": "collega",
+      "ruolo": "gioco",
+      "titolo": "Collega le parti",
+      "consegna": "Collega ogni parte dell'aerogeneratore alla sua funzione.",
+      "coppie": [
+        { "sinistra": "Pale", "destra": "catturano l'energia del vento" },
+        { "sinistra": "Mozzo", "destra": "tiene unite le pale al centro" },
+        { "sinistra": "Navicella", "destra": "contiene moltiplicatore e alternatore" },
+        { "sinistra": "Moltiplicatore", "destra": "aumenta il numero di giri" },
+        { "sinistra": "Alternatore", "destra": "trasforma la rotazione in elettricità" },
+        { "sinistra": "Anemometro", "destra": "misura la velocità del vento" },
+        { "sinistra": "Torre", "destra": "porta il rotore in alto, dove il vento è più forte" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "I mulini delle saline di Trapani e Marsala servivano a **pompare l'acqua del mare** da una vasca all'altra e a **macinare il sale**: alcuni sono stati restaurati e girano ancora.",
+    "La pala di un grande aerogeneratore moderno può superare gli **80 metri**: più lunga di un campo da calcio messo per largo.",
+    "La **Sicilia** e la **Puglia** sono le regioni italiane con più energia eolica, insieme a Campania, Basilicata e Sardegna."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "Il vento nasce perché il Sole scalda la Terra in modo diverso: l'aria calda sale, quella fredda prende il suo posto. Anche l'eolico, in fondo, è **energia solare**." },
+    { "materia": "geografia", "testo": "I luoghi più ventosi sono le **coste**, le **creste delle colline** e il **mare aperto**: per questo i parchi eolici italiani sono soprattutto al Sud e nelle isole." },
+    { "materia": "matematica", "testo": "La potenza cresce con il **cubo** della velocità: con vento doppio è 2 × 2 × 2 = 8 volte maggiore; con il rotore di diametro doppio l'area è 4 volte maggiore." },
+    { "materia": "storia", "testo": "I **mulini a vento** arrivarono in Europa nel Medioevo; in Olanda servirono per secoli a prosciugare le terre sotto il livello del mare." },
+    { "materia": "inglese", "testo": "In inglese l'aerogeneratore è la **wind turbine**, il parco eolico la **wind farm** e quello in mare l'**offshore wind farm**." }
+  ],
+  "glossario": [
+    { "it": "energia eolica", "en": "wind power" },
+    { "it": "aerogeneratore", "en": "wind turbine" },
+    { "it": "parco eolico", "en": "wind farm" },
+    { "it": "pala", "en": "blade" },
+    { "it": "navicella", "en": "nacelle" },
+    { "it": "rotore", "en": "rotor" },
+    { "it": "moltiplicatore di giri", "en": "gearbox" },
+    { "it": "anemometro", "en": "anemometer" },
+    { "it": "mulino a vento", "en": "windmill" },
+    { "it": "in mare aperto", "en": "offshore" }
+  ],
+  "timbro": { "simbolo": "mulino" }
+}

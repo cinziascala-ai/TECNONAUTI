@@ -1,0 +1,67 @@
+// Prova finale: Energia dal vento
+{
+  "titolo": "Prova finale: energia dal vento",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Se la velocità del vento raddoppia, la potenza di un aerogeneratore diventa circa:",
+      "opzioni": ["il doppio", "il triplo", "8 volte più grande", "uguale"],
+      "corretta": 2
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa contiene la navicella?",
+      "opzioni": ["Il carbone", "Il moltiplicatore di giri e l'alternatore", "Le batterie per la notte", "L'acqua di raffreddamento"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Con un vento fortissimo, sopra i 25 m/s, l'aerogeneratore si ferma per sicurezza.",
+      "corretta": true
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Gli aerogeneratori producono energia in modo costante, giorno e notte, tutto l'anno.",
+      "corretta": false,
+      "spiegazione": "La produzione è intermittente: dipende dal vento."
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "La velocità del vento si misura con l'[[anemometro]]; un gruppo di aerogeneratori collegati alla rete forma un [[parco eolico]].",
+      "banca": true,
+      "distrattori": ["termometro", "bacino"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché le torri degli aerogeneratori sono così alte?",
+      "opzioni": ["Per essere viste da lontano", "Perché in alto il vento è più forte e regolare", "Per evitare la pioggia", "Per ospitare gli uccelli"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "A che cosa servivano i mulini a vento delle saline di Trapani?",
+      "opzioni": ["A produrre elettricità per la città", "A pompare l'acqua del mare e macinare il sale", "A segnalare le navi", "A misurare il vento"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cos'è l'eolico offshore?",
+      "opzioni": ["Un parco eolico in mare aperto", "Un mulino di legno", "Un aerogeneratore spento", "Una centrale a carbone"],
+      "corretta": 0
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine la catena di un aerogeneratore.",
+      "elementi": ["Il vento spinge le pale", "Il rotore gira lentamente", "Il moltiplicatore aumenta i giri", "L'alternatore produce corrente", "La corrente va nella rete"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale tra questi è uno svantaggio dell'energia eolica?",
+      "opzioni": ["Emette molta CO₂", "Consuma tanta acqua", "Ha un impatto sul paesaggio", "Produce scorie radioattive"],
+      "corretta": 2
+    }
+  ]
+}
