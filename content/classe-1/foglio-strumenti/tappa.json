@@ -1,0 +1,83 @@
+// Tappa: Il foglio e gli strumenti del disegno – un'aula di disegno, oggi (classe prima, disegno)
+{
+  "id": "foglio-strumenti",
+  "titolo": "Il foglio e gli strumenti",
+  "sottotitolo": "Matite, squadre, formati e squadratura",
+  "descrizione": "Nell'aula di disegno conosci gli strumenti del disegno tecnico, i formati dei fogli, i tipi di linee e impari a squadrare il foglio e a costruire gli angoli con le squadrette.",
+  "classe": 1,
+  "area": "disegno",
+  "ordine": 5,
+  "luogo": { "nome": "Aula di disegno", "citta": "Una scuola media", "paese": "Italia", "lat": 45.0703, "lon": 7.6869 },
+  "epoca": { "etichetta": "Oggi", "anno": 2025 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Lucia",
+    "ruolo": "Insegnante di tecnologia",
+    "immagine": "guida-lucia.png",
+    "storico": false,
+    "aspetto": { "pelle": "#efc6a4", "capelliForma": "caschetto", "capelliColore": "#6b4a2e", "occhiali": "rettangolari" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Prima lezione di disegno tecnico. Sui banchi ci sono fogli bianchi, matite, una squadra a 45°, una a 30° e 60°, un compasso e una gomma. La professoressa sorride." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Lucia. Prima di disegnare qualsiasi cosa, bisogna preparare gli strumenti e il foglio, come un cuoco che prepara la cucina." },
+      { "chi": "avatar", "testo": "Ma perché due matite diverse? Non scrivono uguale?" },
+      { "chi": "guida", "testo": "No! La 2H è dura e fa linee sottili e chiare, per costruire; la HB è più morbida e fa linee scure, per ripassare. E il foglio va squadrato. Ti mostro tutto, passo dopo passo." },
+      { "chi": "narratore", "testo": "Esplora l'aula: tocca i punti luminosi per scoprire gli strumenti del disegno." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 24, "y": 58, "etichetta": "Le matite", "sezione": "le-matite" },
+    { "x": 50, "y": 46, "etichetta": "Le squadrette", "sezione": "le-squadre-la-riga-e-il-compasso" },
+    { "x": 76, "y": 56, "etichetta": "Il foglio squadrato", "sezione": "la-squadratura-e-il-cartiglio" },
+    { "x": 64, "y": 26, "etichetta": "Il cartellone delle linee", "sezione": "i-tipi-di-linee" }
+  ],
+  "attivita": [
+    {
+      "tipo": "foglio-disegno",
+      "ruolo": "esperimento",
+      "titolo": "Squadra il foglio",
+      "consegna": "Esplora i formati della serie A, poi squadra un foglio A4 toccando i righelli al punto giusto e metti il cartiglio al suo posto. Infine costruisci quattro angoli accostando o sovrapponendo le due squadrette."
+    },
+    {
+      "tipo": "collega",
+      "ruolo": "gioco",
+      "titolo": "Collega le linee al loro uso",
+      "consegna": "Ogni tipo di linea del disegno tecnico ha un suo uso: collegali tracciando una linea.",
+      "coppie": [
+        { "sinistra": "Continua grossa", "destra": "I contorni e gli spigoli in vista" },
+        { "sinistra": "Continua fine", "destra": "Le linee di quota e le linee di costruzione" },
+        { "sinistra": "Tratteggiata", "destra": "Gli spigoli nascosti" },
+        { "sinistra": "Mista fine (punto e linea)", "destra": "Gli assi di simmetria" },
+        { "sinistra": "Matita 2H", "destra": "Linee sottili e chiare, per costruire" },
+        { "sinistra": "Matita HB", "destra": "Linee scure, per ripassare" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Le matite non contengono piombo ma **grafite** mescolata con argilla: più argilla c'è, più la mina è dura (H, da *hard*); più grafite c'è, più è morbida e nera (B, da *black*).",
+    "Il formato **A4** misura 210 × 297 mm: il rapporto tra i lati è sempre lo stesso in tutti i formati della serie, così un disegno si può ingrandire o ridurre da un formato all'altro senza deformarsi.",
+    "Prima dei computer, nei grandi uffici tecnici i disegnatori lavoravano al **tecnigrafo**, un tavolo inclinato con due righe snodate che restavano sempre perpendicolari tra loro."
+  ],
+  "ponti": [
+    { "materia": "matematica", "testo": "Con le due squadrette si ottengono gli angoli di 15°, 30°, 45°, 60°, 75°, 90°, 105°, 120°, 135° e 150°: sono tutti multipli di 15°." },
+    { "materia": "arte", "testo": "Anche gli artisti usano matite di durezze diverse: le morbide (2B, 4B, 6B) per le ombre e le sfumature, le dure per i dettagli leggeri." },
+    { "materia": "scienze", "testo": "La grafite della matita è fatta di **carbonio**, come il diamante: cambia solo il modo in cui sono legati gli atomi." },
+    { "materia": "italiano", "testo": "Nel disegno tecnico si scrive in **stampatello**, con lettere regolari e ben leggibili: è la «calligrafia» dei disegnatori." },
+    { "materia": "inglese", "testo": "In inglese la squadra è il **set square**, il compasso il **compass** (o *compasses*) e il goniometro il **protractor**." }
+  ],
+  "glossario": [
+    { "it": "matita", "en": "pencil" },
+    { "it": "squadra", "en": "set square" },
+    { "it": "riga", "en": "ruler" },
+    { "it": "compasso", "en": "compass / compasses" },
+    { "it": "goniometro", "en": "protractor" },
+    { "it": "gomma", "en": "eraser / rubber" },
+    { "it": "foglio", "en": "sheet" },
+    { "it": "squadratura", "en": "border / frame", "definizione": "la cornice tracciata a distanza fissa dai bordi del foglio" },
+    { "it": "cartiglio", "en": "title block" },
+    { "it": "linea tratteggiata", "en": "dashed line" }
+  ],
+  "timbro": { "simbolo": "squadra" }
+}

@@ -1,0 +1,71 @@
+// Prova finale: Il foglio e gli strumenti
+{
+  "titolo": "Prova finale: il foglio e gli strumenti",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale matita si usa per le linee di costruzione, sottili e chiare?",
+      "opzioni": ["6B", "HB", "2H", "Un pennarello"],
+      "corretta": 2
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni tipo di linea al suo uso.",
+      "coppie": [
+        { "sinistra": "Continua grossa", "destra": "Spigoli in vista" },
+        { "sinistra": "Tratteggiata", "destra": "Spigoli nascosti" },
+        { "sinistra": "Mista fine", "destra": "Assi di simmetria" },
+        { "sinistra": "Continua fine", "destra": "Linee di quota" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quanto misura un foglio A4?",
+      "opzioni": ["210 × 297 mm", "297 × 420 mm", "100 × 200 mm", "841 × 1189 mm"],
+      "corretta": 0
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Due fogli A4 messi uno accanto all'altro formano un foglio A3.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Come si ottiene un angolo di 75° con le squadrette?",
+      "opzioni": ["Accostando 45° e 30°", "Sovrapponendo 90° e 30°", "Accostando 60° e 30°", "Non si può"],
+      "corretta": 0
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "La squadratura si traccia di solito a [[10]] mm dai bordi; il cartiglio va in basso a [[destra]].",
+      "banca": true,
+      "distrattori": ["50", "sinistra"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa vuol dire la lettera H sulla matita?",
+      "opzioni": ["Che è morbida e nera", "Che è dura", "Che è rossa", "Che è senza grafite"],
+      "corretta": 1
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine i passi per squadrare il foglio.",
+      "elementi": ["Segnare i punti a 10 mm da ogni bordo", "Tracciare con la squadra le linee parallele ai bordi", "Ripassare la cornice con la matita HB", "Disegnare il cartiglio in basso a destra"]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Le scritte nel disegno tecnico si fanno in corsivo, con la grafia personale.",
+      "corretta": false,
+      "spiegazione": "Si scrive in stampatello, con lettere regolari e ben leggibili da tutti."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quali angoli ha la squadra a 45°?",
+      "opzioni": ["30°, 60° e 90°", "45°, 45° e 90°", "60°, 60° e 60°", "45°, 90° e 90°"],
+      "corretta": 1
+    }
+  ]
+}
