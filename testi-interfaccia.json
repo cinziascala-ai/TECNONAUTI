@@ -377,7 +377,7 @@
       "sotto": "Solo la parte sotto il piano",
       "dietro": "Solo la parte dietro il piano",
       "tolto": "Il pezzo tolto è disegnato leggero, con la matita 2H.",
-      "veraForma": "La sezione in vera forma, tratteggiata a 45° come nel disegno tecnico",
+      "veraForma": "Vista perpendicolare al piano di sezione: la sezione in vera forma, tratteggiata a 45° con il bordo spesso come nel disegno tecnico, e dietro di lei il resto del solido.",
       "trovate": "Sezioni diverse trovate: {n} ({elenco}). Trovane almeno tre.",
       "nomi": {
         "nessuna": "il piano non taglia il solido",

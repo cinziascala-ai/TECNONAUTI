@@ -4,7 +4,7 @@ import type { AttivitaDi } from '../../contenuti/schemi';
 import type { IdSolido } from '../../contenuti/elenchi';
 import { T, fmt } from '../../config';
 import { ZoomPan } from '../../componenti/ZoomPan';
-import { SOLIDI_DISPONIBILI, type Solido, type V3 } from '../solido/solidi';
+import { SOLIDI_DISPONIBILI, lineeVista, type Solido, type V3 } from '../solido/solidi';
 import { ASSONOMETRIE, lineeAssonometria, proietta } from '../assonometria/proiezioni';
 import { MATITA_2H, MATITA_HB, TRATTEGGIO } from '../matita';
 import type { PropsAttivita } from '../registro';
@@ -90,7 +90,7 @@ export default function SezioneSolido({ attivita, onCompletata }: PropsAttivita<
         <ZoomPan>
           <SolidoTagliato solido={s} n={n} d={d} poligono={poligono} tagliato={tagliato && poligono.length >= 3} />
         </ZoomPan>
-        <VeraForma poligono={poligono} n={n} titolo={S.veraForma} />
+        <VeraForma solido={s} poligono={poligono} n={n} d={d} titolo={S.veraForma} />
       </div>
       <p className="tenue piccolo">{fmt(S.trovate, { n: visti.size, elenco: [...visti].map((x) => NOMI[x]).join(', ') || '—' })}</p>
     </div>
@@ -157,29 +157,47 @@ function SolidoTagliato({ solido, n, d, poligono, tagliato }: { solido: Solido; 
   );
 }
 
-function VeraForma({ poligono, n, titolo }: { poligono: V3[]; n: V3; titolo: string }) {
+/**
+ * Vista perpendicolare al piano, guardando dal lato del pezzo tolto: la sezione in vera forma,
+ * tratteggiata a 45° con il bordo spesso, e dietro di lei gli spigoli in vista del resto del solido.
+ */
+function VeraForma({ solido, poligono, n, d, titolo }: { solido: Solido; poligono: V3[]; n: V3; d: number; titolo: string }) {
+  const [e1, e2] = basePiano(n);
+  const sul = (p: V3): [number, number] => [(p[0] * e1[0] + p[1] * e1[1] + p[2] * e1[2]) * K, -(p[0] * e2[0] + p[1] * e2[1] + p[2] * e2[2]) * K];
+  const resto = useMemo(() => {
+    if (poligono.length < 3) return [];
+    const r = parteTagliata(solido, n, d, 'sotto');
+    return lineeVista(r.vertici, r.facce, n).filter((l) => !l.nascosta);
+  }, [solido, n, d, poligono.length]);
+  // inquadratura: tutto il solido visto in questa direzione (non cambia spostando il piano)
+  const tutti = solido.vertici.map(sul);
+  const xs = tutti.map((q) => q[0]), ys = tutti.map((q) => q[1]);
+  const cx = (Math.min(...xs) + Math.max(...xs)) / 2, cy = (Math.min(...ys) + Math.max(...ys)) / 2;
+  const lato = Math.max(3.2 * K, Math.max(...xs) - Math.min(...xs) + 40, Math.max(...ys) - Math.min(...ys) + 40);
+  const vb = [cx - lato / 2, cy - lato / 2, lato, lato];
   const pts = veraForma(poligono, n).map(([u, v]) => [u * K, -v * K] as [number, number]);
-  const lato = 3.2 * K;
+  const percorso = pts.map((q, i) => `${i ? 'L' : 'M'}${q[0]} ${q[1]}`).join(' ') + 'Z';
   return (
     <figure className="sezione-vera">
-      <svg viewBox={`${-lato / 2} ${-lato / 2} ${lato} ${lato}`} role="img" aria-label={titolo}>
+      <svg viewBox={vb.join(' ')} role="img" aria-label={titolo}>
         <defs>
           <pattern id="tratteggio-sezione" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
             <line x1="0" y1="0" x2="0" y2="8" stroke="#9b3424" strokeWidth="1.2" />
           </pattern>
         </defs>
-        <rect x={-lato / 2} y={-lato / 2} width={lato} height={lato} fill="#fffdf8" />
-        {pts.length >= 3 &&
-          (() => {
-            const cx = pts.reduce((s, q) => s + q[0], 0) / pts.length, cy = pts.reduce((s, q) => s + q[1], 0) / pts.length;
-            const d = pts.map((q, i) => `${i ? 'L' : 'M'}${q[0] - cx} ${q[1] - cy}`).join(' ') + 'Z';
-            return (
-              <>
-                <path d={d} fill="#f6dccd" />
-                <path d={d} fill="url(#tratteggio-sezione)" stroke={MATITA_HB.colore} strokeWidth="2" strokeLinejoin="round" />
-              </>
-            );
-          })()}
+        <rect x={vb[0]} y={vb[1]} width={vb[2]} height={vb[3]} fill="#fffdf8" />
+        <g strokeLinecap="round">
+          {resto.map((l, i) => {
+            const [x1, y1] = sul(l.a), [x2, y2] = sul(l.b);
+            return <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} stroke={MATITA_HB.colore} strokeWidth="1.3" />;
+          })}
+        </g>
+        {pts.length >= 3 && (
+          <>
+            <path d={percorso} fill="#f6dccd" />
+            <path d={percorso} fill="url(#tratteggio-sezione)" stroke={MATITA_HB.colore} strokeWidth="3.2" strokeLinejoin="round" />
+          </>
+        )}
       </svg>
       <figcaption className="tenue piccolo">{titolo}</figcaption>
     </figure>
