@@ -1,0 +1,67 @@
+// Prova finale: Lettering e caratteri
+{
+  "titolo": "Prova finale: lettering e caratteri",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa sono le grazie di un carattere?",
+      "opzioni": ["I ringraziamenti alla fine del libro", "Piccoli tratti alle estremità delle aste", "Le lettere maiuscole", "Gli spazi tra le parole"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Come si chiamano i caratteri senza grazie, con tratti di spessore uniforme?",
+      "opzioni": ["Corsivi", "Bastoni", "Gotici", "Grassetti"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Nello stampatello tecnico si possono mescolare lettere dritte e lettere inclinate.",
+      "corretta": false,
+      "spiegazione": "Le lettere sono tutte dritte oppure tutte inclinate di 15°."
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine i passi per scrivere un titolo in stampatello tecnico.",
+      "elementi": ["Traccia le righe guida con la matita 2H", "Scrivi le lettere tutte della stessa altezza", "Lascia lo stesso spazio tra le lettere", "Ripassa con la matita HB"]
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Lo spazio tra una riga e l'altra si chiama [[interlinea]]; la grandezza del carattere si chiama [[corpo]].",
+      "banca": true,
+      "distrattori": ["margine", "grazia"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Nella griglia della tappa le lettere sono alte 6 quadretti e larghe 4. Se una lettera è alta 12 mm, quanto deve essere larga?",
+      "opzioni": ["4 mm", "6 mm", "8 mm", "12 mm"],
+      "corretta": 2
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Dove si scrivono il nome, il titolo e la scala di una tavola di disegno?",
+      "opzioni": ["Nel cartiglio", "Al centro del foglio", "Sul retro", "In un angolo qualsiasi"],
+      "corretta": 0
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Il carattere Bodoni ha un forte contrasto tra tratti spessi e tratti sottili.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "In quale città Bodoni diresse la stamperia del duca?",
+      "opzioni": ["Venezia", "Parma", "Napoli", "Torino"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché in inglese le maiuscole si chiamano «upper case»?",
+      "opzioni": ["Perché sono più importanti", "Perché stavano nella cassetta in alto della tipografia", "Perché si scrivono in cima alla pagina", "Perché sono più alte delle montagne"],
+      "corretta": 1
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+// Tappa: Lettering e caratteri – Giambattista Bodoni nella stamperia di Parma, fine Settecento (classe prima, disegno)
+{
+  "id": "lettering-bodoni",
+  "titolo": "Lettering e caratteri",
+  "sottotitolo": "Lo stampatello tecnico e la bellezza delle lettere",
+  "descrizione": "Nella stamperia di Giambattista Bodoni a Parma scopri come sono fatte le lettere, che cosa sono le grazie, le proporzioni e la spaziatura, e impara a scrivere in stampatello tecnico sulle tavole di disegno.",
+  "classe": 1,
+  "area": "disegno",
+  "ordine": 185,
+  "luogo": { "nome": "Stamperia ducale", "citta": "Parma", "paese": "Italia", "lat": 44.8032, "lon": 10.327 },
+  "epoca": { "etichetta": "1790", "anno": 1790 },
+  "outfit": "settecento",
+  "guida": {
+    "nome": "Giambattista Bodoni",
+    "ruolo": "Tipografo",
+    "immagine": "guida-bodoni.png",
+    "storico": true,
+    "aspetto": { "pelle": "#efc6a4", "capelliForma": "raccolti", "capelliColore": "#e9e4da" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Parma, verso il 1790. In una grande sala profumata d'inchiostro, i torchi di legno cigolano. Su un tavolo ci sono migliaia di piccole lettere di metallo, ordinate in cassette di legno." },
+      { "chi": "guida", "testo": "Benvenuto, {nome}! Sono Giambattista Bodoni, tipografo del duca. Ho disegnato e fuso con le mie mani centinaia di alfabeti. Guarda questa A: un tratto sottile, uno spesso, e due piccole grazie ai piedi." },
+      { "chi": "avatar", "testo": "Ma una lettera non è sempre uguale?" },
+      { "chi": "guida", "testo": "Per niente! Ogni lettera ha le sue proporzioni, e basta cambiare uno spessore per cambiarne il carattere. Anche sulle tue tavole di disegno le scritte devono essere ordinate e uguali. Vieni, ti insegno." },
+      { "chi": "narratore", "testo": "Esplora la stamperia: tocca i punti luminosi per scoprire i segreti delle lettere." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 24, "y": 60, "etichetta": "Le cassette dei caratteri", "sezione": "le-parti-di-una-lettera" },
+    { "x": 50, "y": 40, "etichetta": "Il torchio", "sezione": "caratteri-con-e-senza-grazie" },
+    { "x": 74, "y": 56, "etichetta": "Il tavolo da disegno", "sezione": "lo-stampatello-tecnico" },
+    { "x": 86, "y": 28, "etichetta": "Il grande manifesto", "sezione": "spaziatura-e-impaginazione" }
+  ],
+  "attivita": [
+    {
+      "tipo": "lettering",
+      "ruolo": "esperimento",
+      "titolo": "Stampatello tecnico sulla griglia",
+      "consegna": "Costruisci le lettere E, N, A e S unendo i punti della griglia con tratti dritti, come faresti con la riga. Controlla ogni lettera; se ti serve, mostra il modello in trasparenza. Poi scrivi il tuo nome e guarda come diventa ordinato."
+    },
+    {
+      "tipo": "collega",
+      "ruolo": "gioco",
+      "titolo": "Le parole della tipografia",
+      "consegna": "Collega ogni parola al suo significato.",
+      "coppie": [
+        { "sinistra": "Grazie", "destra": "piccoli tratti alle estremità delle lettere" },
+        { "sinistra": "Bastoni", "destra": "caratteri senza grazie, con tratti uniformi" },
+        { "sinistra": "Corpo", "destra": "la grandezza del carattere" },
+        { "sinistra": "Interlinea", "destra": "lo spazio tra una riga e l'altra" },
+        { "sinistra": "Maiuscolo", "destra": "le lettere grandi, come A, B, C" },
+        { "sinistra": "Corsivo", "destra": "carattere inclinato, che imita la scrittura a mano" },
+        { "sinistra": "Cartiglio", "destra": "il riquadro con nome, titolo e data della tavola" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Il **Manuale tipografico** di Bodoni, pubblicato dalla moglie Margherita nel 1818 dopo la sua morte, mostra centinaia di caratteri diversi: è considerato uno dei libri più belli mai stampati.",
+    "Il carattere **Bodoni** si usa ancora oggi, soprattutto nelle riviste di moda e nei marchi eleganti, perché ha un contrasto fortissimo tra tratti spessi e sottili.",
+    "Le lettere di metallo si conservavano in cassette a due piani: in alto le **maiuscole**, in basso le **minuscole**. Per questo in inglese si chiamano ancora *upper case* e *lower case*."
+  ],
+  "ponti": [
+    { "materia": "italiano", "testo": "Una scritta ordinata aiuta a leggere: titoli, paragrafi e spazi bianchi guidano l'occhio come la punteggiatura guida la voce." },
+    { "materia": "storia", "testo": "Verso il **1455** a Magonza Gutenberg stampò la Bibbia con i **caratteri mobili**: i libri divennero più economici e la cultura si diffuse in tutta Europa." },
+    { "materia": "arte", "testo": "Il **lettering** è l'arte di disegnare le lettere: lo usano i grafici per marchi, manifesti e copertine." },
+    { "materia": "matematica", "testo": "Nello stampatello tecnico le misure sono **proporzionali**: se le lettere sono alte 6 quadretti e larghe 4, il rapporto tra larghezza e altezza è 4/6, cioè 2/3." },
+    { "materia": "inglese", "testo": "In inglese il carattere è il **typeface** o **font**, le grazie si chiamano **serif** e i bastoni **sans serif**." }
+  ],
+  "glossario": [
+    { "it": "carattere", "en": "typeface / font" },
+    { "it": "lettera", "en": "letter" },
+    { "it": "maiuscolo", "en": "upper case" },
+    { "it": "minuscolo", "en": "lower case" },
+    { "it": "grazie", "en": "serif" },
+    { "it": "bastoni", "en": "sans serif" },
+    { "it": "corsivo", "en": "italic" },
+    { "it": "grassetto", "en": "bold" },
+    { "it": "interlinea", "en": "line spacing" },
+    { "it": "stampatello", "en": "block letters" }
+  ],
+  "timbro": { "simbolo": "pennino" }
+}
