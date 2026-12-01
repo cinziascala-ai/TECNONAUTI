@@ -1,0 +1,82 @@
+// Prova finale: Il design
+{
+  "titolo": "Prova finale: il design",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cos'è il design industriale?",
+      "opzioni": [
+        "Disegnare quadri da appendere",
+        "Progettare oggetti da produrre in serie, pensando a funzione, forma, materiali, costo e ambiente",
+        "Costruire oggetti a mano, uno alla volta",
+        "Vendere oggetti nei negozi"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine alcune fasi del metodo progettuale.",
+      "elementi": ["Definire il problema", "Raccogliere i dati", "Creatività e schizzi", "Costruire modelli e prototipi", "Verificare con gli utenti", "Fare i disegni costruttivi"]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Secondo Munari, la creatività deve venire prima di tutto, prima ancora di capire il problema.",
+      "corretta": false,
+      "spiegazione": "Prima si definisce bene il problema e si raccolgono i dati; la creatività arriva a metà del percorso."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa studia l'ergonomia?",
+      "opzioni": ["Il prezzo degli oggetti", "Come adattare oggetti e ambienti al corpo umano", "I colori di moda", "La storia dell'arte"],
+      "corretta": 1
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Il primo esemplare di prova di un oggetto si chiama [[prototipo]]; un disegno veloce a mano libera è uno [[schizzo]].",
+      "banca": true,
+      "distrattori": ["timbro", "tavola"]
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni scelta di progetto al requisito che migliora.",
+      "coppie": [
+        { "sinistra": "Angoli arrotondati", "destra": "Sicurezza" },
+        { "sinistra": "Braccio orientabile", "destra": "Ergonomia" },
+        { "sinistra": "Plastica riciclata", "destra": "Sostenibilità" },
+        { "sinistra": "Pochi pezzi da montare", "destra": "Costo di produzione più basso" }
+      ]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Esiste un oggetto perfetto per tutti: ogni progetto ha una sola soluzione giusta.",
+      "corretta": false,
+      "spiegazione": "Ogni progetto è un compromesso: la soluzione migliore dipende da chi userà l'oggetto e dai requisiti."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa vuol dire «la forma segue la funzione»?",
+      "opzioni": [
+        "Che la forma non conta",
+        "Che la forma di un oggetto deve nascere da quello che deve fare",
+        "Che tutti gli oggetti devono essere rotondi",
+        "Che prima si sceglie il colore"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quando e dove è nato il premio Compasso d'Oro?",
+      "opzioni": ["Torino, 1900", "Milano, 1954", "Roma, 1970", "Firenze, 1920"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Come si chiama il libro in cui Munari spiega il metodo progettuale?",
+      "opzioni": ["La forma delle cose", "Da cosa nasce cosa", "Il libro dei colori", "Progettare è facile"],
+      "corretta": 1
+    }
+  ]
+}

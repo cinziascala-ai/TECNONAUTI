@@ -1,0 +1,87 @@
+// Tappa: Il design – Bruno Munari e il premio Compasso d'Oro, Milano, anni Cinquanta (classe terza, disegno)
+{
+  "id": "design-munari",
+  "titolo": "Il design",
+  "sottotitolo": "Progettare oggetti belli, utili e giusti",
+  "descrizione": "Nella Milano degli anni Cinquanta, con il designer Bruno Munari, scopri che cos'è il design, come si progetta un oggetto passo dopo passo e che cosa sono l'ergonomia e il design sostenibile.",
+  "classe": 3,
+  "area": "disegno",
+  "ordine": 190,
+  "luogo": { "nome": "Lo studio di un designer", "citta": "Milano", "paese": "Italia", "lat": 45.4706, "lon": 9.1789 },
+  "epoca": { "etichetta": "Anni Cinquanta, 1954", "anno": 1954 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Bruno Munari",
+    "ruolo": "Artista e designer",
+    "immagine": "guida-munari.png",
+    "storico": true,
+    "aspetto": { "pelle": "#efc6a4", "capelliForma": "corti", "capelliColore": "#5a3a26" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Milano, 1954. In uno studio pieno di oggetti strani, lampade fatte con una calza elastica, sculture appese che girano con l'aria, libri da toccare, un uomo sorridente gioca con un pezzo di filo di ferro." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Bruno Munari. Faccio l'artista, ma anche il designer: progetto oggetti che tutti possono usare. Quest'anno qui a Milano è nato un premio per gli oggetti progettati meglio: il Compasso d'Oro." },
+      { "chi": "avatar", "testo": "Ma progettare un oggetto non vuol dire solo disegnarlo bello?" },
+      { "chi": "guida", "testo": "No, no! Prima di tutto bisogna capire il problema: chi lo userà, a che cosa serve, di che materiale farlo, quanto costerà. La creatività arriva dopo. Vieni, progettiamo insieme una lampada per tre clienti diversi." },
+      { "chi": "narratore", "testo": "Esplora lo studio: tocca i punti luminosi per scoprire i segreti del design." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 24, "y": 46, "etichetta": "Gli schizzi sul tavolo", "sezione": "il-metodo-progettuale" },
+    { "x": 50, "y": 60, "etichetta": "La sedia e il corpo", "sezione": "l-ergonomia" },
+    { "x": 76, "y": 40, "etichetta": "La lampada di maglia elastica", "sezione": "funzione-e-forma" },
+    { "x": 62, "y": 24, "etichetta": "Il premio sullo scaffale", "sezione": "il-design-italiano" }
+  ],
+  "attivita": [
+    {
+      "tipo": "progetto-design",
+      "ruolo": "esperimento",
+      "titolo": "Progetta una lampada",
+      "consegna": "Tre clienti ti chiedono una lampada da scrivania, ma ognuno ha esigenze diverse. Per ogni incarico scegli materiale, base, luce, braccio, paralume, interruttore e forma, guarda come cambiano sicurezza, ergonomia, sostenibilità e costo, e consegna il progetto. Riesci a soddisfare tutti e tre?"
+    },
+    {
+      "tipo": "crucipuzzle",
+      "ruolo": "gioco",
+      "titolo": "Il crucipuzzle del designer",
+      "consegna": "Trova nella griglia le parole del design.",
+      "parole": [
+        { "parola": "progetto", "definizione": "il piano per realizzare un oggetto" },
+        { "parola": "funzione", "definizione": "a che cosa serve l'oggetto" },
+        { "parola": "forma", "definizione": "come appare l'oggetto" },
+        { "parola": "ergonomia", "definizione": "l'adattamento al corpo umano" },
+        { "parola": "prototipo", "definizione": "il primo esemplare di prova" },
+        { "parola": "schizzo", "definizione": "disegno veloce a mano libera" },
+        { "parola": "materiale", "definizione": "di che cosa è fatto" },
+        { "parola": "serie", "definizione": "produzione di tanti pezzi uguali" },
+        { "parola": "utente", "definizione": "chi usa l'oggetto" },
+        { "parola": "modello", "definizione": "riproduzione per provare la forma" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Il premio **Compasso d'Oro** è nato a Milano nel **1954** ed è uno dei premi di design più antichi e importanti del mondo. Bruno Munari lo ha vinto più volte.",
+    "Munari amava inventare oggetti che fanno sorridere: le **macchine inutili**, sculture leggere appese che girano con l'aria, e i **libri illeggibili**, fatti solo di carte colorate, buchi e fili, da «leggere» con le mani.",
+    "La moka per il caffè, progettata in Italia nel 1933, è uno degli oggetti di design più diffusi al mondo: la sua forma a otto facce è cambiata pochissimo in quasi cento anni."
+  ],
+  "ponti": [
+    { "materia": "arte", "testo": "Munari era anche pittore e scultore e fece parte del **Futurismo**; per lui arte e progetto erano due modi di giocare con la creatività." },
+    { "materia": "matematica", "testo": "Per l'ergonomia si usano le **misure del corpo** di migliaia di persone (l'antropometria): si progetta in modo che l'oggetto vada bene per quasi tutti, dai più piccoli ai più grandi." },
+    { "materia": "storia", "testo": "Negli anni Cinquanta e Sessanta, con il **miracolo economico**, l'Italia diventò famosa nel mondo per il suo design: automobili, scooter, macchine da scrivere, mobili, lampade." },
+    { "materia": "italiano", "testo": "Il libro di Munari **Da cosa nasce cosa** (1981) spiega il metodo progettuale con un esempio di cucina: come si progetta un buon piatto di riso verde." },
+    { "materia": "inglese", "testo": "**Design** è una parola inglese che vuol dire sia «progetto» sia «disegno»; il designer è chi progetta, l'utente è lo **user**." }
+  ],
+  "glossario": [
+    { "it": "progettazione", "en": "design" },
+    { "it": "progettista", "en": "designer" },
+    { "it": "utente", "en": "user" },
+    { "it": "prototipo", "en": "prototype" },
+    { "it": "schizzo", "en": "sketch" },
+    { "it": "ergonomia", "en": "ergonomics" },
+    { "it": "funzione", "en": "function" },
+    { "it": "produzione in serie", "en": "mass production" },
+    { "it": "requisito", "en": "requirement" },
+    { "it": "design sostenibile", "en": "sustainable design" }
+  ],
+  "timbro": { "simbolo": "lampada" }
+}
