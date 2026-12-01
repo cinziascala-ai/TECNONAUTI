@@ -1,0 +1,71 @@
+// Prova finale: Solidi ruotati e inclinati
+{
+  "titolo": "Prova finale: solidi ruotati e inclinati",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Un parallelepipedo è ruotato attorno a un asse verticale. In quale vista la sua base si vede in vera forma?",
+      "opzioni": ["Nel prospetto", "Nella pianta", "Nel profilo", "In nessuna"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Quando un solido viene ruotato attorno a un asse verticale, la sua altezza nel prospetto non cambia.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa vuol dire che una faccia appare accorciata?",
+      "opzioni": ["Che è stata tagliata", "Che in quella vista sembra più stretta della realtà", "Che è nascosta", "Che è più spessa"],
+      "corretta": 1
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine i passi per disegnare un solido ruotato.",
+      "elementi": ["Disegnare la vista in vera forma", "Tracciare le linee di richiamo", "Trovare i vertici nelle altre viste", "Unire i vertici", "Ripassare gli spigoli in vista e tratteggiare quelli nascosti"]
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Per passare dalla pianta al profilo si usa la retta a [[45]]°; per un solido inclinato in avanti si parte dal [[profilo]].",
+      "banca": true,
+      "distrattori": ["90", "prospetto"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Un cubo ruotato di 45° visto di fronte: che cosa si vede nel prospetto?",
+      "opzioni": ["Una sola faccia in vera forma", "Due facce uguali, accorciate", "Un triangolo", "Niente"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Un vertice del solido deve stare sulla stessa linea di richiamo in due viste vicine.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "A che cosa serve un piano ausiliario?",
+      "opzioni": [
+        "A vedere in vera forma una faccia che non è parallela a nessuno dei tre piani",
+        "A colorare il disegno",
+        "A disegnare le ombre",
+        "A cancellare le linee di costruzione"
+      ],
+      "corretta": 0
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Chi inventò la geometria descrittiva?",
+      "opzioni": ["Leonardo da Vinci", "Gaspard Monge", "Euclide", "Galileo Galilei"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Se un solido è ruotato, nessuna delle sue facce cambia aspetto nelle viste.",
+      "corretta": false,
+      "spiegazione": "Le facce non più parallele ai piani di proiezione appaiono accorciate."
+    }
+  ]
+}

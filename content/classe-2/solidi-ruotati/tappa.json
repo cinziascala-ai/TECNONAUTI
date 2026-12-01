@@ -1,0 +1,87 @@
+// Tappa: Solidi ruotati e inclinati – la Scuola politecnica di Parigi e la geometria descrittiva, circa 1800 (classe seconda, disegno)
+{
+  "id": "solidi-ruotati",
+  "titolo": "Solidi ruotati e inclinati",
+  "sottotitolo": "Proiezioni ortogonali di solidi non paralleli ai piani",
+  "descrizione": "Nella Scuola politecnica di Parigi, dove si insegnava la geometria descrittiva di Monge, impari a disegnare le proiezioni ortogonali di solidi ruotati e inclinati rispetto ai piani.",
+  "classe": 2,
+  "area": "disegno",
+  "ordine": 175,
+  "luogo": { "nome": "Scuola politecnica", "citta": "Parigi", "paese": "Francia", "lat": 48.8462, "lon": 2.3484 },
+  "epoca": { "etichetta": "Circa 1800", "anno": 1800 },
+  "outfit": "settecento",
+  "guida": {
+    "nome": "Étienne",
+    "ruolo": "Allievo della Scuola politecnica",
+    "immagine": "guida-etienne.png",
+    "storico": false,
+    "aspetto": { "pelle": "#efc6a4", "capelliForma": "corti", "capelliColore": "#8a5a2e" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Parigi, intorno al 1800. In una grande aula della Scuola politecnica decine di studenti in uniforme disegnano su lunghi tavoli. Sulla cattedra c'è un modello di legno: un parallelepipedo girato di sbieco." },
+      { "chi": "guida", "testo": "Bonjour, {nome}! Sono Étienne, studio qui. Oggi il professore ci ha messo davanti un solido ruotato: non è più parallelo ai piani di proiezione, e le sue facce nel prospetto sembrano più strette." },
+      { "chi": "avatar", "testo": "Più strette? Ma il solido non cambia!" },
+      { "chi": "guida", "testo": "Il solido no, ma il modo in cui lo vediamo sì. Il trucco è partire dalla vista in cui la rotazione si vede in vera forma, e da lì ricavare le altre con le linee di richiamo. Proviamo insieme!" },
+      { "chi": "narratore", "testo": "Esplora l'aula: tocca i punti luminosi per scoprire come si disegnano i solidi ruotati." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 50, "y": 46, "etichetta": "Il modello ruotato", "sezione": "i-solidi-ruotati" },
+    { "x": 24, "y": 58, "etichetta": "Il tavolo inclinato", "sezione": "i-solidi-inclinati" },
+    { "x": 76, "y": 54, "etichetta": "Le tavole degli studenti", "sezione": "il-metodo" },
+    { "x": 64, "y": 24, "etichetta": "Il ritratto di Monge", "sezione": "monge-e-la-geometria-descrittiva" }
+  ],
+  "attivita": [
+    {
+      "tipo": "solido-ruotato",
+      "ruolo": "esperimento",
+      "titolo": "Ruota il solido",
+      "consegna": "Nelle sfide guarda le viste da ottenere e usa i cursori per ruotare il solido attorno all'asse verticale o inclinarlo in avanti, finché le tue viste sono uguali. Nella prova libera scegli un solido e osserva come si accorciano le facce nel prospetto e nel profilo.",
+      "solidi": ["parallelepipedo", "cubo", "casetta", "prisma-esagonale", "prisma-triangolare", "piramide-quadrata"]
+    },
+    {
+      "tipo": "cruciverba",
+      "ruolo": "gioco",
+      "titolo": "Il cruciverba dei solidi ruotati",
+      "consegna": "Completa il cruciverba. Tocca una definizione per andare alla sua parola.",
+      "parole": [
+        { "parola": "rotazione", "definizione": "Movimento del solido attorno a un asse" },
+        { "parola": "inclinato", "definizione": "Si dice di un solido piegato rispetto al piano orizzontale" },
+        { "parola": "accorciata", "definizione": "Si dice di una faccia che in una vista appare più stretta del vero" },
+        { "parola": "pianta", "definizione": "Vista in cui la rotazione attorno all'asse verticale si vede in vera forma" },
+        { "parola": "richiamo", "definizione": "Linea sottile che porta una misura da una vista all'altra" },
+        { "parola": "descrittiva", "definizione": "La geometria inventata da Monge" },
+        { "parola": "asse", "definizione": "Retta attorno a cui ruota il solido" },
+        { "parola": "vera forma", "definizione": "La forma reale di una faccia, quando è parallela al piano di proiezione" },
+        { "parola": "spigolo", "definizione": "Il lato comune a due facce" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "La **Scuola politecnica** di Parigi fu fondata nel **1794**, durante la Rivoluzione francese, per formare gli ingegneri dello Stato. Gaspard Monge fu tra i fondatori e vi insegnò la geometria descrittiva.",
+    "Per un certo periodo la geometria descrittiva fu considerata un **segreto militare**: serviva a progettare le fortificazioni.",
+    "Un cubo ruotato di 45° visto di fronte mostra due facce uguali, ognuna larga circa il 71% del lato vero: la radice quadrata di 2 diviso 2."
+  ],
+  "ponti": [
+    { "materia": "matematica", "testo": "La larghezza apparente di una faccia ruotata si calcola con la **trigonometria**: se la faccia è larga a ed è ruotata di α, nel prospetto appare larga a × cos α." },
+    { "materia": "storia", "testo": "Monge fu un sostenitore della Rivoluzione francese e poi di **Napoleone**, che lo portò con sé nella spedizione in Egitto." },
+    { "materia": "arte", "testo": "Molti scultori disegnano le statue in **pianta** e in **alzato** prima di scolpirle, per vederle da tutti i lati." },
+    { "materia": "scienze", "testo": "Anche gli **scanner medici** (TAC) mostrano il corpo in sezioni e in viste diverse, che il medico ricompone nella mente come un solido." },
+    { "materia": "inglese", "testo": "In inglese «ruotato» si dice **rotated** e «inclinato» **tilted** o **inclined**; la vera forma è la **true shape**." }
+  ],
+  "glossario": [
+    { "it": "rotazione", "en": "rotation" },
+    { "it": "ruotato", "en": "rotated" },
+    { "it": "inclinato", "en": "inclined / tilted" },
+    { "it": "vera forma", "en": "true shape" },
+    { "it": "accorciamento", "en": "foreshortening" },
+    { "it": "asse", "en": "axis" },
+    { "it": "linea di richiamo", "en": "projection line" },
+    { "it": "geometria descrittiva", "en": "descriptive geometry" },
+    { "it": "piano ausiliario", "en": "auxiliary plane" },
+    { "it": "prospetto", "en": "front view" }
+  ],
+  "timbro": { "simbolo": "rotazione" }
+}
