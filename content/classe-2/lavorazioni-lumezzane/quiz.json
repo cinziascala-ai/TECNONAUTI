@@ -1,0 +1,71 @@
+// Prova finale: Le lavorazioni meccaniche
+{
+  "titolo": "Prova finale: le lavorazioni meccaniche",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni lavorazione alla sua famiglia.",
+      "coppie": [
+        { "sinistra": "Pressofusione", "destra": "Fusione" },
+        { "sinistra": "Laminazione", "destra": "Deformazione plastica" },
+        { "sinistra": "Tornitura", "destra": "Asportazione di truciolo" },
+        { "sinistra": "Saldatura", "destra": "Giunzione" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Al tornio, che cosa gira?",
+      "opzioni": ["L'utensile", "Il pezzo", "Il banco", "Niente"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Nella deformazione plastica si toglie materiale dal pezzo sotto forma di trucioli.",
+      "corretta": false,
+      "spiegazione": "Nella deformazione plastica il metallo cambia forma senza perdere materiale; i trucioli si producono nell'asportazione."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Con quale lavorazione si fanno i fili di metallo?",
+      "opzioni": ["Fusione in terra", "Trafilatura", "Fresatura", "Saldatura"],
+      "corretta": 1
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Un'unione con viti e bulloni si può [[smontare]]; una saldatura invece è un'unione [[fissa]].",
+      "banca": true,
+      "distrattori": ["elastica", "colare"]
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine il ciclo di un rubinetto d'ottone.",
+      "elementi": ["Fusione del corpo in uno stampo", "Tornitura e foratura dei raccordi", "Sbavatura e lucidatura", "Cromatura", "Montaggio e collaudo"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa vuol dire CNC?",
+      "opzioni": ["Che la macchina è comandata da un computer", "Che la macchina è a carbone", "Che si lavora solo a mano", "Che il pezzo è di cemento"],
+      "corretta": 0
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di questi è un dispositivo di protezione individuale?",
+      "opzioni": ["Il tornio", "Gli occhiali di protezione", "Il truciolo", "La lamiera"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "La tempra rende l'acciaio più duro.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa si produce soprattutto oggi a Lumezzane?",
+      "opzioni": ["Tessuti di seta", "Rubinetti, valvole e posate", "Vetro soffiato", "Formaggi"],
+      "corretta": 1
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+// Tappa: Le lavorazioni meccaniche – Lumezzane (Brescia), la valle delle posate e dei rubinetti, oggi (classe seconda, teoria)
+{
+  "id": "lavorazioni-lumezzane",
+  "titolo": "Le lavorazioni meccaniche",
+  "sottotitolo": "Come un blocco di metallo diventa un pezzo",
+  "descrizione": "In un'officina di Lumezzane, la valle bresciana delle posate e dei rubinetti, scopri come si lavorano i metalli: fusione, deformazione, asportazione di truciolo, giunzione e finitura.",
+  "classe": 2,
+  "area": "teoria",
+  "ordine": 150,
+  "luogo": { "nome": "Officina meccanica", "citta": "Lumezzane (Brescia)", "paese": "Italia", "lat": 45.6476, "lon": 10.2647 },
+  "epoca": { "etichetta": "Oggi", "anno": 2025 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Marco",
+    "ruolo": "Tornitore",
+    "immagine": "guida-marco.png",
+    "storico": false,
+    "aspetto": { "pelle": "#e4b58f", "capelliForma": "corti", "capelliColore": "#4a3a2e", "barba": true }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Lumezzane, in una valle stretta vicino a Brescia. Da ogni capannone arriva un rumore diverso: colpi di pressa, il ronzio dei torni, lo sfrigolio della saldatrice. Su un bancone luccicano file di rubinetti e di posate." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Marco e faccio il tornitore. Qui da secoli si lavora il metallo: prima si facevano armi e chiodi, oggi rubinetti, valvole, pentole e posate per tutto il mondo." },
+      { "chi": "avatar", "testo": "E come si fa a trasformare una sbarra di metallo in un rubinetto?" },
+      { "chi": "guida", "testo": "Con tante lavorazioni diverse! Si può fondere il metallo in uno stampo, schiacciarlo con una pressa, togliergli dei trucioli con il tornio, saldarlo. Mettiti gli occhiali di protezione e vieni a vedere." },
+      { "chi": "narratore", "testo": "Esplora l'officina: tocca i punti luminosi per scoprire le lavorazioni meccaniche." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 26, "y": 58, "etichetta": "Il tornio", "sezione": "le-lavorazioni-per-asportazione-di-truciolo" },
+    { "x": 50, "y": 40, "etichetta": "La pressa", "sezione": "le-lavorazioni-per-deformazione-plastica" },
+    { "x": 76, "y": 56, "etichetta": "La fonderia dell'ottone", "sezione": "le-lavorazioni-per-fusione" },
+    { "x": 64, "y": 24, "etichetta": "Gli occhiali e i guanti", "sezione": "la-sicurezza-in-officina" }
+  ],
+  "attivita": [
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Che lavorazione è?",
+      "consegna": "Metti ogni lavorazione nella sua famiglia.",
+      "categorie": [
+        { "id": "fusione", "nome": "Fusione", "colore": "arancione", "descrizione": "il metallo fuso si cola in uno stampo" },
+        { "id": "deformazione", "nome": "Deformazione plastica", "colore": "blu", "descrizione": "si dà forma al metallo schiacciandolo o tirandolo" },
+        { "id": "truciolo", "nome": "Asportazione di truciolo", "colore": "verde", "descrizione": "si toglie materiale con un utensile" },
+        { "id": "giunzione", "nome": "Giunzione", "colore": "viola", "descrizione": "si uniscono due pezzi" }
+      ],
+      "oggetti": [
+        { "nome": "Colare l'ottone fuso in uno stampo di sabbia", "icona": "🔥", "categoria": "fusione" },
+        { "nome": "Pressofusione dell'alluminio", "icona": "🏭", "categoria": "fusione" },
+        { "nome": "Battere il ferro rovente sull'incudine (fucinatura)", "icona": "🔨", "categoria": "deformazione" },
+        { "nome": "Schiacciare una lamiera tra i rulli (laminazione)", "icona": "🧻", "categoria": "deformazione" },
+        { "nome": "Tirare una barra attraverso un foro per farne un filo (trafilatura)", "icona": "🧵", "categoria": "deformazione" },
+        { "nome": "Stampare il cucchiaio con la pressa", "icona": "🥄", "categoria": "deformazione" },
+        { "nome": "Tornire un perno", "icona": "⚙️", "categoria": "truciolo" },
+        { "nome": "Forare con il trapano", "icona": "🔩", "categoria": "truciolo" },
+        { "nome": "Fresare una scanalatura", "icona": "🛠️", "categoria": "truciolo" },
+        { "nome": "Saldare due tubi", "icona": "⚡", "categoria": "giunzione" },
+        { "nome": "Unire due lamiere con i rivetti", "icona": "📎", "categoria": "giunzione" },
+        { "nome": "Avvitare dado e bullone", "icona": "🔧", "categoria": "giunzione" }
+      ]
+    },
+    {
+      "tipo": "crucipuzzle",
+      "ruolo": "gioco",
+      "titolo": "Il crucipuzzle dell'officina",
+      "consegna": "Trova nella griglia le parole dell'officina meccanica.",
+      "parole": [
+        { "parola": "tornio", "definizione": "fa girare il pezzo contro l'utensile" },
+        { "parola": "fresa", "definizione": "utensile rotante con molti taglienti" },
+        { "parola": "trapano", "definizione": "macchina per fare i fori" },
+        { "parola": "truciolo", "definizione": "il ricciolo di metallo tolto dall'utensile" },
+        { "parola": "pressa", "definizione": "schiaccia il metallo in uno stampo" },
+        { "parola": "stampo", "definizione": "dà la forma al pezzo" },
+        { "parola": "saldatura", "definizione": "unisce due pezzi fondendoli" },
+        { "parola": "lamiera", "definizione": "foglio di metallo" },
+        { "parola": "ottone", "definizione": "lega di rame e zinco dei rubinetti" },
+        { "parola": "lima", "definizione": "utensile a mano per togliere poco metallo" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Nelle valli bresciane si lavorano i metalli da secoli, grazie al ferro delle miniere e all'acqua dei torrenti che faceva girare le ruote dei **magli**, enormi martelli meccanici.",
+    "Il **truciolo** non si butta: in officina si raccoglie, si separa per tipo di metallo e torna in fonderia per essere rifuso.",
+    "Le macchine a **controllo numerico** (CNC) lavorano da sole seguendo un programma: possono fare migliaia di pezzi tutti uguali, con una precisione di pochi millesimi di millimetro."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "Il metallo si può deformare senza rompersi grazie alla sua **plasticità**; scaldandolo, diventa più plastico e si lavora più facilmente." },
+    { "materia": "storia", "testo": "Con la **rivoluzione industriale** le macchine utensili mosse dal vapore e poi dall'elettricità sostituirono gran parte del lavoro a mano degli artigiani." },
+    { "materia": "matematica", "testo": "Al tornio la velocità di taglio dipende dal **diametro** del pezzo: a parità di giri al minuto, il bordo di un pezzo grosso corre più veloce di quello di un pezzo sottile." },
+    { "materia": "geografia", "testo": "La **Lombardia** è una delle regioni più industrializzate d'Europa; nella provincia di Brescia ci sono migliaia di aziende metalmeccaniche." },
+    { "materia": "inglese", "testo": "In inglese il tornio è il **lathe**, la fresatrice la **milling machine**, il trapano il **drill** e la saldatura il **welding**." }
+  ],
+  "glossario": [
+    { "it": "lavorazione", "en": "machining / processing" },
+    { "it": "tornio", "en": "lathe" },
+    { "it": "fresatrice", "en": "milling machine" },
+    { "it": "trapano", "en": "drill" },
+    { "it": "truciolo", "en": "chip / swarf" },
+    { "it": "fusione", "en": "casting" },
+    { "it": "stampaggio", "en": "stamping / forging" },
+    { "it": "saldatura", "en": "welding" },
+    { "it": "lamiera", "en": "metal sheet" },
+    { "it": "utensile", "en": "tool", "definizione": "l'attrezzo che taglia o lavora il pezzo" }
+  ],
+  "timbro": { "simbolo": "tornio" }
+}
