@@ -1,0 +1,67 @@
+// Prova finale: Le centrali elettriche
+{
+  "titolo": "Prova finale: le centrali elettriche",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine la catena di una centrale termoelettrica.",
+      "elementi": ["Il combustibile brucia nella caldaia", "L'acqua diventa vapore", "Il vapore fa girare la turbina", "La turbina fa girare l'alternatore", "La corrente va al trasformatore e nella rete"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa fa l'alternatore?",
+      "opzioni": ["Brucia il combustibile", "Trasforma il movimento in energia elettrica", "Raffredda il vapore", "Alza la tensione"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "In una centrale termoelettrica tradizionale quasi tutta l'energia del combustibile diventa elettricità.",
+      "corretta": false,
+      "spiegazione": "Solo il 38-40% diventa elettricità: il resto si disperde come calore."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché l'energia elettrica viaggia ad alta tensione?",
+      "opzioni": ["Per andare più veloce", "Perché così si perde meno energia lungo i fili", "Per spaventare gli uccelli", "Perché le case usano l'alta tensione"],
+      "corretta": 1
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Nelle case la corrente arriva a [[230]] volt; la tensione si alza e si abbassa con il [[trasformatore]].",
+      "banca": true,
+      "distrattori": ["12", "condensatore"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale combustibile fossile emette più CO₂ per produrre la stessa energia elettrica?",
+      "opzioni": ["Il gas naturale", "Il carbone", "L'idrogeno", "Il vento"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Le centrali a ciclo combinato hanno un rendimento più alto delle centrali tradizionali.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "A che cosa serve il condensatore in una centrale termoelettrica?",
+      "opzioni": ["A trasformare il vapore di nuovo in acqua", "A produrre corrente", "A filtrare i fumi", "A misurare la tensione"],
+      "corretta": 0
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale tipo di impianto produce elettricità senza turbina e senza alternatore?",
+      "opzioni": ["La centrale idroelettrica", "La centrale eolica", "Il fotovoltaico", "La centrale a carbone"],
+      "corretta": 2
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa fu illuminato nel 1883 grazie alla centrale di Santa Radegonda?",
+      "opzioni": ["Il Colosseo", "Il teatro alla Scala di Milano", "La Torre di Pisa", "Il porto di Genova"],
+      "corretta": 1
+    }
+  ]
+}

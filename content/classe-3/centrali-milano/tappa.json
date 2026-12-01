@@ -1,0 +1,88 @@
+// Tappa: Le centrali elettriche – Giuseppe Colombo e la centrale di Santa Radegonda, Milano, 1883 (classe terza, teoria)
+{
+  "id": "centrali-milano",
+  "titolo": "Le centrali elettriche",
+  "sottotitolo": "Come si produce e come viaggia l'elettricità",
+  "descrizione": "Nella centrale di Santa Radegonda a Milano, una delle prime d'Europa, scopri come una centrale trasforma l'energia di una fonte in elettricità, come funziona una centrale termoelettrica e come la corrente arriva fino alle case.",
+  "classe": 3,
+  "area": "teoria",
+  "ordine": 200,
+  "luogo": { "nome": "Centrale di Santa Radegonda", "citta": "Milano", "paese": "Italia", "lat": 45.4655, "lon": 9.1918 },
+  "epoca": { "etichetta": "1883", "anno": 1883 },
+  "outfit": "ottocento",
+  "guida": {
+    "nome": "Giuseppe Colombo",
+    "ruolo": "Ingegnere e professore",
+    "immagine": "guida-colombo.png",
+    "storico": true,
+    "aspetto": { "pelle": "#efc6a4", "capelliForma": "corti", "capelliColore": "#7d756b", "barba": true }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Milano, 1883. A due passi dal Duomo, in un vecchio teatro, rombano caldaie e macchine a vapore. Grosse dinamo girano veloci e dai cavi parte la corrente per le prime lampadine della città." },
+      { "chi": "guida", "testo": "Benvenuto, {nome}! Sono Giuseppe Colombo, ingegnere. Questa è la centrale di Santa Radegonda: bruciamo carbone, il vapore muove le macchine e le dinamo producono elettricità. Stasera accenderemo le lampadine della Galleria e del teatro alla Scala!" },
+      { "chi": "avatar", "testo": "Quindi l'elettricità si fabbrica bruciando il carbone?" },
+      { "chi": "guida", "testo": "Si trasforma! L'energia del carbone diventa calore, il calore diventa movimento, il movimento diventa elettricità. Ogni centrale è una catena di trasformazioni. Vieni, te la mostro anello per anello." },
+      { "chi": "narratore", "testo": "Esplora la centrale: tocca i punti luminosi per scoprire come si produce l'elettricità." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 24, "y": 58, "etichetta": "Le caldaie a carbone", "sezione": "la-centrale-termoelettrica" },
+    { "x": 50, "y": 44, "etichetta": "Le dinamo", "sezione": "dall-energia-della-fonte-all-elettricita" },
+    { "x": 76, "y": 40, "etichetta": "I cavi verso la città", "sezione": "il-trasporto-dell-energia-elettrica" },
+    { "x": 66, "y": 70, "etichetta": "Il fumo del camino", "sezione": "l-impatto-ambientale" }
+  ],
+  "attivita": [
+    {
+      "tipo": "centrale",
+      "ruolo": "esperimento",
+      "titolo": "La centrale termoelettrica",
+      "consegna": "Scegli quanta potenza produrre e con quale combustibile. Guarda la catena delle trasformazioni, quanto combustibile si brucia, quanta CO₂ si emette e quanta energia si perde in calore. Poi prova la sfida.",
+      "centrale": "termoelettrica"
+    },
+    {
+      "tipo": "crucipuzzle",
+      "ruolo": "gioco",
+      "titolo": "Il crucipuzzle della centrale",
+      "consegna": "Trova nella griglia le parole della centrale elettrica.",
+      "parole": [
+        { "parola": "caldaia", "definizione": "dove l'acqua diventa vapore" },
+        { "parola": "vapore", "definizione": "fa girare la turbina" },
+        { "parola": "turbina", "definizione": "ruota con le pale" },
+        { "parola": "alternatore", "definizione": "trasforma il movimento in elettricità" },
+        { "parola": "trasformatore", "definizione": "alza o abbassa la tensione" },
+        { "parola": "rete", "definizione": "l'insieme delle linee elettriche" },
+        { "parola": "camino", "definizione": "da qui escono i fumi" },
+        { "parola": "carbone", "definizione": "combustibile fossile solido" },
+        { "parola": "rendimento", "definizione": "quanta energia diventa davvero utile" },
+        { "parola": "tensione", "definizione": "si misura in volt" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "La centrale di Santa Radegonda entrò in funzione nel **1883**, uno dei primi impianti in Europa per l'illuminazione elettrica di una città: le sue dinamo erano state costruite negli Stati Uniti da Thomas Edison.",
+    "Il **26 dicembre 1883** il teatro alla Scala fu illuminato per la prima volta con le lampadine elettriche al posto delle lampade a gas.",
+    "In una centrale termoelettrica tradizionale più di metà dell'energia del combustibile si disperde come calore: per questo si cercano modi per recuperarlo, come il **teleriscaldamento**."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "L'alternatore funziona per **induzione elettromagnetica**: quando una bobina gira vicino a una calamita, nei fili nasce la corrente, come scoprì Faraday nel 1831." },
+    { "materia": "storia", "testo": "Alla fine dell'Ottocento l'elettricità cambiò la vita nelle città: illuminazione pubblica, tram elettrici, fabbriche con i motori elettrici. È la **seconda rivoluzione industriale**." },
+    { "materia": "matematica", "testo": "Il **rendimento** è un rapporto: se 100 unità di energia del combustibile diventano 40 di elettricità, il rendimento è 40/100, cioè il 40%." },
+    { "materia": "educazione-civica", "testo": "La rete elettrica è un **servizio pubblico essenziale**: deve funzionare giorno e notte, in tutto il Paese." },
+    { "materia": "inglese", "testo": "In inglese la centrale è la **power plant** (o *power station*), la rete la **grid** e il trasformatore il **transformer**." }
+  ],
+  "glossario": [
+    { "it": "centrale elettrica", "en": "power plant" },
+    { "it": "caldaia", "en": "boiler" },
+    { "it": "vapore", "en": "steam" },
+    { "it": "turbina", "en": "turbine" },
+    { "it": "alternatore", "en": "alternator / generator" },
+    { "it": "trasformatore", "en": "transformer" },
+    { "it": "rete elettrica", "en": "power grid" },
+    { "it": "rendimento", "en": "efficiency" },
+    { "it": "alta tensione", "en": "high voltage" },
+    { "it": "ciclo combinato", "en": "combined cycle" }
+  ],
+  "timbro": { "simbolo": "ciminiera" }
+}
