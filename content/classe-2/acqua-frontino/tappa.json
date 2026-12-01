@@ -1,0 +1,105 @@
+// Tappa: L'acqua e gli acquedotti – Sesto Giulio Frontino, curatore delle acque di Roma, 97 d.C. (classe seconda, teoria)
+{
+  "id": "acqua-frontino",
+  "titolo": "L'acqua e gli acquedotti",
+  "sottotitolo": "Dalla sorgente al rubinetto, e ritorno",
+  "descrizione": "Con Frontino, il curatore delle acque dell'antica Roma, segui il viaggio dell'acqua: captazione, potabilizzazione, distribuzione, fognatura e depurazione, e scopri come risparmiarla.",
+  "classe": 2,
+  "area": "teoria",
+  "ordine": 100,
+  "luogo": { "nome": "Acquedotto Claudio", "citta": "Roma", "paese": "Italia", "lat": 41.8574, "lon": 12.5576 },
+  "epoca": { "etichetta": "Impero romano, 97 d.C.", "anno": 97 },
+  "outfit": "grecia-antica",
+  "guida": {
+    "nome": "Sesto Giulio Frontino",
+    "ruolo": "Curatore delle acque di Roma",
+    "immagine": "guida-frontino.png",
+    "storico": true,
+    "aspetto": { "pelle": "#d9a47c", "capelliForma": "corti", "capelliColore": "#8c8c8c", "taglio": "veste" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Campagna romana, 97 dopo Cristo. Una fila di archi altissimi attraversa la pianura a perdita d'occhio. In cima, in un canale coperto, scorre l'acqua che viene dalle montagne." },
+      { "chi": "guida", "testo": "Salve, {nome}! Sono Sesto Giulio Frontino. L'imperatore Nerva mi ha nominato curatore delle acque: devo controllare tutti gli acquedotti di Roma. Ogni giorno portano in città fiumi d'acqua." },
+      { "chi": "avatar", "testo": "E come fa l'acqua ad arrivare da così lontano senza pompe?" },
+      { "chi": "guida", "testo": "Scende piano piano, con una pendenza piccolissima e sempre uguale, per decine di miglia. Ma qualcuno ruba l'acqua con tubi abusivi: sto contando ogni goccia! Vieni, ti racconto il viaggio dell'acqua, ieri e oggi." },
+      { "chi": "narratore", "testo": "Esplora l'acquedotto: tocca i punti luminosi per scoprire i segreti dell'acqua." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 50, "y": 36, "etichetta": "Gli archi dell'acquedotto", "sezione": "gli-acquedotti-romani" },
+    { "x": 22, "y": 58, "etichetta": "La sorgente in montagna", "sezione": "il-ciclo-integrato-dell-acqua" },
+    { "x": 72, "y": 64, "etichetta": "La vasca di decantazione", "sezione": "la-potabilizzazione" },
+    { "x": 84, "y": 40, "etichetta": "La fontana pubblica", "sezione": "risparmiare-l-acqua" }
+  ],
+  "attivita": [
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Il viaggio dell'acqua",
+      "consegna": "In quale fase del ciclo integrato dell'acqua succede? Metti ogni operazione nel contenitore giusto.",
+      "categorie": [
+        { "id": "captazione", "nome": "Captazione", "colore": "verde", "descrizione": "si prende l'acqua dalla natura" },
+        { "id": "potabilizzazione", "nome": "Potabilizzazione", "colore": "azzurro", "descrizione": "si rende l'acqua sicura da bere" },
+        { "id": "distribuzione", "nome": "Accumulo e distribuzione", "colore": "blu", "descrizione": "l'acqua arriva alle case" },
+        { "id": "depurazione", "nome": "Fognatura e depurazione", "colore": "marrone", "descrizione": "l'acqua usata viene pulita" }
+      ],
+      "oggetti": [
+        { "nome": "Un pozzo pesca l'acqua dalla falda", "icona": "🕳️", "categoria": "captazione" },
+        { "nome": "Si raccoglie l'acqua di una sorgente di montagna", "icona": "⛰️", "categoria": "captazione" },
+        { "nome": "Una diga forma un lago artificiale", "icona": "🏞️", "categoria": "captazione" },
+        { "nome": "La sabbia e il carbone filtrano l'acqua", "icona": "⏳", "categoria": "potabilizzazione" },
+        { "nome": "Si aggiunge un po' di cloro per uccidere i batteri", "icona": "🧪", "categoria": "potabilizzazione" },
+        { "nome": "Il laboratorio analizza i campioni", "icona": "🔬", "categoria": "potabilizzazione" },
+        { "nome": "Il serbatoio sulla collina tiene l'acqua in pressione", "icona": "🗼", "categoria": "distribuzione" },
+        { "nome": "I tubi sotto la strada portano l'acqua ai palazzi", "icona": "🚰", "categoria": "distribuzione" },
+        { "nome": "Il contatore misura l'acqua usata", "icona": "🔢", "categoria": "distribuzione" },
+        { "nome": "Le fognature raccolgono l'acqua di scarico", "icona": "🚽", "categoria": "depurazione" },
+        { "nome": "I batteri del depuratore mangiano lo sporco", "icona": "🦠", "categoria": "depurazione" },
+        { "nome": "L'acqua pulita torna nel fiume", "icona": "🐟", "categoria": "depurazione" }
+      ]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "gioco",
+      "titolo": "Ieri e oggi",
+      "consegna": "Trova le coppie: ogni parte dell'acquedotto romano con quella che fa lo stesso lavoro oggi.",
+      "coppie": [
+        { "a": "Specus, il canale coperto", "b": "La condotta dell'acquedotto" },
+        { "a": "Piscina limaria", "b": "La vasca di sedimentazione" },
+        { "a": "Castellum aquae", "b": "Il serbatoio di distribuzione" },
+        { "a": "Fistulae di piombo", "b": "I tubi della rete idrica" },
+        { "a": "Archi dell'acquedotto", "b": "Il ponte-canale" },
+        { "a": "Cloaca Maxima", "b": "La fognatura" },
+        { "a": "Fontane pubbliche", "b": "I fontanelli e le «case dell'acqua»" },
+        { "a": "Il curatore delle acque", "b": "Il gestore del servizio idrico" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Frontino scrisse un trattato, il **De aquis urbis Romae** («Gli acquedotti della città di Roma»), in cui descrive ogni acquedotto, quanta acqua porta e come si scoprono i furti d'acqua.",
+    "L'**Acqua Vergine**, un acquedotto romano del 19 a.C., funziona ancora oggi: alimenta la **Fontana di Trevi**.",
+    "I fontanelli di ghisa di Roma si chiamano **«nasoni»** per la forma del rubinetto: tappando con un dito il foro di sotto, l'acqua esce da un forellino in alto e si beve come da una fontanella."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "Il **ciclo naturale dell'acqua** è mosso dal Sole: evaporazione, condensazione nelle nuvole, precipitazioni e scorrimento verso il mare." },
+    { "materia": "geografia", "testo": "Solo una piccolissima parte dell'acqua della Terra è dolce e disponibile: gran parte dell'acqua dolce è chiusa nei **ghiacciai** e nelle falde profonde." },
+    { "materia": "storia", "testo": "Ai tempi di Frontino a Roma arrivavano **nove acquedotti**; la città aveva terme, fontane e latrine pubbliche." },
+    { "materia": "matematica", "testo": "Un acquedotto romano poteva scendere di pochi decimetri ogni chilometro: una **pendenza** piccolissima, calcolata con strumenti come il **corobate**." },
+    { "materia": "educazione-civica", "testo": "Dal 2010 l'ONU riconosce l'accesso all'**acqua potabile** e ai servizi igienici come un **diritto umano**." }
+  ],
+  "glossario": [
+    { "it": "acquedotto", "en": "aqueduct" },
+    { "it": "acqua potabile", "en": "drinking water" },
+    { "it": "falda acquifera", "en": "aquifer / groundwater", "definizione": "acqua che riempie gli spazi tra rocce e terreni sotto la superficie" },
+    { "it": "sorgente", "en": "spring" },
+    { "it": "serbatoio", "en": "tank / reservoir" },
+    { "it": "rete idrica", "en": "water supply network" },
+    { "it": "fognatura", "en": "sewer system" },
+    { "it": "depuratore", "en": "wastewater treatment plant" },
+    { "it": "potabilizzazione", "en": "water treatment" },
+    { "it": "rubinetto", "en": "tap / faucet" }
+  ],
+  "timbro": { "simbolo": "acquedotto" }
+}

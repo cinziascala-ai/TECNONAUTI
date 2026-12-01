@@ -1,0 +1,71 @@
+// Prova finale: L'acqua e gli acquedotti
+{
+  "titolo": "Prova finale: l'acqua e gli acquedotti",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine le fasi del ciclo integrato dell'acqua.",
+      "elementi": ["Captazione", "Potabilizzazione", "Accumulo nei serbatoi", "Distribuzione nella rete idrica", "Fognatura", "Depurazione"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa vuol dire che l'acqua è potabile?",
+      "opzioni": ["Che è calda", "Che è sicura da bere", "Che è salata", "Che è piovana"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "La maggior parte dell'acqua della Terra è dolce e facile da usare.",
+      "corretta": false,
+      "spiegazione": "Quasi tutta l'acqua è salata; l'acqua dolce disponibile è meno dell'uno per cento."
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni fase della potabilizzazione a quello che fa.",
+      "coppie": [
+        { "sinistra": "Grigliatura", "destra": "Trattiene foglie e rami" },
+        { "sinistra": "Sedimentazione", "destra": "Fa depositare le particelle pesanti" },
+        { "sinistra": "Filtrazione", "destra": "Sabbia e carbone trattengono le particelle piccole" },
+        { "sinistra": "Disinfezione", "destra": "Elimina batteri e virus" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché i serbatoi dell'acqua si costruiscono in alto, sulle colline o sulle torri?",
+      "opzioni": ["Per vedere il panorama", "Per dare pressione all'acqua nella rete", "Per scaldarla al sole", "Per farla evaporare"],
+      "corretta": 1
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Negli acquedotti romani l'acqua scorreva per [[gravità]], con una [[pendenza]] piccolissima e costante.",
+      "banca": true,
+      "distrattori": ["pompe", "pressione"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Nel trattamento secondario del depuratore chi pulisce l'acqua?",
+      "opzioni": ["I pesci", "I batteri", "Il cloro", "Il sole"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Chi era Sesto Giulio Frontino?",
+      "opzioni": ["Un imperatore", "Il curatore delle acque di Roma, che scrisse un trattato sugli acquedotti", "Un gladiatore", "L'architetto del Colosseo"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Chiudere il rubinetto mentre ci si lava i denti aiuta a risparmiare l'acqua.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa non si deve buttare nel lavandino?",
+      "opzioni": ["L'acqua della pasta", "L'olio di frittura", "L'acqua del bicchiere", "Il sapone per le mani"],
+      "corretta": 1
+    }
+  ]
+}
