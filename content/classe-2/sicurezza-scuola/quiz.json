@@ -1,0 +1,76 @@
+// Prova finale: La sicurezza a casa e a scuola
+{
+  "titolo": "Prova finale: la sicurezza a casa e a scuola",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che differenza c'è tra pericolo e rischio?",
+      "opzioni": [
+        "Sono la stessa cosa",
+        "Il pericolo è ciò che può fare danno, il rischio è la probabilità che il danno avvenga",
+        "Il rischio riguarda solo il lavoro",
+        "Il pericolo è sempre piccolo"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni tipo di cartello alla sua forma e colore.",
+      "coppie": [
+        { "sinistra": "Divieto", "destra": "Cerchio rosso barrato" },
+        { "sinistra": "Obbligo", "destra": "Cerchio blu" },
+        { "sinistra": "Avvertimento", "destra": "Triangolo giallo" },
+        { "sinistra": "Salvataggio", "destra": "Rettangolo verde" }
+      ]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Durante un incendio si può usare l'ascensore per uscire più in fretta.",
+      "corretta": false,
+      "spiegazione": "L'ascensore può bloccarsi o portare al piano dell'incendio: si usano sempre le scale."
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine che cosa si fa quando suona l'allarme di evacuazione.",
+      "elementi": ["Si lascia lo zaino", "Ci si mette in fila dietro all'apri-fila", "Si segue il percorso indicato dai cartelli verdi", "Si arriva al punto di raccolta", "L'insegnante fa l'appello"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa fa il salvavita?",
+      "opzioni": ["Accende le luci di emergenza", "Toglie la corrente se c'è una dispersione", "Spegne gli incendi", "Chiude il gas"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Se senti odore di gas in cucina, che cosa NON devi fare?",
+      "opzioni": ["Aprire le finestre", "Accendere la luce", "Uscire dalla stanza", "Avvisare un adulto"],
+      "corretta": 1
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Il numero unico europeo per le emergenze è il [[112]]; in caso di fumo si cammina [[bassi]], perché il fumo sale.",
+      "banca": true,
+      "distrattori": ["999", "in punta di piedi"]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Durante una scossa di terremoto ci si ripara sotto il banco e si esce quando la scossa è finita.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché il monossido di carbonio è così pericoloso?",
+      "opzioni": ["Perché ha un odore fortissimo", "Perché è invisibile e senza odore", "Perché è colorato di rosso", "Perché fa le scintille"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quali sono i tre elementi del triangolo del fuoco?",
+      "opzioni": ["Acqua, vento e sabbia", "Combustibile, ossigeno e calore", "Luce, rumore e fumo", "Legno, carta e plastica"],
+      "corretta": 1
+    }
+  ]
+}

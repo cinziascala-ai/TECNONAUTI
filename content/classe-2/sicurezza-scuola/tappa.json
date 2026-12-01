@@ -1,0 +1,103 @@
+// Tappa: La sicurezza a casa e a scuola – una vigile del fuoco in visita a una scuola media, oggi (classe seconda, teoria)
+{
+  "id": "sicurezza-scuola",
+  "titolo": "La sicurezza a casa e a scuola",
+  "sottotitolo": "Riconoscere i pericoli e sapere che cosa fare",
+  "descrizione": "Con una vigile del fuoco in visita alla tua scuola impari a riconoscere i rischi in casa e a scuola, a leggere i segnali di sicurezza e a comportarti durante un'evacuazione.",
+  "classe": 2,
+  "area": "teoria",
+  "ordine": 160,
+  "luogo": { "nome": "Scuola centrale dei Vigili del fuoco", "citta": "Roma", "paese": "Italia", "lat": 41.8478, "lon": 12.5745 },
+  "epoca": { "etichetta": "Oggi", "anno": 2025 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Anna",
+    "ruolo": "Vigile del fuoco",
+    "immagine": "guida-anna.png",
+    "storico": false,
+    "aspetto": { "pelle": "#d9a077", "capelliForma": "raccolti", "capelliColore": "#2a1c14" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Una mattina come tante, a scuola. All'improvviso suona una campanella lunga e continua. In corridoio c'è una donna con la divisa blu e il casco sotto il braccio." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Anna, vigile del fuoco. Tranquillo, è solo una prova di evacuazione: oggi impariamo che cosa fare se succede davvero qualcosa." },
+      { "chi": "avatar", "testo": "Quindi devo correre fuori più veloce che posso?" },
+      { "chi": "guida", "testo": "No! Si esce in fila, senza correre e senza prendere lo zaino, seguendo i cartelli verdi fino al punto di raccolta. Vieni, ti insegno a riconoscere i pericoli e a leggere i segnali." },
+      { "chi": "narratore", "testo": "Esplora la scuola: tocca i punti luminosi per scoprire i segreti della sicurezza." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 24, "y": 40, "etichetta": "Il cartello dell'uscita", "sezione": "i-segnali-di-sicurezza" },
+    { "x": 50, "y": 58, "etichetta": "La piantina di evacuazione", "sezione": "il-piano-di-evacuazione" },
+    { "x": 76, "y": 50, "etichetta": "Il quadro elettrico", "sezione": "la-sicurezza-degli-impianti" },
+    { "x": 66, "y": 24, "etichetta": "La cassetta del pronto soccorso", "sezione": "il-primo-soccorso" }
+  ],
+  "attivita": [
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Che cartello è?",
+      "consegna": "Leggi la descrizione di ogni cartello e mettilo nella sua famiglia: forma e colore ti dicono che cosa significa.",
+      "categorie": [
+        { "id": "divieto", "nome": "Divieto", "colore": "rosso", "descrizione": "cerchio rosso barrato: non si può" },
+        { "id": "obbligo", "nome": "Obbligo", "colore": "blu", "descrizione": "cerchio blu: si deve" },
+        { "id": "pericolo", "nome": "Avvertimento", "colore": "giallo", "descrizione": "triangolo giallo: attenzione" },
+        { "id": "salvataggio", "nome": "Salvataggio", "colore": "verde", "descrizione": "rettangolo verde: via di fuga e soccorso" },
+        { "id": "antincendio", "nome": "Antincendio", "colore": "arancione", "descrizione": "rettangolo rosso: attrezzature contro il fuoco" }
+      ],
+      "oggetti": [
+        { "nome": "Cerchio rosso barrato con una sigaretta", "icona": "🚭", "categoria": "divieto" },
+        { "nome": "Cerchio rosso barrato con un ascensore e il fuoco", "icona": "🛗", "categoria": "divieto", "spiegazione": "In caso di incendio l'ascensore non va mai usato." },
+        { "nome": "Cerchio rosso barrato con l'acqua su una presa", "icona": "🚱", "categoria": "divieto" },
+        { "nome": "Cerchio blu con gli occhiali di protezione", "icona": "🥽", "categoria": "obbligo" },
+        { "nome": "Cerchio blu con i guanti", "icona": "🧤", "categoria": "obbligo" },
+        { "nome": "Triangolo giallo con un fulmine", "icona": "⚡", "categoria": "pericolo", "spiegazione": "Pericolo di folgorazione: alta tensione." },
+        { "nome": "Triangolo giallo con un omino che scivola", "icona": "⚠️", "categoria": "pericolo" },
+        { "nome": "Rettangolo verde con un omino che corre verso una porta", "icona": "🏃", "categoria": "salvataggio" },
+        { "nome": "Rettangolo verde con una croce bianca", "icona": "➕", "categoria": "salvataggio", "spiegazione": "Indica il pronto soccorso o la cassetta di medicazione." },
+        { "nome": "Rettangolo rosso con un estintore", "icona": "🧯", "categoria": "antincendio" },
+        { "nome": "Rettangolo rosso con una manichetta arrotolata", "icona": "🚒", "categoria": "antincendio", "spiegazione": "È l'idrante a muro, con la manichetta per l'acqua." }
+      ]
+    },
+    {
+      "tipo": "collega",
+      "ruolo": "gioco",
+      "titolo": "Collega: che cosa si fa?",
+      "consegna": "Unisci ogni situazione al comportamento giusto tracciando una linea.",
+      "coppie": [
+        { "sinistra": "Suona l'allarme di evacuazione", "destra": "Si esce in fila, senza correre e senza zaino" },
+        { "sinistra": "Scossa di terremoto in classe", "destra": "Ci si ripara sotto il banco o vicino a un muro portante" },
+        { "sinistra": "Corridoio pieno di fumo", "destra": "Si cammina bassi, con un fazzoletto bagnato sul naso" },
+        { "sinistra": "Odore di gas in cucina", "destra": "Si apre la finestra e non si accende nessun interruttore" },
+        { "sinistra": "Un compagno si sente male", "destra": "Si chiama un adulto e, se serve, il 112" },
+        { "sinistra": "Una presa elettrica fa le scintille", "destra": "Non si tocca e si avvisa subito un adulto" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Il **112** è il numero unico europeo per le emergenze: funziona in tutti i Paesi dell'Unione europea e si può chiamare anche da un telefono senza credito.",
+    "I cartelli delle vie d'uscita sono spesso **luminosi** e hanno una batteria: si vedono anche se va via la corrente.",
+    "In ogni scuola si fanno almeno **due prove di evacuazione** all'anno, così tutti sanno che cosa fare senza farsi prendere dal panico."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "Per bruciare servono tre cose, il **triangolo del fuoco**: combustibile, ossigeno e calore. Per spegnere un incendio basta toglierne una." },
+    { "materia": "educazione-civica", "testo": "La **Protezione civile** è il sistema che in Italia aiuta le persone durante terremoti, alluvioni e altre emergenze: ne fanno parte anche migliaia di volontari." },
+    { "materia": "geografia", "testo": "L'Italia è un Paese a rischio **sismico** e **idrogeologico**: conoscere i rischi del proprio territorio aiuta a prepararsi." },
+    { "materia": "educazione-fisica", "testo": "Durante l'evacuazione si cammina in fila, a passo svelto ma senza correre: è un esercizio di ordine e di calma, come in una staffetta ben organizzata." },
+    { "materia": "inglese", "testo": "In inglese l'uscita di emergenza è l'**emergency exit**, l'estintore il **fire extinguisher** e il punto di raccolta l'**assembly point**." }
+  ],
+  "glossario": [
+    { "it": "sicurezza", "en": "safety" },
+    { "it": "pericolo", "en": "hazard / danger" },
+    { "it": "rischio", "en": "risk" },
+    { "it": "uscita di emergenza", "en": "emergency exit" },
+    { "it": "estintore", "en": "fire extinguisher" },
+    { "it": "evacuazione", "en": "evacuation" },
+    { "it": "punto di raccolta", "en": "assembly point" },
+    { "it": "primo soccorso", "en": "first aid" },
+    { "it": "salvavita", "en": "circuit breaker (RCD)", "definizione": "interruttore che toglie la corrente se c'è una dispersione verso terra" },
+    { "it": "allarme", "en": "alarm" }
+  ],
+  "timbro": { "simbolo": "cartello" }
+}
