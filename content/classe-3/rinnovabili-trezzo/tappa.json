@@ -1,0 +1,102 @@
+// Tappa: Le energie rinnovabili – la centrale idroelettrica Taccani, Trezzo sull'Adda, 1906 (classe terza, teoria)
+{
+  "id": "rinnovabili-trezzo",
+  "titolo": "Le energie rinnovabili",
+  "sottotitolo": "Acqua, sole, vento: energia che non finisce",
+  "descrizione": "Nella centrale idroelettrica Taccani, sull'Adda, scopri come si produce elettricità con l'acqua, il sole, il vento, le biomasse e il calore della Terra, e quali sono vantaggi e limiti delle fonti rinnovabili.",
+  "classe": 3,
+  "area": "teoria",
+  "ordine": 140,
+  "luogo": { "nome": "Centrale idroelettrica Taccani", "citta": "Trezzo sull'Adda (Milano)", "paese": "Italia", "lat": 45.6111, "lon": 9.5182 },
+  "epoca": { "etichetta": "Inizio del Novecento, 1906", "anno": 1906 },
+  "outfit": "ottocento",
+  "guida": {
+    "nome": "Giuseppe",
+    "ruolo": "Ingegnere della centrale",
+    "immagine": "guida-giuseppe.png",
+    "storico": false,
+    "aspetto": { "pelle": "#efc6a4", "capelliForma": "corti", "capelliColore": "#3a2a20", "barba": true }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Trezzo sull'Adda, 1906. Sotto le rovine di un castello, l'acqua del fiume entra con un rombo in un grande edificio di pietra con le finestre ad arco. Dentro, enormi macchine girano senza sosta." },
+      { "chi": "guida", "testo": "Benvenuto, {nome}! Sono Giuseppe, ingegnere di questa centrale nuova di zecca. L'acqua dell'Adda fa girare le turbine, e le turbine fanno girare gli alternatori: ecco l'elettricità per le fabbriche e le case." },
+      { "chi": "avatar", "testo": "E l'acqua si consuma? Prima o poi finisce?" },
+      { "chi": "guida", "testo": "No! Il Sole fa evaporare l'acqua, la pioggia riempie di nuovo il fiume: è una fonte rinnovabile. Come il sole e il vento. Vieni, ti mostro come si trasformano in energia elettrica." },
+      { "chi": "narratore", "testo": "Esplora la centrale: tocca i punti luminosi per scoprire le energie rinnovabili." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 30, "y": 60, "etichetta": "Le turbine", "sezione": "l-energia-idroelettrica" },
+    { "x": 56, "y": 32, "etichetta": "La facciata della centrale", "sezione": "la-centrale-taccani" },
+    { "x": 80, "y": 26, "etichetta": "Il sole sul fiume", "sezione": "l-energia-solare" },
+    { "x": 78, "y": 60, "etichetta": "Il vento tra gli alberi", "sezione": "l-energia-eolica" }
+  ],
+  "attivita": [
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Rinnovabile o no?",
+      "consegna": "Metti ogni fonte di energia nel contenitore giusto: si rinnova in tempi brevi o, una volta usata, finisce?",
+      "categorie": [
+        { "id": "rinnovabili", "nome": "Rinnovabili", "colore": "verde", "descrizione": "si rigenerano in tempi brevi" },
+        { "id": "esauribili", "nome": "Non rinnovabili", "colore": "grigio", "descrizione": "le riserve prima o poi finiscono" }
+      ],
+      "oggetti": [
+        { "nome": "Acqua dei fiumi", "icona": "🏞️", "categoria": "rinnovabili" },
+        { "nome": "Luce del Sole", "icona": "☀️", "categoria": "rinnovabili" },
+        { "nome": "Vento", "icona": "🌬️", "categoria": "rinnovabili" },
+        { "nome": "Calore della Terra", "icona": "♨️", "categoria": "rinnovabili" },
+        { "nome": "Legna di boschi gestiti", "icona": "🪵", "categoria": "rinnovabili", "spiegazione": "È rinnovabile se si ripiantano gli alberi tagliati." },
+        { "nome": "Biogas dai rifiuti organici", "icona": "🔥", "categoria": "rinnovabili" },
+        { "nome": "Maree e onde", "icona": "🌊", "categoria": "rinnovabili" },
+        { "nome": "Petrolio", "icona": "🛢️", "categoria": "esauribili" },
+        { "nome": "Carbone", "icona": "⚫", "categoria": "esauribili" },
+        { "nome": "Gas naturale (metano)", "icona": "💨", "categoria": "esauribili" },
+        { "nome": "Uranio", "icona": "☢️", "categoria": "esauribili", "spiegazione": "Le centrali nucleari usano l'uranio, un minerale presente in quantità limitata." }
+      ]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "gioco",
+      "titolo": "Dalla fonte alla macchina",
+      "consegna": "Trova le coppie: ogni fonte rinnovabile con l'impianto che la trasforma in energia.",
+      "coppie": [
+        { "a": "Luce del Sole", "b": "Pannello fotovoltaico" },
+        { "a": "Calore del Sole", "b": "Pannello solare termico per l'acqua calda" },
+        { "a": "Vento", "b": "Aerogeneratore (pala eolica)" },
+        { "a": "Acqua che cade", "b": "Turbina idraulica e alternatore" },
+        { "a": "Calore della Terra", "b": "Centrale geotermica" },
+        { "a": "Scarti agricoli e legna", "b": "Caldaia o centrale a biomasse" },
+        { "a": "Rifiuti organici", "b": "Digestore che produce biogas" },
+        { "a": "Energia in più a mezzogiorno", "b": "Batterie di accumulo" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Fino agli anni Sessanta del Novecento l'Italia produceva la maggior parte della sua elettricità con le centrali **idroelettriche**: per questo l'energia dell'acqua era chiamata «**carbone bianco**».",
+    "La centrale Taccani è ancora in funzione dopo più di un secolo, e i suoi saloni si possono visitare.",
+    "Un **pannello fotovoltaico** non ha parti in movimento: la luce colpisce le celle di silicio e mette in moto gli elettroni, producendo direttamente corrente elettrica."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "Quasi tutte le fonti rinnovabili vengono dal **Sole**: scalda l'aria e crea il vento, fa evaporare l'acqua e la fa ricadere sui monti, fa crescere le piante delle biomasse." },
+    { "materia": "geografia", "testo": "Le Alpi e gli Appennini, ricchi di fiumi e laghi, hanno permesso all'Italia di costruire centinaia di **centrali idroelettriche** e di dighe." },
+    { "materia": "educazione-civica", "testo": "L'**Accordo di Parigi** del 2015 impegna i Paesi del mondo a ridurre le emissioni di gas serra, anche passando alle fonti rinnovabili." },
+    { "materia": "arte", "testo": "La centrale Taccani, progettata dall'architetto **Gaetano Moretti**, è un esempio di come anche un edificio industriale possa essere bello: sembra un castello." },
+    { "materia": "inglese", "testo": "Le rinnovabili in inglese sono le **renewable energies**: **solar power**, **wind power**, **hydropower**." }
+  ],
+  "glossario": [
+    { "it": "fonte rinnovabile", "en": "renewable source" },
+    { "it": "centrale idroelettrica", "en": "hydroelectric power plant" },
+    { "it": "turbina", "en": "turbine" },
+    { "it": "alternatore", "en": "alternator / generator" },
+    { "it": "pannello fotovoltaico", "en": "solar panel" },
+    { "it": "aerogeneratore", "en": "wind turbine" },
+    { "it": "biomassa", "en": "biomass" },
+    { "it": "accumulo", "en": "energy storage" },
+    { "it": "emissioni", "en": "emissions" },
+    { "it": "diga", "en": "dam" }
+  ],
+  "timbro": { "simbolo": "eolica" }
+}

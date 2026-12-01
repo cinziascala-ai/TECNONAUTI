@@ -1,0 +1,76 @@
+// Prova finale: Le energie rinnovabili
+{
+  "titolo": "Prova finale: le energie rinnovabili",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di queste fonti è rinnovabile?",
+      "opzioni": ["Petrolio", "Carbone", "Vento", "Gas naturale"],
+      "corretta": 2
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine il percorso dell'energia in una centrale idroelettrica.",
+      "elementi": ["L'acqua è raccolta dalla diga", "Scende nella condotta forzata", "Fa girare la turbina", "L'alternatore produce corrente", "Il trasformatore alza la tensione"]
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni fonte all'impianto che la sfrutta.",
+      "coppie": [
+        { "sinistra": "Luce del Sole", "destra": "Pannello fotovoltaico" },
+        { "sinistra": "Vento", "destra": "Aerogeneratore" },
+        { "sinistra": "Calore della Terra", "destra": "Centrale geotermica" },
+        { "sinistra": "Rifiuti organici", "destra": "Digestore di biogas" }
+      ]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Il pannello fotovoltaico trasforma la luce direttamente in corrente elettrica, senza parti in movimento.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa vuol dire che il sole e il vento sono fonti intermittenti?",
+      "opzioni": [
+        "Che costano molto",
+        "Che non sono sempre disponibili: di notte non c'è sole e a volte non c'è vento",
+        "Che inquinano solo d'estate",
+        "Che si trovano solo in montagna"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Nelle centrali di [[pompaggio]] l'acqua viene portata nel lago in alto quando c'è energia in più: funzionano come una grande [[batteria]].",
+      "banca": true,
+      "distrattori": ["turbina", "diga"]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Le fonti rinnovabili, mentre producono energia, emettono molta anidride carbonica.",
+      "corretta": false,
+      "spiegazione": "Sole, vento, acqua e geotermia non emettono CO₂ mentre producono energia."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "A quali condizioni la legna è una fonte rinnovabile?",
+      "opzioni": ["Sempre", "Mai", "Se gli alberi tagliati vengono ripiantati", "Solo se è legno di quercia"],
+      "corretta": 2
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché la centrale Taccani fu costruita nel 1906?",
+      "opzioni": ["Per irrigare i campi", "Per dare energia al cotonificio e al villaggio di Crespi d'Adda", "Per illuminare Milano", "Per far funzionare un mulino a vento"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa fa l'alternatore in una centrale?",
+      "opzioni": ["Raccoglie l'acqua", "Trasforma il movimento in energia elettrica", "Raffredda le turbine", "Misura il vento"],
+      "corretta": 1
+    }
+  ]
+}
