@@ -449,6 +449,33 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 - [ ] La gomma naturale pura galleggia (densità circa 0,92 g/cm³); le palle di gomma dei Maya e degli Aztechi; l'origine della parola «caucciù» («albero che piange», etimologia popolare).
 - [ ] Nel laboratorio la gomma per cancellare e il pezzo di pneumatico affondano: dipende dai materiali aggiunti.
 
+## Quarte nuove tappe della classe seconda
+
+- [ ] **Costumi**: «contemporaneo-laboratorio» per Sara, Marco e Anna; «rinascimento» per Piero della Francesca. **Guide**: Sara, Marco e Anna sono inventati; Piero è storico, con dialoghi inventati.
+
+### La casa ecologica – Bolzano
+
+- [ ] Agenzia provinciale per le «case clima» di Bolzano nata nei primi anni Duemila (2002); le leggi sugli edifici «a energia quasi zero».
+- [ ] Il riscaldamento come voce più grande dei consumi di energia di una casa italiana; «ogni grado in meno fa risparmiare il 6-7%»; casa passiva «meno di 1,5 litri di gasolio per m² all'anno» (circa 15 kWh/m²).
+- [ ] La pompa di calore porta in casa 3-4 kWh di calore per ogni kWh elettrico.
+- [ ] **Migliora la casa**: modello semplificato (casa di 100 m² in zona fredda; dispersioni di partenza 160 kWh/m² all'anno; rendimenti, costi e prezzi indicativi; scala delle classi semplificata da A4 a G). Non sostituisce il calcolo dell'APE.
+
+### Le lavorazioni meccaniche – Lumezzane
+
+- [ ] Lumezzane in Val Gobbia: storia della lavorazione dei metalli (magli ad acqua, armi e chiodi) e produzione attuale di rubinetti, valvole, posate e pentolame.
+- [ ] Classificazione delle lavorazioni (fusione, deformazione plastica, asportazione di truciolo, giunzione, finitura) come nei libri di testo più diffusi.
+
+### La sicurezza a casa e a scuola
+
+- [ ] Luogo: Scuola centrale dei Vigili del fuoco di Roma (Capannelle), scelto come sede della guida; la scena però è una scuola media.
+- [ ] Testo unico sulla sicurezza del **2008** (decreto legislativo 81); almeno **due prove di evacuazione** all'anno nelle scuole; numero unico di emergenza **112**.
+- [ ] Forme e colori dei cartelli (UNI EN ISO 7010); il comportamento in caso di terremoto (riparo sotto il banco o vicino a un muro portante): seguite il piano di emergenza della vostra scuola.
+
+### I solidi composti – Piero della Francesca
+
+- [ ] Piero della Francesca (circa 1412-1492); il *Libellus de quinque corporibus regularibus* scritto negli ultimi anni; il *De prospectiva pingendi* con pianta e alzato; il *Trattato d'abaco*.
+- [ ] **Dalle viste al solido**: il profilo è quello da sinistra, disegnato a destra del prospetto (metodo europeo); nella pianta il davanti del solido è in basso.
+
 ## Mappa
 
 - [ ] I contorni dei continenti della mappa disegnata dall'app sono **semplificati a mano**: sono adatti a localizzare le tappe, non a studiare la geografia. Sostituiteli con la vostra `mappa-mondo.png` quando sarà pronta.
