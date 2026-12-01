@@ -1,0 +1,76 @@
+// Prova finale: Le proprietà dei materiali
+{
+  "titolo": "Prova finale: le proprietà dei materiali",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni proprietà alla sua famiglia.",
+      "coppie": [
+        { "sinistra": "Densità", "destra": "Fisica" },
+        { "sinistra": "Durezza", "destra": "Meccanica" },
+        { "sinistra": "Duttilità", "destra": "Tecnologica" },
+        { "sinistra": "Resistenza alla corrosione", "destra": "Chimica" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Un materiale che si rompe di colpo, senza deformarsi prima, è…",
+      "opzioni": ["elastico", "plastico", "fragile", "duttile"],
+      "corretta": 2
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Un materiale molto duro è sempre anche molto resistente agli urti.",
+      "corretta": false,
+      "spiegazione": "Il vetro è più duro dell'acciaio ma è fragile: basta un colpo per romperlo."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale proprietà permette di tirare un metallo in fili sottili?",
+      "opzioni": ["Malleabilità", "Duttilità", "Fusibilità", "Durezza"],
+      "corretta": 1
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Il rame è un buon [[conduttore]] di elettricità, la gomma invece è un [[isolante]].",
+      "banca": true,
+      "distrattori": ["magnete", "fragile"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa misurava Leonardo con il filo, il cesto e la sabbia?",
+      "opzioni": ["La durezza del ferro", "La resistenza del filo alla trazione", "La densità della sabbia", "La temperatura di fusione"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Un materiale elastico, quando smette la forza, torna alla sua forma iniziale.",
+      "corretta": true
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni forza all'esempio.",
+      "coppie": [
+        { "sinistra": "Trazione", "destra": "La corda che solleva un secchio" },
+        { "sinistra": "Compressione", "destra": "La colonna che regge il tetto" },
+        { "sinistra": "Flessione", "destra": "La mensola carica di libri" },
+        { "sinistra": "Torsione", "destra": "Il panno strizzato" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché il manico di una pentola è spesso di plastica o di legno?",
+      "opzioni": ["Perché sono materiali magnetici", "Perché sono isolanti termici e non scottano", "Perché sono più pesanti", "Perché conducono il calore"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Nella scala di Mohs, quale materiale ha durezza 10?",
+      "opzioni": ["Il talco", "Il ferro", "Il vetro", "Il diamante"],
+      "corretta": 3
+    }
+  ]
+}

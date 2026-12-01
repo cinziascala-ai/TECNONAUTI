@@ -1,0 +1,109 @@
+// Tappa: Le proprietà dei materiali – Leonardo da Vinci e la prova dei fili, Milano, circa 1495 (classe prima, teoria)
+{
+  "id": "proprieta-leonardo",
+  "titolo": "Le proprietà dei materiali",
+  "sottotitolo": "Mettere alla prova la materia",
+  "descrizione": "Nella bottega di Leonardo a Milano scopri le proprietà fisiche, meccaniche, tecnologiche e chimiche dei materiali e come si mettono alla prova.",
+  "classe": 1,
+  "area": "teoria",
+  "ordine": 120,
+  "luogo": { "nome": "Corte Vecchia", "citta": "Milano", "paese": "Italia", "lat": 45.4628, "lon": 9.1916 },
+  "epoca": { "etichetta": "Rinascimento, circa 1495", "anno": 1495 },
+  "outfit": "rinascimento",
+  "guida": {
+    "nome": "Leonardo da Vinci",
+    "ruolo": "Pittore, ingegnere e inventore",
+    "immagine": "guida-leonardo.png",
+    "storico": true,
+    "aspetto": { "pelle": "#e4b58f", "capelliForma": "lunghi", "capelliColore": "#7a5a3a", "barba": true, "taglio": "veste" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Milano, intorno al 1495. In una sala della Corte Vecchia, tra modelli di macchine e fogli pieni di disegni, un cesto è appeso a un filo di ferro. Da un imbuto cade sabbia, granello dopo granello, nel cesto." },
+      { "chi": "guida", "testo": "Silenzio, {nome}, guarda il filo! Sono Leonardo. Voglio sapere quanto peso regge un filo di ferro prima di spezzarsi. Quando si rompe, peso la sabbia nel cesto e lo scrivo nel mio quaderno." },
+      { "chi": "avatar", "testo": "Ma perché non lo provi e basta, appendendo un sasso?" },
+      { "chi": "guida", "testo": "Perché voglio un numero preciso! Per costruire ponti, macchine e strumenti bisogna conoscere i materiali: quanto sono resistenti, se si piegano, se si spezzano, se arrugginiscono. Vieni, mettiamoli alla prova." },
+      { "chi": "narratore", "testo": "Esplora la bottega: tocca i punti luminosi per scoprire le proprietà dei materiali." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 50, "y": 46, "etichetta": "Il cesto appeso al filo", "sezione": "leonardo-e-la-prova-dei-fili" },
+    { "x": 22, "y": 62, "etichetta": "L'incudine e il martello", "sezione": "le-proprieta-meccaniche" },
+    { "x": 78, "y": 58, "etichetta": "Il crogiolo sul fuoco", "sezione": "le-proprieta-fisiche" },
+    { "x": 66, "y": 30, "etichetta": "Il quaderno degli esperimenti", "sezione": "le-prove-sui-materiali" }
+  ],
+  "attivita": [
+    {
+      "tipo": "laboratorio-materiali",
+      "ruolo": "esperimento",
+      "titolo": "Il banco delle prove",
+      "consegna": "Metti alla prova materiali diversi. Per ogni prova fai prima una previsione: galleggia? Conduce l'elettricità? È attratto dalla calamita? Galleggiare dipende dalla densità, condurre e farsi attrarre sono altre proprietà fisiche.",
+      "prove": ["galleggia", "conduce", "magnetico"],
+      "materiali": [
+        { "id": "ferro", "nome": "Filo di ferro", "colore": "#8f9399", "galleggia": false, "conduce": true, "magnetico": true, "spiegazione": "Il ferro è denso, conduce l'elettricità ed è attratto dalla calamita: è un materiale ferromagnetico." },
+        { "id": "rame", "nome": "Filo di rame", "colore": "#c27a46", "galleggia": false, "conduce": true, "magnetico": false, "spiegazione": "Il rame è un ottimo conduttore, per questo è nei fili elettrici. Ma la calamita non lo attrae." },
+        { "id": "alluminio", "nome": "Blocchetto di alluminio", "colore": "#c9cdd2", "galleggia": false, "conduce": true, "magnetico": false, "spiegazione": "L'alluminio è leggero ma è quasi tre volte più denso dell'acqua: un blocchetto pieno affonda. Un foglio piegato a barchetta invece galleggia, grazie all'aria che contiene." },
+        { "id": "vetro", "nome": "Biglia di vetro", "colore": "#9fc7c2", "galleggia": false, "conduce": false, "magnetico": false, "spiegazione": "Il vetro è un isolante elettrico, è trasparente ed è fragile: se cade si rompe." },
+        { "id": "gomma", "nome": "Gomma per cancellare", "colore": "#e7a0a0", "galleggia": false, "conduce": false, "magnetico": false, "spiegazione": "La gomma è elastica e isolante: per questo ricopre i fili elettrici e le impugnature degli attrezzi." },
+        { "id": "legno", "nome": "Listello di legno", "colore": "#d9b98a", "galleggia": true, "conduce": false, "magnetico": false, "spiegazione": "Il legno è meno denso dell'acqua e galleggia; è un isolante, sia del calore sia dell'elettricità." },
+        { "id": "sughero", "nome": "Tappo di sughero", "colore": "#c9a77d", "galleggia": true, "conduce": false, "magnetico": false, "spiegazione": "Il sughero è pieno di celle d'aria: ha una densità bassissima." },
+        { "id": "grafite", "nome": "Mina di matita", "colore": "#4a4d52", "galleggia": false, "conduce": true, "magnetico": false, "spiegazione": "Sorpresa! La grafite non è un metallo, ma conduce l'elettricità." }
+      ]
+    },
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Le quattro famiglie di proprietà",
+      "consegna": "Metti ogni proprietà nella sua famiglia: fisiche, meccaniche, tecnologiche o chimiche.",
+      "categorie": [
+        { "id": "fisiche", "nome": "Fisiche", "colore": "blu", "descrizione": "come il materiale reagisce a calore, elettricità, luce" },
+        { "id": "meccaniche", "nome": "Meccaniche", "colore": "rosso", "descrizione": "come reagisce alle forze" },
+        { "id": "tecnologiche", "nome": "Tecnologiche", "colore": "giallo", "descrizione": "come si lascia lavorare" },
+        { "id": "chimiche", "nome": "Chimiche", "colore": "verde", "descrizione": "come reagisce con aria, acqua e altre sostanze" }
+      ],
+      "oggetti": [
+        { "nome": "Densità", "categoria": "fisiche", "spiegazione": "È la massa contenuta in un certo volume: decide se un materiale galleggia." },
+        { "nome": "Conducibilità elettrica", "categoria": "fisiche" },
+        { "nome": "Temperatura di fusione", "categoria": "fisiche", "spiegazione": "La temperatura a cui il materiale passa da solido a liquido." },
+        { "nome": "Dilatazione termica", "categoria": "fisiche", "spiegazione": "Con il calore quasi tutti i materiali si allungano un po'." },
+        { "nome": "Durezza", "categoria": "meccaniche", "spiegazione": "La resistenza a farsi graffiare o scalfire." },
+        { "nome": "Elasticità", "categoria": "meccaniche", "spiegazione": "La capacità di tornare alla forma iniziale quando la forza smette di agire." },
+        { "nome": "Fragilità", "categoria": "meccaniche", "spiegazione": "Un materiale fragile si rompe di colpo, senza deformarsi prima." },
+        { "nome": "Resistenza alla trazione", "categoria": "meccaniche", "spiegazione": "È proprio quella che misurava Leonardo con il filo e il cesto di sabbia." },
+        { "nome": "Malleabilità", "categoria": "tecnologiche", "spiegazione": "Si può ridurre in fogli sottili, battendo o laminando." },
+        { "nome": "Duttilità", "categoria": "tecnologiche", "spiegazione": "Si può tirare in fili sottili." },
+        { "nome": "Saldabilità", "categoria": "tecnologiche" },
+        { "nome": "Fusibilità", "categoria": "tecnologiche", "spiegazione": "Si può fondere e colare negli stampi." },
+        { "nome": "Resistenza alla corrosione", "categoria": "chimiche", "spiegazione": "Il ferro arrugginisce, l'acciaio inox no." },
+        { "nome": "Infiammabilità", "categoria": "chimiche" },
+        { "nome": "Tossicità", "categoria": "chimiche", "spiegazione": "Alcuni materiali possono rilasciare sostanze dannose: per esempio il piombo non si usa più nelle tubature dell'acqua." }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Nel **Codice Atlantico** Leonardo descrive la prova del filo: un cesto appeso, sabbia che cade da un imbuto e una molla che chiude l'imbuto appena il filo si spezza. È una delle prime prove di trazione della storia.",
+    "Il **diamante** è il materiale naturale più duro: nella scala di Mohs ha il valore 10. Eppure è fragile: con un colpo ben dato si spacca.",
+    "Nei **ponti** e nelle strade sopraelevate si lasciano i **giunti di dilatazione**, piccole fessure che permettono al materiale di allungarsi d'estate senza rompersi."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "La **densità** è il rapporto tra massa e volume. L'acqua ha densità 1 g/cm³: i materiali con densità minore galleggiano, quelli con densità maggiore affondano." },
+    { "materia": "matematica", "testo": "Per confrontare i materiali si usano **tabelle** e **grafici**: per esempio il grafico della prova di trazione mostra come si allunga un provino al crescere della forza." },
+    { "materia": "arte", "testo": "Leonardo dipinse l'**Ultima Cena** a Milano proprio in quegli anni: sperimentò una tecnica nuova sul muro, che però si rivelò poco resistente e si rovinò presto." },
+    { "materia": "storia", "testo": "Leonardo lavorò a Milano per **Ludovico il Moro** dal 1482 al 1499: progettava macchine, feste, canali e fortificazioni." },
+    { "materia": "inglese", "testo": "Le proprietà in inglese: **hardness** (durezza), **elasticity** (elasticità), **brittleness** (fragilità), **density** (densità)." }
+  ],
+  "glossario": [
+    { "it": "proprietà", "en": "property" },
+    { "it": "densità", "en": "density" },
+    { "it": "durezza", "en": "hardness" },
+    { "it": "elasticità", "en": "elasticity" },
+    { "it": "plasticità", "en": "plasticity" },
+    { "it": "fragilità", "en": "brittleness" },
+    { "it": "tenacità", "en": "toughness", "definizione": "capacità di assorbire urti e deformazioni senza rompersi" },
+    { "it": "malleabilità", "en": "malleability" },
+    { "it": "duttilità", "en": "ductility" },
+    { "it": "corrosione", "en": "corrosion" }
+  ],
+  "timbro": { "simbolo": "molla" }
+}
