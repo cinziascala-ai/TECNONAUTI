@@ -1,0 +1,108 @@
+// Tappa: Il ciclo di vita dei materiali e le 5R – Prato e la lana rigenerata, oggi (classe prima, teoria)
+{
+  "id": "ciclo-prato",
+  "titolo": "Il ciclo di vita dei materiali",
+  "sottotitolo": "Dalla materia prima alla seconda vita, con le 5R",
+  "descrizione": "In un lanificio di Prato, dove da più di un secolo i vecchi vestiti diventano lana nuova, scopri il ciclo di vita di un prodotto, l'economia circolare e la regola delle 5R.",
+  "classe": 1,
+  "area": "teoria",
+  "ordine": 130,
+  "luogo": { "nome": "Distretto tessile", "citta": "Prato", "paese": "Italia", "lat": 43.8777, "lon": 11.1022 },
+  "epoca": { "etichetta": "Oggi", "anno": 2025 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Marta",
+    "ruolo": "Tecnica di un lanificio",
+    "immagine": "guida-marta.png",
+    "storico": false,
+    "aspetto": { "pelle": "#e9c2a0", "capelliForma": "caschetto", "capelliColore": "#3a2a20", "occhiali": "tondi" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Prato, oggi. In un grande capannone ci sono montagne di vecchi maglioni, divise per colore: rossi, blu, grigi, verdi. Il rumore delle macchine riempie l'aria." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Marta e lavoro in questo lanificio. Questi maglioni li hanno buttati, ma per noi sono una miniera: li sfilacciamo e ne facciamo lana nuova." },
+      { "chi": "avatar", "testo": "Lana nuova dai vestiti vecchi? E perché li dividete per colore?" },
+      { "chi": "guida", "testo": "Così non serve tingerla di nuovo: risparmiamo acqua, energia e sostanze chimiche. Qui a Prato lo facciamo da più di cent'anni. Ti spiego come nasce, vive e rinasce un materiale." },
+      { "chi": "narratore", "testo": "Esplora il lanificio: tocca i punti luminosi per scoprire il ciclo di vita dei materiali." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 26, "y": 60, "etichetta": "Le montagne di maglioni", "sezione": "prato-e-la-lana-rigenerata" },
+    { "x": 52, "y": 44, "etichetta": "La macchina sfilacciatrice", "sezione": "che-cos-e-il-ciclo-di-vita-di-un-prodotto" },
+    { "x": 76, "y": 56, "etichetta": "Le matasse di lana rigenerata", "sezione": "dall-economia-lineare-a-quella-circolare" },
+    { "x": 62, "y": 28, "etichetta": "Il cartello delle 5R", "sezione": "la-regola-delle-5r" }
+  ],
+  "attivita": [
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Quale R?",
+      "consegna": "Ogni azione mette in pratica una delle 5R: Riduci, Riusa, Ripara, Ricicla o Recupera. Mettila nel contenitore giusto.",
+      "categorie": [
+        { "id": "riduci", "nome": "Riduci", "colore": "verde", "descrizione": "usa meno materiali e meno energia" },
+        { "id": "riusa", "nome": "Riusa", "colore": "azzurro", "descrizione": "usa ancora l'oggetto, anche per altro" },
+        { "id": "ripara", "nome": "Ripara", "colore": "giallo", "descrizione": "aggiusta invece di buttare" },
+        { "id": "ricicla", "nome": "Ricicla", "colore": "blu", "descrizione": "il materiale diventa un oggetto nuovo" },
+        { "id": "recupera", "nome": "Recupera", "colore": "arancione", "descrizione": "dal rifiuto si ricava energia o materia" }
+      ],
+      "oggetti": [
+        { "nome": "Bere l'acqua del rubinetto con la borraccia", "icona": "🚰", "categoria": "riduci", "spiegazione": "Ogni borraccia evita centinaia di bottiglie di plastica." },
+        { "nome": "Comprare la pasta sfusa, senza imballaggio", "icona": "🍝", "categoria": "riduci" },
+        { "nome": "Stampare solo quello che serve, fronte e retro", "icona": "🖨️", "categoria": "riduci" },
+        { "nome": "Usare il barattolo della marmellata per le matite", "icona": "🫙", "categoria": "riusa" },
+        { "nome": "Regalare a un cugino i libri dell'anno scorso", "icona": "📚", "categoria": "riusa" },
+        { "nome": "Comprare una bici usata", "icona": "🚲", "categoria": "riusa" },
+        { "nome": "Cucire il bottone della giacca", "icona": "🧵", "categoria": "ripara" },
+        { "nome": "Cambiare la batteria del telefono invece del telefono", "icona": "📱", "categoria": "ripara" },
+        { "nome": "Incollare la gamba della sedia", "icona": "🪑", "categoria": "ripara" },
+        { "nome": "Vecchi maglioni sfilacciati per fare lana nuova", "icona": "🧶", "categoria": "ricicla", "spiegazione": "È proprio quello che si fa a Prato." },
+        { "nome": "Lattine fuse per fare nuove lattine", "icona": "🥫", "categoria": "ricicla" },
+        { "nome": "Giornali vecchi che diventano cartone", "icona": "📰", "categoria": "ricicla" },
+        { "nome": "Bucce e avanzi trasformati in biogas", "icona": "🔥", "categoria": "recupera", "spiegazione": "Negli impianti di digestione anaerobica dai rifiuti organici si ottiene un gas combustibile." },
+        { "nome": "Rifiuti non riciclabili bruciati per produrre elettricità", "icona": "⚡", "categoria": "recupera", "spiegazione": "È il recupero di energia dei termovalorizzatori." }
+      ]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "gioco",
+      "titolo": "La vita di un maglione",
+      "consegna": "Trova le coppie: ogni fase del ciclo di vita con quello che succede al maglione di lana.",
+      "coppie": [
+        { "a": "Materie prime", "b": "Si tosano le pecore e si raccoglie la lana" },
+        { "a": "Produzione", "b": "La lana viene lavata, filata, tinta e lavorata a maglia" },
+        { "a": "Distribuzione", "b": "Il maglione viaggia in camion fino al negozio" },
+        { "a": "Uso", "b": "Lo indossi, lo lavi e lo stiri per anni" },
+        { "a": "Fine vita", "b": "Il maglione consumato viene raccolto nei cassonetti degli abiti usati" },
+        { "a": "Seconda vita", "b": "A Prato diventa lana rigenerata per un nuovo cappotto" },
+        { "a": "Economia lineare", "b": "Prendi, produci, usa e butta" },
+        { "a": "Economia circolare", "b": "I materiali tornano in circolo e non diventano rifiuti" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "A Prato i lavoratori che dividevano gli stracci per tipo di fibra e per colore si chiamavano **cenciaioli**. Riconoscevano la lana dalle altre fibre al tatto e bruciandone un filo: la lana brucia con odore di capelli bruciati.",
+    "La **Terra** ha risorse limitate: ogni anno l'umanità consuma più risorse di quelle che il pianeta riesce a rigenerare in un anno. Il giorno in cui le abbiamo finite si chiama **Earth Overshoot Day**.",
+    "Alcuni Paesi europei hanno introdotto il **bonus riparazione**: chi fa aggiustare un elettrodomestico invece di comprarne uno nuovo riceve uno sconto."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "In natura non esistono rifiuti: le foglie cadute diventano humus, che nutre nuove piante. L'economia circolare prova a imitare i **cicli della natura**." },
+    { "materia": "geografia", "testo": "Molti oggetti che usiamo sono prodotti dall'altra parte del mondo: anche il **trasporto** fa parte del loro ciclo di vita e consuma energia." },
+    { "materia": "educazione-civica", "testo": "L'**Agenda 2030** dell'ONU ha 17 obiettivi; il numero 12 è «consumo e produzione responsabili»." },
+    { "materia": "matematica", "testo": "Con un **aerogramma** (grafico a torta) puoi mostrare quanta energia serve in ogni fase della vita di un prodotto." },
+    { "materia": "inglese", "testo": "Le 5R in inglese: **Reduce**, **Reuse**, **Repair**, **Recycle**, **Recover**." }
+  ],
+  "glossario": [
+    { "it": "ciclo di vita", "en": "life cycle" },
+    { "it": "materia prima", "en": "raw material" },
+    { "it": "materia prima seconda", "en": "secondary raw material", "definizione": "materiale ricavato dal riciclo dei rifiuti, che sostituisce una materia prima" },
+    { "it": "economia circolare", "en": "circular economy" },
+    { "it": "ridurre", "en": "to reduce" },
+    { "it": "riusare", "en": "to reuse" },
+    { "it": "riparare", "en": "to repair" },
+    { "it": "riciclare", "en": "to recycle" },
+    { "it": "recuperare", "en": "to recover" },
+    { "it": "lana rigenerata", "en": "recycled wool" }
+  ],
+  "timbro": { "simbolo": "ciclo" }
+}

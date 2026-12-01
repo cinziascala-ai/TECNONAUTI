@@ -1,0 +1,86 @@
+// Prova finale: Il ciclo di vita dei materiali
+{
+  "titolo": "Prova finale: il ciclo di vita dei materiali",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine le fasi del ciclo di vita di un prodotto.",
+      "elementi": ["Estrazione delle materie prime", "Produzione", "Distribuzione", "Uso", "Fine vita"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa vuol dire «economia circolare»?",
+      "opzioni": [
+        "Prendere, produrre, usare e buttare",
+        "Tenere i materiali in circolo il più a lungo possibile, senza farli diventare rifiuti",
+        "Vendere solo oggetti rotondi",
+        "Comprare tutto nello stesso negozio"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni R a un esempio.",
+      "coppie": [
+        { "sinistra": "Riduci", "destra": "Usare la borraccia invece delle bottigliette" },
+        { "sinistra": "Riusa", "destra": "Passare i libri a un compagno più piccolo" },
+        { "sinistra": "Ripara", "destra": "Cucire lo strappo dei jeans" },
+        { "sinistra": "Ricicla", "destra": "Mettere le lattine nella raccolta dei metalli" }
+      ]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Riciclare è sempre la scelta migliore, meglio anche di ridurre e riusare.",
+      "corretta": false,
+      "spiegazione": "Anche il riciclo consuma energia: prima conviene ridurre, riusare e riparare."
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Un materiale ottenuto dal riciclo dei rifiuti si chiama materia prima [[seconda]]; il modello «prendi, produci, usa, butta» si chiama economia [[lineare]].",
+      "banca": true,
+      "distrattori": ["circolare", "prima"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché a Prato gli abiti usati vengono divisi per colore?",
+      "opzioni": ["Per venderli meglio", "Così la lana rigenerata spesso non va tinta di nuovo", "Perché le macchine funzionano solo con un colore", "Per fare bandiere"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di questi oggetti è progettato meglio per l'economia circolare?",
+      "opzioni": [
+        "Un telefono con la batteria incollata",
+        "Un mobile montato con viti, facile da smontare e riparare",
+        "Un giocattolo di plastica e metallo saldati insieme",
+        "Una penna usa e getta"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "In ogni fase del ciclo di vita si consumano energia e risorse, anche durante il trasporto e l'uso.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cos'è l'obsolescenza programmata?",
+      "opzioni": [
+        "Un programma per riciclare i computer",
+        "Progettare oggetti che durano poco o non si possono riparare",
+        "Un modo di riusare i vecchi vestiti",
+        "La raccolta differenziata porta a porta"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Bruciare i rifiuti non riciclabili per produrre elettricità è un esempio di…",
+      "opzioni": ["Riduci", "Riusa", "Ripara", "Recupera"],
+      "corretta": 3
+    }
+  ]
+}
