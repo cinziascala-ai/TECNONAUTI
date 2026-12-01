@@ -1,0 +1,87 @@
+// Tappa: Le curve policentriche – Michelangelo e la piazza del Campidoglio, Roma, circa 1538 (classe prima, disegno)
+{
+  "id": "curve-campidoglio",
+  "titolo": "Le curve policentriche",
+  "sottotitolo": "Ovali, ovoli e spirali con il compasso",
+  "descrizione": "Sulla piazza del Campidoglio, con Michelangelo, impari a disegnare curve fatte di archi raccordati: l'ovale, l'ovolo e la spirale.",
+  "classe": 1,
+  "area": "disegno",
+  "ordine": 110,
+  "luogo": { "nome": "Piazza del Campidoglio", "citta": "Roma", "paese": "Italia", "lat": 41.8933, "lon": 12.4829 },
+  "epoca": { "etichetta": "Rinascimento, circa 1538", "anno": 1538 },
+  "outfit": "rinascimento",
+  "guida": {
+    "nome": "Michelangelo Buonarroti",
+    "ruolo": "Scultore, pittore e architetto",
+    "immagine": "guida-michelangelo.png",
+    "storico": true,
+    "aspetto": { "pelle": "#d9a47c", "capelliForma": "ricci", "capelliColore": "#4a3a2e", "barba": true, "taglio": "veste" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Roma, intorno al 1538. In cima al colle del Campidoglio c'è una piazza disordinata, con palazzi storti e fango. Un uomo con la barba osserva il terreno e prende misure con una corda." },
+      { "chi": "guida", "testo": "Benvenuto, {nome}! Sono Michelangelo. Il Papa mi ha chiesto di trasformare questo colle nella piazza più bella di Roma. Al centro ci sarà un grande ovale." },
+      { "chi": "avatar", "testo": "Un ovale? E come si disegna una forma così grande senza che venga storta?" },
+      { "chi": "guida", "testo": "Con il compasso, un pezzo alla volta! L'ovale è fatto di quattro archi di circonferenza che si toccano senza spigoli. Prendi riga e compasso: ti mostro il segreto dei raccordi." },
+      { "chi": "narratore", "testo": "Esplora la piazza: tocca i punti luminosi per scoprire le curve di Michelangelo." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 50, "y": 70, "etichetta": "L'ovale della piazza", "sezione": "l-ovale" },
+    { "x": 22, "y": 46, "etichetta": "Il compasso di Michelangelo", "sezione": "il-raccordo-tra-due-archi" },
+    { "x": 78, "y": 40, "etichetta": "La voluta del capitello", "sezione": "la-spirale" },
+    { "x": 50, "y": 34, "etichetta": "Il palazzo Senatorio", "sezione": "michelangelo-e-il-campidoglio" }
+  ],
+  "attivita": [
+    {
+      "tipo": "costruzione-geometrica",
+      "ruolo": "esperimento",
+      "titolo": "Il compasso di Michelangelo",
+      "consegna": "Guarda ogni costruzione passo passo (puoi usare le frecce della tastiera). Le linee di costruzione sono leggere, come tracciate con la matita 2H; gli archi della curva sono ripassati più scuri. Osserva bene: nei punti di raccordo il punto e i centri dei due archi stanno sempre sulla stessa retta. Poi prova a rifare le costruzioni sul tuo foglio.",
+      "costruzioni": ["ovale-asse-maggiore", "ovale-asse-minore", "ovolo", "spirale-due-centri"],
+      "provaTu": false
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "gioco",
+      "titolo": "Il memory delle curve",
+      "consegna": "Trova le coppie: ogni curva con la sua descrizione, ogni parola con il suo significato.",
+      "coppie": [
+        { "a": "Curva policentrica", "b": "Curva fatta di archi con centri diversi, raccordati tra loro" },
+        { "a": "Punto di raccordo", "b": "Dove un arco finisce e il successivo comincia, senza spigoli" },
+        { "a": "Ovale", "b": "Curva chiusa con quattro centri e due assi di simmetria" },
+        { "a": "Ovolo", "b": "Curva chiusa a forma di uovo, con un solo asse di simmetria" },
+        { "a": "Spirale", "b": "Curva aperta che gira intorno ai centri allontanandosi sempre di più" },
+        { "a": "Asse maggiore", "b": "La lunghezza dell'ovale" },
+        { "a": "Asse minore", "b": "La larghezza dell'ovale" },
+        { "a": "Ellisse", "b": "Curva simile all'ovale, ma che non è fatta di archi di circonferenza" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Il disegno a stella dentro l'ovale del Campidoglio fu progettato da Michelangelo, ma il pavimento fu realizzato solo nel **1940**, seguendo un'incisione del Cinquecento.",
+    "La parola **ovale** viene dal latino *ovum*, «uovo». Eppure l'ovale ha due assi di simmetria, mentre l'uovo ne ha uno solo: la curva a forma d'uovo si chiama **ovolo**.",
+    "Molte **piste di atletica** sono fatte di due rettilinei raccordati a due semicirconferenze: anche lì il raccordo serve a correre in curva senza «spigoli»."
+  ],
+  "ponti": [
+    { "materia": "arte", "testo": "Michelangelo è l'autore del **David** e degli affreschi della **Cappella Sistina**; in architettura progettò anche la cupola di **San Pietro**." },
+    { "materia": "matematica", "testo": "Una retta che tocca una circonferenza in un solo punto si chiama **tangente** ed è perpendicolare al raggio in quel punto. Per questo, nel raccordo, il punto e i due centri sono allineati." },
+    { "materia": "scienze", "testo": "In natura ci sono molte spirali: la conchiglia della chiocciola, le corna dell'ariete, i semi del girasole, le galassie." },
+    { "materia": "storia", "testo": "Nel Rinascimento i papi trasformarono Roma con nuove piazze, strade dritte e grandi chiese: il Campidoglio fu una delle prime piazze progettate tutte insieme." },
+    { "materia": "inglese", "testo": "In inglese l'ovale si dice **oval**, la spirale **spiral** e l'arco di circonferenza **arc**." }
+  ],
+  "glossario": [
+    { "it": "ovale", "en": "oval" },
+    { "it": "ovolo", "en": "egg-shaped oval", "definizione": "curva chiusa a forma d'uovo, con un solo asse di simmetria" },
+    { "it": "spirale", "en": "spiral" },
+    { "it": "arco", "en": "arc" },
+    { "it": "raccordo", "en": "tangent join", "definizione": "il passaggio da un arco all'altro senza spigoli" },
+    { "it": "tangente", "en": "tangent" },
+    { "it": "centro", "en": "centre / center" },
+    { "it": "asse maggiore", "en": "major axis" },
+    { "it": "asse minore", "en": "minor axis" },
+    { "it": "compasso", "en": "compasses / compass" }
+  ],
+  "timbro": { "simbolo": "ovale" }
+}

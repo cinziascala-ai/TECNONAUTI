@@ -1,0 +1,82 @@
+// Prova finale: Le curve policentriche
+{
+  "titolo": "Prova finale: le curve policentriche",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cos'è una curva policentrica?",
+      "opzioni": [
+        "Una curva disegnata a mano libera",
+        "Una curva fatta di archi di circonferenza con centri diversi, raccordati tra loro",
+        "Una circonferenza molto grande",
+        "Una linea spezzata fatta di segmenti"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Nel punto di raccordo, il punto e i centri dei due archi stanno sulla stessa retta.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quanti centri ha l'ovale?",
+      "opzioni": ["Uno", "Due", "Tre", "Quattro"],
+      "corretta": 3
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni curva alla sua caratteristica.",
+      "coppie": [
+        { "sinistra": "Ovale", "destra": "Chiusa, con due assi di simmetria" },
+        { "sinistra": "Ovolo", "destra": "Chiusa, a forma d'uovo, con un solo asse" },
+        { "sinistra": "Spirale", "destra": "Aperta, si allarga a ogni giro" },
+        { "sinistra": "Circonferenza", "destra": "Un solo centro e un solo raggio" }
+      ]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "L'ovale e l'ellisse sono la stessa curva.",
+      "corretta": false,
+      "spiegazione": "L'ovale è fatto di archi di circonferenza e si disegna con il compasso; l'ellisse no, anche se le due curve si somigliano."
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Nell'ovale la lunghezza è l'asse [[maggiore]] e la larghezza è l'asse [[minore]].",
+      "banca": true,
+      "distrattori": ["centrale", "obliquo"]
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine i passi per disegnare una curva policentrica.",
+      "elementi": [
+        "Trova i centri con riga e compasso",
+        "Traccia le rette dei centri",
+        "Trova i punti di raccordo",
+        "Traccia gli archi da un punto di raccordo all'altro",
+        "Ripassa la curva con la matita HB"
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Nella spirale a due centri, di quanto cresce il raggio a ogni mezzo giro?",
+      "opzioni": ["Raddoppia", "Della distanza tra i due centri", "Non cambia", "Di un centimetro esatto"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa si trova al centro della piazza del Campidoglio progettata da Michelangelo?",
+      "opzioni": ["Una fontana quadrata", "Un grande ovale con la statua di Marco Aurelio", "Un obelisco egiziano", "Un giardino a spirale"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa succede se il punto di raccordo non sta sulla retta dei centri?",
+      "opzioni": ["La curva diventa una circonferenza", "Nell'unione tra i due archi si forma uno spigolo", "La curva diventa più lunga", "Non cambia niente"],
+      "corretta": 1
+    }
+  ]
+}
