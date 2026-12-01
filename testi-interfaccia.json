@@ -372,6 +372,11 @@
       "inclinato": "Inclinato",
       "risultato": "Sezione: {nome}.",
       "titoloSolido": "il solido tagliato dal piano",
+      "mostra": "Che cosa vedere",
+      "intero": "Solido intero",
+      "sotto": "Solo la parte sotto il piano",
+      "dietro": "Solo la parte dietro il piano",
+      "tolto": "Il pezzo tolto è disegnato leggero, con la matita 2H.",
       "veraForma": "La sezione in vera forma, tratteggiata a 45° come nel disegno tecnico",
       "trovate": "Sezioni diverse trovate: {n} ({elenco}). Trovane almeno tre.",
       "nomi": {

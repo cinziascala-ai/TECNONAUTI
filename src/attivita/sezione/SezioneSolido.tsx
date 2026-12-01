@@ -4,11 +4,11 @@ import type { AttivitaDi } from '../../contenuti/schemi';
 import type { IdSolido } from '../../contenuti/elenchi';
 import { T, fmt } from '../../config';
 import { ZoomPan } from '../../componenti/ZoomPan';
-import { SOLIDI_DISPONIBILI, type V3 } from '../solido/solidi';
+import { SOLIDI_DISPONIBILI, type Solido, type V3 } from '../solido/solidi';
 import { ASSONOMETRIE, lineeAssonometria, proietta } from '../assonometria/proiezioni';
 import { MATITA_2H, MATITA_HB, TRATTEGGIO } from '../matita';
 import type { PropsAttivita } from '../registro';
-import { basePiano, intervallo, nomeSezione, normalePiano, sezione, veraForma, type NomeSezione } from './taglio';
+import { basePiano, intervallo, nomeSezione, normalePiano, parteTagliata, sezione, veraForma, type NomeSezione } from './taglio';
 
 const S = T.attivita.sezione;
 const K = 70;
@@ -20,9 +20,10 @@ export default function SezioneSolido({ attivita, onCompletata }: PropsAttivita<
   const [inclinazione, setInclinazione] = useState(0);
   const [posizione, setPosizione] = useState(50);
   const [visti, setVisti] = useState<Set<NomeSezione>>(new Set());
+  const [tagliato, setTagliato] = useState(false);
 
   const s = useMemo(() => SOLIDI_DISPONIBILI[solido](), [solido]);
-  const n = normalePiano(inclinazione);
+  const n = useMemo(() => normalePiano(inclinazione), [inclinazione]);
   const [dmin, dmax] = intervallo(s, n);
   const d = dmin + ((dmax - dmin) * posizione) / 100;
   const poligono = sezione(s, n, d);
@@ -71,12 +72,23 @@ export default function SezioneSolido({ attivita, onCompletata }: PropsAttivita<
           </button>
         </span>
       </div>
+      <div className="riga">
+        <span className="gruppo-scelte" role="group" aria-label={S.mostra}>
+          <button type="button" className="scelta" aria-pressed={!tagliato} onClick={() => setTagliato(false)}>
+            {S.intero}
+          </button>
+          <button type="button" className="scelta" aria-pressed={tagliato} onClick={() => setTagliato(true)}>
+            {inclinazione > 60 ? S.dietro : S.sotto}
+          </button>
+        </span>
+        {tagliato && <span className="tenue piccolo">{S.tolto}</span>}
+      </div>
       <p className="leggibile" aria-live="polite">
         <strong>{fmt(S.risultato, { nome: NOMI[nome] })}</strong> {S.spiega[nome as keyof typeof S.spiega] ?? ''}
       </p>
       <div className="sezione-fogli">
         <ZoomPan>
-          <SolidoTagliato vertici={s.vertici} facce={s.facce} n={n} d={d} poligono={poligono} nome={s.nome} />
+          <SolidoTagliato solido={s} n={n} d={d} poligono={poligono} tagliato={tagliato && poligono.length >= 3} />
         </ZoomPan>
         <VeraForma poligono={poligono} n={n} titolo={S.veraForma} />
       </div>
@@ -85,12 +97,22 @@ export default function SezioneSolido({ attivita, onCompletata }: PropsAttivita<
   );
 }
 
-function SolidoTagliato({ vertici, facce, n, d, poligono, nome }: { vertici: V3[]; facce: number[][]; n: V3; d: number; poligono: V3[]; nome: string }) {
+function SolidoTagliato({ solido, n, d, poligono, tagliato }: { solido: Solido; n: V3; d: number; poligono: V3[]; tagliato: boolean }) {
+  const { vertici, nome } = solido;
   const p = (v: V3): [number, number] => {
     const [u, w] = proietta(ISO, v);
     return [u * K, -w * K];
   };
-  const linee = useMemo(() => lineeAssonometria(ISO, vertici, facce), [vertici, facce]);
+  // solido intero, oppure la parte che resta sotto (o dietro) il piano e, leggero, il pezzo tolto
+  const linee = useMemo(() => {
+    const r = tagliato ? parteTagliata(solido, n, d, 'sotto') : solido;
+    return lineeAssonometria(ISO, r.vertici, r.facce);
+  }, [solido, n, d, tagliato]);
+  const tolto = useMemo(() => {
+    if (!tagliato) return [];
+    const r = parteTagliata(solido, n, d, 'sopra');
+    return lineeAssonometria(ISO, r.vertici, r.facce).filter((l) => !l.nascosta);
+  }, [solido, n, d, tagliato]);
   // il piano: un rettangolo centrato sul solido
   const c = vertici.reduce<V3>((m, v) => [m[0] + v[0] / vertici.length, m[1] + v[1] / vertici.length, m[2] + v[2] / vertici.length], [0, 0, 0]);
   const dc = c[0] * n[0] + c[1] * n[1] + c[2] * n[2] - d;
@@ -107,6 +129,12 @@ function SolidoTagliato({ vertici, facce, n, d, poligono, nome }: { vertici: V3[
   return (
     <svg viewBox={vb.join(' ')} className="foglio-sezione" role="img" aria-label={`${nome}: ${S.titoloSolido}`}>
       <rect x={vb[0]} y={vb[1]} width={vb[2]} height={vb[3]} fill="#fffdf8" />
+      <g strokeLinecap="round" opacity="0.55">
+        {tolto.map((l, i) => {
+          const [x1, y1] = p(l.a), [x2, y2] = p(l.b);
+          return <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} stroke={MATITA_2H.colore} strokeWidth={MATITA_2H.spessore} />;
+        })}
+      </g>
       <g strokeLinecap="round">
         {linee
           .filter((l) => l.nascosta)

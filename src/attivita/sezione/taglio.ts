@@ -111,3 +111,43 @@ export function nomeSezione(id: IdSolido, s: Solido, inclinazione: number, polig
   if (v.length === 6) return 'esagono';
   return 'poligono';
 }
+
+/**
+ * La parte del solido che resta da un lato del piano: "sotto" tiene i punti con n·p ≤ d
+ * (sotto il piano, o dietro se il piano è verticale), "sopra" quelli con n·p ≥ d.
+ * Ogni faccia viene ritagliata e la sezione diventa la nuova faccia che chiude il solido.
+ */
+export function parteTagliata(s: Solido, n: V3, d: number, lato: 'sotto' | 'sopra'): Solido {
+  const segno = lato === 'sotto' ? 1 : -1;
+  const dist = (p: V3) => segno * (prod(p, n) - d); // ≤ 0: la parte che resta
+  const vertici: V3[] = [];
+  const indice = (p: V3) => {
+    const i = vertici.findIndex((q) => Math.hypot(q[0] - p[0], q[1] - p[1], q[2] - p[2]) < 1e-6);
+    if (i >= 0) return i;
+    vertici.push(p);
+    return vertici.length - 1;
+  };
+  const chiudi = (f: number[]) => {
+    const out = f.filter((x, i) => x !== f[(i + 1) % f.length]);
+    return new Set(out).size >= 3 ? out : null;
+  };
+  const facce: number[][] = [];
+  for (const f of s.facce) {
+    const nuova: number[] = [];
+    for (let i = 0; i < f.length; i++) {
+      const a = s.vertici[f[i]], b = s.vertici[f[(i + 1) % f.length]];
+      const da = dist(a), db = dist(b);
+      if (da <= 1e-9) nuova.push(indice(a));
+      if ((da < -1e-9 && db > 1e-9) || (da > 1e-9 && db < -1e-9)) {
+        const t = da / (da - db);
+        nuova.push(indice([a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t]));
+      }
+    }
+    const c = chiudi(nuova);
+    // una faccia tutta appoggiata al piano verrebbe sostituita dalla sezione
+    if (c && !c.every((k) => Math.abs(dist(vertici[k])) < 1e-9)) facce.push(c);
+  }
+  const taglio = chiudi(sezione(s, n, d).map(indice));
+  if (taglio) facce.push(taglio);
+  return { nome: s.nome, vertici, facce };
+}
