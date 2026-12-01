@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#f2cfb3", "capelliForma": "caschetto", "capelliColore": "#c0392b", "occhiali": "rettangolari" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Ivrea, oggi. Nei vecchi edifici di mattoni rossi dove un tempo si costruivano macchine per scrivere e calcolatori, ora ci sono schermi, cavi e piccoli robot che corrono sul pavimento." },

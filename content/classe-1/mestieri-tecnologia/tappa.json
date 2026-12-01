@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#b97e55", "capelliForma": "ricci", "capelliColore": "#1f1712" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Un grande padiglione pieno di stand colorati: robot che si muovono, stampanti 3D al lavoro, un'auto elettrica aperta, un banco con circuiti e saldatori. Centinaia di ragazzi girano curiosi." },

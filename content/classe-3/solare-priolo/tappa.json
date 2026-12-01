@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#d6a27a", "capelliForma": "rasati", "capelliColore": "#2b2420", "barba": true }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Priolo Gargallo, vicino a Siracusa, oggi. Il sole picchia forte. Lunghe file di specchi curvi seguono il cielo e concentrano la luce su un tubo che brilla. Accanto, un campo di pannelli blu scuri luccica in silenzio." },

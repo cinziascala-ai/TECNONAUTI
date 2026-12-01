@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#f0c8a8", "capelliForma": "corti", "capelliColore": "#a0763c", "occhiali": "rettangolari" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Brescia, oggi. Da un grande camion si rovesciano sacchi neri in una fossa enorme. Una benna gigantesca li afferra e li lascia cadere in un forno. Fuori, un camino alto sbuffa un fumo quasi invisibile." },

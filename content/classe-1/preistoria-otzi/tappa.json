@@ -17,7 +17,7 @@
     "storico": true,
     "aspetto": { "pelle": "#c98d62", "capelliForma": "lunghi", "capelliColore": "#2a1c14", "barba": true, "taglio": "veste" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Alpi, più di cinquemila anni fa. Su un passo di montagna coperto di neve cammina un uomo con un mantello di pelle, un arco più alto di lui, una faretra piena di frecce e una piccola ascia dalla lama lucente." },

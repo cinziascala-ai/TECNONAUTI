@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#efc6a4", "capelliForma": "caschetto", "capelliColore": "#6b4a2e", "occhiali": "rettangolari" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Prima lezione di disegno tecnico. Sui banchi ci sono fogli bianchi, matite, una squadra a 45°, una a 30° e 60°, un compasso e una gomma. La professoressa sorride." },

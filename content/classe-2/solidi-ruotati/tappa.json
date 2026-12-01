@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#efc6a4", "capelliForma": "corti", "capelliColore": "#8a5a2e" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Parigi, intorno al 1800. In una grande aula della Scuola politecnica decine di studenti in uniforme disegnano su lunghi tavoli. Sulla cattedra c'è un modello di legno: un parallelepipedo girato di sbieco." },

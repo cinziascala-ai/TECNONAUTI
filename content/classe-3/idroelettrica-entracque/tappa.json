@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#e8b994", "capelliForma": "raccolti", "capelliColore": "#5a3a22" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Alpi Marittime, oggi. Tra le montagne della Valle Gesso un lago azzurro è chiuso da un'enorme diga di cemento. Sotto la montagna, in una caverna scavata nella roccia, ronzano le turbine." },

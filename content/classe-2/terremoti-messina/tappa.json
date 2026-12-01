@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#d9a47c", "capelliForma": "corti", "capelliColore": "#2f2018", "barba": true }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Messina, 1909. Pochi mesi dopo il terremoto e il maremoto che hanno distrutto la città, tra le macerie sorgono file di casette di legno. Squadre di operai lavorano a nuovi edifici bassi e robusti." },

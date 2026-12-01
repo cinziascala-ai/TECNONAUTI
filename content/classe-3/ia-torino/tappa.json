@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#8d5a3b", "capelliForma": "ricci", "capelliColore": "#141010", "barba": true }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Torino, oggi. In un laboratorio pieno di schermi, una telecamera guarda un nastro su cui scorrono frutti. Ogni volta un altoparlante annuncia: «Mela», «Limone», «Arancia»." },

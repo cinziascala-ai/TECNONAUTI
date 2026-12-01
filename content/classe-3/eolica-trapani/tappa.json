@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#c99068", "capelliForma": "ricci", "capelliColore": "#2a1b12", "occhiali": "tondi" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Trapani, oggi. Le vasche delle saline brillano rosa e bianche sotto il sole. Un vecchio mulino a vento gira piano, e lontano, sulle colline, decine di pale bianche ruotano tutte insieme." },

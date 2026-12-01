@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#e4b58f", "capelliForma": "corti", "capelliColore": "#7d756b", "barba": true }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "In classe entra un uomo con un metro a nastro alla cintura, un blocco di fogli e una matita dietro l'orecchio. Tira fuori dalla tasca anche un piccolo apparecchio che emette un puntino rosso." },

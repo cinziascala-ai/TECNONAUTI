@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#e9c2a0", "capelliForma": "lunghi", "capelliColore": "#3a2a20", "occhiali": "tondi" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Parma, un sabato pomeriggio. Nel reparto degli snack di un supermercato una ragazza gira e rigira tra le mani due confezioni di biscotti quasi uguali." },
