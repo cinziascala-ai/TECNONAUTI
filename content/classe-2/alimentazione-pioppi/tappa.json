@@ -1,0 +1,83 @@
+// Tappa: L'alimentazione equilibrata – Pioppi, nel Cilento, culla degli studi sulla dieta mediterranea, oggi (classe seconda, teoria)
+{
+  "id": "alimentazione-pioppi",
+  "titolo": "L'alimentazione equilibrata",
+  "sottotitolo": "Mangiare bene ogni giorno",
+  "descrizione": "In un paese del Cilento dove è stata studiata la dieta mediterranea scopri i principi nutritivi, come si misura l'energia degli alimenti, come distribuire i pasti della giornata e perché la dieta mediterranea fa bene alla salute e all'ambiente.",
+  "classe": 2,
+  "area": "teoria",
+  "ordine": 240,
+  "luogo": { "nome": "Pioppi", "citta": "Pollica", "paese": "Italia", "lat": 40.1717, "lon": 15.0861 },
+  "epoca": { "etichetta": "Oggi", "anno": 2025 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Carmela",
+    "ruolo": "Dietista",
+    "immagine": "guida-carmela.png",
+    "storico": false,
+    "aspetto": { "pelle": "#d8a47c", "capelliForma": "ricci", "capelliColore": "#2f2018", "occhiali": "nessuno" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Pioppi, nel Cilento, oggi. Un piccolo paese sul mare con le barche dei pescatori tirate a riva. Sotto un pergolato una lunga tavola è apparecchiata con pane, olio, verdure dell'orto, pesce azzurro, legumi e frutta." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Carmela, dietista. Qui, negli anni Sessanta, uno scienziato americano venne a studiare perché la gente di questi paesi viveva a lungo e si ammalava poco di cuore. La risposta era in buona parte in questi piatti." },
+      { "chi": "avatar", "testo": "Quindi qui si mangia solo verdura?" },
+      { "chi": "guida", "testo": "No, si mangia un po' di tutto, ma nelle giuste quantità! Vieni: ti mostro come si compone una giornata equilibrata, dalla colazione alla cena." },
+      { "chi": "narratore", "testo": "Esplora il paese: tocca i punti luminosi per scoprire i segreti dell'alimentazione." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 22, "y": 64, "etichetta": "Il cesto dell'orto", "sezione": "i-principi-nutritivi" },
+    { "x": 46, "y": 52, "etichetta": "La bilancia della cucina", "sezione": "l-energia-degli-alimenti" },
+    { "x": 66, "y": 66, "etichetta": "La tavola apparecchiata", "sezione": "come-distribuire-i-pasti" },
+    { "x": 84, "y": 40, "etichetta": "Le barche e gli olivi", "sezione": "la-dieta-mediterranea" }
+  ],
+  "attivita": [
+    {
+      "tipo": "pasti",
+      "ruolo": "esperimento",
+      "titolo": "La giornata a tavola",
+      "consegna": "La giornata di partenza è fatta di patatine, cotoletta, merendine e hamburger, senza colazione. Cambia i cinque pasti finché la giornata è equilibrata: guarda l'energia, i nutrienti, la frutta e la verdura."
+    },
+    {
+      "tipo": "indovina",
+      "ruolo": "gioco",
+      "titolo": "Indovina il nutriente",
+      "consegna": "Leggi la definizione e indovina la parola, una lettera alla volta.",
+      "parole": [
+        { "parola": "carboidrati", "definizione": "I nutrienti che danno più energia a pane e pasta" },
+        { "parola": "proteine", "definizione": "Servono a costruire i muscoli" },
+        { "parola": "vitamine", "definizione": "Ne sono ricche frutta e verdura" },
+        { "parola": "fibre", "definizione": "Non danno energia ma aiutano l'intestino" },
+        { "parola": "colazione", "definizione": "Il pasto da non saltare mai" },
+        { "parola": "legumi", "definizione": "Fagioli, ceci e lenticchie" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "A **Pioppi** visse a lungo il fisiologo americano **Ancel Keys**, che con i suoi studi fece conoscere al mondo la dieta mediterranea. Oggi nel paese c'è un piccolo museo dedicato a questo modo di mangiare.",
+    "Per bruciare l'energia di un sacchetto di patatine bisogna camminare a passo svelto per circa **mezz'ora**.",
+    "I **legumi** come fagioli, ceci e lenticchie contengono quasi tante proteine quanto la carne, e per coltivarli serve molta meno acqua."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "La **digestione** comincia in bocca: la saliva inizia a trasformare l'amido del pane in zuccheri. Prova a masticare a lungo un pezzo di pane: diventa dolce!" },
+    { "materia": "matematica", "testo": "Un piatto con 60 g di carboidrati, 15 g di proteine e 10 g di grassi dà 60 × 4 + 15 × 4 + 10 × 9 = **390 kcal**." },
+    { "materia": "educazione-fisica", "testo": "Il movimento fa parte di uno stile di vita sano quanto il cibo: ai ragazzi si consiglia almeno **un'ora di attività fisica** al giorno." },
+    { "materia": "educazione-civica", "testo": "Mangiare più legumi e verdura e meno carne riduce anche l'**impatto sull'ambiente**: servono meno acqua e meno terreno e si producono meno gas serra." },
+    { "materia": "inglese", "testo": "In inglese i carboidrati sono i **carbohydrates**, le proteine le **proteins**, i grassi i **fats** e la colazione il **breakfast**." }
+  ],
+  "glossario": [
+    { "it": "alimentazione", "en": "nutrition" },
+    { "it": "carboidrati", "en": "carbohydrates" },
+    { "it": "proteine", "en": "proteins" },
+    { "it": "grassi", "en": "fats" },
+    { "it": "vitamine", "en": "vitamins" },
+    { "it": "sali minerali", "en": "minerals" },
+    { "it": "fibre", "en": "fibre" },
+    { "it": "chilocaloria", "en": "kilocalorie" },
+    { "it": "colazione", "en": "breakfast" },
+    { "it": "dieta mediterranea", "en": "Mediterranean diet" }
+  ],
+  "timbro": { "simbolo": "piatto" }
+}

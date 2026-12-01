@@ -1,0 +1,71 @@
+// Prova finale: L'alimentazione equilibrata
+{
+  "titolo": "Prova finale: l'alimentazione equilibrata",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni nutriente al suo compito principale.",
+      "coppie": [
+        { "sinistra": "Carboidrati", "destra": "Danno energia" },
+        { "sinistra": "Proteine", "destra": "Costruiscono e riparano il corpo" },
+        { "sinistra": "Grassi", "destra": "Fanno da riserva di energia" },
+        { "sinistra": "Vitamine", "destra": "Regolano il funzionamento del corpo" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quante chilocalorie dà circa 1 grammo di grassi?",
+      "opzioni": ["1 kcal", "4 kcal", "9 kcal", "100 kcal"],
+      "corretta": 2
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Saltare la colazione aiuta a concentrarsi meglio a scuola.",
+      "corretta": false,
+      "spiegazione": "Dopo il digiuno della notte il cervello ha bisogno di energia: la colazione aiuta a concentrarsi."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quante porzioni di frutta e verdura si consiglia di mangiare ogni giorno?",
+      "opzioni": ["Almeno 5", "Una alla settimana", "Nessuna", "Esattamente 1"],
+      "corretta": 0
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di questi alimenti è ricco di proteine vegetali?",
+      "opzioni": ["Le lenticchie", "Lo zucchero", "L'olio", "La lattuga"],
+      "corretta": 0
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "In una giornata equilibrata circa [[metà]] delle calorie dovrebbe venire dai carboidrati; l'energia che serve anche a riposo si chiama metabolismo [[basale]].",
+      "banca": true,
+      "distrattori": ["tutte", "veloce"]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "La dieta mediterranea è stata riconosciuta dall'UNESCO patrimonio culturale immateriale dell'umanità.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Qual è il condimento principale della dieta mediterranea?",
+      "opzioni": ["Il burro", "L'olio extravergine di oliva", "La maionese", "Lo strutto"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Qual è uno spuntino adatto a metà mattina?",
+      "opzioni": ["Un hamburger con patatine", "Un frutto o uno yogurt", "Una bibita zuccherata e un sacchetto di patatine", "Niente, mai"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "L'acqua è un nutriente indispensabile.",
+      "corretta": true
+    }
+  ]
+}
