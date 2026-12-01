@@ -203,6 +203,9 @@ const PERCORSI: Record<string, ReactNode> = {
   formaggio: <path d="M3 15l10-8 8 4v6.5H3zM3 15h18M8 18.5a1 1 0 1 0 0 .1M15 14a1.2 1.2 0 1 0 0 .1M18 17.5a.8.8 0 1 0 0 .1" />,
   livello: <path d="M3 19h18M4.5 19c1-5 4-10 7.5-10s6.5 5 7.5 10M7.5 19c.8-3 2.5-6 4.5-6s3.7 3 4.5 6M10.5 19c.4-1.5.8-3 1.5-3s1.1 1.5 1.5 3M12 5v4" />,
   bicicletta: <path d="M2.5 16a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0-7 0M14.5 16a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0-7 0M6 16l4-7h6l2 7M10 9l3 7h-7M9 7h3M15 6.5h2.5l-1.5 2.5" />,
+  tavolozza: <path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5S14 15 15.5 15H18a3 3 0 0 0 3-3c0-5-4-9-9-9zM7.5 11a1 1 0 1 0 0 .1M10 7.5a1 1 0 1 0 0 .1M14.5 7.5a1 1 0 1 0 0 .1M17 11a1 1 0 1 0 0 .1" />,
+  scarpa: <path d="M3 18v-6l3-1 3 3h3l7 1.5c1.5.3 2 1.2 2 2.5v1H3zM3 18h18M9 14l1.5-2M12 14l1.5-2" />,
+  grafene: <path d="M8 3.5l3.5 2v4l-3.5 2-3.5-2v-4zM16 3.5l3.5 2v4l-3.5 2-3.5-2v-4zM12 11.5l3.5 2v4l-3.5 2-3.5-2v-4z" />,
 };
 
 export type NomeIcona = keyof typeof PERCORSI | string;

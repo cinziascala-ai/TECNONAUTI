@@ -76,7 +76,7 @@ Consiglio: tenete `"visibileStudenti": false` finché la tappa non è pronta. Vo
 | `curiosita` | i box «Lo sapevi?» |
 | `ponti` | collegamenti con le altre materie |
 | `glossario` | le parole italiano–inglese |
-| `timbro` | il simbolo del timbro: `vetro`, `compasso`, `cubo`, `fulmine`, `ingranaggio`, `foglia`, `casa`, `stella`, `carta`, `legno`, `martello`, `poligono`, `spiga`, `barattolo`, `molecola`, `arco`, `assi`, `sole`, `onda`, `calamita`, `sviluppo`, `filo`, `vaso`, `simmetria`, `metro`, `pecora`, `rubinetto`, `sezione`, `pianta`, `petrolio`, `chip`, `motore`, `robot`, `prospettiva`, `ovale`, `ciclo`, `molla`, `bidone`, `acquedotto`, `citta`, `ponte`, `quota`, `leva`, `eolica`, `atomo`, `rete`, `stampante`, `pneumatico`, `termometro`, `tornio`, `cartello`, `blocchi`, `razzo`, `lampada`, `selce`, `squadra`, `casco`, `etichetta`, `sismografo`, `rilievo`, `rotazione`, `ciminiera`, `diga`, `mulino`, `pannello`, `fiamma`, `codice`, `cervello`, `scalpello`, `pennino`, `tassello`, `pagnotta`, `pesce`, `formaggio`, `livello`, `bicicletta` |
+| `timbro` | il simbolo del timbro: `vetro`, `compasso`, `cubo`, `fulmine`, `ingranaggio`, `foglia`, `casa`, `stella`, `carta`, `legno`, `martello`, `poligono`, `spiga`, `barattolo`, `molecola`, `arco`, `assi`, `sole`, `onda`, `calamita`, `sviluppo`, `filo`, `vaso`, `simmetria`, `metro`, `pecora`, `rubinetto`, `sezione`, `pianta`, `petrolio`, `chip`, `motore`, `robot`, `prospettiva`, `ovale`, `ciclo`, `molla`, `bidone`, `acquedotto`, `citta`, `ponte`, `quota`, `leva`, `eolica`, `atomo`, `rete`, `stampante`, `pneumatico`, `termometro`, `tornio`, `cartello`, `blocchi`, `razzo`, `lampada`, `selce`, `squadra`, `casco`, `etichetta`, `sismografo`, `rilievo`, `rotazione`, `ciminiera`, `diga`, `mulino`, `pannello`, `fiamma`, `codice`, `cervello`, `scalpello`, `pennino`, `tassello`, `pagnotta`, `pesce`, `formaggio`, `livello`, `bicicletta`, `tavolozza`, `scarpa`, `grafene` |
 
 ### I punti da esplorare
 
@@ -225,6 +225,9 @@ Ogni attività è un componente riutilizzabile: **cambiando solo il testo nel fi
 | `pesca-sostenibile` | nessun campo in più | «pesca sostenibile»: vent'anni di pesca scegliendo la quota e la rete, senza far crollare la popolazione |
 | `curve-livello` | nessun campo in più | «curve di livello»: trovare la cima, confrontare due sentieri e costruire il profilo di una sezione |
 | `mobilita` | nessun campo in più | «la settimana della famiglia»: si sceglie il mezzo per ogni spostamento, riducendo la CO₂ senza perdere tempo e muovendosi di più |
+| `colore` | nessun campo in più | «mescolare i colori»: si ottengono i colori richiesti prima con le luci (rosso, verde, blu), poi con gli inchiostri (ciano, magenta, giallo) |
+| `concia` | nessun campo in più | «dalla pelle al cuoio»: si mettono in ordine le fasi della conceria e si sceglie la concia vegetale o al cromo per ogni prodotto |
+| `materiali-futuro` | nessun campo in più | «il materiale giusto»: per quattro progetti si sceglie il materiale che soddisfa tutti i requisiti |
 
 Colori per `smista`: `verde`, `blu`, `giallo`, `grigio`, `marrone`, `rosso`, `bianco`, `viola`, `arancione`, `azzurro`.
 

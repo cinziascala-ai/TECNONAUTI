@@ -614,3 +614,35 @@ html[data-stile] .scheda .tenue { color: #574639; }
 .mobilita-tragitto.lento { border-color: #c8502a; background: #fff3ee; }
 .mobilita-tragitto p { margin: 0; }
 .foglio-mobilita { width: 100%; max-width: 28rem; display: block; }
+
+/* mescolare i colori */
+.colore { display: grid; gap: 1rem; }
+.colore-parte { display: grid; gap: 0.5rem; }
+.colore-banco { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 0.8rem; align-items: center; }
+.colore-comandi { display: grid; gap: 0.4rem; }
+.colore-comandi p { margin: 0; }
+.foglio-colore { width: 100%; max-width: 20rem; display: block; border-radius: 10px; border: 1.5px solid var(--bordo); }
+.colore-campioni { display: flex; flex-wrap: wrap; gap: 1rem; }
+.colore-campioni > div { display: flex; align-items: center; gap: 0.5rem; }
+.colore-campione { width: 3rem; height: 3rem; border-radius: 10px; border: 1.5px solid #3b2f2a; display: inline-block; flex: none; }
+
+/* dalla pelle al cuoio */
+.concia { display: grid; gap: 1rem; }
+.concia-sequenza { display: grid; gap: 0.3rem; margin: 0; padding-left: 1.6rem; }
+.concia-confronto { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 0.6rem; }
+.concia-confronto > div { border: 1.5px solid var(--bordo); border-radius: 12px; padding: 0.5rem 0.7rem; }
+.concia-confronto p { margin: 0.3rem 0 0; }
+.concia-prodotti { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; }
+.concia-prodotti li { border: 1.5px solid var(--bordo); border-radius: 12px; padding: 0.5rem 0.7rem; display: grid; gap: 0.35rem; }
+.concia-prodotti p { margin: 0; }
+
+/* il materiale giusto */
+.materiali-futuro { display: grid; gap: 0.7rem; }
+.materiali-dettaglio { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 0.6rem; border: 1.5px solid var(--bordo); border-radius: 12px; padding: 0.6rem 0.8rem; }
+.materiali-dettaglio p { margin: 0 0 0.3rem; }
+.materiali-scheda { display: grid; grid-template-columns: auto 1fr; gap: 0.25rem 0.8rem; margin: 0; }
+.materiali-scheda dt { font-weight: 700; }
+.materiali-scheda dd { margin: 0; }
+.materiali-punti { display: inline-flex; gap: 3px; vertical-align: middle; }
+.materiali-punti > span { width: 0.8rem; height: 0.8rem; border-radius: 50%; border: 1.5px solid #3b2f2a; }
+.materiali-punti > span.pieno { background: #c8502a; }

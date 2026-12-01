@@ -155,6 +155,9 @@ export const SIMBOLI_TIMBRO = [
   'formaggio',
   'livello',
   'bicicletta',
+  'tavolozza',
+  'scarpa',
+  'grafene',
 ] as const;
 export type SimboloTimbro = (typeof SIMBOLI_TIMBRO)[number];
 

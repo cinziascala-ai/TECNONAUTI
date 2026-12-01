@@ -1311,6 +1311,239 @@
       "troppaCo2": "La CO₂ è ancora troppa: dove puoi, prova i mezzi pubblici, la bici o l'auto elettrica, e condividi l'auto.",
       "pocoMovimento": "La CO₂ va bene, ma la famiglia si muove troppo poco: per i tragitti corti prova a piedi o in bici.",
       "spiega": "L'auto inquina lo stesso con una o quattro persone a bordo, mentre i biglietti di autobus e treno si pagano a testa: per questo conviene viaggiare in tanti. L'auto elettrica non emette gas di scarico, ma l'elettricità che usa viene in parte da centrali a gas."
+    },
+    "colore": {
+      "titoli": {
+        "luci": "1. Mescolare le luci",
+        "inchiostri": "2. Mescolare gli inchiostri"
+      },
+      "sfide": {
+        "luci": "Sfida: accendi i tre fari rosso, verde e blu e ottieni i colori dell'elenco. Le luci si sommano: più luce aggiungi, più il colore diventa chiaro.",
+        "inchiostri": "Sfida: stendi sulla carta bianca gli inchiostri ciano, magenta e giallo e ottieni i colori dell'elenco. Ogni inchiostro toglie una parte della luce: più ne aggiungi, più il colore diventa scuro."
+      },
+      "componenti": {
+        "luci": [
+          "Faro rosso",
+          "Faro verde",
+          "Faro blu"
+        ],
+        "inchiostri": [
+          "Inchiostro ciano",
+          "Inchiostro magenta",
+          "Inchiostro giallo"
+        ]
+      },
+      "livelli": {
+        "luci": [
+          "Spento",
+          "A metà",
+          "Pieno"
+        ],
+        "inchiostri": [
+          "Niente",
+          "Poco",
+          "Tanto"
+        ]
+      },
+      "disegno": {
+        "luci": "Tre cerchi di luce su un fondo nero: rosso {a}, verde {b}, blu {c}. Dove si sovrappongono, le luci si sommano.",
+        "inchiostri": "Tre cerchi di inchiostro su un foglio bianco: ciano {a}, magenta {b}, giallo {c}. Dove si sovrappongono, gli inchiostri si mescolano."
+      },
+      "nomi": {
+        "giallo": "Giallo",
+        "magenta": "Magenta",
+        "bianco": "Bianco",
+        "viola": "Viola",
+        "rosso": "Rosso",
+        "verde": "Verde",
+        "blu": "Blu",
+        "arancione": "Arancione"
+      },
+      "tuo": "Il tuo colore (al centro, dove si sovrappongono tutti e tre)",
+      "daOttenere": "Da ottenere: {c}",
+      "consigli": {
+        "luci": "Suggerimento: rosso e verde insieme danno il giallo; per un colore più scuro accendi un faro solo a metà.",
+        "inchiostri": "Suggerimento: per il rosso servono magenta e giallo; per un colore più chiaro metti poco inchiostro."
+      },
+      "finite": {
+        "luci": "Ottimo! Con tre luci si ottengono tutti i colori: è la sintesi additiva, quella degli schermi e dei proiettori.",
+        "inchiostri": "Ottimo! Con tre inchiostri si ottengono quasi tutti i colori: è la sintesi sottrattiva, quella delle stampanti e dei pittori."
+      },
+      "spiega": "I tre colori primari delle luci (rosso, verde, blu) sono i colori secondari degli inchiostri, e viceversa: rosso + verde = giallo con le luci, magenta + giallo = rosso con gli inchiostri. Per questo uno schermo usa la sigla RGB e una stampante la sigla CMYK, dove la K è il nero aggiunto per stampare meglio i testi."
+    },
+    "concia": {
+      "parte1": "1. Le fasi della conceria",
+      "sfida1": "Sfida: tocca le fasi della lavorazione nell'ordine giusto, dalla pelle appena arrivata in conceria fino al cuoio finito.",
+      "daOrdinare": "Le fasi da mettere in ordine",
+      "fasi": {
+        "rinverdimento": {
+          "nome": "Rinverdimento",
+          "cosa": "la pelle, conservata sotto sale, sta a bagno in acqua per pulirsi e tornare morbida.",
+          "quando": "prima bisogna togliere il sale e far riprendere acqua alla pelle"
+        },
+        "calcinazione": {
+          "nome": "Calcinazione",
+          "cosa": "con la calce la pelle si gonfia e perde i peli.",
+          "quando": "si fa solo dopo che la pelle è stata lavata e reidratata"
+        },
+        "scarnatura": {
+          "nome": "Scarnatura",
+          "cosa": "una macchina con lame toglie dal lato interno i resti di carne e di grasso.",
+          "quando": "la carne si toglie bene solo quando la pelle è già gonfia e senza peli"
+        },
+        "concia": {
+          "nome": "Concia",
+          "cosa": "tannini o sali di cromo si legano alle fibre: la pelle diventa cuoio e non marcisce più.",
+          "quando": "la concia arriva quando la pelle è pulita da entrambi i lati"
+        },
+        "tintura": {
+          "nome": "Tintura e ingrasso",
+          "cosa": "il cuoio prende colore e viene nutrito con oli e grassi per restare morbido.",
+          "quando": "si tinge il cuoio, non la pelle cruda: serve prima la concia"
+        },
+        "rifinitura": {
+          "nome": "Asciugatura e rifinitura",
+          "cosa": "il cuoio si asciuga, si stira, si leviga e riceve uno strato di protezione.",
+          "quando": "è l'ultima fase: si rifinisce il cuoio già tinto"
+        }
+      },
+      "prossima": "Qual è la fase numero {n}?",
+      "nonAncora": "Non ancora la fase «{f}»: {perche}.",
+      "ordinate": "Esatto! Ecco tutta la lavorazione, dalla pelle al cuoio.",
+      "parte2": "2. Vegetale o al cromo?",
+      "sfida2": "Sfida: per ogni prodotto scegli la concia più adatta.",
+      "tipi": {
+        "vegetale": "Concia vegetale",
+        "cromo": "Concia al cromo"
+      },
+      "descrizioni": {
+        "vegetale": "Usa i tannini estratti da legni e cortecce (castagno, quebracho, mimosa). È lenta, anche settimane, e dà un cuoio sodo e compatto che prende la forma e con il tempo diventa più scuro.",
+        "cromo": "Usa i sali di cromo. È veloce, circa un giorno, e dà un cuoio morbido, leggero, che resiste all'acqua e al calore e prende colori vivaci. Le acque di scarico vanno depurate con cura."
+      },
+      "prodotti": {
+        "suola": {
+          "nome": "Suola di una scarpa elegante",
+          "serve": "deve essere dura, compatta e resistente all'usura",
+          "perche": "Il cuoio a concia vegetale è sodo e compatto: perfetto per le suole."
+        },
+        "giacca": {
+          "nome": "Giacca di pelle",
+          "serve": "deve essere morbida, leggera e resistere alla pioggia",
+          "perche": "Il cuoio al cromo è morbido e sopporta l'acqua: per questo si usa per l'abbigliamento."
+        },
+        "cintura": {
+          "nome": "Cintura artigianale",
+          "serve": "deve essere robusta e prendere la forma di chi la usa",
+          "perche": "Il cuoio vegetale è robusto, si modella e invecchia bene."
+        },
+        "guanti": {
+          "nome": "Guanti",
+          "serve": "devono essere sottili, elastici e morbidi",
+          "perche": "Il cuoio al cromo è sottile, elastico e morbido: perfetto per i guanti."
+        },
+        "sella": {
+          "nome": "Sella da cavallo",
+          "serve": "deve essere spessa, rigida e durare decenni",
+          "perche": "Le selle si fanno da sempre con il cuoio spesso a concia vegetale."
+        },
+        "divano": {
+          "nome": "Divano rosso",
+          "serve": "deve essere morbido, con un colore vivace che non sbiadisce",
+          "perche": "La concia al cromo dà cuoio morbido e colori brillanti e uniformi."
+        }
+      },
+      "riprova": "Non è la scelta migliore: rileggi che cosa serve al prodotto e le caratteristiche delle due conce.",
+      "contatore": "Prodotti giusti: {n} su {t}.",
+      "tutti": "Ottimo! Hai scelto la concia giusta per ogni prodotto.",
+      "spiega": "Il cuoio si ricava dalle pelli degli animali allevati per la carne: è uno scarto che diventa un materiale prezioso. La conceria però usa molta acqua e sostanze chimiche: nei distretti conciari le acque di scarico vanno in grandi depuratori, il cromo si recupera e gli scarti diventano concimi e colle."
+    },
+    "materialiFuturo": {
+      "sfida": "Sfida: per ognuno dei quattro progetti scegli un materiale che soddisfi tutti i requisiti.",
+      "iProgetti": "I progetti",
+      "iMateriali": "I materiali",
+      "progetti": {
+        "corsa": {
+          "nome": "Bici da corsa",
+          "descrizione": "Il telaio di una bici da gara: deve pesare pochissimo e non piegarsi nemmeno con la spinta più forte. Il costo non conta.",
+          "giusto": "Giusto! La fibra di carbonio è un materiale composito: fibre sottilissime di carbonio annegate in una resina. È leggerissima e rigida, ma costa molto ed è difficile da riciclare."
+        },
+        "citta": {
+          "nome": "Bici da città",
+          "descrizione": "Il telaio di una bici per andare a scuola: deve costare poco, essere robusto e riciclabile alla fine della sua vita.",
+          "giusto": "Giusto! Questo materiale costa poco, è abbastanza robusto e si può riciclare: c'è più di una scelta buona."
+        },
+        "rover": {
+          "nome": "Rover su Marte",
+          "descrizione": "Il rivestimento che protegge dal freddo gli strumenti di un robot su Marte, dove di notte si scende sotto i -80 °C: deve isolare benissimo e pesare quasi niente.",
+          "giusto": "Giusto! L'aerogel è fatto quasi tutto d'aria: è uno dei solidi più leggeri che esistano e isola dal calore meglio di quasi ogni altro materiale."
+        },
+        "stent": {
+          "nome": "Stent per le arterie",
+          "descrizione": "Una minuscola retina che il medico inserisce chiusa in un'arteria: al calore del corpo deve aprirsi da sola e tenerla aperta.",
+          "giusto": "Giusto! Il nitinol è una lega di nichel e titanio a memoria di forma: si deforma da freddo e, scaldandosi, torna da solo alla forma che gli è stata data."
+        }
+      },
+      "requisiti": {
+        "leggero2": "Densità al massimo 2 g/cm³",
+        "resistente4": "Resistenza almeno 4 su 5",
+        "rigido4": "Rigidità almeno 4 su 5",
+        "economico": "Costo al massimo €€",
+        "resistente3": "Resistenza almeno 3 su 5",
+        "riciclabile": "Si ricicla facilmente",
+        "isolante": "Isolamento termico 5 su 5",
+        "leggerissimo": "Densità al massimo 0,5 g/cm³",
+        "memoria": "Ha la memoria di forma"
+      },
+      "materiali": {
+        "acciaio": {
+          "nome": "Acciaio",
+          "cosa": "Lega di ferro e carbonio: robusto, rigido ed economico, ma pesante."
+        },
+        "alluminio": {
+          "nome": "Alluminio",
+          "cosa": "Metallo leggero che non arrugginisce; si ricicla all'infinito con poca energia."
+        },
+        "titanio": {
+          "nome": "Titanio",
+          "cosa": "Metallo resistentissimo e più leggero dell'acciaio, ma caro e difficile da lavorare."
+        },
+        "carbonio": {
+          "nome": "Fibra di carbonio",
+          "cosa": "Composito di fibre di carbonio e resina: leggerissimo e rigidissimo."
+        },
+        "polipropilene": {
+          "nome": "Polipropilene",
+          "cosa": "Plastica leggera ed economica, ma poco resistente e poco rigida."
+        },
+        "bambu": {
+          "nome": "Bambù",
+          "cosa": "Materiale naturale che cresce in fretta: leggero, flessibile e rinnovabile."
+        },
+        "nitinol": {
+          "nome": "Nitinol",
+          "cosa": "Lega «intelligente» di nichel e titanio, con la memoria di forma."
+        },
+        "aerogel": {
+          "nome": "Aerogel",
+          "cosa": "Solido spugnoso fatto per il 95-99% d'aria: leggerissimo e isolante, ma fragile."
+        }
+      },
+      "proprieta": {
+        "densita": "Densità",
+        "resistenza": "Resistenza",
+        "rigidita": "Rigidità",
+        "isolamento": "Isolamento termico",
+        "costo": "Costo",
+        "riciclabile": "Riciclabile",
+        "memoria": "Memoria di forma"
+      },
+      "densita": "{d} g/cm³",
+      "suCinque": "{e}: {n} su 5",
+      "si": "sì",
+      "no": "no",
+      "scegli": "Scegli un materiale e guarda quali requisiti soddisfa.",
+      "nonVa": "Questo materiale non soddisfa tutti i requisiti: guarda quelli segnati con ✗ e provane un altro.",
+      "tutti": "Ottimo! Hai trovato il materiale giusto per tutti e quattro i progetti. Non esiste un materiale migliore in assoluto: dipende sempre da che cosa deve fare l'oggetto."
     }
   },
   "quiz": {
