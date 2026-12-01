@@ -1,0 +1,102 @@
+// Tappa: Pietra e marmo – Michelangelo nelle cave di Carrara, 1505 (classe prima, teoria)
+{
+  "id": "pietra-carrara",
+  "titolo": "Pietra e marmo",
+  "sottotitolo": "Le rocce, la cava e la lavorazione",
+  "descrizione": "Nelle cave di Carrara, insieme a Michelangelo che cerca il blocco perfetto, scopri come si formano le rocce, come si estrae e si lavora la pietra, quali proprietà ha e perché si usa da millenni per costruire e scolpire.",
+  "classe": 1,
+  "area": "teoria",
+  "ordine": 180,
+  "luogo": { "nome": "Cave di marmo delle Alpi Apuane", "citta": "Carrara", "paese": "Italia", "lat": 44.0963, "lon": 10.1307 },
+  "epoca": { "etichetta": "1505", "anno": 1505 },
+  "outfit": "rinascimento",
+  "guida": {
+    "nome": "Michelangelo",
+    "ruolo": "Scultore",
+    "immagine": "guida-michelangelo.png",
+    "storico": true,
+    "aspetto": { "pelle": "#d9a982", "capelliForma": "ricci", "capelliColore": "#2b1d14", "barba": true }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Alpi Apuane, 1505. Le montagne sembrano coperte di neve, ma è marmo: bianco, abbagliante. Uomini con le corde fanno scendere a valle un blocco enorme su una slitta di legno, mentre i martelli risuonano da una parete all'altra." },
+      { "chi": "guida", "testo": "Benvenuto, {nome}! Sono Michelangelo. Il papa mi ha chiesto una tomba grandiosa, e io sono venuto qui a scegliere il marmo con le mie mani. Guarda questo blocco: dentro c'è già una statua. Io devo solo togliere il superfluo." },
+      { "chi": "avatar", "testo": "Ma come fate a staccare dalla montagna un sasso così grande?" },
+      { "chi": "guida", "testo": "Con cunei, leve e tanta pazienza. Ma prima bisogna conoscere la pietra: come è nata, dove si spacca, quanto è dura. Vieni, ti porto in cava." },
+      { "chi": "narratore", "testo": "Esplora la cava: tocca i punti luminosi per scoprire i segreti della pietra." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 22, "y": 30, "etichetta": "La montagna di marmo", "sezione": "come-nascono-le-rocce" },
+    { "x": 48, "y": 54, "etichetta": "Il fronte della cava", "sezione": "dalla-cava-al-blocco" },
+    { "x": 72, "y": 66, "etichetta": "Il blocco sulla slitta", "sezione": "la-lavorazione" },
+    { "x": 86, "y": 40, "etichetta": "La bottega dello scultore", "sezione": "le-proprieta-della-pietra" }
+  ],
+  "attivita": [
+    {
+      "tipo": "smista",
+      "ruolo": "esperimento",
+      "titolo": "Magmatica, sedimentaria o metamorfica?",
+      "consegna": "Leggi come si è formata ogni roccia e mettila nella famiglia giusta.",
+      "categorie": [
+        { "id": "magmatiche", "nome": "Rocce magmatiche", "colore": "rosso", "descrizione": "nate dal magma che si raffredda" },
+        { "id": "sedimentarie", "nome": "Rocce sedimentarie", "colore": "giallo", "descrizione": "nate da strati di detriti e resti che si compattano" },
+        { "id": "metamorfiche", "nome": "Rocce metamorfiche", "colore": "azzurro", "descrizione": "nate da altre rocce trasformate dal calore e dalla pressione" }
+      ],
+      "oggetti": [
+        { "nome": "Granito", "icona": "🪨", "categoria": "magmatiche", "spiegazione": "Il magma si è raffreddato lentamente sotto terra: si vedono i cristalli." },
+        { "nome": "Basalto", "icona": "⬛", "categoria": "magmatiche", "spiegazione": "È lava raffreddata in fretta in superficie: scura e compatta." },
+        { "nome": "Porfido", "icona": "🟥", "categoria": "magmatiche", "spiegazione": "Roccia vulcanica rossastra usata per i cubetti delle strade." },
+        { "nome": "Pomice", "icona": "🫧", "categoria": "magmatiche", "spiegazione": "Lava piena di bolle di gas: è così leggera che galleggia." },
+        { "nome": "Calcare", "icona": "🐚", "categoria": "sedimentarie", "spiegazione": "Si è formato in fondo al mare da gusci e scheletri di piccoli animali." },
+        { "nome": "Arenaria", "icona": "🏜️", "categoria": "sedimentarie", "spiegazione": "È sabbia compattata e cementata nel tempo." },
+        { "nome": "Travertino", "icona": "🏛️", "categoria": "sedimentarie", "spiegazione": "Si deposita dalle acque ricche di calcare: è la pietra del Colosseo." },
+        { "nome": "Marmo", "icona": "🤍", "categoria": "metamorfiche", "spiegazione": "È calcare trasformato dal calore e dalla pressione dentro la montagna." },
+        { "nome": "Ardesia", "icona": "🔲", "categoria": "metamorfiche", "spiegazione": "Viene dall'argilla trasformata: si sfoglia in lastre sottili, come quelle delle lavagne." },
+        { "nome": "Gneiss", "icona": "🌫️", "categoria": "metamorfiche", "spiegazione": "È granito trasformato: i minerali si dispongono a strisce." }
+      ]
+    },
+    {
+      "tipo": "cruciverba",
+      "ruolo": "gioco",
+      "titolo": "Il cruciverba della cava",
+      "consegna": "Leggi le definizioni e completa il cruciverba della pietra.",
+      "parole": [
+        { "parola": "marmo", "definizione": "La pietra bianca di Carrara" },
+        { "parola": "cava", "definizione": "Il luogo da cui si estrae la pietra" },
+        { "parola": "granito", "definizione": "Roccia magmatica con cristalli ben visibili" },
+        { "parola": "calcare", "definizione": "Roccia nata in fondo al mare da gusci e scheletri" },
+        { "parola": "scalpello", "definizione": "Attrezzo d'acciaio che si batte con il mazzuolo" },
+        { "parola": "lastra", "definizione": "Pezzo di pietra sottile e piatto" },
+        { "parola": "lizzatura", "definizione": "Discesa dei blocchi su slitte di legno" },
+        { "parola": "porosa", "definizione": "Si dice di una pietra piena di piccoli vuoti che assorbono acqua" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Il **David** di Michelangelo è stato scolpito in un unico blocco di marmo di Carrara che altri scultori avevano già cominciato e abbandonato perché lo ritenevano rovinato.",
+    "Per secoli i blocchi scendevano a valle con la **lizzatura**: venivano fatti scivolare su travi di legno insaponate, trattenuti da grosse funi avvolte a pali piantati nel terreno. Era un lavoro pericolosissimo.",
+    "Oggi la polvere di marmo degli scarti si macina finissima e diventa **carbonato di calcio**, usato nel dentifricio, nella carta, nei colori e nella plastica."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "Le rocce cambiano continuamente in milioni di anni: si consumano, si depositano, sprofondano, si fondono. È il **ciclo delle rocce**." },
+    { "materia": "arte", "testo": "Lo scultore lavora **per levare**: parte dal blocco e toglie materiale con subbia, gradina e scalpello, fino a far emergere la figura." },
+    { "materia": "storia", "testo": "I Romani usavano già il marmo di Luni, l'antico nome del marmo di Carrara: con esso costruirono templi e colonne in tutto l'Impero." },
+    { "materia": "geografia", "testo": "Le **Alpi Apuane**, in Toscana, sono una catena di montagne vicinissima al mare, famosa in tutto il mondo per il marmo bianco." },
+    { "materia": "inglese", "testo": "In inglese la pietra è **stone**, il marmo **marble**, la cava **quarry** e lo scalpello **chisel**." }
+  ],
+  "glossario": [
+    { "it": "pietra", "en": "stone" },
+    { "it": "roccia", "en": "rock" },
+    { "it": "marmo", "en": "marble" },
+    { "it": "cava", "en": "quarry" },
+    { "it": "scalpello", "en": "chisel" },
+    { "it": "lastra", "en": "slab" },
+    { "it": "levigare", "en": "to polish" },
+    { "it": "roccia magmatica", "en": "igneous rock" },
+    { "it": "roccia sedimentaria", "en": "sedimentary rock" },
+    { "it": "roccia metamorfica", "en": "metamorphic rock" }
+  ],
+  "timbro": { "simbolo": "scalpello" }
+}
