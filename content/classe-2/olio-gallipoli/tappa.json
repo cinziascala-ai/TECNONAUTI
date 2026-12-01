@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#c98f66", "capelliForma": "corti", "capelliColore": "#2a201a", "barba": false }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Gallipoli, novembre. Fuori dal frantoio arrivano trattori carichi di cassette di olive verdi e nere. Dentro, tra il rumore delle macchine, un filo di olio verde e torbido scende in un grande contenitore d'acciaio." },

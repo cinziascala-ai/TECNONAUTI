@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#d8a47c", "capelliForma": "ricci", "capelliColore": "#2f2018", "occhiali": "nessuno" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Pioppi, nel Cilento, oggi. Un piccolo paese sul mare con le barche dei pescatori tirate a riva. Sotto un pergolato una lunga tavola è apparecchiata con pane, olio, verdure dell'orto, pesce azzurro, legumi e frutta." },

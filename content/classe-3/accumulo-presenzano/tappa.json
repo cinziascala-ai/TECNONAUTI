@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#efc6a2", "capelliForma": "caschetto", "capelliColore": "#5a3622", "occhiali": "nessuno" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Presenzano, oggi. In cima a una montagna c'è un lago artificiale; giù, ai piedi del monte, ce n'è un altro. Tra i due scendono grandi tubi d'acciaio. È mezzogiorno, e l'acqua sta salendo." },

@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#f0c8a8", "capelliForma": "raccolti", "capelliColore": "#c08a4a", "occhiali": "tondi" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Trento, oggi. In un laboratorio pieno di strumenti, tra le montagne, una ricercatrice con il camice bianco tiene tra le dita un blocchetto azzurro, quasi trasparente, che sembra fatto di fumo." },

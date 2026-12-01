@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#d9a77f", "capelliForma": "rasati", "capelliColore": "#3a2a20", "barba": true }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Santa Croce sull'Arno, oggi. In un grande capannone girano lentamente enormi botti di legno piene d'acqua. Nell'aria c'è un odore forte, e sui bancali sono impilate pelli di tutti i colori: marrone, nero, rosso, blu." },

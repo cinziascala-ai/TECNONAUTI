@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#e2b28a", "capelliForma": "lunghi", "capelliColore": "#1c1410", "occhiali": "rettangolari" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Cagliari, oggi. In un'aula con la lavagna interattiva, una classe di terza media aspetta un'ospite speciale. Sullo schermo compare un messaggio: «Hai vinto un telefono nuovo! Clicca qui entro 5 minuti»." },

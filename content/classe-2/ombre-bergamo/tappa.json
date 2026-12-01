@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#e6bf9c", "capelliForma": "corti", "capelliColore": "#9a8c7c", "barba": true, "occhiali": "tondi" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Bergamo, 1890. È sera. In un'aula con lunghi banchi di legno, falegnami, fabbri e scalpellini, dopo il lavoro, disegnano un cubo di gesso illuminato da una lampada a petrolio. Sulle pareti sono appese tavole con ombre geometriche." },

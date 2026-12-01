@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#c99470", "capelliForma": "corti", "capelliColore": "#1f1a17", "barba": true, "occhiali": "rettangolari" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Palermo, oggi. In un appartamento al terzo piano una famiglia guarda preoccupata un foglio sul tavolo della cucina: è la bolletta della luce. Accanto alla porta, dentro una cassetta, il contatore lampeggia." },

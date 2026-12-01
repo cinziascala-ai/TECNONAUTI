@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#e0b48e", "capelliForma": "corti", "capelliColore": "#7a7068", "barba": true }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Venezia, 1560. In una bottega vicino a un canale, su scaffali di legno, ci sono vasetti pieni di polveri: gialle, rosse, verdi e di un blu intensissimo. Un uomo con il grembiule macchiato di colore pesta una pietra azzurra in un mortaio." },
