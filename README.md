@@ -53,6 +53,7 @@ Per nascondere una tappa agli studenti (per esempio finché non la si spiega in 
 | [CONFIGURA-RISULTATI.md](CONFIGURA-RISULTATI.md) | docenti | ricevere i risultati delle prove in un Foglio Google |
 | [DEPLOY.md](DEPLOY.md) | docenti | pubblicare l'app su GitHub Pages e invitare un collega |
 | [DA-VERIFICARE.md](DA-VERIFICARE.md) | docenti | dati e affermazioni dei contenuti da controllare |
+| [IMMAGINI-DA-CREARE.md](IMMAGINI-DA-CREARE.md) | docenti | le descrizioni di tutte le scene e le guide da disegnare o generare |
 | [CREDITI.md](CREDITI.md) | tutti | licenze di caratteri, librerie e immagini |
 
 ## Provare l'app sul proprio computer
