@@ -50,6 +50,9 @@ const COMPONENTI: Record<Attivita['tipo'], LazyExoticComponent<ComponentType<Pro
   'viste-solido': lazy(() => import('./viste/VisteSolido')),
   'progetto-design': lazy(() => import('./design/ProgettoDesign')),
   'foglio-disegno': lazy(() => import('./foglio/FoglioDisegno')),
+  'etichetta-alimentare': lazy(() => import('./etichetta/Etichette')),
+  rilievo: lazy(() => import('./rilievo/Rilievo')),
+  'solido-ruotato': lazy(() => import('./ruotato/SolidoRuotato')),
 };
 
 export function VistaAttivita({ attivita, indice, chiaveTappa }: { attivita: Attivita; indice: number; chiaveTappa: string }) {

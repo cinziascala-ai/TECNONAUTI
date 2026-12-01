@@ -212,6 +212,9 @@ Ogni attività è un componente riutilizzabile: **cambiando solo il testo nel fi
 | `viste-solido` | `sfide`: `true` o `false` (se manca, `true`) | solido a blocchetti con le tre proiezioni ortogonali (P.V., P.L., P.O.) e gli spigoli nascosti; nelle sfide si ricostruisce il solido dalle viste |
 | `progetto-design` | nessun campo in più | «progetta un oggetto»: una lampada da scrivania per tre clienti, con sicurezza, ergonomia, sostenibilità e costo |
 | `foglio-disegno` | nessun campo in più | «squadra il foglio»: formati UNI, squadratura con il cartiglio e angoli con le squadrette |
+| `etichetta-alimentare` | nessun campo in più | «leggere l'etichetta»: quattro prodotti con l'etichetta completa e sei domande per confrontarli |
+| `rilievo` | nessun campo in più | «misura e disegna»: rilievo di un'aula con il metro, schizzo quotato e disegno in scala 1:50 |
+| `solido-ruotato` | `solidi` (come per `solido-3d`) | «ruota il solido»: le tre viste di un solido ruotato e inclinato, con tre sfide |
 
 Colori per `smista`: `verde`, `blu`, `giallo`, `grigio`, `marrone`, `rosso`, `bianco`, `viola`, `arancione`, `azzurro`.
 

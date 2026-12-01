@@ -507,3 +507,30 @@ html[data-stile] .scheda .tenue { color: #574639; }
 /* squadra il foglio */
 .foglio-disegno, .foglio-formati, .foglio-squadratura, .foglio-angoli { display: grid; gap: 0.7rem; }
 .foglio-svg { width: 100%; display: block; border-radius: 10px; max-height: 56vh; }
+
+/* leggere l'etichetta */
+.etichette { display: grid; gap: 0.7rem; }
+.etichette-griglia { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 0.7rem; }
+.etichetta-prodotto { border: 1.5px solid var(--bordo); border-radius: var(--raggio); padding: 0.6rem 0.8rem; background: #fff; display: grid; gap: 0.3rem; }
+.etichetta-prodotto.scelto { outline: 3px solid var(--ocra); background: #fff8e6; }
+.etichetta-testa { display: flex; align-items: center; gap: 0.5rem; background: none; border: 0; padding: 0; font: inherit; color: inherit; text-align: left; cursor: pointer; flex-wrap: wrap; }
+.etichetta-testa:disabled { cursor: default; }
+.etichetta-icona { font-size: 1.6rem; }
+.tabella-valori { border-collapse: collapse; width: 100%; }
+.tabella-valori th, .tabella-valori td { border-bottom: 1px solid var(--bordo); padding: 0.15rem 0.3rem; text-align: right; }
+.tabella-valori th:first-child, .tabella-valori td:first-child { text-align: left; }
+.tabella-valori tr.sottovoce td:first-child { padding-left: 1rem; font-style: italic; }
+
+/* rilievo */
+.rilievo { display: grid; gap: 0.7rem; }
+.rilievo-banco { display: grid; grid-template-columns: minmax(0, 3fr) minmax(15rem, 2fr); gap: 1rem; align-items: start; }
+@media (max-width: 760px) { .rilievo-banco { grid-template-columns: minmax(0, 1fr); } }
+.rilievo-banco figure { margin: 0; }
+.foglio-rilievo { width: 100%; display: block; border-radius: 10px; max-height: 56vh; }
+.schizzo { display: grid; gap: 0.5rem; padding: 0.7rem; border: 1.5px dashed var(--bordo); border-radius: var(--raggio); background: #fffdf8; }
+.schizzo h4 { margin: 0; }
+.schizzo input { width: 5.5rem; }
+.schizzo .sbagliato input { border-color: #a8432f; background: #f6d2cc; }
+
+/* solido ruotato */
+.solido-ruotato { display: grid; gap: 0.7rem; }

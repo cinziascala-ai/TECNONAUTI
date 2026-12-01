@@ -888,6 +888,94 @@
       "sovrapponi": "Sovrapposte (−)",
       "angoloOttenuto": "Hai ottenuto un angolo di {g}°.",
       "angoloGiusto": "Esatto! {a}° {op} {b}° = {g}°."
+    },
+    "etichetta": {
+      "domande": "Le domande",
+      "domanda": "Domanda {n}",
+      "nomi": {
+        "biscotti": "Biscotti al cacao",
+        "barretta": "Barretta di cereali e nocciole",
+        "yogurt": "Yogurt bianco intero",
+        "crema": "Crema spalmabile alle nocciole"
+      },
+      "peso": "Peso netto {g} g",
+      "ingredienti": "Ingredienti",
+      "valori": "Valori nutrizionali",
+      "per100": "per 100 g",
+      "perPorzione": "per porzione ({g} g)",
+      "voci": {
+        "energia": "Energia",
+        "grassi": "Grassi",
+        "saturi": "di cui acidi grassi saturi",
+        "carboidrati": "Carboidrati",
+        "zuccheri": "di cui zuccheri",
+        "fibre": "Fibre",
+        "proteine": "Proteine",
+        "sale": "Sale"
+      },
+      "entro": "Da consumarsi entro il {d}",
+      "preferibilmente": "Da consumarsi preferibilmente entro fine {d}",
+      "testi": {
+        "menoZuccheri": "Quale prodotto ha meno zuccheri ogni 100 g?",
+        "primoZucchero": "In quale prodotto lo zucchero è il primo ingrediente, cioè quello presente in quantità maggiore?",
+        "porzione": "Una porzione di biscotti è di 30 g. Quanta energia ti dà?",
+        "nocciole": "Luca è allergico alle nocciole. Quali prodotti non può mangiare?",
+        "scadenza": "Quale prodotto ha una vera data di scadenza, dopo la quale non va più mangiato?",
+        "fibre": "Quale prodotto ha più fibre ogni 100 g?"
+      },
+      "sceglineUno": "Tocca un prodotto.",
+      "sceglineTanti": "Tocca tutti i prodotti giusti.",
+      "risposte": "Le risposte",
+      "controlla": "Controlla",
+      "prossima": "Domanda successiva",
+      "giusto": "Giusto!",
+      "riprova": "Non ancora: guarda di nuovo le etichette.",
+      "risolte": "Domande risolte: {n} di {tot}.",
+      "spiegazioni": {
+        "menoZuccheri": "Lo yogurt bianco ha solo 4,5 g di zuccheri ogni 100 g, e sono gli zuccheri naturali del latte.",
+        "primoZucchero": "Gli ingredienti sono scritti dal più abbondante al meno abbondante: nella crema spalmabile il primo è lo zucchero, più della metà del vasetto!",
+        "porzione": "I biscotti hanno 480 kcal ogni 100 g; in 30 g ce ne sono 480 × 30 ÷ 100 = 144. La colonna «per porzione» lo dice già.",
+        "nocciole": "Gli allergeni sono scritti in evidenza: le nocciole sono nella barretta e nella crema spalmabile.",
+        "scadenza": "«Da consumarsi entro» è la data di scadenza: dopo, lo yogurt non va mangiato. «Preferibilmente entro» è il termine minimo di conservazione: dopo, il prodotto può perdere un po' di qualità, ma se ben conservato non è pericoloso.",
+        "fibre": "La barretta di avena ha 7 g di fibre ogni 100 g: le fibre aiutano l'intestino e danno sazietà."
+      }
+    },
+    "rilievo": {
+      "istruzioni": "Usa il metro: tocca un punto rosso e poi un altro, e leggi la misura. Scrivi le misure nello schizzo, poi disegna l'aula in scala.",
+      "descrizioneAula": "L'aula vista dall'alto, con le finestre in alto, la porta in basso a sinistra e i punti su cui appoggiare il metro.",
+      "descrizioneDisegno": "La pianta dell'aula disegnata in scala con le misure scritte nello schizzo.",
+      "metro": "Tocca due punti rossi per misurare.",
+      "misurato": "Il metro segna {cm} cm.",
+      "schizzo": "Lo schizzo quotato",
+      "nomi": {
+        "lunghezza": "Lunghezza dell'aula",
+        "larghezza": "Larghezza dell'aula",
+        "porta": "Larghezza della porta",
+        "distanzaPorta": "Distanza della porta dall'angolo",
+        "finestra": "Larghezza di una finestra",
+        "traFinestre": "Distanza tra le due finestre"
+      },
+      "disegna": "Disegna in scala 1:{s}",
+      "tuttoGiusto": "Rilievo perfetto! Le misure sono giuste e il disegno in scala è pronto.",
+      "controlla": "Alcune misure non tornano: sono in rosso. Misura di nuovo con il metro.",
+      "scala": "Scala 1:{s}",
+      "spiegaScala": "In scala 1:{s} ogni centimetro del disegno vale {s} cm nella realtà: la lunghezza dell'aula sul foglio è di {mm} mm."
+    },
+    "ruotato": {
+      "modo": "Che cosa vuoi fare",
+      "sfide": "Sfide",
+      "libero": "Prova libera",
+      "sfida": "Sfida {n}",
+      "consegnaSfida": "Guarda le viste da ottenere del {s} e ruotalo o inclinalo finché le tue viste diventano uguali.",
+      "rotazione": "Rotazione attorno all'asse verticale: {g}°",
+      "inclinazione": "Inclinazione in avanti: {g}°",
+      "soluzione": "Mostra la soluzione",
+      "daOttenere": "Le viste da ottenere",
+      "tue": "Le viste del tuo solido",
+      "vistaLibera": "Le tre viste: prospetto (P.V.), profilo da sinistra (P.L.) e pianta (P.O.)",
+      "giusto": "Esatto! Le viste coincidono.",
+      "risolte": "Sfide risolte: {n} di {tot}.",
+      "spiegaLibero": "Ruotando il solido, le facce non sono più parallele ai piani di proiezione e nelle viste appaiono più strette: si dice che sono accorciate. Solo in pianta la rotazione si vede in vera forma."
     }
   },
   "quiz": {

@@ -439,7 +439,13 @@ const progettoDesign = z.object({ tipo: z.literal('progetto-design'), ...baseAtt
 
 const foglioDisegno = z.object({ tipo: z.literal('foglio-disegno'), ...baseAttivita }).strict();
 
-const unioneAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido, assonometria, sviluppo, simmetria, scala, sezioneSolido, pianta, prospettiva, ponte, quotatura, leva, stampa3d, reazioneNucleare, motoreTermico, cruciverba, collega, crucipuzzle, indovina, casaEnergia, visteSolido, progettoDesign, foglioDisegno], {
+const etichetta = z.object({ tipo: z.literal('etichetta-alimentare'), ...baseAttivita }).strict();
+const rilievo = z.object({ tipo: z.literal('rilievo'), ...baseAttivita }).strict();
+const solidoRuotato = z
+  .object({ tipo: z.literal('solido-ruotato'), ...baseAttivita, solidi: z.array(z.enum(SOLIDI)).min(1).default(['parallelepipedo', 'cubo', 'casetta', 'prisma-esagonale']) })
+  .strict();
+
+const unioneAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido, assonometria, sviluppo, simmetria, scala, sezioneSolido, pianta, prospettiva, ponte, quotatura, leva, stampa3d, reazioneNucleare, motoreTermico, cruciverba, collega, crucipuzzle, indovina, casaEnergia, visteSolido, progettoDesign, foglioDisegno, etichetta, rilievo, solidoRuotato], {
   errorMap: (issue, ctx) =>
     issue.code === 'invalid_union_discriminator'
       ? { message: `"tipo" non valido. Tipi possibili: ${issue.options.join(', ')}` }
