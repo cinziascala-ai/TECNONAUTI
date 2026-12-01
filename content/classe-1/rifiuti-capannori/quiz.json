@@ -1,0 +1,81 @@
+// Prova finale: I rifiuti e il riciclo
+{
+  "titolo": "Prova finale: i rifiuti e il riciclo",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Dove va un tovagliolo di carta sporco di cibo?",
+      "opzioni": ["Nella carta", "Nell'organico", "Nel vetro", "Al centro di raccolta"],
+      "corretta": 1
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni rifiuto alla sua destinazione.",
+      "coppie": [
+        { "sinistra": "Bucce di patata", "destra": "Organico" },
+        { "sinistra": "Barattolo della marmellata", "destra": "Vetro" },
+        { "sinistra": "Pila scarica", "destra": "Contenitore per le pile" },
+        { "sinistra": "Scatola delle scarpe", "destra": "Carta e cartone" }
+      ]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Un bicchiere di cristallo rotto va nella raccolta del vetro.",
+      "corretta": false,
+      "spiegazione": "Cristallo e ceramica fondono a temperature diverse dal vetro delle bottiglie: vanno nell'indifferenziato."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa sono i RAEE?",
+      "opzioni": ["Rifiuti organici", "Rifiuti di apparecchiature elettriche ed elettroniche", "Rifiuti di vetro", "Rifiuti delle industrie"],
+      "corretta": 1
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine le scelte, dalla migliore alla peggiore.",
+      "elementi": ["Ridurre i rifiuti", "Riusare e riciclare", "Recuperare energia nel termovalorizzatore", "Mandare in discarica"]
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Dall'organico negli impianti di compostaggio si ottiene il [[compost]]; il vetro si può riciclare [[all'infinito|infinite volte]].",
+      "banca": false,
+      "distrattori": []
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Riciclare l'alluminio fa risparmiare gran parte dell'energia necessaria per produrlo dal minerale.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché la discarica è la soluzione peggiore?",
+      "opzioni": [
+        "Perché costa troppo poco",
+        "Perché occupa terreno, inquina e spreca materiali che si potrebbero recuperare",
+        "Perché produce compost",
+        "Perché è troppo lontana dalle città"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa ha deciso Capannori nel 2007?",
+      "opzioni": [
+        "Di costruire una nuova discarica",
+        "Di aderire alla strategia «Rifiuti zero»",
+        "Di bruciare tutti i rifiuti",
+        "Di vietare la plastica"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Dove va l'olio usato per friggere?",
+      "opzioni": ["Nel lavandino con molta acqua", "Nell'organico", "Nell'apposito contenitore o al centro di raccolta", "Nel vetro, con la bottiglia"],
+      "corretta": 2
+    }
+  ]
+}

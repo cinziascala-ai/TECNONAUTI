@@ -1,0 +1,110 @@
+// Tappa: I rifiuti e il riciclo – Capannori (Lucca), il primo comune «Rifiuti zero» d'Italia, 2007 (classe prima, teoria)
+{
+  "id": "rifiuti-capannori",
+  "titolo": "I rifiuti e il riciclo",
+  "sottotitolo": "La raccolta differenziata e la seconda vita dei materiali",
+  "descrizione": "All'isola ecologica di Capannori, il primo comune italiano a scegliere la strategia «Rifiuti zero», impari a separare i rifiuti e scopri dove vanno e come rinascono.",
+  "classe": 1,
+  "area": "teoria",
+  "ordine": 140,
+  "luogo": { "nome": "Centro di raccolta", "citta": "Capannori (Lucca)", "paese": "Italia", "lat": 43.8417, "lon": 10.5734 },
+  "epoca": { "etichetta": "Dal 2007 a oggi", "anno": 2007 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Luca",
+    "ruolo": "Operatore del centro di raccolta",
+    "immagine": "guida-luca.png",
+    "storico": false,
+    "aspetto": { "pelle": "#c98d62", "capelliForma": "corti", "capelliColore": "#2a1c14", "barba": true }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Capannori, vicino a Lucca. Davanti a una fila di grandi cassoni colorati arriva un'auto carica: un vecchio forno, una sedia rotta, scatoloni, bottiglie." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Luca e lavoro al centro di raccolta. Qui ogni cosa ha il suo posto: se la mettiamo nel cassone giusto, diventa materia per nuovi oggetti." },
+      { "chi": "avatar", "testo": "E se sbaglio cassone? Che cosa succede?" },
+      { "chi": "guida", "testo": "Un solo oggetto sbagliato può rovinare un intero carico da riciclare! Nel 2007 il nostro comune ha deciso di puntare a «Rifiuti zero». Vieni, ti insegno a separare i rifiuti come un esperto." },
+      { "chi": "narratore", "testo": "Esplora il centro di raccolta: tocca i punti luminosi per scoprire dove vanno i rifiuti." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 24, "y": 60, "etichetta": "I bidoni della differenziata", "sezione": "la-raccolta-differenziata" },
+    { "x": 50, "y": 50, "etichetta": "Il cassone dei RAEE", "sezione": "i-rifiuti-speciali-e-pericolosi" },
+    { "x": 76, "y": 44, "etichetta": "Il camion del riciclo", "sezione": "dove-vanno-i-rifiuti" },
+    { "x": 62, "y": 24, "etichetta": "Il cartello «Rifiuti zero»", "sezione": "capannori-verso-rifiuti-zero" }
+  ],
+  "attivita": [
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Il bidone giusto",
+      "consegna": "Metti ogni rifiuto nel contenitore giusto. Attenzione: in molti comuni plastica e metalli si raccolgono insieme, ma le regole possono cambiare da comune a comune. Controlla sempre quelle del tuo.",
+      "categorie": [
+        { "id": "organico", "nome": "Organico", "colore": "marrone", "descrizione": "avanzi di cibo, scarti di frutta e verdura" },
+        { "id": "carta", "nome": "Carta e cartone", "colore": "blu" },
+        { "id": "plastica", "nome": "Plastica e metalli", "colore": "giallo", "descrizione": "imballaggi di plastica, lattine, scatolette" },
+        { "id": "vetro", "nome": "Vetro", "colore": "verde" },
+        { "id": "secco", "nome": "Indifferenziato", "colore": "grigio", "descrizione": "ciò che non si può riciclare" },
+        { "id": "speciale", "nome": "Centro di raccolta", "colore": "rosso", "descrizione": "pile, elettrodomestici, farmaci, olio" }
+      ],
+      "oggetti": [
+        { "nome": "Buccia di banana", "icona": "🍌", "categoria": "organico" },
+        { "nome": "Fondi di caffè", "icona": "☕", "categoria": "organico" },
+        { "nome": "Tovagliolo di carta sporco", "icona": "🧻", "categoria": "organico", "spiegazione": "La carta sporca di cibo non si ricicla con la carta, ma va bene nell'organico." },
+        { "nome": "Scatola dei cereali", "icona": "📦", "categoria": "carta" },
+        { "nome": "Giornale", "icona": "📰", "categoria": "carta" },
+        { "nome": "Bottiglia d'acqua di plastica", "icona": "🧴", "categoria": "plastica", "spiegazione": "Schiacciala per il lungo: occupa meno spazio nel camion." },
+        { "nome": "Lattina di aranciata", "icona": "🥫", "categoria": "plastica" },
+        { "nome": "Vaschetta di polistirolo della frutta", "icona": "🍓", "categoria": "plastica" },
+        { "nome": "Barattolo di vetro della passata", "icona": "🫙", "categoria": "vetro" },
+        { "nome": "Bottiglia di vetro", "icona": "🍾", "categoria": "vetro" },
+        { "nome": "Bicchiere di cristallo rotto", "icona": "🥂", "categoria": "secco", "spiegazione": "Il cristallo e la ceramica fondono a temperature diverse dal vetro delle bottiglie e rovinano il riciclo." },
+        { "nome": "Spazzolino da denti", "icona": "🪥", "categoria": "secco", "spiegazione": "Non è un imballaggio ed è fatto di più materiali." },
+        { "nome": "Pila scarica", "icona": "🔋", "categoria": "speciale", "spiegazione": "Le pile contengono metalli pericolosi: vanno negli appositi contenitori." },
+        { "nome": "Vecchio telefono", "icona": "📱", "categoria": "speciale", "spiegazione": "È un RAEE: contiene metalli preziosi da recuperare." },
+        { "nome": "Olio della frittura", "icona": "🛢️", "categoria": "speciale", "spiegazione": "Mai nel lavandino! Un litro d'olio può inquinare moltissima acqua." }
+      ]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "gioco",
+      "titolo": "La seconda vita",
+      "consegna": "Trova le coppie: ogni rifiuto con l'oggetto nuovo che può diventare dopo il riciclo.",
+      "coppie": [
+        { "a": "Bottiglie di plastica (PET)", "b": "Fibre per felpe in pile e nuove bottiglie" },
+        { "a": "Lattine di alluminio", "b": "Nuove lattine, telai di biciclette" },
+        { "a": "Bottiglie di vetro", "b": "Nuove bottiglie e barattoli" },
+        { "a": "Giornali e scatole", "b": "Cartone e carta riciclata" },
+        { "a": "Avanzi di cibo", "b": "Compost per l'orto e biogas" },
+        { "a": "Pneumatici usati", "b": "Pavimenti antitrauma dei parchi giochi" },
+        { "a": "Vecchi telefoni", "b": "Oro, argento e rame recuperati" },
+        { "a": "Scatolette d'acciaio", "b": "Nuovo acciaio per tondini e travi" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Il **vetro** e l'**alluminio** si possono riciclare all'infinito senza perdere qualità. Per fare una lattina con alluminio riciclato serve solo una piccola parte dell'energia necessaria per farla partendo dal minerale.",
+    "Da circa **37 bottiglie** di plastica si può ottenere il materiale per una felpa in pile (il numero cambia con la grandezza delle bottiglie).",
+    "Nel mare ci sono vere e proprie «isole» di rifiuti di plastica, trascinati dalle correnti. La più grande, nell'Oceano Pacifico, è più estesa di molti Stati europei."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "Nel **compostaggio** batteri, funghi e lombrichi decompongono gli scarti organici e li trasformano in compost, un ottimo concime naturale." },
+    { "materia": "educazione-civica", "testo": "Separare bene i rifiuti è un dovere di ogni cittadino: in molti comuni la **tariffa puntuale** fa pagare di meno chi produce meno rifiuti indifferenziati." },
+    { "materia": "geografia", "testo": "Molti rifiuti elettronici dei Paesi ricchi finiscono illegalmente in **Africa** e in **Asia**, dove vengono bruciati all'aperto per recuperare i metalli, con gravi danni per la salute." },
+    { "materia": "matematica", "testo": "La **percentuale di raccolta differenziata** si calcola dividendo i rifiuti differenziati per il totale dei rifiuti e moltiplicando per 100." },
+    { "materia": "inglese", "testo": "In inglese i rifiuti sono **waste** o **rubbish** (**trash** negli Stati Uniti); la raccolta differenziata è la **separate collection** o **sorting**." }
+  ],
+  "glossario": [
+    { "it": "rifiuto", "en": "waste" },
+    { "it": "raccolta differenziata", "en": "separate waste collection" },
+    { "it": "riciclo", "en": "recycling" },
+    { "it": "discarica", "en": "landfill" },
+    { "it": "termovalorizzatore", "en": "waste-to-energy plant", "definizione": "impianto che brucia i rifiuti e usa il calore per produrre energia" },
+    { "it": "compost", "en": "compost" },
+    { "it": "biodegradabile", "en": "biodegradable" },
+    { "it": "imballaggio", "en": "packaging" },
+    { "it": "RAEE", "en": "WEEE (e-waste)", "definizione": "Rifiuti di Apparecchiature Elettriche ed Elettroniche" },
+    { "it": "centro di raccolta", "en": "recycling centre" }
+  ],
+  "timbro": { "simbolo": "bidone" }
+}
