@@ -1,0 +1,67 @@
+// Prova finale: Carte e curve di livello
+{
+  "titolo": "Prova finale: carte e curve di livello",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa unisce una curva di livello?",
+      "opzioni": ["Le città della stessa regione", "I punti alla stessa quota", "I fiumi che vanno al mare", "Le strade asfaltate"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Se le curve di livello sono molto vicine, il terreno è:",
+      "opzioni": ["pianeggiante", "ripido", "pieno d'acqua", "coperto di boschi"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "L'equidistanza è il dislivello fisso tra due curve di livello vicine.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "In una carta in scala 1:25 000, a quanto corrispondono 4 cm sulla carta?",
+      "opzioni": ["250 m", "1 km", "4 km", "25 km"],
+      "corretta": 1
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "I simboli della carta sono spiegati nella [[legenda]]; la curva più spessa con la quota scritta si chiama curva [[direttrice]].",
+      "banca": true,
+      "distrattori": ["bussola", "maestra"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Come appare una cima su una carta topografica?",
+      "opzioni": ["Come curve chiuse una dentro l'altra, con le quote che crescono verso il centro", "Come una linea dritta", "Come una macchia blu", "Come curve a V con la punta verso monte"],
+      "corretta": 0
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Una carta a grande scala mostra una zona molto vasta con pochi dettagli.",
+      "corretta": false,
+      "spiegazione": "È il contrario: la grande scala mostra una zona piccola con tanti dettagli."
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine i passi per costruire un profilo a mano.",
+      "elementi": ["Traccia la linea di sezione A-B sulla carta", "Segna su una striscia di carta dove la linea taglia le curve", "Disegna il grafico distanza-quota", "Riporta i punti sul grafico", "Unisci i punti con una linea morbida"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Un sentiero sale di 200 m in 1000 m di distanza orizzontale. Qual è la sua pendenza?",
+      "opzioni": ["2%", "20%", "50%", "200%"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Come si chiama il punto più basso tra due cime?",
+      "opzioni": ["Sella", "Vetta", "Pianura", "Foce"],
+      "corretta": 0
+    }
+  ]
+}

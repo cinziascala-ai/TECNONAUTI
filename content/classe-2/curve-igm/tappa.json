@@ -1,0 +1,83 @@
+// Tappa: Carte e curve di livello – l'Istituto Geografico Militare di Firenze, oggi (classe seconda, disegno)
+{
+  "id": "curve-igm",
+  "titolo": "Carte e curve di livello",
+  "sottotitolo": "Disegnare le montagne su un foglio piatto",
+  "descrizione": "All'Istituto Geografico Militare di Firenze, dove si disegnano le carte d'Italia, scopri come si rappresenta il territorio in scala, che cosa sono le curve di livello, come si riconoscono cime, valli e pendii ripidi e come si costruisce il profilo di un terreno.",
+  "classe": 2,
+  "area": "disegno",
+  "ordine": 205,
+  "luogo": { "nome": "Istituto Geografico Militare", "citta": "Firenze", "paese": "Italia", "lat": 43.7787, "lon": 11.2628 },
+  "epoca": { "etichetta": "Oggi", "anno": 2025 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Irene",
+    "ruolo": "Cartografa",
+    "immagine": "guida-irene.png",
+    "storico": false,
+    "aspetto": { "pelle": "#f0c8a8", "capelliForma": "caschetto", "capelliColore": "#3a2a1e", "occhiali": "tondi" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Firenze, oggi. In un antico palazzo, accanto a grandi cassettiere piene di carte geografiche, alcuni cartografi lavorano davanti a schermi che mostrano montagne fatte di linee sottili." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Irene, cartografa. Qui si disegnano le carte d'Italia, da più di centocinquant'anni. Guarda questa: sembra un groviglio di linee, ma è una montagna vista dall'alto!" },
+      { "chi": "avatar", "testo": "Come fa una carta piatta a mostrare quanto è alta una montagna?" },
+      { "chi": "guida", "testo": "Con le curve di livello: ogni linea unisce i punti che stanno alla stessa altezza. Se impari a leggerle, sai dov'è la cima, dove il sentiero è ripido e dove scorre il torrente. Vieni, mettiti alla prova." },
+      { "chi": "narratore", "testo": "Esplora l'istituto: tocca i punti luminosi per scoprire i segreti delle carte." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 22, "y": 50, "etichetta": "Le cassettiere delle carte", "sezione": "rappresentare-il-territorio" },
+    { "x": 48, "y": 40, "etichetta": "La montagna sullo schermo", "sezione": "le-curve-di-livello" },
+    { "x": 70, "y": 60, "etichetta": "Il plastico in rilievo", "sezione": "leggere-le-curve" },
+    { "x": 86, "y": 36, "etichetta": "Il tavolo da disegno", "sezione": "il-profilo-del-terreno" }
+  ],
+  "attivita": [
+    {
+      "tipo": "curve-livello",
+      "ruolo": "esperimento",
+      "titolo": "Leggere la carta",
+      "consegna": "Tre sfide su una carta con le curve di livello: trova la cima più alta, scopri quale sentiero è più ripido e traccia una sezione per costruire il profilo del terreno."
+    },
+    {
+      "tipo": "indovina",
+      "ruolo": "gioco",
+      "titolo": "Indovina la parola della carta",
+      "consegna": "Leggi la definizione e indovina la parola, una lettera alla volta.",
+      "parole": [
+        { "parola": "isoipsa", "definizione": "Un altro nome della curva di livello" },
+        { "parola": "equidistanza", "definizione": "Il dislivello fisso tra due curve vicine" },
+        { "parola": "legenda", "definizione": "Spiega i simboli della carta" },
+        { "parola": "profilo", "definizione": "Il disegno del terreno visto di lato lungo una linea" },
+        { "parola": "quota", "definizione": "L'altezza sul livello del mare" },
+        { "parola": "crinale", "definizione": "La linea più alta che divide due valli" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "L'**Istituto Geografico Militare** fu fondato a Firenze nel **1872**, pochi anni dopo l'Unità d'Italia, per disegnare per la prima volta una carta precisa di tutto il Paese.",
+    "Le quote delle carte italiane si misurano a partire dal **livello medio del mare** registrato dal mareografo di Genova.",
+    "Oggi le montagne si misurano anche dall'alto con il **laser**: aerei e droni lanciano milioni di impulsi di luce e calcolano l'altezza del terreno punto per punto."
+  ],
+  "ponti": [
+    { "materia": "geografia", "testo": "Sulle carte topografiche si leggono strade, fiumi, boschi, paesi e rilievi: sono le carte degli escursionisti, dei geologi e della protezione civile." },
+    { "materia": "matematica", "testo": "Una scala 1:25 000 vuol dire che 1 cm sulla carta è **25 000 cm**, cioè 250 m nella realtà. La **pendenza** è il dislivello diviso per la distanza: 100 m di salita in 1 km sono il 10%." },
+    { "materia": "scienze", "testo": "Le forme del terreno raccontano la sua storia: valli a V scavate dai fiumi, valli a U scavate dai ghiacciai, colline consumate dal vento e dalla pioggia." },
+    { "materia": "educazione-fisica", "testo": "Nell'**orienteering** si corre in un bosco con la carta e la bussola: leggere le curve di livello aiuta a scegliere il percorso meno faticoso." },
+    { "materia": "inglese", "testo": "In inglese la curva di livello è la **contour line**, la carta topografica la **topographic map** e la scala la **scale**." }
+  ],
+  "glossario": [
+    { "it": "carta topografica", "en": "topographic map" },
+    { "it": "curva di livello", "en": "contour line" },
+    { "it": "equidistanza", "en": "contour interval" },
+    { "it": "quota", "en": "elevation" },
+    { "it": "scala", "en": "scale" },
+    { "it": "legenda", "en": "legend / key" },
+    { "it": "cima", "en": "summit / peak" },
+    { "it": "valle", "en": "valley" },
+    { "it": "crinale", "en": "ridge" },
+    { "it": "profilo altimetrico", "en": "elevation profile" }
+  ],
+  "timbro": { "simbolo": "livello" }
+}
