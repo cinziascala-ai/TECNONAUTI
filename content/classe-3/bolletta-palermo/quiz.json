@@ -1,0 +1,70 @@
+// Prova finale: Risparmiare energia
+{
+  "titolo": "Prova finale: risparmiare energia",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "In che unità di misura si conta l'energia elettrica che paghiamo in bolletta?",
+      "opzioni": ["Watt (W)", "Chilowattora (kWh)", "Volt (V)", "Litri (L)"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Un forno da 2 kW resta acceso per 1 ora e mezza. Quanta energia consuma?",
+      "opzioni": ["2 kWh", "3 kWh", "1,5 kWh", "0,5 kWh"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Un televisore in standby non consuma niente.",
+      "corretta": false,
+      "spiegazione": "In standby gli apparecchi consumano poco, ma giorno e notte, tutto l'anno: si spengono del tutto con una ciabatta con interruttore."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa indica la lettera A sull'etichetta energetica?",
+      "opzioni": ["L'apparecchio più grande", "L'apparecchio più efficiente, che consuma meno", "L'apparecchio più economico da comprare", "L'apparecchio più vecchio"],
+      "corretta": 1
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Le lampadine [[LED]] consumano molto meno di quelle a [[incandescenza]], che trasformavano quasi tutta l'energia in calore.",
+      "banca": true,
+      "distrattori": ["vapore", "carbone"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di questi apparecchi consuma di solito più energia in un anno?",
+      "opzioni": ["Il caricabatterie del telefono", "Lo scaldabagno elettrico", "Una lampadina LED", "La radiosveglia"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Lavare a 30 °C invece che a 90 °C fa risparmiare molta energia.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Un frigorifero nuovo costa 600 € e fa risparmiare 100 € all'anno. In quanti anni si ripaga?",
+      "opzioni": ["1 anno", "6 anni", "60 anni", "Non si ripaga mai"],
+      "corretta": 1
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni voce della bolletta al suo significato.",
+      "coppie": [
+        { "sinistra": "Materia energia", "destra": "I kWh consumati" },
+        { "sinistra": "Trasporto e gestione del contatore", "destra": "Il servizio che porta l'energia fino a casa" },
+        { "sinistra": "Imposte", "destra": "Le tasse, come l'IVA" }
+      ]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Lo scaldabagno a pompa di calore consuma molta meno elettricità di quello elettrico tradizionale.",
+      "corretta": true
+    }
+  ]
+}

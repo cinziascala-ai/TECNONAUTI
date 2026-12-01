@@ -1,0 +1,84 @@
+// Tappa: Risparmiare energia: la bolletta di casa – un appartamento di Palermo, oggi (classe terza, teoria)
+{
+  "id": "bolletta-palermo",
+  "titolo": "Risparmiare energia",
+  "sottotitolo": "La bolletta di casa",
+  "descrizione": "In un appartamento di oggi scopri la differenza tra potenza ed energia, come si leggono il contatore, la bolletta e l'etichetta energetica, quali apparecchi consumano di più e come ridurre i consumi di una famiglia con le scelte giuste e le buone abitudini.",
+  "classe": 3,
+  "area": "teoria",
+  "ordine": 280,
+  "luogo": { "nome": "Un appartamento in città", "citta": "Palermo", "paese": "Italia", "lat": 38.1157, "lon": 13.3615 },
+  "epoca": { "etichetta": "Oggi", "anno": 2025 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Salvatore",
+    "ruolo": "Consulente per il risparmio energetico",
+    "immagine": "guida-salvatore.png",
+    "storico": false,
+    "aspetto": { "pelle": "#c99470", "capelliForma": "corti", "capelliColore": "#1f1a17", "barba": true, "occhiali": "rettangolari" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Palermo, oggi. In un appartamento al terzo piano una famiglia guarda preoccupata un foglio sul tavolo della cucina: è la bolletta della luce. Accanto alla porta, dentro una cassetta, il contatore lampeggia." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Salvatore, aiuto le famiglie a consumare meno energia. Questa casa spende più di mille euro all'anno di elettricità. Secondo te, dove se ne va tutta quell'energia?" },
+      { "chi": "avatar", "testo": "Forse il televisore, che è sempre acceso?" },
+      { "chi": "guida", "testo": "Anche, ma i veri divoratori di energia sono altri: quelli che scaldano e quelli che restano accesi giorno e notte. Vieni, facciamo il giro della casa e proviamo a dimezzare la bolletta." },
+      { "chi": "narratore", "testo": "Esplora la casa: tocca i punti luminosi per scoprire i segreti del risparmio energetico." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 18, "y": 44, "etichetta": "La lampada accesa", "sezione": "potenza-ed-energia" },
+    { "x": 38, "y": 62, "etichetta": "La bolletta sul tavolo", "sezione": "il-contatore-e-la-bolletta" },
+    { "x": 62, "y": 50, "etichetta": "Il frigorifero", "sezione": "l-etichetta-energetica" },
+    { "x": 84, "y": 66, "etichetta": "La ciabatta sotto il televisore", "sezione": "le-buone-abitudini" }
+  ],
+  "attivita": [
+    {
+      "tipo": "bolletta",
+      "ruolo": "esperimento",
+      "titolo": "La bolletta di casa",
+      "consegna": "Per ogni apparecchio della casa scegli il modello o l'abitudine. Guarda i kWh di un anno, la bolletta, la CO₂ e quanto costa cambiare, e vinci tutte e due le sfide."
+    },
+    {
+      "tipo": "collega",
+      "ruolo": "gioco",
+      "titolo": "Le parole dell'energia di casa",
+      "consegna": "Collega ogni parola al suo significato.",
+      "coppie": [
+        { "sinistra": "Watt", "destra": "l'unità di misura della potenza" },
+        { "sinistra": "Chilowattora", "destra": "l'energia di 1 kW per 1 ora" },
+        { "sinistra": "Contatore", "destra": "misura l'energia che entra in casa" },
+        { "sinistra": "Standby", "destra": "apparecchio che sembra spento ma consuma" },
+        { "sinistra": "Etichetta energetica", "destra": "indica con le lettere da A a G quanto consuma un apparecchio" },
+        { "sinistra": "Pompa di calore", "destra": "prende il calore dall'aria e consuma poca elettricità" },
+        { "sinistra": "Fasce orarie", "destra": "periodi del giorno in cui l'energia costa diversamente" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Le vecchie **lampadine a incandescenza** trasformavano in luce solo una piccola parte dell'energia: il resto diventava calore. Per questo nell'Unione Europea sono state tolte dal commercio.",
+    "Un **phon** da 2000 W acceso per 10 minuti consuma più o meno quanto una lampadina LED da 8 W accesa 3 ore ogni sera per due settimane.",
+    "Mettere il **coperchio** sulla pentola fa bollire l'acqua prima e fa risparmiare fino a un terzo dell'energia."
+  ],
+  "ponti": [
+    { "materia": "matematica", "testo": "Energia = potenza × tempo. Un forno da **2 kW** acceso per **mezz'ora** consuma 2 × 0,5 = **1 kWh**, che costa circa 30 centesimi." },
+    { "materia": "scienze", "testo": "L'energia non si crea e non si distrugge, ma si **trasforma**: la lampadina trasforma energia elettrica in luce e calore, il motore della lavatrice in movimento." },
+    { "materia": "educazione-civica", "testo": "Risparmiare energia è uno degli obiettivi dell'**Agenda 2030** dell'ONU: l'obiettivo 7 chiede energia pulita e accessibile per tutti." },
+    { "materia": "geografia", "testo": "Nei Paesi del Sud Europa d'estate si consuma molta energia per i **condizionatori**; nel Nord Europa d'inverno per il riscaldamento." },
+    { "materia": "inglese", "testo": "In inglese la bolletta è la **electricity bill**, il contatore il **meter** e il risparmio energetico l'**energy saving**." }
+  ],
+  "glossario": [
+    { "it": "bolletta", "en": "bill" },
+    { "it": "contatore", "en": "meter" },
+    { "it": "potenza", "en": "power" },
+    { "it": "energia", "en": "energy" },
+    { "it": "chilowattora", "en": "kilowatt-hour" },
+    { "it": "etichetta energetica", "en": "energy label" },
+    { "it": "risparmio energetico", "en": "energy saving" },
+    { "it": "elettrodomestico", "en": "household appliance" },
+    { "it": "scaldabagno", "en": "water heater" },
+    { "it": "standby", "en": "standby" }
+  ],
+  "timbro": { "simbolo": "presa" }
+}
