@@ -1,0 +1,86 @@
+// Tappa: La quotatura – l'ufficio tecnico di un'officina meccanica di Milano nel 1921, l'anno in cui nasce l'ente di unificazione (classe seconda, disegno)
+{
+  "id": "quotatura-uni",
+  "titolo": "La quotatura",
+  "sottotitolo": "Le misure sul disegno tecnico, secondo le regole",
+  "descrizione": "Nell'ufficio tecnico di un'officina milanese del 1921 impari a scrivere le misure sui disegni con le regole che valgono in tutto il mondo: linee di misura, frecce, cifre e simboli.",
+  "classe": 2,
+  "area": "disegno",
+  "ordine": 130,
+  "luogo": { "nome": "Ufficio tecnico di un'officina meccanica", "citta": "Milano", "paese": "Italia", "lat": 45.4642, "lon": 9.19 },
+  "epoca": { "etichetta": "1921", "anno": 1921 },
+  "outfit": "ottocento",
+  "guida": {
+    "nome": "Ernesto",
+    "ruolo": "Capo disegnatore",
+    "immagine": "guida-ernesto.png",
+    "storico": false,
+    "aspetto": { "pelle": "#efc6a4", "capelliForma": "corti", "capelliColore": "#4a3a2e", "occhiali": "tondi" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Milano, 1921. In una grande sala piena di luce, decine di disegnatori lavorano chini sui tecnigrafi. Sul tavolo del capo c'è un pezzo di ferro tornito e un disegno pieno di cancellature." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Ernesto, il capo disegnatore. Guarda questo pezzo: l'officina l'ha fatto sbagliato, perché sul disegno le misure erano scritte male." },
+      { "chi": "avatar", "testo": "Ma un numero è un numero! Come si fa a scriverlo male?" },
+      { "chi": "guida", "testo": "Lo si mette nel posto sbagliato, lo si ripete, si dimentica il simbolo del diametro… Proprio quest'anno è nato un ente che scrive regole uguali per tutte le fabbriche. Ti insegno a quotare come un vero disegnatore." },
+      { "chi": "narratore", "testo": "Esplora l'ufficio tecnico: tocca i punti luminosi per scoprire le regole della quotatura." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 50, "y": 50, "etichetta": "Il disegno sul tecnigrafo", "sezione": "gli-elementi-di-una-quota" },
+    { "x": 24, "y": 62, "etichetta": "Il pezzo sbagliato", "sezione": "le-regole-principali" },
+    { "x": 78, "y": 40, "etichetta": "Il calibro e i simboli", "sezione": "i-simboli" },
+    { "x": 64, "y": 24, "etichetta": "Il libro delle norme", "sezione": "le-norme-e-l-uni" }
+  ],
+  "attivita": [
+    {
+      "tipo": "quotatura",
+      "ruolo": "esperimento",
+      "titolo": "Caccia all'errore",
+      "consegna": "In ogni tavola ci sono quote giuste e quote sbagliate. Tocca quelle che secondo te non rispettano le regole: quando trovi un errore la quota si corregge e leggi la regola. Trova tutti gli errori delle tre tavole.",
+      "tavole": ["piastra", "squadra", "perno"]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "gioco",
+      "titolo": "Il memory della quotatura",
+      "consegna": "Trova le coppie: ogni elemento o simbolo della quotatura con il suo significato.",
+      "coppie": [
+        { "a": "Linea di misura", "b": "La linea sottile con le frecce, parallela al tratto da misurare" },
+        { "a": "Linea di riferimento", "b": "La linea sottile che prolunga lo spigolo fino alla linea di misura" },
+        { "a": "Cifra di quota", "b": "Il numero della misura, in millimetri, sopra la linea" },
+        { "a": "Ø", "b": "Diametro" },
+        { "a": "R", "b": "Raggio" },
+        { "a": "□", "b": "Lato di un quadrato" },
+        { "a": "Quotatura in serie", "b": "Quote una dopo l'altra, come gli anelli di una catena" },
+        { "a": "Quotatura in parallelo", "b": "Tutte le quote partono dalla stessa base di riferimento" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "L'ente italiano di unificazione nacque nel **1921** per l'industria meccanica (con il nome UNIM); dal 1930 si chiama **UNI** e oggi scrive norme su quasi tutto, dalle viti ai giocattoli.",
+    "Grazie alle norme una vite fatta in Italia entra in un dado fatto in Giappone: le misure e le filettature sono **unificate**.",
+    "Il **foglio A4** che usi a scuola è definito da una norma: misura 210 × 297 mm e, piegato a metà, diventa un A5 con le stesse proporzioni."
+  ],
+  "ponti": [
+    { "materia": "matematica", "testo": "Quotare in serie o in parallelo è come sommare segmenti: se la somma delle parti è uguale al totale, una quota è di troppo." },
+    { "materia": "storia", "testo": "Dopo la Prima guerra mondiale l'industria italiana cresceva in fretta: unificare le misure dei pezzi permetteva di produrre di più, in serie e con meno errori." },
+    { "materia": "italiano", "testo": "Un disegno quotato è come un testo scritto bene: chiaro, senza ripetizioni e senza informazioni che mancano." },
+    { "materia": "educazione-civica", "testo": "Molte norme proteggono la **sicurezza**: le prese elettriche, i caschi, i giocattoli devono rispettare regole precise." },
+    { "materia": "inglese", "testo": "In inglese la quotatura si chiama **dimensioning**; la quota è una **dimension** e la linea di misura una **dimension line**." }
+  ],
+  "glossario": [
+    { "it": "quota", "en": "dimension" },
+    { "it": "quotatura", "en": "dimensioning" },
+    { "it": "linea di misura", "en": "dimension line" },
+    { "it": "linea di riferimento", "en": "extension line" },
+    { "it": "freccia", "en": "arrowhead" },
+    { "it": "diametro", "en": "diameter" },
+    { "it": "raggio", "en": "radius" },
+    { "it": "norma", "en": "standard" },
+    { "it": "unificazione", "en": "standardization" },
+    { "it": "tecnigrafo", "en": "drafting machine" }
+  ],
+  "timbro": { "simbolo": "quota" }
+}
