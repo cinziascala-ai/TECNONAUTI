@@ -220,6 +220,10 @@ Ogni attività è un componente riutilizzabile: **cambiando solo il testo nel fi
 | `ia-classificatore` | nessun campo in più | «allena la tua IA»: si scelgono gli esempi, si mette alla prova l'IA e si scopre il pregiudizio nei dati |
 | `lettering` | nessun campo in più | «stampatello tecnico»: si costruiscono le lettere E, N, A, S sulla griglia di 4 × 6 quadretti e si scrive il proprio nome |
 | `tassellazione` | nessun campo in più | «tassellazioni»: quali poligoni regolari coprono il piano e un modulo da inventare con «rosicchia e sposta» |
+| `lievitazione` | nessun campo in più | «la lievitazione»: lievito, temperatura e tempo per far raddoppiare l'impasto, con due sfide |
+| `trattamento-latte` | nessun campo in più | «il trattamento del latte»: temperatura e tempo per il latte fresco pastorizzato e per il latte UHT |
+| `pesca-sostenibile` | nessun campo in più | «pesca sostenibile»: vent'anni di pesca scegliendo la quota e la rete, senza far crollare la popolazione |
+| `curve-livello` | nessun campo in più | «curve di livello»: trovare la cima, confrontare due sentieri e costruire il profilo di una sezione |
 
 Colori per `smista`: `verde`, `blu`, `giallo`, `grigio`, `marrone`, `rosso`, `bianco`, `viola`, `arancione`, `azzurro`.
 

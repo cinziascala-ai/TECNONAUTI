@@ -58,6 +58,10 @@ const COMPONENTI: Record<Attivita['tipo'], LazyExoticComponent<ComponentType<Pro
   'ia-classificatore': lazy(() => import('./ia/Classificatore')),
   lettering: lazy(() => import('./lettering/Lettering')),
   tassellazione: lazy(() => import('./tassellazione/Tassellazione')),
+  lievitazione: lazy(() => import('./alimenti/Lievitazione')),
+  'trattamento-latte': lazy(() => import('./alimenti/TrattamentoLatte')),
+  'pesca-sostenibile': lazy(() => import('./pesca/PescaSostenibile')),
+  'curve-livello': lazy(() => import('./curve/CurveLivello')),
 };
 
 export function VistaAttivita({ attivita, indice, chiaveTappa }: { attivita: Attivita; indice: number; chiaveTappa: string }) {

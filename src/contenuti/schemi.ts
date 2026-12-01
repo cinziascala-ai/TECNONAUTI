@@ -452,7 +452,12 @@ const iaClassificatore = z.object({ tipo: z.literal('ia-classificatore'), ...bas
 const lettering = z.object({ tipo: z.literal('lettering'), ...baseAttivita }).strict();
 const tassellazione = z.object({ tipo: z.literal('tassellazione'), ...baseAttivita }).strict();
 
-const unioneAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido, assonometria, sviluppo, simmetria, scala, sezioneSolido, pianta, prospettiva, ponte, quotatura, leva, stampa3d, reazioneNucleare, motoreTermico, cruciverba, collega, crucipuzzle, indovina, casaEnergia, visteSolido, progettoDesign, foglioDisegno, etichetta, rilievo, solidoRuotato, centrale, coding, iaClassificatore, lettering, tassellazione], {
+const lievitazione = z.object({ tipo: z.literal('lievitazione'), ...baseAttivita }).strict();
+const trattamentoLatte = z.object({ tipo: z.literal('trattamento-latte'), ...baseAttivita }).strict();
+const pescaSostenibile = z.object({ tipo: z.literal('pesca-sostenibile'), ...baseAttivita }).strict();
+const curveLivello = z.object({ tipo: z.literal('curve-livello'), ...baseAttivita }).strict();
+
+const unioneAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido, assonometria, sviluppo, simmetria, scala, sezioneSolido, pianta, prospettiva, ponte, quotatura, leva, stampa3d, reazioneNucleare, motoreTermico, cruciverba, collega, crucipuzzle, indovina, casaEnergia, visteSolido, progettoDesign, foglioDisegno, etichetta, rilievo, solidoRuotato, centrale, coding, iaClassificatore, lettering, tassellazione, lievitazione, trattamentoLatte, pescaSostenibile, curveLivello], {
   errorMap: (issue, ctx) =>
     issue.code === 'invalid_union_discriminator'
       ? { message: `"tipo" non valido. Tipi possibili: ${issue.options.join(', ')}` }

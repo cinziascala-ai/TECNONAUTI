@@ -1187,6 +1187,100 @@
       "modulo": "Ottimo: il tuo modulo copre tutto il pavimento per traslazione, senza buchi!",
       "mancaLato": "Modifica ancora {n} lato.",
       "pavimentoDescrizione": "Il pavimento coperto dal modulo modificato, con le piastrelle di due colori."
+    },
+    "lievitazione": {
+      "sfidaVeloce": "Sfida 1: fai raddoppiare l'impasto in 2 ore al massimo.",
+      "sfidaLenta": "Sfida 2: fai raddoppiare l'impasto usando al massimo 5 g di lievito per kg di farina (puoi aspettare di più).",
+      "lievito": "Lievito di birra: {g} g per kg di farina",
+      "temperatura": "Temperatura dell'impasto: {t} °C",
+      "tempo": "Tempo di lievitazione: {h} ore",
+      "ciotolaDescrizione": "La ciotola con l'impasto: il volume è {v} volte quello iniziale.",
+      "doppio": "doppio",
+      "volume": "Volume dell'impasto: {v} volte quello iniziale.",
+      "co2": "Anidride carbonica prodotta: circa {l} litri per kg di farina.",
+      "stati": {
+        "fermo": "L'impasto non cresce: il lievito è troppo poco, fa troppo freddo o il tempo è troppo breve.",
+        "poco": "L'impasto sta crescendo, ma non è ancora raddoppiato.",
+        "raddoppiato": "Perfetto: l'impasto è raddoppiato, è pronto per il forno!",
+        "troppo": "Troppo! Il glutine non regge più il gas: l'impasto si sgonfia e il pane sa di acido.",
+        "morto": "Sopra i 45 °C il lievito muore: l'impasto non crescerà più."
+      },
+      "spiega": "Il lievito è un fungo microscopico: mangia gli zuccheri della farina e produce anidride carbonica. Il glutine trattiene le bolle di gas e l'impasto si gonfia. Più lievito e più caldo (fino a circa 32 °C) vuol dire lievitazione più veloce."
+    },
+    "latte": {
+      "sfidaFresco": "Sfida 1: latte fresco pastorizzato. Elimina i batteri pericolosi (almeno 5 potenze di 10) conservando almeno il 95% del gusto.",
+      "sfidaUht": "Sfida 2: latte UHT a lunga conservazione. Elimina anche le spore (almeno 9 potenze di 10) conservando almeno il 60% del gusto.",
+      "temperatura": "Temperatura: {t} °C",
+      "tempo": "Tempo: {t}",
+      "secondi": "{n} secondi",
+      "minuti": "{n} minuti",
+      "esempi": "Prova, per esempio: 72 °C per 15 secondi; 63 °C per 30 minuti; 140 °C per 2 secondi.",
+      "patogeni": "Batteri pericolosi eliminati",
+      "spore": "Spore eliminate",
+      "gusto": "Gusto e vitamine conservati",
+      "potenze": "{n} potenze di 10",
+      "moltissimi": "tutti",
+      "tipi": {
+        "crudo": "Latte non sicuro: ci sono ancora troppi batteri pericolosi.",
+        "pastorizzato": "Latte pastorizzato: sicuro da bere, ma restano le spore.",
+        "uht": "Latte UHT: sterile, si conserva a lungo.",
+        "cotto": "Latte sterilizzato troppo a lungo: sicuro, ma sa di cotto e ha perso molte vitamine."
+      },
+      "durate": {
+        "nessuna": "Non va bevuto così.",
+        "settimana": "Si conserva in frigorifero per circa una settimana.",
+        "mesi": "Si conserva chiuso fuori dal frigorifero per alcuni mesi; una volta aperto, va in frigo."
+      },
+      "spiega": "Più alta è la temperatura, meno tempo serve per eliminare i batteri. Le spore sono molto più resistenti: servono più di 130 °C. Ma il calore prolungato rovina il gusto e le vitamine: per questo si scalda molto, per pochissimo tempo."
+    },
+    "pesca": {
+      "sfida": "Sfida: pesca per {a} anni, porta a terra almeno {t} mila tonnellate di pesce e lascia nel mare almeno {p} mila tonnellate.",
+      "quota": "Quota di pesca: {q} mila tonnellate all'anno",
+      "rete": "La rete",
+      "maglie": {
+        "stretta": "Maglia stretta: prende anche i pesci giovani",
+        "larga": "Maglia larga: i pesci giovani scappano"
+      },
+      "unAnno": "Pesca un anno",
+      "tuttiGliAnni": "Pesca fino al ventesimo anno",
+      "ricomincia": "Ricomincia",
+      "legenda": "Linea blu: il pesce nel mare. Barre gialle: il pesce pescato ogni anno. Puoi cambiare quota e rete prima di ogni anno.",
+      "graficoDescrizione": "Il grafico della popolazione di pesci: anno {a}, nel mare {p} mila tonnellate.",
+      "zonaCollasso": "crollo",
+      "asseAnni": "anni",
+      "stato": "Anno {a}: nel mare ci sono {p} mila tonnellate di pesce. Pescato in tutto: {t} mila tonnellate.",
+      "ultimoAnno": "Nell'ultimo anno: pescate {q} mila tonnellate, scartati {s} mila tonnellate di pesci giovani.",
+      "crollato": "La popolazione è crollata: i pesci rimasti sono troppo pochi per riprodursi. È successo davvero a molti mari del mondo. Ricomincia e pesca di meno.",
+      "pocoPesce": "Hai pescato tanto, ma il mare si è impoverito: i pesci rimasti non bastano per il futuro.",
+      "pocoPescato": "Il mare sta bene, ma hai pescato poco: i pescatori non ce la fanno a vivere. Prova una quota un po' più alta.",
+      "riuscita": "Ottimo! Hai trovato l'equilibrio: tanto pesce per i pescatori e un mare ancora ricco. È la pesca sostenibile."
+    },
+    "curve": {
+      "sfide": "Le sfide",
+      "sfida": "Sfida {n}",
+      "consegne": {
+        "cima": "Tocca sulla carta la cima del monte più alto. Le curve chiuse, una dentro l'altra, salgono verso la cima.",
+        "sentiero": "Due sentieri salgono verso la cima più alta. Quale è più ripido? Guarda quanto sono vicine le curve che attraversa.",
+        "sezione": "Tocca due punti A e B per tracciare una sezione che passi per entrambe le cime: sotto la carta comparirà il profilo del terreno."
+      },
+      "cartaDescrizione": "Una carta topografica con le curve di livello di due colline e due sentieri tratteggiati, uno rosso e uno blu.",
+      "scalaGrafica": "1 km",
+      "cimaGiusta": "Esatto! È la cima più alta: {h} m sul livello del mare.",
+      "cimaBassa": "Questa è una cima, ma non la più alta: è a {h} m. Cerca l'altra.",
+      "cimaNo": "Qui sei a circa {h} m. Segui le curve verso il centro dei cerchi più piccoli.",
+      "sentieroRosso": "Il sentiero rosso",
+      "sentieroBlu": "Il sentiero blu",
+      "sentieroGiusto": "Giusto! Il sentiero rosso attraversa le curve dove sono fittissime: pendenza media del {r}%, contro il {b}% del sentiero blu, che fa un lungo giro.",
+      "sentieroNo": "No: guarda bene dove le curve sono più vicine tra loro. Curve vicine vuol dire pendio ripido.",
+      "toccaB": "Ora tocca il punto B.",
+      "sezioneGiusta": "Ottimo! Il profilo mostra le due cime e la sella tra di loro.",
+      "sezioneNo": "Guarda il profilo: la sezione non passa per tutte e due le cime. Tocca un nuovo punto A e riprova.",
+      "profiloTitolo": "Il profilo del terreno lungo la sezione A-B",
+      "profiloDescrizione": "Il profilo del terreno lungo la sezione A-B, lunga {l} km.",
+      "asseDistanza": "distanza da A (in tutto {l} km)",
+      "asseQuota": "quota (m)",
+      "profiloSpiega": "Per disegnare il profilo a mano si segnano su una striscia di carta i punti dove la sezione taglia le curve, con la loro quota, e poi si riportano su un grafico. Qui le altezze sono esagerate rispetto alle distanze, per vedere meglio le forme.",
+      "legenda": "Le curve di livello uniscono i punti alla stessa quota, ogni {e} m (equidistanza). Le curve più spesse, ogni {d} m, sono le direttrici e hanno la quota scritta."
     }
   },
   "quiz": {

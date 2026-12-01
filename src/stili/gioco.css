@@ -589,3 +589,19 @@ html[data-stile] .scheda .tenue { color: #574639; }
 .tassella-comandi { display: grid; gap: 0.5rem; }
 .tassella-lato { border: 1px solid var(--bordo); border-radius: 10px; padding: 0.4rem 0.6rem; display: grid; gap: 0.3rem; }
 .tassella-lato legend { font-weight: 700; padding: 0 0.3rem; }
+
+/* alimenti: lievitazione e latte; pesca; curve di livello */
+.alimenti, .pesca, .curve { display: grid; gap: 0.7rem; }
+.alimenti-banco, .pesca-banco { display: grid; grid-template-columns: minmax(13rem, 1fr) minmax(0, 1.3fr); gap: 1rem; align-items: start; }
+@media (max-width: 760px) { .alimenti-banco, .pesca-banco { grid-template-columns: minmax(0, 1fr); } }
+.alimenti-comandi { display: grid; gap: 0.6rem; }
+.cursore { display: grid; gap: 0.25rem; font-weight: 700; font-size: 0.95rem; }
+.cursore input { width: 100%; min-height: 44px; }
+.foglio-alimenti, .foglio-pesca { width: 100%; max-width: 26rem; display: block; border-radius: 8px; }
+.sfide-elenco { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.25rem; }
+.sfide-elenco .sfida-ok { color: #2f7d4f; font-weight: 700; }
+.latte-misure { display: grid; gap: 0.7rem; }
+.barra-latte { display: grid; grid-template-columns: minmax(8rem, 1fr) minmax(6rem, 1.4fr) auto; gap: 0.5rem; align-items: center; font-size: 0.95rem; }
+.barra-fondo { display: block; height: 14px; border-radius: 7px; background: #efe6d4; overflow: hidden; }
+.barra-fondo > span { display: block; height: 100%; transition: width 0.3s; }
+.foglio-curve { width: 100%; max-width: 40rem; display: block; border-radius: 8px; touch-action: manipulation; }
