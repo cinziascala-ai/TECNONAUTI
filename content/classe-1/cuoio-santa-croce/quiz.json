@@ -1,0 +1,68 @@
+// Prova finale: Il cuoio e la concia
+{
+  "titolo": "Prova finale: il cuoio e la concia",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Da dove vengono quasi tutte le pelli usate in conceria?",
+      "opzioni": ["Da animali selvatici cacciati apposta", "Da animali allevati per la carne", "Da piante tropicali", "Dal petrolio"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa fa la concia?",
+      "opzioni": ["Colora la pelle", "Trasforma la pelle, che marcisce, in cuoio stabile", "Toglie i peli", "Rende la pelle trasparente"],
+      "corretta": 1
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine le fasi della lavorazione del cuoio.",
+      "elementi": ["Rinverdimento", "Calcinazione", "Scarnatura", "Concia", "Tintura e ingrasso", "Rifinitura"]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "La concia vegetale usa i tannini estratti dal legno e dalla corteccia di alcuni alberi.",
+      "corretta": true
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "La concia al cromo è più lenta di quella vegetale.",
+      "corretta": false,
+      "spiegazione": "La concia al cromo è veloce, circa un giorno; quella vegetale può durare settimane."
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni prodotto alla concia più adatta.",
+      "coppie": [
+        { "sinistra": "Suola di una scarpa elegante", "destra": "Concia vegetale" },
+        { "sinistra": "Guanti morbidi e sottili", "destra": "Concia al cromo" }
+      ]
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Lo strato esterno e più pregiato della pelle spaccata si chiama [[fiore]]; quello interno, usato per la pelle scamosciata, si chiama [[crosta]].",
+      "banca": true,
+      "distrattori": ["foglia", "radice"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale proprietà permette al cuoio di lasciar passare il vapore del sudore?",
+      "opzioni": ["La traspirabilità", "La fragilità", "La conducibilità elettrica", "La trasparenza"],
+      "corretta": 0
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché le concerie si raggruppano in distretti con grandi depuratori?",
+      "opzioni": ["Per fare concorrenza alle altre città", "Per trattare insieme le acque di scarico, che altrimenti inquinerebbero", "Per avere più pelli", "Per non pagare l'elettricità"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Il cromo usato nella concia si può recuperare e riutilizzare.",
+      "corretta": true
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+// Tappa: Il cuoio e la concia – il distretto conciario di Santa Croce sull'Arno, oggi (classe prima, teoria)
+{
+  "id": "cuoio-santa-croce",
+  "titolo": "Il cuoio e la concia",
+  "sottotitolo": "Dalla pelle al cuoio",
+  "descrizione": "In una conceria toscana scopri come una pelle grezza diventa cuoio, quali sono le fasi della lavorazione, la differenza tra la concia vegetale e quella al cromo e come si depurano le acque della conceria.",
+  "classe": 1,
+  "area": "teoria",
+  "ordine": 200,
+  "luogo": { "nome": "Distretto conciario", "citta": "Santa Croce sull'Arno", "paese": "Italia", "lat": 43.7106, "lon": 10.7792 },
+  "epoca": { "etichetta": "Oggi", "anno": 2025 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Simone",
+    "ruolo": "Tecnico conciario",
+    "immagine": "guida-simone.png",
+    "storico": false,
+    "aspetto": { "pelle": "#d9a77f", "capelliForma": "rasati", "capelliColore": "#3a2a20", "barba": true }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Santa Croce sull'Arno, oggi. In un grande capannone girano lentamente enormi botti di legno piene d'acqua. Nell'aria c'è un odore forte, e sui bancali sono impilate pelli di tutti i colori: marrone, nero, rosso, blu." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Simone, tecnico conciario. Qui trasformiamo le pelli degli animali allevati per la carne in cuoio per scarpe, borse e divani. Senza di noi quelle pelli diventerebbero rifiuti." },
+      { "chi": "avatar", "testo": "E che differenza c'è tra pelle e cuoio?" },
+      { "chi": "guida", "testo": "La pelle cruda marcisce in pochi giorni; il cuoio può durare secoli! Il segreto è la concia. Vieni, ti faccio vedere tutto il percorso, dalla pelle salata al cuoio finito." },
+      { "chi": "narratore", "testo": "Esplora la conceria: tocca i punti luminosi per scoprire i segreti del cuoio." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 20, "y": 66, "etichetta": "Le pelli salate", "sezione": "dalla-pelle-al-cuoio" },
+    { "x": 44, "y": 50, "etichetta": "Le botti che girano", "sezione": "le-fasi-della-lavorazione" },
+    { "x": 66, "y": 68, "etichetta": "Le pelli colorate", "sezione": "concia-vegetale-e-concia-al-cromo" },
+    { "x": 86, "y": 42, "etichetta": "Il depuratore", "sezione": "concerie-e-ambiente" }
+  ],
+  "attivita": [
+    {
+      "tipo": "concia",
+      "ruolo": "esperimento",
+      "titolo": "Dalla pelle al cuoio",
+      "consegna": "Prima metti in ordine le fasi della lavorazione in conceria. Poi, per ogni prodotto, scegli se è meglio la concia vegetale o quella al cromo, leggendo che cosa serve al prodotto."
+    },
+    {
+      "tipo": "cruciverba",
+      "ruolo": "gioco",
+      "titolo": "Il cruciverba della conceria",
+      "consegna": "Leggi le definizioni e completa il cruciverba del cuoio.",
+      "parole": [
+        { "parola": "cuoio", "definizione": "La pelle conciata" },
+        { "parola": "conceria", "definizione": "La fabbrica dove si lavorano le pelli" },
+        { "parola": "tannini", "definizione": "Sostanze del legno usate nella concia vegetale" },
+        { "parola": "cromo", "definizione": "Metallo i cui sali si usano nella concia più veloce" },
+        { "parola": "calce", "definizione": "Fa gonfiare la pelle e cadere i peli" },
+        { "parola": "suola", "definizione": "La parte della scarpa che tocca terra" },
+        { "parola": "depuratore", "definizione": "Impianto che pulisce le acque di scarico" },
+        { "parola": "crosta", "definizione": "Lo strato interno della pelle spaccata" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "A **Santa Croce sull'Arno** e nei paesi vicini la tradizione conciaria è antica: il fiume dava l'acqua necessaria alle concerie, che qui si sono moltiplicate nel Novecento.",
+    "Le scarpe di **Ötzi**, l'uomo dei ghiacci vissuto più di 5000 anni fa, avevano la suola di pelle d'orso e la tomaia di pelle di cervo.",
+    "La **pelle scamosciata** non è un tipo di animale: è la crosta, cioè lo strato interno della pelle, spazzolata in modo da diventare vellutata."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "Il derma della pelle è fatto di **collagene**, una proteina a forma di lunghe fibre intrecciate: la concia le lega tra loro e le protegge dai batteri." },
+    { "materia": "storia", "testo": "Nel Medioevo i conciatori lavoravano ai margini delle città, vicino ai fiumi, per l'acqua e per il cattivo odore: in molte città italiane ci sono ancora strade chiamate **via dei Conciatori**." },
+    { "materia": "geografia", "testo": "In Italia ci sono grandi **distretti conciari** in Toscana, nel Veneto e in Campania: le aziende vicine condividono i depuratori e i servizi." },
+    { "materia": "educazione-civica", "testo": "Il cuoio è un esempio di **economia circolare**: uno scarto dell'industria della carne diventa un materiale prezioso, e i ritagli diventano concimi." },
+    { "materia": "inglese", "testo": "In inglese il cuoio è il **leather**, la conceria la **tannery** e conciare si dice **to tan**." }
+  ],
+  "glossario": [
+    { "it": "cuoio", "en": "leather" },
+    { "it": "pelle grezza", "en": "raw hide" },
+    { "it": "conceria", "en": "tannery" },
+    { "it": "conciare", "en": "to tan" },
+    { "it": "concia vegetale", "en": "vegetable tanning" },
+    { "it": "concia al cromo", "en": "chrome tanning" },
+    { "it": "tannino", "en": "tannin" },
+    { "it": "pelle scamosciata", "en": "suede" },
+    { "it": "suola", "en": "sole" },
+    { "it": "depuratore", "en": "treatment plant" }
+  ],
+  "timbro": { "simbolo": "scarpa" }
+}
