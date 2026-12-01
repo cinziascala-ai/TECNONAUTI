@@ -131,3 +131,6 @@ export type SimboloTimbro = (typeof SIMBOLI_TIMBRO)[number];
 
 export const BLOCCHI_TEORIA = ['chiave', 'definizione', 'mappa', 'sapevi', 'ponte', 'attenzione', 'esempio'] as const;
 export type TipoBlocco = (typeof BLOCCHI_TEORIA)[number];
+
+export const STRUTTURE_PONTE = ['trave', 'reticolare', 'arco', 'sospeso', 'strallato'] as const;
+export const TAVOLE_QUOTATURA = ['piastra', 'squadra', 'perno'] as const;

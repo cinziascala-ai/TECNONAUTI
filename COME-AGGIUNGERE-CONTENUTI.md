@@ -198,6 +198,8 @@ Ogni attività è un componente riutilizzabile: **cambiando solo il testo nel fi
 | `sezione-solido` | `solidi` (come per `solido-3d`) | un piano orizzontale, verticale o inclinato taglia il solido; la sezione si vede in vera forma |
 | `pianta` | `scale` (`1:50`, `1:100`, `1:200`); `sfide` con `testo`, `stanza` (`soggiorno`, `cucina`, `corridoio`, `camera`, `cameretta`, `bagno`) e `misura` (`orizzontale`, `verticale` in m, oppure `area` in m²) | lettura della pianta di un appartamento d'esempio in scala, con righello |
 | `prospettiva` | `solidi` (come per `solido-3d`); `tipi`: `centrale`, `accidentale` (se manca, tutti e due) | prospettiva passo passo con LT, LO, punto di vista e punti di fuga |
+| `ponte` | `strutture`: `trave`, `reticolare`, `arco`, `sospeso`, `strallato` (se manca, tutte) | il banco dei ponti: si sposta un carico e si vedono le parti compresse (blu) e tese (rosse) e la deformazione |
+| `quotatura` | `tavole`: `piastra`, `squadra`, `perno` (se manca, tutte) | caccia all'errore: quote giuste e sbagliate su disegni tecnici; trovato l'errore, la quota si corregge e compare la regola |
 
 Colori per `smista`: `verde`, `blu`, `giallo`, `grigio`, `marrone`, `rosso`, `bianco`, `viola`, `arancione`, `azzurro`.
 

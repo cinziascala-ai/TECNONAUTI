@@ -390,3 +390,14 @@ html[data-stile] .scheda .tenue { color: #574639; }
 /* prospettiva */
 .prospettiva { display: grid; gap: 0.8rem; }
 .foglio-prospettiva { width: 100%; max-height: 60vh; display: block; border-radius: 10px; }
+
+/* banco dei ponti */
+.banco-ponti { display: grid; gap: 0.8rem; }
+.foglio-ponte { width: 100%; display: block; border-radius: 10px; max-height: 58vh; }
+.ponte-legenda { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; align-items: center; }
+.ponte-legenda i { display: inline-block; width: 1.6rem; height: 0.55rem; border-radius: 3px; vertical-align: middle; margin-right: 0.3rem; }
+.ponte-riepilogo ul { margin: 0.4rem 0 0; }
+
+/* caccia all'errore nella quotatura */
+.quotatura { display: grid; gap: 0.7rem; }
+.foglio-quote { width: 100%; display: block; border-radius: 10px; max-height: 60vh; }

@@ -440,6 +440,71 @@
       "passo2a": "Disegna in vera grandezza lo spigolo verticale appoggiato al quadro; dai suoi estremi traccia con la matita 2H le rette di fuga verso F1 e verso F2.",
       "passo3": "Sulle rette di fuga individua la profondità del solido e ripassa con la matita HB gli spigoli in vista.",
       "passo4": "Gli spigoli nascosti si tratteggiano. Le rette di fuga restano sottili e chiare: mostrano la costruzione."
+    },
+    "ponte": {
+      "scegli": "Scegli il ponte",
+      "nomi": {
+        "trave": "Trave appoggiata",
+        "reticolare": "Travatura reticolare",
+        "arco": "Ponte ad arco",
+        "sospeso": "Ponte sospeso",
+        "strallato": "Ponte strallato"
+      },
+      "spiega": {
+        "trave": "La trave appoggiata si piega sotto il carico: le fibre di sopra si accorciano, cioè sono compresse, quelle di sotto si allungano, cioè sono tese. A metà altezza c'è l'asse neutro, che non si allunga né si accorcia. Per questo molte travi d'acciaio hanno la sezione a I: il materiale serve soprattutto sopra e sotto.",
+        "reticolare": "La travatura reticolare è fatta di aste unite a formare triangoli, l'unica figura che non si deforma. Il corrente superiore è compresso, quello inferiore è teso; montanti e diagonali lavorano a trazione o a compressione a seconda di dove metti il carico.",
+        "arco": "L'arco trasforma il peso in compressione: tutte le sue parti sono schiacciate e spingono sulle spalle del ponte, verso il basso e verso l'esterno. Per questo è perfetto per la pietra e il mattone, che resistono bene alla compressione ma poco alla trazione.",
+        "sospeso": "Nel ponte sospeso l'impalcato è appeso ai pendini e i pendini ai cavi portanti: cavi e pendini sono tesi. I cavi passano sulle torri, che sono compresse, e finiscono nei blocchi di ancoraggio alle estremità. Con i ponti sospesi si superano le luci più grandi.",
+        "strallato": "Nel ponte strallato i cavi, detti stralli, vanno direttamente dalla torre all'impalcato e lo sostengono in tanti punti: gli stralli sono tesi, la torre è compressa. Tirando l'impalcato verso la torre, gli stralli lo comprimono."
+      },
+      "posizione": "Posizione del carico",
+      "peso": "Peso del carico: {t} t",
+      "deformazione": "Mostra la deformazione (molto esagerata)",
+      "compressione": "compressione",
+      "trazione": "trazione",
+      "scarico": "quasi scarico",
+      "legenda": "Colori",
+      "tocca": "Tocca un'asta per sapere come lavora.",
+      "asta": "{ruolo}: {stato}.",
+      "ruoli": {
+        "corrente-superiore": "Corrente superiore",
+        "corrente-inferiore": "Corrente inferiore",
+        "montante": "Montante",
+        "diagonale": "Diagonale",
+        "arco": "Arco",
+        "impalcato": "Impalcato",
+        "cavo": "Cavo portante",
+        "pendino": "Pendino",
+        "torre": "Torre",
+        "strallo": "Strallo"
+      },
+      "stati": {
+        "compresso": "compressione",
+        "teso": "trazione",
+        "misto": "in parte compressione, in parte trazione",
+        "scarico": "quasi scarico"
+      },
+      "riepilogo": "Come lavorano le parti",
+      "fibreSopra": "Fibre di sopra",
+      "fibreSotto": "Fibre di sotto",
+      "provati": "Ponti provati: {n} di {tot}. Provane almeno {min}, spostando il carico.",
+      "titoloDisegno": "{nome} con il carico"
+    },
+    "quotatura": {
+      "scegli": "Scegli la tavola",
+      "istruzioni": "Tocca le quote che secondo te sono sbagliate. Se è sbagliata, la vedrai corretta e leggerai la regola; se è giusta, te lo dico io.",
+      "trovati": "Errori trovati: {n} di {tot}",
+      "tuttiTrovati": "Hai trovato tutti gli errori di questa tavola!",
+      "giusta": "Questa quota è corretta.",
+      "errore": "Errore trovato!",
+      "elenco": "Le quote del disegno",
+      "quota": "Quota {testo}",
+      "scala": "Misure in mm",
+      "tavole": {
+        "piastra": "Tavola 1 – Piastra forata",
+        "squadra": "Tavola 2 – Squadretta a L",
+        "perno": "Tavola 3 – Perno"
+      }
     }
   },
   "quiz": {
