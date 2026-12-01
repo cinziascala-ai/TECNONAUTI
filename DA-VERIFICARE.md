@@ -328,6 +328,41 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 - [ ] Aneddoto di Paolo Uccello riportato dal Vasari.
 - [ ] Nell'attività l'osservatore è a 6 unità dal quadro; nella prospettiva accidentale il solido tocca il quadro con lo spigolo più vicino. Le convenzioni (PV per il punto principale, F1 e F2) seguono i libri di testo più diffusi: confrontate con il vostro.
 
+## Terze nuove tappe della classe prima
+
+- [ ] **Costumi**: «rinascimento» per Michelangelo e Leonardo; «contemporaneo-laboratorio» per Marta (Prato) e Luca (Capannori).
+- [ ] **Guide**: Marta e Luca sono inventati. Michelangelo e Leonardo sono storici, con dialoghi inventati.
+- [ ] **Attività**: nelle due tappe sul ciclo di vita e sui rifiuti ci sono due giochi (smista e memory) e nessun esperimento: compaiono tutti e due nel passo «Gioco».
+
+### Le curve policentriche – Campidoglio
+
+- [ ] Progetto di Michelangelo per la piazza dal 1536-1538 circa; trasferimento della statua di Marco Aurelio nel **1538**; pavimento con la stella a dodici punte realizzato nel **1940** seguendo l'incisione di Étienne Dupérac (1568).
+- [ ] Costruzioni dell'ovale (asse maggiore diviso in tre parti; asse minore con centri in C, D, E, F), dell'ovolo e della spirale a due centri: sono i metodi più comuni nei libri di testo, ma alcuni libri usano varianti (per esempio l'ovale dato l'asse maggiore con i quattro centri su un rombo). Confrontate con il vostro.
+- [ ] Le volute dei capitelli ionici costruite con spirali a più centri (metodo attribuito a Vitruvio e ai trattatisti del Rinascimento).
+
+### Le proprietà dei materiali – Leonardo
+
+- [ ] La prova di resistenza dei fili di ferro descritta nel **Codice Atlantico** (cesto, sabbia da un imbuto, molla che chiude l'imbuto): la data «circa 1495» è indicativa. L'osservazione che i fili più lunghi si rompono prima è quella riportata negli studi sul «Leonardo e l'effetto scala».
+- [ ] Temperature di fusione: stagno circa 232 °C, ferro circa 1538 °C.
+- [ ] L'Ultima Cena dipinta a Milano tra il 1495 e il 1498 con una tecnica sperimentale a secco.
+- [ ] Nel laboratorio virtuale la mina della matita «conduce»: vero per la grafite, ma con la pila e la lampadina della scuola la luce può essere debole.
+
+### Il ciclo di vita dei materiali – Prato
+
+- [ ] Lana rigenerata a Prato dalla metà dell'Ottocento; i «cenciaioli»; riconoscimento della lana bruciandone un filo.
+- [ ] La regola delle 5R nella versione Riduci, Riusa, Ripara, Ricicla, Recupera (alcuni libri usano «Rifiuta» al posto di «Ripara»: è scritto nella teoria).
+- [ ] Earth Overshoot Day e bonus riparazione (per esempio in Austria e in Francia).
+- [ ] Agenda 2030, obiettivo 12 «Consumo e produzione responsabili».
+
+### I rifiuti e il riciclo – Capannori
+
+- [ ] Capannori primo comune italiano ad aderire a «Rifiuti zero» nel **2007**; tariffa puntuale, centro del riuso e centro di ricerca sui rifiuti.
+- [ ] Rifiuti urbani in Italia «quasi mezza tonnellata a persona all'anno» (dati ISPRA, circa 490-500 kg).
+- [ ] Risparmio di energia riciclando l'alluminio «circa il 95%»; vetro e alluminio riciclabili all'infinito.
+- [ ] «Circa 37 bottiglie per una felpa in pile» (numero divulgativo che varia molto tra le fonti).
+- [ ] Tempi di degradazione indicativi (banana, giornale, lattina, bottiglia di plastica).
+- [ ] Le regole della raccolta differenziata (cartoni per bevande nella carta, plastica e metalli insieme) cambiano da comune a comune: nel gioco è scritto.
+
 ## Mappa
 
 - [ ] I contorni dei continenti della mappa disegnata dall'app sono **semplificati a mano**: sono adatti a localizzare le tappe, non a studiare la geografia. Sostituiteli con la vostra `mappa-mondo.png` quando sarà pronta.
