@@ -1310,7 +1310,9 @@
       "lenti": "Qualche viaggio dura troppo: per quel tragitto scegli un mezzo più veloce.",
       "troppaCo2": "La CO₂ è ancora troppa: dove puoi, prova i mezzi pubblici, la bici o l'auto elettrica, e condividi l'auto.",
       "pocoMovimento": "La CO₂ va bene, ma la famiglia si muove troppo poco: per i tragitti corti prova a piedi o in bici.",
-      "spiega": "L'auto inquina lo stesso con una o quattro persone a bordo, mentre i biglietti di autobus e treno si pagano a testa: per questo conviene viaggiare in tanti. L'auto elettrica non emette gas di scarico, ma l'elettricità che usa viene in parte da centrali a gas."
+      "spiega": "L'auto inquina lo stesso con una o quattro persone a bordo, mentre i biglietti di autobus e treno si pagano a testa: per questo conviene viaggiare in tanti. L'auto elettrica non emette gas di scarico, ma l'elettricità che usa viene in parte da centrali a gas.",
+      "riepilogo": "CO₂: {c} kg ({p}%) · movimento: {m} min",
+      "riepilogoLenti": "qualche viaggio è troppo lento"
     },
     "colore": {
       "titoli": {

@@ -61,6 +61,7 @@ export default function Mobilita({ onCompletata }: PropsAttivita<AttivitaDi<'mob
           );
         })}
       </div>
+      <p className={r.ok ? "riepilogo-fisso esito-ok" : "riepilogo-fisso"}>{fmt(K.riepilogo, { c: num(r.co2 / 1000), p: perc, m: Math.round(r.movimento) })}{r.troppoLenti.length > 0 && " · " + K.riepilogoLenti}</p>
       <div className="leggibile" aria-live="polite">
         <p><strong>{fmt(K.totaleCo2, { c: num(r.co2 / 1000), r: num(RIFERIMENTO.co2 / 1000), p: perc })}</strong></p>
         <Barra valore={r.co2} massimo={RIFERIMENTO.co2} limite={RIFERIMENTO.co2 * QUOTA_CO2} etichetta={fmt(K.barraDescrizione, { p: perc })} />
