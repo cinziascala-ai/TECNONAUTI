@@ -355,7 +355,23 @@ const quotatura = z
   })
   .strict();
 
-export const schemaAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido, assonometria, sviluppo, simmetria, scala, sezioneSolido, pianta, prospettiva, ponte, quotatura], {
+const leva = z
+  .object({
+    tipo: z.literal('leva'),
+    ...baseAttivita,
+    carrucole: z.boolean().default(true),
+  })
+  .strict();
+
+const stampa3d = z
+  .object({
+    tipo: z.literal('stampa-3d'),
+    ...baseAttivita,
+    griglia: z.number().int().min(4).max(8).default(6),
+  })
+  .strict();
+
+export const schemaAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido, assonometria, sviluppo, simmetria, scala, sezioneSolido, pianta, prospettiva, ponte, quotatura, leva, stampa3d], {
   errorMap: (issue, ctx) =>
     issue.code === 'invalid_union_discriminator'
       ? { message: `"tipo" non valido. Tipi possibili: ${issue.options.join(', ')}` }

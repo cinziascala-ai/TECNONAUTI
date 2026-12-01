@@ -200,6 +200,8 @@ Ogni attività è un componente riutilizzabile: **cambiando solo il testo nel fi
 | `prospettiva` | `solidi` (come per `solido-3d`); `tipi`: `centrale`, `accidentale` (se manca, tutti e due) | prospettiva passo passo con LT, LO, punto di vista e punti di fuga |
 | `ponte` | `strutture`: `trave`, `reticolare`, `arco`, `sospeso`, `strallato` (se manca, tutte) | il banco dei ponti: si sposta un carico e si vedono le parti compresse (blu) e tese (rosse) e la deformazione |
 | `quotatura` | `tavole`: `piastra`, `squadra`, `perno` (se manca, tutte) | caccia all'errore: quote giuste e sbagliate su disegni tecnici; trovato l'errore, la quota si corregge e compare la regola |
+| `leva` | `carrucole`: `true` o `false` (se manca, `true`) | cinque sfide di equilibrio della leva (P × bP = R × bR), leva libera con i tre generi e, se attive, le carrucole (fissa, mobile, paranco) |
+| `stampa-3d` | `griglia`: lato del piano di stampa, da 4 a 8 caselle (se manca, 6) | si costruisce un oggetto a cubetti e lo si vede stampare strato per strato, con i supporti sotto le parti a sbalzo |
 
 Colori per `smista`: `verde`, `blu`, `giallo`, `grigio`, `marrone`, `rosso`, `bianco`, `viola`, `arancione`, `azzurro`.
 

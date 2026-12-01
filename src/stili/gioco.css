@@ -401,3 +401,16 @@ html[data-stile] .scheda .tenue { color: #574639; }
 /* caccia all'errore nella quotatura */
 .quotatura { display: grid; gap: 0.7rem; }
 .foglio-quote { width: 100%; display: block; border-radius: 10px; max-height: 60vh; }
+
+/* leva e carrucole */
+.leva, .carrucole { display: grid; gap: 0.7rem; }
+.foglio-leva { width: 100%; display: block; border-radius: 10px; max-height: 50vh; }
+
+/* stampante 3D */
+.stampa3d { display: grid; gap: 0.7rem; }
+.stampa-banco { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 0.8rem; align-items: start; }
+@media (max-width: 700px) { .stampa-banco { grid-template-columns: minmax(0, 1fr); } }
+.stampa-griglia { display: grid; gap: 3px; max-width: 22rem; margin-top: 0.5rem; }
+.stampa-cella { aspect-ratio: 1; border: 1.5px solid var(--bordo); border-radius: 6px; background: #fff; font-weight: 800; font-size: 1rem; cursor: pointer; min-height: 2.4rem; }
+.stampa-cella:disabled { cursor: default; opacity: 0.8; }
+.foglio-stampa { width: 100%; display: block; border-radius: 10px; max-height: 56vh; }

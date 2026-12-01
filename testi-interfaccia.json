@@ -505,6 +505,81 @@
         "squadra": "Tavola 2 – Squadretta a L",
         "perno": "Tavola 3 – Perno"
       }
+    },
+    "leva": {
+      "modo": "Che cosa vuoi fare",
+      "modi": {
+        "sfide": "Sfide",
+        "libera": "Leva libera",
+        "carrucole": "Carrucole"
+      },
+      "sfide": "Scegli la sfida",
+      "sfida": "Sfida {n}",
+      "testiSfide": {
+        "altalena": "L'altalena: un bambino di 30 kg è seduto a 4 tacche dal fulcro. Quanto deve pesare l'amico seduto a 3 tacche dall'altra parte per stare in equilibrio?",
+        "carriola": "La carriola: la ruota è il fulcro, il carico di 60 kg è a 2 tacche dalla ruota e i manici a 8. Con quanta forza devi sollevare i manici?",
+        "braccio": "Il braccio: il gomito è il fulcro, il muscolo (bicipite) tira a 1 tacca dal gomito e la mano regge 2 kg a 7 tacche. Quanta forza deve fare il muscolo?",
+        "fulcro": "Sposta il fulcro: un masso di 40 kg è a un'estremità della sbarra e tu spingi con 10 kg all'altra estremità. Dove metti il fulcro per sollevarlo?",
+        "braccioP": "Allunga il braccio: il fulcro è a 3 tacche da un peso di 50 kg. Puoi spingere solo con 25 kg: dove devi spingere?"
+      },
+      "potenza": "Potenza P (kg)",
+      "resistenza": "Resistenza R (kg)",
+      "posFulcro": "Posizione del fulcro",
+      "posPotenza": "Posizione della potenza",
+      "posResistenza": "Posizione della resistenza",
+      "generi": {
+        "1": "Leva di primo genere (fulcro in mezzo)",
+        "2": "Leva di secondo genere (resistenza in mezzo)",
+        "3": "Leva di terzo genere (potenza in mezzo)"
+      },
+      "nessunGenere": "Due elementi sono nello stesso punto: non è una leva.",
+      "vantaggio": {
+        "vantaggiosa": "vantaggiosa: il braccio della potenza è più lungo",
+        "svantaggiosa": "svantaggiosa: il braccio della potenza è più corto",
+        "indifferente": "indifferente: i due bracci sono uguali"
+      },
+      "momenti": "P × bP = {P} × {bP} = {mP}; R × bR = {R} × {bR} = {mR}.",
+      "equilibrio": "In equilibrio!",
+      "vincePotenza": "Vince la potenza: la leva gira dalla sua parte.",
+      "vinceResistenza": "Vince la resistenza: la leva gira dalla sua parte.",
+      "risolte": "Sfide risolte: {n} di {tot}.",
+      "mostraSoluzione": "Mostra la soluzione",
+      "istruzioniLibera": "Sposta il fulcro, la resistenza e la potenza e cambia i pesi: guarda quale genere di leva ottieni e quando è in equilibrio.",
+      "descrizione": "Leva con la resistenza di {R} kg a {bR} tacche dal fulcro e la potenza di {P} kg a {bP} tacche dal fulcro.",
+      "carrucole": "Tipo di carrucola",
+      "tipiCarrucola": {
+        "fissa": "Carrucola fissa",
+        "mobile": "Carrucola mobile",
+        "paranco": "Paranco (4 tratti)"
+      },
+      "peso": "Peso da sollevare R (kg)",
+      "tira": "Fune tirata (m)",
+      "spiegaCarrucola": "Il peso è sostenuto da {n} tratti di fune: per sollevare {R} kg basta una forza di {P} kg. Ma il prezzo da pagare è la fune: tirandone {fune} m il peso sale solo di {salita} m."
+    },
+    "stampa3d": {
+      "modelli": "Modelli pronti",
+      "nomiModelli": {
+        "casetta": "Casetta",
+        "scala": "Scala",
+        "arco": "Arco",
+        "torre": "Torre"
+      },
+      "svuota": "Svuota",
+      "strumento": "Strumento",
+      "metti": "Metti un cubetto",
+      "togli": "Togli un cubetto",
+      "pianta": "Il piano di stampa visto dall'alto",
+      "cella": "Colonna {c}, riga {r}: {h} cubetti",
+      "istruzioniGriglia": "Tocca una casella per aggiungere (o togliere) un cubetto in cima alla pila. Il numero è l'altezza della pila.",
+      "stampa": "Stampa",
+      "togliSupporti": "Togli i supporti",
+      "descrizione": "Oggetto di {n} cubetti sul piano della stampante, visto in assonometria.",
+      "conteggio": "Cubetti: {cubetti} · strati: {strati} · supporti: {supporti} · tempo di stampa stimato: circa {minuti} minuti.",
+      "spiegaSupporti": "Alcuni cubetti sono a sbalzo: sotto non c'è niente. La stampante non può depositare il materiale nel vuoto, quindi costruisce dei supporti provvisori (grigi), da togliere alla fine.",
+      "inStampa": "Stampa in corso: strato {s} di {tot}. L'ugello deposita il filo fuso riga dopo riga.",
+      "finita": "Stampa finita! L'oggetto è pronto.",
+      "finitaConSupporti": "Stampa finita! Ora togli i supporti grigi.",
+      "cade": "Attenzione: c'è un cubetto sospeso nel vuoto, senza niente sotto né di fianco. Collegalo al resto dell'oggetto."
     }
   },
   "quiz": {
