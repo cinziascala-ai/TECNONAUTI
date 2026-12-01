@@ -1,0 +1,67 @@
+// Prova finale: Pesca e acquacoltura
+{
+  "titolo": "Prova finale: pesca e acquacoltura",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa succede se ogni anno si pescano più pesci di quelli che nascono?",
+      "opzioni": ["Niente", "La popolazione cala fino a crollare", "I pesci diventano più grandi", "Nascono più pesci"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "A che cosa serve la maglia larga delle reti?",
+      "opzioni": ["A pescare più in fretta", "A far scappare i pesci giovani", "A prendere i delfini", "A pescare solo di notte"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "La pesca a strascico trascina una rete sul fondo del mare.",
+      "corretta": true
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "L'allevamento di pesci e molluschi si chiama [[acquacoltura]]; il limite di pesce che si può pescare in un anno si chiama [[quota]].",
+      "banca": true,
+      "distrattori": ["agricoltura", "maglia"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cos'è il fermo pesca?",
+      "opzioni": ["Un tipo di rete", "Un periodo in cui la pesca si ferma per far riprodurre i pesci", "Il mercato del pesce", "Una barca ferma in porto per un guasto"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Le cozze allevate in mare devono essere nutrite con i mangimi.",
+      "corretta": false,
+      "spiegazione": "Le cozze si nutrono da sole filtrando l'acqua del mare."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Qual è un problema dell'acquacoltura?",
+      "opzioni": ["Non dà mai pesce", "Il cibo avanzato e gli escrementi possono inquinare l'acqua", "Funziona solo in montagna", "Svuota i fiumi"],
+      "corretta": 1
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine il viaggio del pesce fresco.",
+      "elementi": ["Il pesce viene pescato", "A bordo si mette nel ghiaccio", "Si vende all'asta nel porto", "Arriva in pescheria", "Arriva sulla tavola"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Come si riconosce un pesce fresco?",
+      "opzioni": ["Occhi opachi e incavati", "Occhi lucidi e branchie rosse", "Odore forte e sgradevole", "Pelle secca"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa NON deve mancare sull'etichetta del pesce?",
+      "opzioni": ["Il nome del pescatore", "Se è pescato o allevato e la zona di pesca", "Il colore della barca", "Il prezzo del ghiaccio"],
+      "corretta": 1
+    }
+  ]
+}

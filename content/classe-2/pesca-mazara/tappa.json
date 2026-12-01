@@ -1,0 +1,85 @@
+// Tappa: Pesca e acquacoltura – il porto peschereccio di Mazara del Vallo, oggi (classe seconda, teoria)
+{
+  "id": "pesca-mazara",
+  "titolo": "Pesca e acquacoltura",
+  "sottotitolo": "Il pesce, dal mare alla tavola",
+  "descrizione": "Nel porto di Mazara del Vallo, una delle più grandi flotte di pesca d'Italia, scopri le tecniche di pesca, perché il mare si può svuotare, che cosa vuol dire pesca sostenibile, come funziona l'acquacoltura e come si conserva il pesce.",
+  "classe": 2,
+  "area": "teoria",
+  "ordine": 220,
+  "luogo": { "nome": "Porto peschereccio", "citta": "Mazara del Vallo", "paese": "Italia", "lat": 37.6469, "lon": 12.5878 },
+  "epoca": { "etichetta": "Oggi", "anno": 2025 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Giusi",
+    "ruolo": "Biologa marina",
+    "immagine": "guida-giusi.png",
+    "storico": false,
+    "aspetto": { "pelle": "#c99068", "capelliForma": "lunghi", "capelliColore": "#2a1b12" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Mazara del Vallo, all'alba. I pescherecci rientrano in porto seguiti dai gabbiani. Sulle banchine si scaricano casse di gamberi rossi, triglie e naselli coperti di ghiaccio, e nel mercato del pesce cominciano le aste." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Giusi, biologa marina. Studio i pesci del Canale di Sicilia per capire quanto se ne può pescare senza svuotare il mare. Perché il mare è grande, ma non infinito!" },
+      { "chi": "avatar", "testo": "Come può finire il pesce? Ce n'è così tanto!" },
+      { "chi": "guida", "testo": "Se peschi più pesci di quelli che nascono, ogni anno ce ne sono di meno. È successo in tanti mari del mondo. Prova a fare il pescatore per vent'anni e vedrai quanto è difficile trovare l'equilibrio." },
+      { "chi": "narratore", "testo": "Esplora il porto: tocca i punti luminosi per scoprire i segreti della pesca." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 26, "y": 48, "etichetta": "Il peschereccio con le reti", "sezione": "le-tecniche-di-pesca" },
+    { "x": 50, "y": 30, "etichetta": "Il mare aperto", "sezione": "la-pesca-sostenibile" },
+    { "x": 74, "y": 40, "etichetta": "Le gabbie in mare", "sezione": "l-acquacoltura" },
+    { "x": 62, "y": 70, "etichetta": "Le casse con il ghiaccio", "sezione": "conservare-il-pesce" }
+  ],
+  "attivita": [
+    {
+      "tipo": "pesca-sostenibile",
+      "ruolo": "esperimento",
+      "titolo": "Vent'anni di pesca",
+      "consegna": "Guida la flotta per vent'anni. Ogni anno scegli quanto pescare e con quale rete, poi guarda come cambia la popolazione dei pesci. Devi pescare abbastanza per i pescatori, senza far crollare il mare."
+    },
+    {
+      "tipo": "cruciverba",
+      "ruolo": "gioco",
+      "titolo": "Il cruciverba del porto",
+      "consegna": "Leggi le definizioni e completa il cruciverba della pesca.",
+      "parole": [
+        { "parola": "rete", "definizione": "Si getta in mare per catturare i pesci" },
+        { "parola": "maglia", "definizione": "Il buco della rete: se è larga, i pesci giovani scappano" },
+        { "parola": "strascico", "definizione": "Pesca con la rete trascinata sul fondo" },
+        { "parola": "acquacoltura", "definizione": "L'allevamento di pesci, molluschi e alghe" },
+        { "parola": "peschereccio", "definizione": "La barca dei pescatori" },
+        { "parola": "ghiaccio", "definizione": "Tiene fresco il pesce appena pescato" },
+        { "parola": "cozze", "definizione": "Molluschi allevati su lunghe corde" },
+        { "parola": "quota", "definizione": "Il limite di pesce che si può pescare in un anno" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Il **gambero rosso di Mazara** si pesca anche a centinaia di metri di profondità, nel Canale di Sicilia, ed è famoso in tutto il mondo.",
+    "Secondo la FAO, nel mondo ormai si mangia più pesce **allevato** che pescato in mare.",
+    "Negli anni Novanta, al largo del Canada, la pesca eccessiva fece **crollare** la popolazione di merluzzi: la pesca fu chiusa e migliaia di pescatori persero il lavoro. Dopo trent'anni i merluzzi non sono ancora tornati come prima."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "I pesci fanno parte di una **catena alimentare**: se si pescano troppi pesci piccoli, i pesci grandi, i delfini e gli uccelli marini restano senza cibo." },
+    { "materia": "geografia", "testo": "Il **Canale di Sicilia** separa la Sicilia dalla Tunisia: è un mare ricco di pesce, conteso dalle flotte di Paesi diversi." },
+    { "materia": "matematica", "testo": "Se una popolazione di 60 mila tonnellate cresce di 12 mila tonnellate all'anno, pescandone esattamente 12 mila resta sempre uguale: è il **rendimento massimo sostenibile**." },
+    { "materia": "educazione-civica", "testo": "Per scegliere pesce sostenibile si legge l'**etichetta**: deve indicare la specie, se è pescato o allevato, la zona di pesca e l'attrezzo usato." },
+    { "materia": "inglese", "testo": "In inglese il pesce è **fish**, il pescatore **fisherman**, la rete **net** e l'acquacoltura **aquaculture** o *fish farming*." }
+  ],
+  "glossario": [
+    { "it": "pesca", "en": "fishing" },
+    { "it": "pescatore", "en": "fisherman / fisher" },
+    { "it": "peschereccio", "en": "fishing boat" },
+    { "it": "rete", "en": "net" },
+    { "it": "pesca a strascico", "en": "trawling" },
+    { "it": "acquacoltura", "en": "aquaculture / fish farming" },
+    { "it": "pesca eccessiva", "en": "overfishing" },
+    { "it": "quota di pesca", "en": "fishing quota" },
+    { "it": "area marina protetta", "en": "marine protected area" },
+    { "it": "catena del freddo", "en": "cold chain" }
+  ],
+  "timbro": { "simbolo": "pesce" }
+}
