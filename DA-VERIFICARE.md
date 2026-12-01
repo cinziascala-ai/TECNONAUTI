@@ -363,6 +363,39 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 - [ ] Tempi di degradazione indicativi (banana, giornale, lattina, bottiglia di plastica).
 - [ ] Le regole della raccolta differenziata (cartoni per bevande nella carta, plastica e metalli insieme) cambiano da comune a comune: nel gioco è scritto.
 
+## Terze nuove tappe della classe seconda
+
+- [ ] **Costumi**: «grecia-antica» per Frontino (manca un costume romano: è il più vicino); «rinascimento» per Rossellino e Antonio da Ponte; «ottocento» per Ernesto nel 1921 (manca un costume degli anni Venti: è il più vicino).
+- [ ] **Guide**: Ernesto è inventato. Frontino, Rossellino e Antonio da Ponte sono storici, con dialoghi inventati.
+- [ ] **Attività**: nelle tappe sull'acqua e sulla città ci sono due giochi (smista e memory) e nessun esperimento.
+
+### L'acqua e gli acquedotti – Frontino
+
+- [ ] Frontino nominato *curator aquarum* da Nerva nel **97 d.C.**; il trattato *De aquis urbis Romae*; **nove acquedotti** a Roma ai suoi tempi; i furti d'acqua con tubi abusivi.
+- [ ] Acqua Vergine (19 a.C.) che alimenta ancora la Fontana di Trevi; i «nasoni» di Roma.
+- [ ] Acqua dolce disponibile «meno dell'uno per cento» del totale.
+- [ ] Consumo domestico in Italia «più di 200 litri a persona al giorno» e perdite delle reti (dati ISTAT, che cambiano ogni anno).
+- [ ] Diritto umano all'acqua riconosciuto dall'ONU nel **2010**.
+
+### La città e il territorio – Pienza
+
+- [ ] Ricostruzione di Corsignano voluta da Pio II dal **1459** al **1462**; Bernardo Rossellino (1409-1464); piazza trapezoidale con duomo, palazzo Piccolomini, palazzo vescovile e palazzo comunale; patrimonio UNESCO dal **1996**.
+- [ ] Nomi delle vie (via dell'Amore, via del Bacio, via Buia).
+- [ ] Popolazione urbana: più di metà oggi, circa due terzi nel 2050 (stime ONU).
+- [ ] Nomi del piano regolatore nelle varie regioni (PRG, PGT, PUC) e standard urbanistici (decreto del 1968).
+
+### Strutture e ponti – Rialto
+
+- [ ] Antonio da Ponte (circa 1512-1597); concorso con progetti di Michelangelo, Palladio, Sansovino (e altri); lavori **1588-1591**; luce dell'arco **circa 28 m**; crollo del ponte di legno nel **1444**; pali di legno nelle fondazioni (il numero varia tra le fonti, si cita spesso circa 12 000 pali: nella teoria è scritto «migliaia»).
+- [ ] Ponte sospeso con la campata più lunga: ponte dei Dardanelli (Çanakkale 1915), inaugurato nel 2022, con la campata centrale di circa 2023 m.
+- [ ] **Banco dei ponti**: è un modello semplificato (aste incernierate, peso proprio e carico mobile, rigidezze scelte per far vedere bene il comportamento). Le deformazioni sono molto esagerate. I risultati qualitativi (arco compresso, cavi e stralli tesi, torri compresse, corrente superiore compresso e inferiore teso) sono controllati da test automatici.
+
+### La quotatura – Milano, 1921
+
+- [ ] Nascita nel **1921** dell'ente di unificazione per l'industria meccanica (UNIM), diventato **UNI** nel 1930; ISO nel 1947.
+- [ ] Le regole della quotatura (UNI EN ISO 129-1) in forma semplificata: distanza della linea di misura dal contorno (8-10 mm), cifre leggibili dal basso o da destra, quota ausiliaria tra parentesi. Confrontate con il libro di testo.
+- [ ] Nella caccia all'errore ogni tavola ha tre errori; le quote giuste hanno una nota che spiega perché lo sono.
+
 ## Mappa
 
 - [ ] I contorni dei continenti della mappa disegnata dall'app sono **semplificati a mano**: sono adatti a localizzare le tappe, non a studiare la geografia. Sostituiteli con la vostra `mappa-mondo.png` quando sarà pronta.
