@@ -72,7 +72,7 @@ Se qualcuno si fa male:
 
 ## Le norme sulla sicurezza
 
-In Italia la sicurezza nei luoghi di lavoro, e anche nelle scuole, è regolata da una legge, il **Testo unico sulla sicurezza** del 2008. In ogni scuola c'è un **responsabile della sicurezza**, ci sono gli **addetti antincendio** e al **primo soccorso**, e si fanno almeno due prove di evacuazione all'anno.
+In Italia la sicurezza nei luoghi di lavoro, e anche nelle scuole, è regolata da una legge, il **Testo unico sulla sicurezza** del 2008. In ogni scuola c'è un **responsabile della sicurezza**, ci sono gli **addetti antincendio** e al **primo soccorso**, e ogni anno si fanno più prove di evacuazione.
 
 ## Mappa concettuale
 

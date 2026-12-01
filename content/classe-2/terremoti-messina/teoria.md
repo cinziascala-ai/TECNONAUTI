@@ -19,7 +19,7 @@ Dall'ipocentro partono le **onde sismiche**: le onde **P**, più veloci, che spi
 
 Le onde sismiche si registrano con il **sismografo**, che disegna il movimento del terreno su un grafico, il sismogramma.
 
-- La **magnitudo** (scala Richter o, oggi, magnitudo momento) misura l'**energia** liberata dal terremoto. Ogni grado in più vuol dire circa 30 volte più energia.
+- La **magnitudo** (scala Richter o, oggi, magnitudo momento) misura l'**energia** liberata dal terremoto. Ogni grado in più vuol dire circa 32 volte più energia.
 - L'**intensità** (scala Mercalli) misura gli **effetti** sulle persone e sugli edifici in un certo luogo, da «avvertito solo dagli strumenti» a «distruzione totale».
 
 :::sapevi

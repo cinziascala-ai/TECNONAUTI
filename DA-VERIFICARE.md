@@ -2,7 +2,7 @@
 
 Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla scuola media, ma qui sotto elenco **ogni dato, data o affermazione su cui non sono del tutto sicuro**, o che può variare a seconda delle fonti o del libro di testo. Spuntate le voci man mano che le controllate.
 
-> **Verifica sul web della classe prima (dicembre 2026).** Ho cercato fonti affidabili per le voci di fatto della classe prima. Le voci spuntate sono confermate o corrette, con le fonti accanto. Quelle segnate «Controllato in parte» o «Non trovato nelle fonti» hanno ancora qualcosa da guardare. Le «Scelte didattiche» non si verificano con le fonti e restano a voi. Anche le fonti sul web possono sbagliare: per le date più importanti vale la pena confrontarle con il libro di testo.
+> **Verifica sul web delle classi prima e seconda (dicembre 2026).** Ho cercato fonti affidabili per le voci di fatto delle classi prima e seconda. Le voci spuntate sono confermate o corrette, con le fonti accanto. Quelle segnate «Controllato in parte» o «Non trovato nelle fonti» hanno ancora qualcosa da guardare. Le «Scelte didattiche» non si verificano con le fonti e restano a voi. Anche le fonti sul web possono sbagliare: per le date più importanti vale la pena confrontarle con il libro di testo.
 
 ## Generale
 
@@ -39,12 +39,12 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 
 ## Le proiezioni ortogonali – Monge
 
-- [ ] Gaspard Monge (**1746–1818**); il metodo nacque per problemi di fortificazione alla scuola di ingegneria militare di Mézières e fu tenuto riservato per alcuni anni.
-- [ ] Lezioni pubbliche di geometria descrittiva a Parigi nel **1795** (École normale); il libro fu pubblicato pochi anni dopo (1798–1799).
-- [ ] Fondazione dell'**École polytechnique** nel **1794**; partecipazione di Monge alla spedizione d'Egitto (**1798**).
-- [ ] **Disposizione delle viste**: nel metodo europeo la pianta sta sotto il prospetto e la vista laterale **da sinistra** si disegna **a destra** del prospetto. Nell'app il PL è quindi a destra. **Controllate che coincida con la convenzione del vostro libro di testo** (alcuni testi presentano il triedro in modo diverso).
-- [ ] Tipi di linea (continua grossa, tratteggiata, tratto-punto) secondo le norme del disegno tecnico (UNI EN ISO 128), semplificate.
-- [ ] Differenza tra metodo europeo e americano (simbolo sui disegni).
+- [x] Gaspard Monge (**1746–1818**); il metodo nacque per problemi di fortificazione alla scuola di ingegneria militare di Mézières e fu tenuto riservato per alcuni anni. — **Verificato** (dicembre 2026): il metodo fu a lungo considerato un segreto militare. Fonti: [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Monge/).
+- [x] Lezioni pubbliche di geometria descrittiva a Parigi nel **1795** (École normale); il libro fu pubblicato pochi anni dopo (1798–1799). — **Verificato** (dicembre 2026): le lezioni del 1795 furono pubblicate nel 1799. Fonti: [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Monge/).
+- [x] Fondazione dell'**École polytechnique** nel **1794**; partecipazione di Monge alla spedizione d'Egitto (**1798**). — **Verificato** (dicembre 2026). Fonti: [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Monge/), [Linda Hall Library](https://www.lindahall.org/about/news/scientist-of-the-day/the-institute-of-egypt/).
+- [x] **Disposizione delle viste**: nel metodo europeo la pianta sta sotto il prospetto e la vista laterale **da sinistra** si disegna **a destra** del prospetto. Nell'app il PL è quindi a destra. **Controllate che coincida con la convenzione del vostro libro di testo** (alcuni testi presentano il triedro in modo diverso). — **Verificato** (dicembre 2026): confermato per il metodo europeo; confrontate comunque con il vostro libro di testo. Fonti: [Università di Trieste](https://moodle2.units.it/pluginfile.php/813014/mod_resource/content/1/01_Proiezioni%20Ortogonali_25-26.pdf).
+- [ ] Tipi di linea (continua grossa, tratteggiata, tratto-punto) secondo le norme del disegno tecnico (UNI EN ISO 128), semplificate. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [x] Differenza tra metodo europeo e americano (simbolo sui disegni). — **Verificato** (dicembre 2026). Fonti: [Università di Trieste](https://moodle2.units.it/pluginfile.php/813014/mod_resource/content/1/01_Proiezioni%20Ortogonali_25-26.pdf).
 
 ## L'elettricità – Volta
 
@@ -114,50 +114,50 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 
 ## Nuove tappe della classe seconda
 
-- [ ] **Costumi**: per Chiaravalle (Duecento) l'app usa il costume «rinascimento», per il Pantheon (II secolo d.C.) quello «grecia-antica». Per Appert (1810) uso il costume «ottocento», più adatto del «settecento» indicato nel piano.
-- [ ] **Guide inventate**: fra' Anselmo (Chiaravalle) e Quinto (Pantheon). Nicolas Appert e Giulio Natta sono personaggi storici con dialoghi inventati.
-- [ ] **Scene**: tutte e quattro usano la scena dipinta generica finché non aggiungete le illustrazioni (vedi LEGGIMI.md nelle cartelle immagini).
+- [ ] **Costumi**: per Chiaravalle (Duecento) l'app usa il costume «rinascimento», per il Pantheon (II secolo d.C.) quello «grecia-antica». Per Appert (1810) uso il costume «ottocento», più adatto del «settecento» indicato nel piano. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] **Guide inventate**: fra' Anselmo (Chiaravalle) e Quinto (Pantheon). Nicolas Appert e Giulio Natta sono personaggi storici con dialoghi inventati. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] **Scene**: tutte e quattro usano la scena dipinta generica finché non aggiungete le illustrazioni (vedi LEGGIMI.md nelle cartelle immagini). — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ### L'agricoltura – Chiaravalle
 
-- [ ] Fondazione dell'abbazia di Chiaravalle nel **1135** da parte di san Bernardo di Chiaravalle; anno della tappa (1230) indicativo.
-- [ ] Il ruolo dei cistercensi nella diffusione delle **marcite** in Lombardia: è la tradizione più citata, ma alcuni storici la ridimensionano o la datano più tardi.
-- [ ] Temperatura dell'acqua dei fontanili «intorno ai 10 °C» e numero dei tagli d'erba sulle marcite («fino a sette o otto»): valori indicativi.
-- [ ] Nascita dell'agricoltura circa diecimila anni fa nella Mezzaluna Fertile.
-- [ ] Rotazione biennale e triennale: descrizione semplificata.
-- [ ] «L'agricoltura usa circa il 70% dell'acqua dolce prelevata nel mondo» (dato FAO comunemente citato).
-- [ ] «Circa tre quarti delle colture alimentari dipendono almeno in parte dagli impollinatori» (dato FAO/IPBES comunemente citato).
-- [ ] Classificazione delle piante del gioco (la soia tra i legumi, il girasole tra le industriali, il mais tra i cereali).
+- [x] Fondazione dell'abbazia di Chiaravalle nel **1135** da parte di san Bernardo di Chiaravalle; anno della tappa (1230) indicativo. — **Verificato** (dicembre 2026). Fonti: [Wikipedia](https://en.wikipedia.org/wiki/Chiaravalle_Abbey).
+- [x] Il ruolo dei cistercensi nella diffusione delle **marcite** in Lombardia: è la tradizione più citata, ma alcuni storici la ridimensionano o la datano più tardi. — **Verificato** (dicembre 2026): l'attribuzione ai cistercensi viene da autori dell'Ottocento, come è scritto. Fonti: [Politecnico di Milano](https://re.public.polimi.it/retrieve/2fcacb9e-7baa-43b2-a5cd-7a9650f291e8/2026_CHIARAVALLE_de_li_prati_estrattoAL.pdf).
+- [ ] Temperatura dell'acqua dei fontanili «intorno ai 10 °C» e numero dei tagli d'erba sulle marcite («fino a sette o otto»): valori indicativi. — **Controllato in parte** (dicembre 2026): l'acqua dei fontanili resta tra 9 e 13 °C tutto l'anno; il numero dei tagli d'erba non è stato trovato. Fonti: [Parco Agricolo Sud Milano](https://opencms10.cittametropolitana.mi.it/export/sites/default/parco_agricolo_sud_milano/pubblicazioni/.content/allegati/pieghevoli/chiaravalle.pdf).
+- [ ] Nascita dell'agricoltura circa diecimila anni fa nella Mezzaluna Fertile. — **Non trovato nelle fonti** (dicembre 2026): da controllare sul libro di testo.
+- [ ] Rotazione biennale e triennale: descrizione semplificata. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [x] «L'agricoltura usa circa il 70% dell'acqua dolce prelevata nel mondo» (dato FAO comunemente citato). — **Verificato** (dicembre 2026). Fonti: [FAO](https://www.fao.org/state-of-food-agriculture/2020/en/).
+- [ ] «Circa tre quarti delle colture alimentari dipendono almeno in parte dagli impollinatori» (dato FAO/IPBES comunemente citato). — **Non trovato nelle fonti** (dicembre 2026): da controllare sul libro di testo.
+- [ ] Classificazione delle piante del gioco (la soia tra i legumi, il girasole tra le industriali, il mais tra i cereali). — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ### Gli alimenti e la loro conservazione – Appert
 
-- [ ] Date di Nicolas Appert (1749-1841), sede a Massy, premio di **12 000 franchi** e libro del **1810**.
-- [ ] Brevetto inglese delle scatole di latta nel 1810 (Peter Durand); l'apriscatole arrivò alcuni decenni dopo.
-- [ ] Pastorizzazione del latte fresco (circa 72 °C per 15 secondi) e UHT (circa 135-140 °C per pochi secondi).
-- [ ] Temperature: frigorifero 0-4 °C, congelatore circa –18 °C; intervallo di crescita dei microrganismi «circa 10-60 °C» semplificato.
-- [ ] Energia: 4 kcal per grammo di carboidrati e proteine, 9 kcal per grammo di grassi.
-- [ ] Contenuto obbligatorio dell'etichetta (Regolamento UE 1169/2011): elenco semplificato.
-- [ ] Dieta mediterranea patrimonio UNESCO dal 2010.
+- [ ] Date di Nicolas Appert (1749-1841), sede a Massy, premio di **12 000 franchi** e libro del **1810**. — **Controllato in parte** (dicembre 2026): premio di 12 000 franchi e libro del 1810 confermati; la nascita è nel 1749 o nel 1750 secondo le fonti; Massy non controllata. Fonti: [Smithsonian](https://www.smithsonianmag.com/smart-news/father-canning-knew-his-process-worked-not-why-it-worked-180961960/).
+- [ ] Brevetto inglese delle scatole di latta nel 1810 (Peter Durand); l'apriscatole arrivò alcuni decenni dopo. — **Controllato in parte** (dicembre 2026): il brevetto di Durand del 25 agosto 1810 è confermato; l'apriscatole non è stato controllato. Fonti: [Wikipedia](https://en.wikipedia.org/wiki/Peter_Durand).
+- [ ] Pastorizzazione del latte fresco (circa 72 °C per 15 secondi) e UHT (circa 135-140 °C per pochi secondi). — **Non trovato nelle fonti** (dicembre 2026): da controllare sul libro di testo.
+- [ ] Temperature: frigorifero 0-4 °C, congelatore circa –18 °C; intervallo di crescita dei microrganismi «circa 10-60 °C» semplificato. — **Non trovato nelle fonti** (dicembre 2026): da controllare sul libro di testo.
+- [ ] Energia: 4 kcal per grammo di carboidrati e proteine, 9 kcal per grammo di grassi. — **Non trovato nelle fonti** (dicembre 2026): valori riportati in tutti i testi di alimentazione: da controllare sul libro di testo.
+- [ ] Contenuto obbligatorio dell'etichetta (Regolamento UE 1169/2011): elenco semplificato. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [x] Dieta mediterranea patrimonio UNESCO dal 2010. — **Verificato** (dicembre 2026). Fonti: [Enel, «La dieta mediterranea»](https://corporate.enel.it/content/dam/enel-corporate/infowell/documenti/nutrizione/La_dieta_mediterranea.pdf).
 
 ### Le materie plastiche – Natta
 
-- [ ] Data della scoperta del polipropilene isotattico (marzo **1954**), produzione del **Moplen** dal 1957 (Montecatini, Ferrara), Nobel **1963** con Karl Ziegler.
-- [ ] Natta «unico italiano ad aver vinto il Nobel per la chimica»: vero alla data di scrittura, da ricontrollare in futuro.
-- [ ] Bachelite (1907) come prima plastica completamente sintetica.
-- [ ] Densità delle plastiche nella prova dell'acqua: PP e PE galleggiano; PET e PVC affondano; il polistirolo espanso galleggia. Il polistirene compatto (non espanso) affonda di poco.
-- [ ] «25-30 bottiglie di PET per una felpa in pile»: valore indicativo che varia secondo le fonti.
-- [ ] Codici di identificazione delle plastiche da 1 a 7 e oggetti tipici: alcuni oggetti possono essere di plastiche diverse (per esempio i tappi possono essere di PP o di HDPE).
+- [x] Data della scoperta del polipropilene isotattico (marzo **1954**), produzione del **Moplen** dal 1957 (Montecatini, Ferrara), Nobel **1963** con Karl Ziegler. — **Verificato** (dicembre 2026). Fonti: [Premio Nobel](https://www.nobelprize.org/prizes/chemistry/1963/natta/facts/), [Focus](https://www.focus.it/cultura/storia/giulio-natta-il-padre-della-plastica).
+- [x] Natta «unico italiano ad aver vinto il Nobel per la chimica»: vero alla data di scrittura, da ricontrollare in futuro. — **Verificato** (dicembre 2026). Fonti: [Premio Nobel](https://www.nobelprize.org/prizes/chemistry/1963/natta/facts/), [Focus](https://www.focus.it/cultura/storia/giulio-natta-il-padre-della-plastica).
+- [x] Bachelite (1907) come prima plastica completamente sintetica. — **Verificato** (dicembre 2026). Fonti: [American Chemical Society](https://www.acs.org/education/whatischemistry/landmarks/bakelite.html).
+- [ ] Densità delle plastiche nella prova dell'acqua: PP e PE galleggiano; PET e PVC affondano; il polistirolo espanso galleggia. Il polistirene compatto (non espanso) affonda di poco. — **Non trovato nelle fonti** (dicembre 2026): da controllare sul libro di testo.
+- [x] «25-30 bottiglie di PET per una felpa in pile»: valore indicativo che varia secondo le fonti. — **Corretto** (dicembre 2026): non ho trovato una fonte affidabile per il numero: nella curiosità l'ho tolto.
+- [ ] Codici di identificazione delle plastiche da 1 a 7 e oggetti tipici: alcuni oggetti possono essere di plastiche diverse (per esempio i tappi possono essere di PP o di HDPE). — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ### Costruire – Pantheon
 
-- [ ] Costruzione del Pantheon sotto Adriano **tra il 118 e il 125 d.C. circa** (le date variano tra le fonti); l'anno della tappa (126) è indicativo. Consacrato come chiesa nel 609.
-- [ ] Diametro della cupola circa **43,3 metri** (circa 150 piedi romani), altezza uguale al diametro, oculo di circa 9 metri, muri spessi circa 6 metri.
-- [ ] La cupola come «la più grande del mondo in calcestruzzo non armato».
-- [ ] Materiali sempre più leggeri salendo verso l'oculo (fino alla pomice).
-- [ ] Temperatura di cottura del clinker (circa 1450 °C).
-- [ ] Joseph Monier e il cemento armato (brevetto del 1867).
-- [ ] Brunelleschi e lo studio del Pantheon: è la tradizione, non ci sono documenti precisi.
-- [ ] Piede romano di circa 29,6 cm.
+- [x] Costruzione del Pantheon sotto Adriano **tra il 118 e il 125 d.C. circa** (le date variano tra le fonti); l'anno della tappa (126) è indicativo. Consacrato come chiesa nel 609. — **Verificato** (dicembre 2026). Fonti: [World History Encyclopedia](https://www.worldhistory.org/trans/it/1-11201/il-pantheon/).
+- [x] Diametro della cupola circa **43,3 metri** (circa 150 piedi romani), altezza uguale al diametro, oculo di circa 9 metri, muri spessi circa 6 metri. — **Verificato** (dicembre 2026): l'oculo misura circa 9 m (8,8 per alcune fonti); la cupola è spessa circa 6,4 m alla base. Fonti: [Wikipedia](https://www.wikipedia.org/wiki/The_Pantheon), [World History Encyclopedia](https://www.worldhistory.org/trans/it/1-11201/il-pantheon/).
+- [x] La cupola come «la più grande del mondo in calcestruzzo non armato». — **Verificato** (dicembre 2026): le fonti più prudenti dicono «la più grande cupola antica giunta fino a noi». Fonti: [Wikipedia](https://www.wikipedia.org/wiki/The_Pantheon).
+- [x] Materiali sempre più leggeri salendo verso l'oculo (fino alla pomice). — **Verificato** (dicembre 2026). Fonti: [Metalocus](https://www.metalocus.es/en/news/a-building-made-concrete-and-light-pantheon-agrippa-apollodorus-damascus).
+- [ ] Temperatura di cottura del clinker (circa 1450 °C). — **Non trovato nelle fonti** (dicembre 2026): da controllare sul libro di testo.
+- [x] Joseph Monier e il cemento armato (brevetto del 1867). — **Verificato** (dicembre 2026). Fonti: [Britannica](https://www.britannica.com/biography/Joseph-Monier).
+- [ ] Brunelleschi e lo studio del Pantheon: è la tradizione, non ci sono documenti precisi. — **Non trovato nelle fonti** (dicembre 2026): nella tappa è già presentata come tradizione: da controllare sul libro di testo.
+- [ ] Piede romano di circa 29,6 cm. — **Non trovato nelle fonti** (dicembre 2026): da controllare sul libro di testo.
 
 ## Nuove tappe della classe terza
 
@@ -248,43 +248,43 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 
 ## Seconde nuove tappe della classe seconda
 
-- [ ] **Costumi**: per il tratturo (Quattrocento) «rinascimento»; per Pompei e Perga «grecia-antica»; per Palladio «rinascimento».
-- [ ] **Guide inventate**: Matteo (tratturo) e Aulo (Pompei). Apollonio di Perga e Andrea Palladio sono storici, con dialoghi inventati.
+- [ ] **Costumi**: per il tratturo (Quattrocento) «rinascimento»; per Pompei e Perga «grecia-antica»; per Palladio «rinascimento». — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] **Guide inventate**: Matteo (tratturo) e Aulo (Pompei). Apollonio di Perga e Andrea Palladio sono storici, con dialoghi inventati. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ### L'allevamento – Tratturo Magno
 
-- [ ] Lunghezza del Tratturo Magno (circa 244 km) e larghezza (oltre 100 m, in origine circa 111 m).
-- [ ] Dogana della mena delle pecore di Foggia istituita da Alfonso d'Aragona nel **1447**.
-- [ ] Transumanza patrimonio UNESCO (2019, candidatura di Italia, Grecia e Austria).
-- [ ] Codici delle uova (0 biologico, 1 all'aperto, 2 a terra, 3 in gabbia).
-- [ ] «Un'ape operaia produce circa mezzo cucchiaino di miele nella sua vita»: valore divulgativo (spesso si cita 1/12 di cucchiaino).
-- [ ] Le «cinque libertà» del benessere animale (Farm Animal Welfare Council, 1979): formulazione semplificata.
-- [ ] Citazione di D'Annunzio, «I pastori» (Alcyone, 1903).
+- [x] Lunghezza del Tratturo Magno (circa 244 km) e larghezza (oltre 100 m, in origine circa 111 m). — **Verificato** (dicembre 2026): 244 km; larghezza di 60 passi napoletani, cioè circa 111 m. Fonti: [Università di Bologna, Almatourism](https://almatourism.unibo.it/article/download/8439/9131/29977), [Regione Puglia](https://partecipazione.regione.puglia.it/uploads/decidim/attachment/file/2157/DOSSIER_TRATTURI.pdf).
+- [x] Dogana della mena delle pecore di Foggia istituita da Alfonso d'Aragona nel **1447**. — **Verificato** (dicembre 2026): la prima sede fu Lucera. Fonti: [Archivio di Stato di Foggia](https://archiviodistatofoggia.cultura.gov.it/fileadmin/risorse/materiale_archivio/eventi/documenti/le_vie_della_Transumanza.pdf).
+- [x] Transumanza patrimonio UNESCO (2019, candidatura di Italia, Grecia e Austria). — **Verificato** (dicembre 2026). Fonti: [Ministero della Cultura](https://unesco.cultura.gov.it/en/projects/transumanza/), [ANSA](https://ansa.it/english/news/lifestyle/arts/2019/12/11/transhumance-wins-unesco-status_56ab0df7-7be7-418d-9124-77fe691dad14.html).
+- [x] Codici delle uova (0 biologico, 1 all'aperto, 2 a terra, 3 in gabbia). — **Verificato** (dicembre 2026). Fonti: [Camera di commercio di Torino](https://portale-etichettatura.lab-to.camcom.it/media/questions/institutions/2/docs/7_guida_etichette_uova.pdf).
+- [ ] «Un'ape operaia produce circa mezzo cucchiaino di miele nella sua vita»: valore divulgativo (spesso si cita 1/12 di cucchiaino). — **Non trovato nelle fonti** (dicembre 2026): il dato di «1/12 di cucchiaino» compare solo su siti divulgativi: da controllare sul libro di testo.
+- [x] Le «cinque libertà» del benessere animale (Farm Animal Welfare Council, 1979): formulazione semplificata. — **Verificato** (dicembre 2026). Fonti: [Wikipedia](https://en.wikipedia.org/wiki/Five_Freedoms).
+- [ ] Citazione di D'Annunzio, «I pastori» (Alcyone, 1903). — **Non trovato nelle fonti** (dicembre 2026): da controllare sul libro di testo.
 
 ### La casa e gli impianti – Pompei
 
-- [ ] Eruzione del Vesuvio del **79 d.C.**: la data tradizionale è il 24 agosto, ma studi recenti propongono il 24 ottobre.
-- [ ] Castellum aquae di Porta Vesuvio, tre condotte, torri piezometriche, fistulae di piombo, acquedotto dal Serino (Aqua Augusta).
-- [ ] «Quasi nessuno abitava a più di 50 metri da una fontana» (stima ripresa da studi su Pompei).
-- [ ] Tensione domestica 230 V, colori dei fili (giallo-verde per la terra), funzione di differenziale e magnetotermico: descrizione semplificata.
-- [ ] Consumo medio di acqua «più di 200 litri al giorno per abitante» (dato ISTAT di acqua erogata, che include le perdite di rete).
-- [ ] Regole di comportamento in caso di fuga di gas: verificate con le indicazioni dei Vigili del fuoco o del distributore locale.
+- [x] Eruzione del Vesuvio del **79 d.C.**: la data tradizionale è il 24 agosto, ma studi recenti propongono il 24 ottobre. — **Verificato** (dicembre 2026): l'iscrizione trovata nel 2018 rende probabile ottobre, ma la data è ancora discussa. Fonti: [Parco archeologico di Pompei](https://pompeiisites.org/wp-content/uploads/27_E-Journal_La-data-della-distruzione-di-Pompei.pdf).
+- [ ] Castellum aquae di Porta Vesuvio, tre condotte, torri piezometriche, fistulae di piombo, acquedotto dal Serino (Aqua Augusta). — **Controllato in parte** (dicembre 2026): castellum, tre condotte e acquedotto del Serino confermati; torri piezometriche e fistulae di piombo non controllate. Fonti: [Wikipedia, Aqua Augusta](https://en.wikipedia.com/wiki/Serino_Aqueduct), [University of Wisconsin](https://ancientengrtech.wisc.edu/pompeii/water-collection).
+- [ ] «Quasi nessuno abitava a più di 50 metri da una fontana» (stima ripresa da studi su Pompei). — **Non trovato nelle fonti** (dicembre 2026): da controllare sul libro di testo.
+- [ ] Tensione domestica 230 V, colori dei fili (giallo-verde per la terra), funzione di differenziale e magnetotermico: descrizione semplificata. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [x] Consumo medio di acqua «più di 200 litri al giorno per abitante» (dato ISTAT di acqua erogata, che include le perdite di rete). — **Verificato** (dicembre 2026): nel 2022 erano 214 litri per abitante al giorno. Fonti: [ISTAT](https://www.istat.it/comunicato-stampa/le-statistiche-dellistat-sullacqua-anni-2020-2023/).
+- [ ] Regole di comportamento in caso di fuga di gas: verificate con le indicazioni dei Vigili del fuoco o del distributore locale. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ### Le sezioni dei solidi – Apollonio
 
-- [ ] Date di Apollonio (circa 262-190 a.C.) e struttura delle *Coniche* (libri I-IV in greco, V-VII in arabo, VIII perduto).
-- [ ] Nell'attività cilindro e cono sono approssimati con 36 facce: le curve sono poligoni con molti lati. Il riconoscimento di parabola e iperbole si basa sull'inclinazione del piano rispetto al fianco del cono (circa 63°).
-- [ ] Sezione esagonale regolare del cubo (piano per i punti medi di sei spigoli).
-- [ ] Convenzioni del disegno tecnico (linea mista per la traccia, tratteggio a 45°): semplificate.
+- [ ] Date di Apollonio (circa 262-190 a.C.) e struttura delle *Coniche* (libri I-IV in greco, V-VII in arabo, VIII perduto). — **Controllato in parte** (dicembre 2026): la struttura delle Coniche è confermata; le date di Apollonio sono incerte (262-190 a.C. è una delle stime, per altre nacque verso il 240 a.C.). Fonti: [MacTutor](https://mathshistory.st-andrews.ac.uk/Strick/apollonius.pdf), [Università di Genova](https://unire.unige.it/handle/10621/224).
+- [ ] Nell'attività cilindro e cono sono approssimati con 36 facce: le curve sono poligoni con molti lati. Il riconoscimento di parabola e iperbole si basa sull'inclinazione del piano rispetto al fianco del cono (circa 63°). — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] Sezione esagonale regolare del cubo (piano per i punti medi di sei spigoli). — **Non trovato nelle fonti** (dicembre 2026): da controllare sul libro di testo.
+- [ ] Convenzioni del disegno tecnico (linea mista per la traccia, tratteggio a 45°): semplificate. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ### Disegnare la casa in pianta – Palladio
 
-- [ ] Date di Palladio (1508-1580), *I quattro libri dell'architettura* (Venezia, **1570**), Villa La Rotonda (iniziata verso il 1566-1567).
-- [ ] Piede vicentino di circa 35,7 cm.
-- [ ] Thomas Jefferson e Monticello ispirati a Palladio.
-- [ ] Altezza del piano di taglio della pianta («circa un metro», spesso 1-1,5 m dal pavimento).
-- [ ] Misure tipiche degli arredi e dei passaggi (80-90 cm): valori indicativi; le norme sull'accessibilità (DM 236/1989) fissano valori precisi.
-- [ ] L'appartamento dell'attività è un esempio inventato: le misure delle stanze sono prese sull'asse dei muri.
+- [x] Date di Palladio (1508-1580), *I quattro libri dell'architettura* (Venezia, **1570**), Villa La Rotonda (iniziata verso il 1566-1567). — **Verificato** (dicembre 2026): La Rotonda fu costruita dal 1566-1567 circa. Fonti: [Wikipedia](https://en.wikipedia.com/wiki/Quattro_Libri), [Wikipedia, La Rotonda](https://en.wikipedia.com/wiki/La_Rotonda).
+- [ ] Piede vicentino di circa 35,7 cm. — **Non trovato nelle fonti** (dicembre 2026): da controllare sul libro di testo.
+- [x] Thomas Jefferson e Monticello ispirati a Palladio. — **Verificato** (dicembre 2026). Fonti: [Canadian Centre for Architecture](https://www.cca.qc.ca/en/articles/issues/5/journeys-and-translation/2138/found-in-translation-palladio-jefferson).
+- [ ] Altezza del piano di taglio della pianta («circa un metro», spesso 1-1,5 m dal pavimento). — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] Misure tipiche degli arredi e dei passaggi (80-90 cm): valori indicativi; le norme sull'accessibilità (DM 236/1989) fissano valori precisi. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] L'appartamento dell'attività è un esempio inventato: le misure delle stanze sono prese sull'asse dei muri. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ## Seconde nuove tappe della classe terza
 
@@ -368,36 +368,36 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 
 ## Terze nuove tappe della classe seconda
 
-- [ ] **Costumi**: «grecia-antica» per Frontino (manca un costume romano: è il più vicino); «rinascimento» per Rossellino e Antonio da Ponte; «ottocento» per Ernesto nel 1921 (manca un costume degli anni Venti: è il più vicino).
-- [ ] **Guide**: Ernesto è inventato. Frontino, Rossellino e Antonio da Ponte sono storici, con dialoghi inventati.
-- [ ] **Attività**: nelle tappe sull'acqua e sulla città ci sono due giochi (smista e memory) e nessun esperimento.
+- [ ] **Costumi**: «grecia-antica» per Frontino (manca un costume romano: è il più vicino); «rinascimento» per Rossellino e Antonio da Ponte; «ottocento» per Ernesto nel 1921 (manca un costume degli anni Venti: è il più vicino). — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] **Guide**: Ernesto è inventato. Frontino, Rossellino e Antonio da Ponte sono storici, con dialoghi inventati. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] **Attività**: nelle tappe sull'acqua e sulla città ci sono due giochi (smista e memory) e nessun esperimento. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ### L'acqua e gli acquedotti – Frontino
 
-- [ ] Frontino nominato *curator aquarum* da Nerva nel **97 d.C.**; il trattato *De aquis urbis Romae*; **nove acquedotti** a Roma ai suoi tempi; i furti d'acqua con tubi abusivi.
-- [ ] Acqua Vergine (19 a.C.) che alimenta ancora la Fontana di Trevi; i «nasoni» di Roma.
-- [ ] Acqua dolce disponibile «meno dell'uno per cento» del totale.
-- [ ] Consumo domestico in Italia «più di 200 litri a persona al giorno» e perdite delle reti (dati ISTAT, che cambiano ogni anno).
-- [ ] Diritto umano all'acqua riconosciuto dall'ONU nel **2010**.
+- [ ] Frontino nominato *curator aquarum* da Nerva nel **97 d.C.**; il trattato *De aquis urbis Romae*; **nove acquedotti** a Roma ai suoi tempi; i furti d'acqua con tubi abusivi. — **Controllato in parte** (dicembre 2026): nomina del 97 e trattato confermati; i nove acquedotti e i furti d'acqua non sono stati controllati. Fonti: [Britannica](https://www.britannica.com/biography/Sextus-Julius-Frontinus).
+- [ ] Acqua Vergine (19 a.C.) che alimenta ancora la Fontana di Trevi; i «nasoni» di Roma. — **Controllato in parte** (dicembre 2026): l'Acqua Vergine del 19 a.C. che alimenta ancora la Fontana di Trevi è confermata; i nasoni non sono stati controllati. Fonti: [Turismo Roma](https://turismoroma.it/it/luoghi/fontana-di-trevi), [Wikipedia](https://en.wikipedia.com/wiki/Aqua_Virgo).
+- [ ] Acqua dolce disponibile «meno dell'uno per cento» del totale. — **Non trovato nelle fonti** (dicembre 2026): da controllare sul libro di testo.
+- [x] Consumo domestico in Italia «più di 200 litri a persona al giorno» e perdite delle reti (dati ISTAT, che cambiano ogni anno). — **Verificato** (dicembre 2026): 214 litri per abitante al giorno nel 2022; perdite delle reti del 42,4% nel 2020. Fonti: [ISTAT](https://www.istat.it/comunicato-stampa/le-statistiche-dellistat-sullacqua-anni-2020-2023/).
+- [ ] Diritto umano all'acqua riconosciuto dall'ONU nel **2010**. — **Non trovato nelle fonti** (dicembre 2026): da controllare sul libro di testo.
 
 ### La città e il territorio – Pienza
 
-- [ ] Ricostruzione di Corsignano voluta da Pio II dal **1459** al **1462**; Bernardo Rossellino (1409-1464); piazza trapezoidale con duomo, palazzo Piccolomini, palazzo vescovile e palazzo comunale; patrimonio UNESCO dal **1996**.
-- [ ] Nomi delle vie (via dell'Amore, via del Bacio, via Buia).
-- [ ] Popolazione urbana: più di metà oggi, circa due terzi nel 2050 (stime ONU).
-- [ ] Nomi del piano regolatore nelle varie regioni (PRG, PGT, PUC) e standard urbanistici (decreto del 1968).
+- [x] Ricostruzione di Corsignano voluta da Pio II dal **1459** al **1462**; Bernardo Rossellino (1409-1464); piazza trapezoidale con duomo, palazzo Piccolomini, palazzo vescovile e palazzo comunale; patrimonio UNESCO dal **1996**. — **Verificato** (dicembre 2026): alcune fonti fanno iniziare i lavori nel 1458. Fonti: [UNESCO](https://whc.unesco.org/ES/list/789), [Italia.it](https://www.italia.it/it/toscana/siena/cosa-fare/pienza-citta-ideale).
+- [ ] Nomi delle vie (via dell'Amore, via del Bacio, via Buia). — **Controllato in parte** (dicembre 2026): via dell'Amore e via del Bacio confermate; via Buia non controllata. Fonti: [Visit Tuscany](https://www.visittuscany.com/en/towns-and-villages/pienza/).
+- [x] Popolazione urbana: più di metà oggi, circa due terzi nel 2050 (stime ONU). — **Verificato** (dicembre 2026): 55% nel 2018 e 68% nel 2050 secondo il rapporto ONU del 2018; il rapporto del 2025 usa una definizione diversa di «città». Fonti: [ONU, World Urbanization Prospects 2018](https://population.un.org/wup/publications/Files/WUP2018-KeyFacts.pdf).
+- [ ] Nomi del piano regolatore nelle varie regioni (PRG, PGT, PUC) e standard urbanistici (decreto del 1968). — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ### Strutture e ponti – Rialto
 
-- [ ] Antonio da Ponte (circa 1512-1597); concorso con progetti di Michelangelo, Palladio, Sansovino (e altri); lavori **1588-1591**; luce dell'arco **circa 28 m**; crollo del ponte di legno nel **1444**; pali di legno nelle fondazioni (il numero varia tra le fonti, si cita spesso circa 12 000 pali: nella teoria è scritto «migliaia»).
-- [ ] Ponte sospeso con la campata più lunga: ponte dei Dardanelli (Çanakkale 1915), inaugurato nel 2022, con la campata centrale di circa 2023 m.
-- [ ] **Banco dei ponti**: è un modello semplificato (aste incernierate, peso proprio e carico mobile, rigidezze scelte per far vedere bene il comportamento). Le deformazioni sono molto esagerate. I risultati qualitativi (arco compresso, cavi e stralli tesi, torri compresse, corrente superiore compresso e inferiore teso) sono controllati da test automatici.
+- [ ] Antonio da Ponte (circa 1512-1597); concorso con progetti di Michelangelo, Palladio, Sansovino (e altri); lavori **1588-1591**; luce dell'arco **circa 28 m**; crollo del ponte di legno nel **1444**; pali di legno nelle fondazioni (il numero varia tra le fonti, si cita spesso circa 12 000 pali: nella teoria è scritto «migliaia»). — **Controllato in parte** (dicembre 2026): lavori 1588-1591, arco di circa 28 m, concorso e «migliaia» di pali confermati (le fonti dicono 6000 o 12 000); il crollo del 1444 non è stato confermato. Fonti: [Touring Club](https://www.touringclub.it/destinazioni/venezia/vedere/137063-ponte-di-rialto), [Italia.it](https://italia.it/en/veneto/venice/rialto-bridge).
+- [x] Ponte sospeso con la campata più lunga: ponte dei Dardanelli (Çanakkale 1915), inaugurato nel 2022, con la campata centrale di circa 2023 m. — **Verificato** (dicembre 2026). Fonti: [Guinness World Records](https://guinnessworldrecords.com/world-records/longest-bridge-cable-suspension-bridge), [Wikipedia](https://en.wikipedia.org/wiki/1915_%C3%87anakkale_Bridge).
+- [ ] **Banco dei ponti**: è un modello semplificato (aste incernierate, peso proprio e carico mobile, rigidezze scelte per far vedere bene il comportamento). Le deformazioni sono molto esagerate. I risultati qualitativi (arco compresso, cavi e stralli tesi, torri compresse, corrente superiore compresso e inferiore teso) sono controllati da test automatici. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ### La quotatura – Milano, 1921
 
-- [ ] Nascita nel **1921** dell'ente di unificazione per l'industria meccanica (UNIM), diventato **UNI** nel 1930; ISO nel 1947.
-- [ ] Le regole della quotatura (UNI EN ISO 129-1) in forma semplificata: distanza della linea di misura dal contorno (8-10 mm), cifre leggibili dal basso o da destra, quota ausiliaria tra parentesi. Confrontate con il libro di testo.
-- [ ] Nella caccia all'errore ogni tavola ha tre errori; le quote giuste hanno una nota che spiega perché lo sono.
+- [ ] Nascita nel **1921** dell'ente di unificazione per l'industria meccanica (UNIM), diventato **UNI** nel 1930; ISO nel 1947. — **Controllato in parte** (dicembre 2026): l'UNIM del 1921 è confermata; il nome UNI risale al 1928 per alcune fonti e al 1930 per il sito di UNI; la nascita dell'ISO nel 1947 non è stata controllata. Fonti: [UNI](https://uni.com/en/about-us/history).
+- [ ] Le regole della quotatura (UNI EN ISO 129-1) in forma semplificata: distanza della linea di misura dal contorno (8-10 mm), cifre leggibili dal basso o da destra, quota ausiliaria tra parentesi. Confrontate con il libro di testo. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] Nella caccia all'errore ogni tavola ha tre errori; le quote giuste hanno una nota che spiega perché lo sono. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ## Terze nuove tappe della classe terza
 
@@ -453,30 +453,30 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 
 ## Quarte nuove tappe della classe seconda
 
-- [ ] **Costumi**: «contemporaneo-laboratorio» per Sara, Marco e Anna; «rinascimento» per Piero della Francesca. **Guide**: Sara, Marco e Anna sono inventati; Piero è storico, con dialoghi inventati.
+- [ ] **Costumi**: «contemporaneo-laboratorio» per Sara, Marco e Anna; «rinascimento» per Piero della Francesca. **Guide**: Sara, Marco e Anna sono inventati; Piero è storico, con dialoghi inventati. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ### La casa ecologica – Bolzano
 
-- [ ] Agenzia provinciale per le «case clima» di Bolzano nata nei primi anni Duemila (2002); le leggi sugli edifici «a energia quasi zero».
-- [ ] Il riscaldamento come voce più grande dei consumi di energia di una casa italiana; «ogni grado in meno fa risparmiare il 6-7%»; casa passiva «meno di 1,5 litri di gasolio per m² all'anno» (circa 15 kWh/m²).
-- [ ] La pompa di calore porta in casa 3-4 kWh di calore per ogni kWh elettrico.
-- [ ] **Migliora la casa**: modello semplificato (casa di 100 m² in zona fredda; dispersioni di partenza 160 kWh/m² all'anno; rendimenti, costi e prezzi indicativi; scala delle classi semplificata da A4 a G). Non sostituisce il calcolo dell'APE.
+- [x] Agenzia provinciale per le «case clima» di Bolzano nata nei primi anni Duemila (2002); le leggi sugli edifici «a energia quasi zero». — **Verificato** (dicembre 2026): il certificato CasaClima esiste dal gennaio 2002. Fonti: [Agenzia CasaClima](https://agenziacasaclima.it/smartedit/documents/inhalte/_Inhalte_Publikationen/_published/Il%20vostro%20certificato%20CasaClima.pdf).
+- [ ] Il riscaldamento come voce più grande dei consumi di energia di una casa italiana; «ogni grado in meno fa risparmiare il 6-7%»; casa passiva «meno di 1,5 litri di gasolio per m² all'anno» (circa 15 kWh/m²). — **Controllato in parte** (dicembre 2026): il limite di 15 kWh/m² all'anno per la casa passiva è confermato (circa 1,5 litri di gasolio); il «6-7% per ogni grado» e il riscaldamento come prima voce dei consumi non sono stati trovati. Fonti: [Università di Firenze](https://flore.unifi.it/bitstream/2158/16285/1/EXPO_PH_28_11.pdf).
+- [ ] La pompa di calore porta in casa 3-4 kWh di calore per ogni kWh elettrico. — **Non trovato nelle fonti** (dicembre 2026): da controllare sul libro di testo.
+- [ ] **Migliora la casa**: modello semplificato (casa di 100 m² in zona fredda; dispersioni di partenza 160 kWh/m² all'anno; rendimenti, costi e prezzi indicativi; scala delle classi semplificata da A4 a G). Non sostituisce il calcolo dell'APE. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ### Le lavorazioni meccaniche – Lumezzane
 
-- [ ] Lumezzane in Val Gobbia: storia della lavorazione dei metalli (magli ad acqua, armi e chiodi) e produzione attuale di rubinetti, valvole, posate e pentolame.
-- [ ] Classificazione delle lavorazioni (fusione, deformazione plastica, asportazione di truciolo, giunzione, finitura) come nei libri di testo più diffusi.
+- [ ] Lumezzane in Val Gobbia: storia della lavorazione dei metalli (magli ad acqua, armi e chiodi) e produzione attuale di rubinetti, valvole, posate e pentolame. — **Controllato in parte** (dicembre 2026): magli, rubinetti, valvole e pentolame confermati; armi e chiodi non controllati. Fonti: [Forbes](https://forbes.it/2024/01/16/distretto-metalli-bresciano-vale-8-miliardi-euro/), [Lombardia Beni Culturali](https://lombardiabeniculturali.it/beni-etnoantropologici/schede-complete/2k030-00516).
+- [ ] Classificazione delle lavorazioni (fusione, deformazione plastica, asportazione di truciolo, giunzione, finitura) come nei libri di testo più diffusi. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ### La sicurezza a casa e a scuola
 
-- [ ] Luogo: Scuola centrale dei Vigili del fuoco di Roma (Capannelle), scelto come sede della guida; la scena però è una scuola media.
-- [ ] Testo unico sulla sicurezza del **2008** (decreto legislativo 81); almeno **due prove di evacuazione** all'anno nelle scuole; numero unico di emergenza **112**.
-- [ ] Forme e colori dei cartelli (UNI EN ISO 7010); il comportamento in caso di terremoto (riparo sotto il banco o vicino a un muro portante): seguite il piano di emergenza della vostra scuola.
+- [ ] Luogo: Scuola centrale dei Vigili del fuoco di Roma (Capannelle), scelto come sede della guida; la scena però è una scuola media. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [x] Testo unico sulla sicurezza del **2008** (decreto legislativo 81); almeno **due prove di evacuazione** all'anno nelle scuole; numero unico di emergenza **112**. — **Corretto** (dicembre 2026): il decreto del 1992 chiede almeno due prove di evacuazione, ma una nota dei Vigili del fuoco del 2018 ne aggiunge altre e una fonte cita un decreto del 31 marzo 2026 con più prove ancora: nella tappa ho scritto «più prove ogni anno». Seguite il piano della vostra scuola. Il 112 non è stato controllato. Fonti: [Orizzonte Scuola](https://www.orizzontescuola.it/prove-di-evacuazione-sono-un-obbligo-normativo-oltre-ad-avere-una-funzione-educativa-nelle-scuole-le-norme/), [Certifico, decreto del 31 marzo 2026](https://certifico.com/component/acym/archive/2507-disposizioni-di-prevenzione-incendi-inerenti-le-scuole-aprile-2026-aggiornato-decreto-31-marzo-2026).
+- [ ] Forme e colori dei cartelli (UNI EN ISO 7010); il comportamento in caso di terremoto (riparo sotto il banco o vicino a un muro portante): seguite il piano di emergenza della vostra scuola. — **Controllato in parte** (dicembre 2026): la norma è confermata (versione 2022, forme e colori secondo la ISO 3864-1); per il terremoto seguite il piano della vostra scuola. Fonti: [Certifico](https://certifico.com/normazione/news-normazione/uni-en-iso-7010-2022).
 
 ### I solidi composti – Piero della Francesca
 
-- [ ] Piero della Francesca (circa 1412-1492); il *Libellus de quinque corporibus regularibus* scritto negli ultimi anni; il *De prospectiva pingendi* con pianta e alzato; il *Trattato d'abaco*.
-- [ ] **Dalle viste al solido**: il profilo è quello da sinistra, disegnato a destra del prospetto (metodo europeo); nella pianta il davanti del solido è in basso.
+- [x] Piero della Francesca (circa 1412-1492); il *Libellus de quinque corporibus regularibus* scritto negli ultimi anni; il *De prospectiva pingendi* con pianta e alzato; il *Trattato d'abaco*. — **Verificato** (dicembre 2026). Fonti: [Wikipedia](https://en.wikipedia.org/wiki/De_quinque_corporibus_regularibus), [MacTutor](https://mathshistory.st-andrews.ac.uk/DSB/Francesca.pdf).
+- [ ] **Dalle viste al solido**: il profilo è quello da sinistra, disegnato a destra del prospetto (metodo europeo); nella pianta il davanti del solido è in basso. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ## Quarte nuove tappe della classe terza
 
@@ -516,29 +516,29 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 
 ## Quinte nuove tappe della classe seconda
 
-- [ ] **Costumi**: «contemporaneo-laboratorio» per Chiara e Paolo; «ottocento» per Giovanni (1909); «settecento» per Étienne (circa 1800). **Guide**: tutte inventate.
+- [ ] **Costumi**: «contemporaneo-laboratorio» per Chiara e Paolo; «ottocento» per Giovanni (1909); «settecento» per Étienne (circa 1800). **Guide**: tutte inventate. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ### Leggere l'etichetta – Parma
 
-- [ ] Sede dell'Autorità europea per la sicurezza alimentare (EFSA) a Parma; regole delle etichette secondo il regolamento europeo 1169/2011 (in forma semplice); 14 allergeni da evidenziare; differenza tra data di scadenza e termine minimo di conservazione.
-- [ ] I quattro prodotti dell'esperimento sono inventati, con valori nutrizionali verosimili ma non di prodotti reali.
-- [ ] Fabbisogno di energia di un ragazzo «circa 2000-2500 kcal al giorno»: valore indicativo.
+- [x] Sede dell'Autorità europea per la sicurezza alimentare (EFSA) a Parma; regole delle etichette secondo il regolamento europeo 1169/2011 (in forma semplice); 14 allergeni da evidenziare; differenza tra data di scadenza e termine minimo di conservazione. — **Verificato** (dicembre 2026): EFSA ha sede a Parma; le 14 categorie di allergeni dell'allegato II vanno evidenziate; «da consumare entro» indica la scadenza e «da consumarsi preferibilmente entro» il termine minimo di conservazione. Fonti: [EFSA](https://www.efsa.europa.eu/sites/default/files/wgs/nutrition/wg-foodallergy.pdf), [Camera di commercio di Genova](https://www.ge.camcom.gov.it/it/tutela/etichettatura/sportello-etichettatura-e-sicurezza-alimentare-1/materiale/guida_genova.pdf), [WKO](https://www.wko.at/tourismus-freizeitwirtschaft/gastronomie/allergeninfos-italienisch).
+- [ ] I quattro prodotti dell'esperimento sono inventati, con valori nutrizionali verosimili ma non di prodotti reali. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] Fabbisogno di energia di un ragazzo «circa 2000-2500 kcal al giorno»: valore indicativo. — **Non trovato nelle fonti** (dicembre 2026): da controllare sul libro di testo.
 
 ### Costruire contro i terremoti – Messina
 
-- [ ] Terremoto e maremoto del **28 dicembre 1908** (lo Stretto di Messina, decine di migliaia di vittime: la tappa non dà numeri precisi); prime norme antisismiche italiane del **1909**; le baracche abitate per decenni.
-- [ ] «Ogni grado di magnitudo vuol dire circa 30 volte più energia»; zone sismiche da 1 a 4; isolatori sismici di gomma e acciaio; il pendolo dei grattacieli.
-- [ ] La scena è pensata con un tono sereno di ricostruzione: controllate che sia adatta alla vostra classe.
+- [ ] Terremoto e maremoto del **28 dicembre 1908** (lo Stretto di Messina, decine di migliaia di vittime: la tappa non dà numeri precisi); prime norme antisismiche italiane del **1909**; le baracche abitate per decenni. — **Controllato in parte** (dicembre 2026): terremoto e maremoto confermati; le prime norme sono del Regio Decreto n. 193 del 18 aprile 1909; le baracche non sono state controllate. Fonti: [Protezione civile](https://servizio-nazionale.protezionecivile.gov.it/static/041316488bb4a7fdccb230dfdee0d544/terrem-calabro-messinese.pdf), [Unione Sarda](https://www.unionesarda.it/3-minuti-con/messina-1908-il-terremoto-che-cambio-le-regole-delledilizia-v1317bpr).
+- [ ] «Ogni grado di magnitudo vuol dire circa 30 volte più energia»; zone sismiche da 1 a 4; isolatori sismici di gomma e acciaio; il pendolo dei grattacieli. — **Controllato in parte** (dicembre 2026): per l'INGV ogni grado vale circa 32 volte più energia: nella teoria ho scritto «circa 32»; zone sismiche, isolatori e pendolo non sono stati controllati. Fonti: [INGV](https://ww2.pi.ingv.it/wp-content/pdf/RollUp/Terremoti_QuantoForteUnTerremoto.pdf).
+- [ ] La scena è pensata con un tono sereno di ricostruzione: controllate che sia adatta alla vostra classe. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ### Il rilievo dal vero
 
-- [ ] Misure dell'aula dell'esperimento inventate (640 × 520 cm); scala 1:50; tolleranza di 2 cm sulle misure.
-- [ ] Definizione storica del metro (fine Settecento, la decimilionesima parte del quarto di meridiano).
+- [ ] Misure dell'aula dell'esperimento inventate (640 × 520 cm); scala 1:50; tolleranza di 2 cm sulle misure. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] Definizione storica del metro (fine Settecento, la decimilionesima parte del quarto di meridiano). — **Non trovato nelle fonti** (dicembre 2026): da controllare sul libro di testo.
 
 ### Solidi ruotati e inclinati – Parigi
 
-- [ ] Scuola politecnica fondata nel **1794**; Monge tra i fondatori; la geometria descrittiva tenuta a lungo riservata per usi militari; Monge nella spedizione d'Egitto con Napoleone.
-- [ ] **Ruota il solido**: la rotazione è attorno all'asse verticale passante per il centro del solido e l'inclinazione in avanti attorno a un asse orizzontale; il solido resta appoggiato al piano orizzontale.
+- [x] Scuola politecnica fondata nel **1794**; Monge tra i fondatori; la geometria descrittiva tenuta a lungo riservata per usi militari; Monge nella spedizione d'Egitto con Napoleone. — **Verificato** (dicembre 2026). Fonti: [MacTutor](https://mathshistory.st-andrews.ac.uk/Biographies/Monge/), [Linda Hall Library](https://www.lindahall.org/about/news/scientist-of-the-day/the-institute-of-egypt/).
+- [ ] **Ruota il solido**: la rotazione è attorno all'asse verticale passante per il centro del solido e l'inclinazione in avanti attorno a un asse orizzontale; il solido resta appoggiato al piano orizzontale. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ## Quinte nuove tappe della classe terza
 
@@ -603,27 +603,27 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 
 ## Seste nuove tappe della classe seconda
 
-- [ ] **Guide**: Nunzio, Ivano, Giusi e Irene sono inventati. **Costumi**: «contemporaneo-laboratorio» per tutti.
-- [ ] **Lievitazione**: il modello è semplificato (attività del lievito massima intorno ai 32 °C, morte sopra i 45 °C, raddoppio considerato tra 1,9 e 2,6 volte, crollo dell'impasto se lievita troppo); i litri di CO₂ sono indicativi.
-- [ ] **Trattamento del latte**: numeri inventati ma vicini alla realtà: 3 secondi a 72 °C per ogni «potenza di 10» di batteri eliminati (con z = 7 °C), 12,6 secondi a 121 °C per le spore (z = 10 °C); il «gusto conservato» è un indice inventato. Latte pastorizzato sicuro con 5 potenze di 10, sterile con 9 per le spore.
-- [ ] **Pesca sostenibile**: popolazione logistica con capacità 100 mila tonnellate, crescita 0,5 all'anno, crollo sotto le 10 mila tonnellate, 30% di scarti con la maglia stretta: valori di fantasia, non dati del Canale di Sicilia.
-- [ ] **Curve di livello**: il terreno, le quote e i sentieri sono inventati; la scala è di 4 km per unità della carta.
+- [ ] **Guide**: Nunzio, Ivano, Giusi e Irene sono inventati. **Costumi**: «contemporaneo-laboratorio» per tutti. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] **Lievitazione**: il modello è semplificato (attività del lievito massima intorno ai 32 °C, morte sopra i 45 °C, raddoppio considerato tra 1,9 e 2,6 volte, crollo dell'impasto se lievita troppo); i litri di CO₂ sono indicativi. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] **Trattamento del latte**: numeri inventati ma vicini alla realtà: 3 secondi a 72 °C per ogni «potenza di 10» di batteri eliminati (con z = 7 °C), 12,6 secondi a 121 °C per le spore (z = 10 °C); il «gusto conservato» è un indice inventato. Latte pastorizzato sicuro con 5 potenze di 10, sterile con 9 per le spore. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] **Pesca sostenibile**: popolazione logistica con capacità 100 mila tonnellate, crescita 0,5 all'anno, crollo sotto le 10 mila tonnellate, 30% di scarti con la maglia stretta: valori di fantasia, non dati del Canale di Sicilia. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] **Curve di livello**: il terreno, le quote e i sentieri sono inventati; la scala è di 4 km per unità della carta. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ### Il pane e i cereali – Altamura
 
-- [ ] Pane di Altamura **DOP dal 2003**, «primo pane in Europa»; semola rimacinata di grano duro delle Murge e lievito madre; i timbri di legno del forno pubblico; nomi delle farine 00, 0, 1, 2 e integrale; temperatura di cottura 200-250 °C.
+- [ ] Pane di Altamura **DOP dal 2003**, «primo pane in Europa»; semola rimacinata di grano duro delle Murge e lievito madre; i timbri di legno del forno pubblico; nomi delle farine 00, 0, 1, 2 e integrale; temperatura di cottura 200-250 °C. — **Controllato in parte** (dicembre 2026): DOP del 2003, primo pane europeo, semola rimacinata e lievito madre confermati; timbri del forno, nomi delle farine e temperatura di cottura non controllati. Fonti: [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2003/1291/oj), [Wikipedia](https://en.wikipedia.org/wiki/Pane_di_Altamura).
 
 ### Il latte e il formaggio – Parmigiano Reggiano
 
-- [ ] Latte di mucca con circa l'**87%** di acqua; pastorizzazione a **72 °C per 15 secondi**, UHT a circa **140 °C per pochi secondi**, sterilizzazione in bottiglia; per il Parmigiano Reggiano: latte crudo, cagliata cotta a circa 55 °C, circa tre settimane in salamoia, stagionatura di almeno 12 mesi, «più di 500 litri» per una forma di circa 40 kg; la battitura con il martelletto; le banche che accettano le forme in garanzia; Bibbiano come luogo della tappa.
+- [ ] Latte di mucca con circa l'**87%** di acqua; pastorizzazione a **72 °C per 15 secondi**, UHT a circa **140 °C per pochi secondi**, sterilizzazione in bottiglia; per il Parmigiano Reggiano: latte crudo, cagliata cotta a circa 55 °C, circa tre settimane in salamoia, stagionatura di almeno 12 mesi, «più di 500 litri» per una forma di circa 40 kg; la battitura con il martelletto; le banche che accettano le forme in garanzia; Bibbiano come luogo della tappa. — **Controllato in parte** (dicembre 2026): circa 520-550 litri di latte per una forma di circa 40 kg e stagionatura minima di 12 mesi confermati; il resto non è stato controllato. Fonti: [Consorzio del Parmigiano Reggiano](https://backend.parmigianoreggiano.com/uploads/Lineeguida_ITA_010edeea6a.pdf).
 
 ### Pesca e acquacoltura – Mazara del Vallo
 
-- [ ] Mazara del Vallo tra le maggiori flotte d'Italia; il gambero rosso pescato in profondità; secondo la FAO si mangia ormai più pesce allevato che pescato; il crollo dei merluzzi al largo del Canada negli anni Novanta; le informazioni obbligatorie sull'etichetta del pesce.
+- [ ] Mazara del Vallo tra le maggiori flotte d'Italia; il gambero rosso pescato in profondità; secondo la FAO si mangia ormai più pesce allevato che pescato; il crollo dei merluzzi al largo del Canada negli anni Novanta; le informazioni obbligatorie sull'etichetta del pesce. — **Controllato in parte** (dicembre 2026): il sorpasso dell'acquacoltura sulla pesca nel 2022 è confermato dalla FAO; il resto non è stato controllato. Fonti: [FAO](https://www.fao.org/newsroom/detail/fao-report-global-fisheries-and-aquaculture-production-reaches-a-new-record-high/en).
 
 ### Carte e curve di livello – Firenze
 
-- [ ] Istituto Geografico Militare fondato a Firenze nel **1872**; quote riferite al mareografo di **Genova**; il laser dagli aerei (LiDAR).
+- [x] Istituto Geografico Militare fondato a Firenze nel **1872**; quote riferite al mareografo di **Genova**; il laser dagli aerei (LiDAR). — **Corretto** (dicembre 2026): nel 1872 nacque a Firenze come Istituto Topografico Militare e dal 1882 si chiama Istituto Geografico Militare: l'ho precisato nella curiosità. Le quote sono riferite al mareografo di Genova. Fonti: [Università di Firenze](https://flore.unifi.it/retrieve/0b68fe26-7d28-47f3-843e-1d4c3759f9de/Cantile%202006%20Istituto%20Geografico%20Militare%20.pdf), [ISPRA](https://www.isprambiente.gov.it/contentfiles/00003700/3700-rapporto-2006-68.pdf).
 
 ## Seste nuove tappe della classe terza
 
@@ -654,22 +654,22 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 
 ## Settime nuove tappe della classe seconda
 
-- [ ] **Guide**: Rocco, Carmela e il maestro Fiorenzo sono inventati. **Costumi**: «contemporaneo-laboratorio» per Gallipoli e Pioppi, «ottocento» per Bergamo (1890).
-- [ ] **Al frantoio**: il modello è inventato ma plausibile. Resa = 12% + 2,5% per ogni mese di maturazione + 0,25% per ogni grado di gramolatura sopra i 20 °C; acidità di partenza 0,2% che sale con la maturazione, con l'attesa (+0,25% dopo un giorno, +1,2% dopo tre giorni) e sopra i 27 °C; polifenoli da 600 mg/kg che scendono con la maturazione, l'attesa e la temperatura. Limiti reali: extravergine fino a 0,8% di acidità, vergine fino al 2%, «estratto a freddo» fino a 27 °C.
-- [ ] **La giornata a tavola**: i nutrienti dei piatti sono indicativi; i criteri (1800-2400 kcal, carboidrati 45-60%, grassi 20-35%, almeno 5 porzioni di frutta e verdura, al massimo un cibo confezionato o da fast food, colazione almeno il 10% delle calorie) sono semplificati e vanno adattati all'età e al movimento. Le proteine non sono controllate.
-- [ ] **Dove cade l'ombra?**: le cinque prove sono esatte dal punto di vista geometrico (vista di fronte, terreno piano); la tolleranza è di 0,3 quadretti.
+- [ ] **Guide**: Rocco, Carmela e il maestro Fiorenzo sono inventati. **Costumi**: «contemporaneo-laboratorio» per Gallipoli e Pioppi, «ottocento» per Bergamo (1890). — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] **Al frantoio**: il modello è inventato ma plausibile. Resa = 12% + 2,5% per ogni mese di maturazione + 0,25% per ogni grado di gramolatura sopra i 20 °C; acidità di partenza 0,2% che sale con la maturazione, con l'attesa (+0,25% dopo un giorno, +1,2% dopo tre giorni) e sopra i 27 °C; polifenoli da 600 mg/kg che scendono con la maturazione, l'attesa e la temperatura. Limiti reali: extravergine fino a 0,8% di acidità, vergine fino al 2%, «estratto a freddo» fino a 27 °C. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] **La giornata a tavola**: i nutrienti dei piatti sono indicativi; i criteri (1800-2400 kcal, carboidrati 45-60%, grassi 20-35%, almeno 5 porzioni di frutta e verdura, al massimo un cibo confezionato o da fast food, colazione almeno il 10% delle calorie) sono semplificati e vanno adattati all'età e al movimento. Le proteine non sono controllate. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
+- [ ] **Dove cade l'ombra?**: le cinque prove sono esatte dal punto di vista geometrico (vista di fronte, terreno piano); la tolleranza è di 0,3 quadretti. — *Scelta didattica: non si verifica con le fonti, decidete voi.*
 
 ### L'olio d'oliva – Gallipoli
 
-- [ ] Olivi della Puglia e della Sardegna con «più di mille anni»; resa tra 12 e 20 kg di olio per 100 kg di olive; gramolatura «circa mezz'ora»; i **frantoi ipogei** di Gallipoli e l'olio lampante esportato per l'illuminazione delle città europee tra Seicento e Ottocento; le anfore d'olio come premio ad Atene; il **Monte Testaccio** fatto di cocci di anfore da olio; la Puglia prima regione produttrice; la densità dell'olio circa 0,92 kg/L.
+- [ ] Olivi della Puglia e della Sardegna con «più di mille anni»; resa tra 12 e 20 kg di olio per 100 kg di olive; gramolatura «circa mezz'ora»; i **frantoi ipogei** di Gallipoli e l'olio lampante esportato per l'illuminazione delle città europee tra Seicento e Ottocento; le anfore d'olio come premio ad Atene; il **Monte Testaccio** fatto di cocci di anfore da olio; la Puglia prima regione produttrice; la densità dell'olio circa 0,92 kg/L. — **Controllato in parte** (dicembre 2026): frantoi ipogei e olio lampante per l'illuminazione, Monte Testaccio e Puglia prima regione (circa il 40% dell'olio italiano) confermati; olivi millenari, resa, gramolatura e anfore di Atene non controllati. Fonti: [Ministero della Cultura](https://cultura.gov.it/luogo/frantoi-ipogei-di-palazzo-granafei), [GreenMe](https://www.greenme.it/?p=591031), [Wikipedia, Monte Testaccio](https://en.wikipedia.org/wiki/Monte_Testaccio), [Università di Bari](https://www.uniba.it/it/docenti/clodoveo-maria-lisa/OL20204P3236IgpPugliadef.pdf).
 
 ### L'alimentazione equilibrata – Pioppi
 
-- [ ] **Ancel Keys** a Pioppi a partire dagli anni Sessanta e il museo della dieta mediterranea nel paese; il riconoscimento **UNESCO del 2010**; il fabbisogno «intorno alle 2000 kcal» a 12-13 anni; 5 porzioni di frutta e verdura; l'etimologia di *díaita*; «mezz'ora di cammino» per un sacchetto di patatine; i legumi con «quasi tante proteine quanto la carne»; un'ora di attività fisica al giorno per i ragazzi.
+- [ ] **Ancel Keys** a Pioppi a partire dagli anni Sessanta e il museo della dieta mediterranea nel paese; il riconoscimento **UNESCO del 2010**; il fabbisogno «intorno alle 2000 kcal» a 12-13 anni; 5 porzioni di frutta e verdura; l'etimologia di *díaita*; «mezz'ora di cammino» per un sacchetto di patatine; i legumi con «quasi tante proteine quanto la carne»; un'ora di attività fisica al giorno per i ragazzi. — **Controllato in parte** (dicembre 2026): Keys a Pioppi dal 1962-1963 al 1998 e riconoscimento UNESCO del 2010 confermati; il resto non è stato controllato. Fonti: [Wikipedia](https://Www.wikipedia.org/wiki/Pioppi), [Il Fatto Alimentare](https://ilfattoalimentare.it/dieta-mediterranea-ancel-keys-recensione.html).
 
 ### Ombre e chiaroscuro – Bergamo
 
-- [ ] Le scuole serali e domenicali di disegno per artigiani nell'Ottocento (la scuola della tappa è immaginata); Eratostene e la misura della Terra con le ombre; la terminologia «ombra propria», «ombra portata», «linea di separazione d'ombra», «controluce»; Caravaggio.
+- [ ] Le scuole serali e domenicali di disegno per artigiani nell'Ottocento (la scuola della tappa è immaginata); Eratostene e la misura della Terra con le ombre; la terminologia «ombra propria», «ombra portata», «linea di separazione d'ombra», «controluce»; Caravaggio. — **Non trovato nelle fonti** (dicembre 2026): da controllare sul libro di testo.
 
 ## Settime nuove tappe della classe terza
 
