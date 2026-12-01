@@ -449,7 +449,10 @@ const centrale = z.object({ tipo: z.literal('centrale'), ...baseAttivita, centra
 const coding = z.object({ tipo: z.literal('coding'), ...baseAttivita }).strict();
 const iaClassificatore = z.object({ tipo: z.literal('ia-classificatore'), ...baseAttivita }).strict();
 
-const unioneAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido, assonometria, sviluppo, simmetria, scala, sezioneSolido, pianta, prospettiva, ponte, quotatura, leva, stampa3d, reazioneNucleare, motoreTermico, cruciverba, collega, crucipuzzle, indovina, casaEnergia, visteSolido, progettoDesign, foglioDisegno, etichetta, rilievo, solidoRuotato, centrale, coding, iaClassificatore], {
+const lettering = z.object({ tipo: z.literal('lettering'), ...baseAttivita }).strict();
+const tassellazione = z.object({ tipo: z.literal('tassellazione'), ...baseAttivita }).strict();
+
+const unioneAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido, assonometria, sviluppo, simmetria, scala, sezioneSolido, pianta, prospettiva, ponte, quotatura, leva, stampa3d, reazioneNucleare, motoreTermico, cruciverba, collega, crucipuzzle, indovina, casaEnergia, visteSolido, progettoDesign, foglioDisegno, etichetta, rilievo, solidoRuotato, centrale, coding, iaClassificatore, lettering, tassellazione], {
   errorMap: (issue, ctx) =>
     issue.code === 'invalid_union_discriminator'
       ? { message: `"tipo" non valido. Tipi possibili: ${issue.options.join(', ')}` }

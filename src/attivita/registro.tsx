@@ -56,6 +56,8 @@ const COMPONENTI: Record<Attivita['tipo'], LazyExoticComponent<ComponentType<Pro
   centrale: lazy(() => import('./centrale/Centrale')),
   coding: lazy(() => import('./coding/Coding')),
   'ia-classificatore': lazy(() => import('./ia/Classificatore')),
+  lettering: lazy(() => import('./lettering/Lettering')),
+  tassellazione: lazy(() => import('./tassellazione/Tassellazione')),
 };
 
 export function VistaAttivita({ attivita, indice, chiaveTappa }: { attivita: Attivita; indice: number; chiaveTappa: string }) {

@@ -147,6 +147,14 @@ export const SIMBOLI_TIMBRO = [
   'fiamma',
   'codice',
   'cervello',
+  'scalpello',
+  'pennino',
+  'tassello',
+  'pagnotta',
+  'pesce',
+  'formaggio',
+  'livello',
+  'bicicletta',
 ] as const;
 export type SimboloTimbro = (typeof SIMBOLI_TIMBRO)[number];
 

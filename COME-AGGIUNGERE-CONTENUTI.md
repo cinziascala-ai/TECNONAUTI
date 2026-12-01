@@ -76,7 +76,7 @@ Consiglio: tenete `"visibileStudenti": false` finché la tappa non è pronta. Vo
 | `curiosita` | i box «Lo sapevi?» |
 | `ponti` | collegamenti con le altre materie |
 | `glossario` | le parole italiano–inglese |
-| `timbro` | il simbolo del timbro: `vetro`, `compasso`, `cubo`, `fulmine`, `ingranaggio`, `foglia`, `casa`, `stella`, `carta`, `legno`, `martello`, `poligono`, `spiga`, `barattolo`, `molecola`, `arco`, `assi`, `sole`, `onda`, `calamita`, `sviluppo`, `filo`, `vaso`, `simmetria`, `metro`, `pecora`, `rubinetto`, `sezione`, `pianta`, `petrolio`, `chip`, `motore`, `robot`, `prospettiva`, `ovale`, `ciclo`, `molla`, `bidone`, `acquedotto`, `citta`, `ponte`, `quota`, `leva`, `eolica`, `atomo`, `rete`, `stampante`, `pneumatico`, `termometro`, `tornio`, `cartello`, `blocchi`, `razzo`, `lampada`, `selce`, `squadra`, `casco`, `etichetta`, `sismografo`, `rilievo`, `rotazione`, `ciminiera`, `diga`, `mulino`, `pannello`, `fiamma`, `codice`, `cervello` |
+| `timbro` | il simbolo del timbro: `vetro`, `compasso`, `cubo`, `fulmine`, `ingranaggio`, `foglia`, `casa`, `stella`, `carta`, `legno`, `martello`, `poligono`, `spiga`, `barattolo`, `molecola`, `arco`, `assi`, `sole`, `onda`, `calamita`, `sviluppo`, `filo`, `vaso`, `simmetria`, `metro`, `pecora`, `rubinetto`, `sezione`, `pianta`, `petrolio`, `chip`, `motore`, `robot`, `prospettiva`, `ovale`, `ciclo`, `molla`, `bidone`, `acquedotto`, `citta`, `ponte`, `quota`, `leva`, `eolica`, `atomo`, `rete`, `stampante`, `pneumatico`, `termometro`, `tornio`, `cartello`, `blocchi`, `razzo`, `lampada`, `selce`, `squadra`, `casco`, `etichetta`, `sismografo`, `rilievo`, `rotazione`, `ciminiera`, `diga`, `mulino`, `pannello`, `fiamma`, `codice`, `cervello`, `scalpello`, `pennino`, `tassello`, `pagnotta`, `pesce`, `formaggio`, `livello`, `bicicletta` |
 
 ### I punti da esplorare
 
@@ -218,6 +218,8 @@ Ogni attività è un componente riutilizzabile: **cambiando solo il testo nel fi
 | `centrale` | `centrale`: `termoelettrica`, `idroelettrica`, `eolica`, `solare` oppure `rifiuti` | «la centrale»: la catena delle trasformazioni, i parametri da regolare e una sfida per ogni tipo |
 | `coding` | nessun campo in più | «programma il robot»: coding a blocchi (avanti, gira, ripeti) in quattro labirinti |
 | `ia-classificatore` | nessun campo in più | «allena la tua IA»: si scelgono gli esempi, si mette alla prova l'IA e si scopre il pregiudizio nei dati |
+| `lettering` | nessun campo in più | «stampatello tecnico»: si costruiscono le lettere E, N, A, S sulla griglia di 4 × 6 quadretti e si scrive il proprio nome |
+| `tassellazione` | nessun campo in più | «tassellazioni»: quali poligoni regolari coprono il piano e un modulo da inventare con «rosicchia e sposta» |
 
 Colori per `smista`: `verde`, `blu`, `giallo`, `grigio`, `marrone`, `rosso`, `bianco`, `viola`, `arancione`, `azzurro`.
 

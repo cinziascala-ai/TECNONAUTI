@@ -569,3 +569,23 @@ html[data-stile] .scheda .tenue { color: #574639; }
 .ia-carta > span:first-child { font-size: 1.6rem; }
 .ia-carta.scelta-ia { border-style: solid; border-color: var(--inchiostro); opacity: 1; background: #fff8e6; }
 .foglio-ia { width: 100%; display: block; border-radius: 10px; }
+
+/* lettering */
+.lettering { display: grid; gap: 0.7rem; }
+.lettering-banco { display: grid; grid-template-columns: minmax(12rem, 18rem) minmax(0, 1fr); gap: 1rem; align-items: start; }
+@media (max-width: 760px) { .lettering-banco { grid-template-columns: minmax(0, 1fr); } }
+.foglio-lettering { width: 100%; max-width: 18rem; display: block; border-radius: 8px; touch-action: manipulation; cursor: crosshair; }
+.lettering-comandi { display: grid; gap: 0.5rem; }
+.lettering-modello { width: 4.5rem; }
+.scritta-lettering { width: 100%; max-width: 40rem; display: block; border-radius: 6px; }
+.lettering-nome { display: grid; gap: 0.5rem; border-top: 1px dashed var(--bordo); padding-top: 0.7rem; }
+
+/* tassellazioni */
+.tassellazione { display: grid; gap: 0.7rem; }
+.tassellazione h3 { margin: 0.4rem 0 0; }
+.tassella-banco { display: grid; grid-template-columns: minmax(12rem, 1fr) minmax(0, 1.2fr); gap: 1rem; align-items: start; }
+@media (max-width: 760px) { .tassella-banco { grid-template-columns: minmax(0, 1fr); } }
+.foglio-tassella { width: 100%; max-width: 24rem; display: block; border-radius: 8px; }
+.tassella-comandi { display: grid; gap: 0.5rem; }
+.tassella-lato { border: 1px solid var(--bordo); border-radius: 10px; padding: 0.4rem 0.6rem; display: grid; gap: 0.3rem; }
+.tassella-lato legend { font-weight: 700; padding: 0 0.3rem; }

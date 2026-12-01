@@ -1128,6 +1128,65 @@
       "bravo": "Ottimo! Con esempi vari e completi, l'IA impara bene.",
       "pregiudizio": "L'IA sbaglia le mele verdi: non ne ha mai vista una! I suoi esempi avevano un «pregiudizio». Aggiungi qualche mela verde e riprova.",
       "prova": "Non basta ancora: prova a cambiare gli esempi."
+    },
+    "lettering": {
+      "lettere": "Le lettere da costruire",
+      "lettera": "Lettera {l}",
+      "consegna": "Costruisci la lettera {l} nello stampatello tecnico: unisci i punti della griglia con tratti dritti, come con la riga.",
+      "grigliaDescrizione": "La griglia di 4 quadretti per 6 con i tratti disegnati.",
+      "istruzioni": "Tocca un punto per appoggiare la matita, poi un altro punto per tracciare il tratto.",
+      "continua": "Ora tocca il punto dove finisce il tratto. Tocca di nuovo lo stesso punto per staccare la matita.",
+      "controlla": "Controlla",
+      "annulla": "Annulla l'ultimo tratto",
+      "cancella": "Cancella tutto",
+      "aiuto": "Mostra il modello in trasparenza",
+      "giusta": "Perfetta! La lettera è uguale al modello.",
+      "sbagliata": "Non ancora: mancano {m} pezzi di tratto e {p} sono in più. Confronta con il modello qui sopra.",
+      "regole": "Regole del nostro stampatello: tutte le lettere sono alte 6 quadretti e larghe 4; la traversa di E, F, H e A sta a metà altezza; le curve diventano smussi a 45°.",
+      "nome": "Scrivi il tuo nome in stampatello tecnico",
+      "segnaposto": "Il tuo nome",
+      "nomeSpiega": "Tutte le lettere hanno la stessa altezza e tra una lettera e l'altra c'è sempre lo stesso spazio: per questo la scritta è ordinata e si legge bene.",
+      "scrittaDescrizione": "La scritta «{t}» in stampatello tecnico."
+    },
+    "tassellazione": {
+      "parte1": "1. Quali poligoni regolari coprono il piano?",
+      "sfida1": "Sfida: per ogni poligono guarda quanti ne stanno intorno a un vertice e decidi se, da solo, copre il piano senza buchi né sovrapposizioni.",
+      "poligoni": "I poligoni regolari",
+      "nomi": {
+        "triangolo": "Triangolo",
+        "quadrato": "Quadrato",
+        "pentagono": "Pentagono",
+        "esagono": "Esagono",
+        "ottagono": "Ottagono"
+      },
+      "verticeDescrizione": "{n} poligoni con l'angolo di {a}° intorno a un vertice; restano scoperti {r}°.",
+      "angolo": "Ogni angolo del {p} regolare misura {a}°.",
+      "quanti": "Intorno a un vertice ne stanno {n}: in tutto {s}°.",
+      "resto": "Restano scoperti {r}° (in rosso): non bastano per un altro poligono.",
+      "chiuso": "Il giro di 360° si chiude perfettamente.",
+      "copre": "Copre il piano",
+      "nonCopre": "Non lo copre",
+      "giusto": "Giusto!",
+      "ottagono": "Giusto! Da solo l'ottagono lascia dei buchi quadrati: con i quadrati, però, si fa un bellissimo pavimento a ottagoni e quadrati.",
+      "sbagliato": "Guarda meglio: la somma degli angoli intorno al vertice deve fare esattamente 360°.",
+      "tutti": "Esatto! Solo triangoli, quadrati ed esagoni regolari coprono il piano da soli: i loro angoli (60°, 90°, 120°) stanno un numero intero di volte in 360°.",
+      "parte2": "2. Inventa un modulo: rosicchia e sposta",
+      "sfida2": "Sfida: modifica il lato in alto e il lato destro del quadrato. Quello che togli da un lato si aggiunge al lato opposto, e i moduli continuano a incastrarsi.",
+      "lati": {
+        "alto": "Lato in alto (e quindi lato in basso)",
+        "destra": "Lato destro (e quindi lato sinistro)"
+      },
+      "profili": {
+        "dritto": "Dritto",
+        "punta": "Una punta",
+        "gradino": "Un gradino",
+        "onda": "Un'onda"
+      },
+      "dentro": "Verso l'interno",
+      "spiega2": "Il lato opposto viene spostato (traslato) di un quadretto: per questo l'area del modulo resta quella del quadrato.",
+      "modulo": "Ottimo: il tuo modulo copre tutto il pavimento per traslazione, senza buchi!",
+      "mancaLato": "Modifica ancora {n} lato.",
+      "pavimentoDescrizione": "Il pavimento coperto dal modulo modificato, con le piastrelle di due colori."
     }
   },
   "quiz": {
