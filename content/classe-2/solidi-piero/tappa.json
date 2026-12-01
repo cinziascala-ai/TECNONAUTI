@@ -1,0 +1,88 @@
+// Tappa: I solidi composti – Piero della Francesca e il suo libro sui solidi, Sansepolcro, circa 1480 (classe seconda, disegno)
+{
+  "id": "solidi-piero",
+  "titolo": "I solidi composti",
+  "sottotitolo": "Proiezioni ortogonali di gruppi di solidi",
+  "descrizione": "Nella bottega di Piero della Francesca a Sansepolcro impari a disegnare in proiezione ortogonale gruppi di solidi e a fare il contrario: dalle tre viste, ricostruire il solido.",
+  "classe": 2,
+  "area": "disegno",
+  "ordine": 170,
+  "luogo": { "nome": "Casa di Piero della Francesca", "citta": "Sansepolcro (Arezzo)", "paese": "Italia", "lat": 43.5718, "lon": 12.1385 },
+  "epoca": { "etichetta": "Rinascimento, circa 1480", "anno": 1480 },
+  "outfit": "rinascimento",
+  "guida": {
+    "nome": "Piero della Francesca",
+    "ruolo": "Pittore e matematico",
+    "immagine": "guida-piero.png",
+    "storico": true,
+    "aspetto": { "pelle": "#e4b58f", "capelliForma": "corti", "capelliColore": "#9a9a9a", "taglio": "veste" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Sansepolcro, intorno al 1480. In una stanza silenziosa, un uomo anziano scrive un libro pieno di disegni: cubi, piramidi, solidi con tante facce, ognuno visto dall'alto e di fronte." },
+      { "chi": "guida", "testo": "Benvenuto, {nome}! Sono Piero della Francesca. Ho dipinto per tutta la vita, ma ora i miei occhi si stancano e scrivo di matematica: sto finendo un libro sui solidi." },
+      { "chi": "avatar", "testo": "E perché disegni ogni solido due o tre volte?" },
+      { "chi": "guida", "testo": "Perché un solo disegno non basta a capirne la forma! Guardandolo di fronte, dall'alto e di fianco, chiunque può ricostruirlo senza errori. Proviamo con dei solidi messi insieme: vedrai che è un gioco." },
+      { "chi": "narratore", "testo": "Esplora la bottega: tocca i punti luminosi per scoprire i segreti dei solidi composti." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 26, "y": 56, "etichetta": "I blocchi di legno sul tavolo", "sezione": "i-gruppi-di-solidi" },
+    { "x": 52, "y": 40, "etichetta": "Il foglio con le tre viste", "sezione": "come-si-disegna-un-gruppo-di-solidi" },
+    { "x": 76, "y": 58, "etichetta": "Il libro dei solidi", "sezione": "piero-della-francesca" },
+    { "x": 64, "y": 24, "etichetta": "Il modello da indovinare", "sezione": "dalle-viste-al-solido" }
+  ],
+  "attivita": [
+    {
+      "tipo": "viste-solido",
+      "ruolo": "esperimento",
+      "titolo": "Dalle viste al solido",
+      "consegna": "Nelle sfide guarda le tre viste da ottenere (prospetto P.V., profilo da sinistra P.L. e pianta P.O.) e costruisci il solido a blocchetti sulla pianta: quando le tue viste sono uguali, hai risolto la sfida. Attenzione alle linee tratteggiate: sono spigoli nascosti! Nella costruzione libera inventa un solido e guarda come cambiano le viste.",
+      "sfide": true
+    },
+    {
+      "tipo": "cruciverba",
+      "ruolo": "gioco",
+      "titolo": "Il cruciverba delle proiezioni",
+      "consegna": "Completa il cruciverba con le parole delle proiezioni ortogonali. Tocca una definizione per andare alla sua parola.",
+      "parole": [
+        { "parola": "prospetto", "definizione": "La vista di fronte, sul piano verticale" },
+        { "parola": "pianta", "definizione": "La vista dall'alto, sul piano orizzontale" },
+        { "parola": "profilo", "definizione": "La vista di fianco, sul piano laterale" },
+        { "parola": "tratteggio", "definizione": "Il tipo di linea degli spigoli nascosti" },
+        { "parola": "spigolo", "definizione": "Il lato in comune tra due facce" },
+        { "parola": "richiamo", "definizione": "Linea sottile che collega i punti corrispondenti di due viste" },
+        { "parola": "ortogonale", "definizione": "Si dice della proiezione con i raggi perpendicolari al piano" },
+        { "parola": "parallelepipedo", "definizione": "Solido con sei facce rettangolari" },
+        { "parola": "terra", "definizione": "La linea dove si incontrano il piano verticale e quello orizzontale: linea di…" },
+        { "parola": "compenetrati", "definizione": "Si dice di due solidi che entrano uno dentro l'altro" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Piero della Francesca scrisse tre trattati di matematica: uno sull'aritmetica e la geometria pratica (*Trattato d'abaco*), uno sulla prospettiva per i pittori (*De prospectiva pingendi*) e uno sui solidi regolari (*Libellus de quinque corporibus regularibus*).",
+    "Nei disegni tecnici di oggi le tre viste si dispongono sempre allo stesso modo: in Italia e in Europa si usa il **metodo europeo**, con la pianta sotto il prospetto e il profilo da sinistra a destra del prospetto.",
+    "Un buon esercizio per allenare la visione nello spazio è costruire con le costruzioni o con le zollette di zucchero un solido visto solo nelle sue tre viste."
+  ],
+  "ponti": [
+    { "materia": "arte", "testo": "Piero della Francesca è l'autore della **Leggenda della Vera Croce** ad Arezzo e del **Battesimo di Cristo**: nei suoi quadri le figure sembrano solidi geometrici perfetti, immersi in una luce chiara." },
+    { "materia": "matematica", "testo": "Il **volume** di un solido composto è la somma dei volumi dei solidi che lo formano: in un solido a blocchetti basta contare i cubetti." },
+    { "materia": "storia", "testo": "Nel Quattrocento pittori, architetti e matematici erano spesso la stessa persona: le regole della geometria servivano per dipingere, costruire e misurare." },
+    { "materia": "scienze", "testo": "Anche i **cristalli** dei minerali sono solidi geometrici: il sale da cucina forma piccoli cubi." },
+    { "materia": "inglese", "testo": "In inglese il prospetto è la **front view**, la pianta la **top view** e il profilo la **side view**." }
+  ],
+  "glossario": [
+    { "it": "proiezione ortogonale", "en": "orthographic projection" },
+    { "it": "prospetto", "en": "front view / elevation" },
+    { "it": "pianta", "en": "top view / plan" },
+    { "it": "profilo", "en": "side view" },
+    { "it": "spigolo nascosto", "en": "hidden edge" },
+    { "it": "linea di terra", "en": "ground line" },
+    { "it": "solido composto", "en": "composite solid" },
+    { "it": "linea di richiamo", "en": "projection line" },
+    { "it": "parallelepipedo", "en": "rectangular prism / cuboid" },
+    { "it": "cubo", "en": "cube" }
+  ],
+  "timbro": { "simbolo": "blocchi" }
+}
