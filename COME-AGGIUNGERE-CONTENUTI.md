@@ -76,7 +76,7 @@ Consiglio: tenete `"visibileStudenti": false` finché la tappa non è pronta. Vo
 | `curiosita` | i box «Lo sapevi?» |
 | `ponti` | collegamenti con le altre materie |
 | `glossario` | le parole italiano–inglese |
-| `timbro` | il simbolo del timbro: `vetro`, `compasso`, `cubo`, `fulmine`, `ingranaggio`, `foglia`, `casa`, `stella`, `carta`, `legno`, `martello`, `poligono`, `spiga`, `barattolo`, `molecola`, `arco`, `assi`, `sole`, `onda`, `calamita`, `sviluppo`, `filo`, `vaso`, `simmetria`, `metro`, `pecora`, `rubinetto`, `sezione`, `pianta`, `petrolio`, `chip`, `motore`, `robot`, `prospettiva`, `ovale`, `ciclo`, `molla`, `bidone`, `acquedotto`, `citta`, `ponte`, `quota`, `leva`, `eolica`, `atomo`, `rete`, `stampante`, `pneumatico`, `termometro`, `tornio`, `cartello`, `blocchi`, `razzo`, `lampada`, `selce`, `squadra`, `casco`, `etichetta`, `sismografo`, `rilievo`, `rotazione`, `ciminiera`, `diga`, `mulino`, `pannello`, `fiamma`, `codice`, `cervello`, `scalpello`, `pennino`, `tassello`, `pagnotta`, `pesce`, `formaggio`, `livello`, `bicicletta`, `tavolozza`, `scarpa`, `grafene` |
+| `timbro` | il simbolo del timbro: `vetro`, `compasso`, `cubo`, `fulmine`, `ingranaggio`, `foglia`, `casa`, `stella`, `carta`, `legno`, `martello`, `poligono`, `spiga`, `barattolo`, `molecola`, `arco`, `assi`, `sole`, `onda`, `calamita`, `sviluppo`, `filo`, `vaso`, `simmetria`, `metro`, `pecora`, `rubinetto`, `sezione`, `pianta`, `petrolio`, `chip`, `motore`, `robot`, `prospettiva`, `ovale`, `ciclo`, `molla`, `bidone`, `acquedotto`, `citta`, `ponte`, `quota`, `leva`, `eolica`, `atomo`, `rete`, `stampante`, `pneumatico`, `termometro`, `tornio`, `cartello`, `blocchi`, `razzo`, `lampada`, `selce`, `squadra`, `casco`, `etichetta`, `sismografo`, `rilievo`, `rotazione`, `ciminiera`, `diga`, `mulino`, `pannello`, `fiamma`, `codice`, `cervello`, `scalpello`, `pennino`, `tassello`, `pagnotta`, `pesce`, `formaggio`, `livello`, `bicicletta`, `tavolozza`, `scarpa`, `grafene`, `oliva`, `piatto`, `ombra` |
 
 ### I punti da esplorare
 
@@ -228,6 +228,9 @@ Ogni attività è un componente riutilizzabile: **cambiando solo il testo nel fi
 | `colore` | nessun campo in più | «mescolare i colori»: si ottengono i colori richiesti prima con le luci (rosso, verde, blu), poi con gli inchiostri (ciano, magenta, giallo) |
 | `concia` | nessun campo in più | «dalla pelle al cuoio»: si mettono in ordine le fasi della conceria e si sceglie la concia vegetale o al cromo per ogni prodotto |
 | `materiali-futuro` | nessun campo in più | «il materiale giusto»: per quattro progetti si sceglie il materiale che soddisfa tutti i requisiti |
+| `frantoio` | nessun campo in più | «al frantoio»: si sceglie quando raccogliere le olive, quanto aspettare e a che temperatura gramolare, per avere tanto olio extravergine oppure un olio di alta qualità |
+| `pasti` | nessun campo in più | «la giornata a tavola»: si scelgono i cinque pasti di una giornata rispettando energia, nutrienti, frutta e verdura |
+| `ombre` | nessun campo in più | «dove cade l'ombra?»: si tocca il terreno dove finisce l'ombra di un palo o di un cubo, con il sole e con una lampada |
 
 Colori per `smista`: `verde`, `blu`, `giallo`, `grigio`, `marrone`, `rosso`, `bianco`, `viola`, `arancione`, `azzurro`.
 

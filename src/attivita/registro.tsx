@@ -66,6 +66,9 @@ const COMPONENTI: Record<Attivita['tipo'], LazyExoticComponent<ComponentType<Pro
   colore: lazy(() => import('./colore/Colore')),
   concia: lazy(() => import('./concia/Concia')),
   'materiali-futuro': lazy(() => import('./materiali/MaterialiFuturo')),
+  frantoio: lazy(() => import('./olio/Frantoio')),
+  pasti: lazy(() => import('./pasti/Pasti')),
+  ombre: lazy(() => import('./ombre/Ombre')),
 };
 
 export function VistaAttivita({ attivita, indice, chiaveTappa }: { attivita: Attivita; indice: number; chiaveTappa: string }) {

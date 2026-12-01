@@ -646,3 +646,18 @@ html[data-stile] .scheda .tenue { color: #574639; }
 .materiali-punti { display: inline-flex; gap: 3px; vertical-align: middle; }
 .materiali-punti > span { width: 0.8rem; height: 0.8rem; border-radius: 50%; border: 1.5px solid #3b2f2a; }
 .materiali-punti > span.pieno { background: #c8502a; }
+
+/* al frantoio */
+.frantoio-fasi { display: flex; flex-wrap: wrap; gap: 0.3rem 1.6rem; margin: 0; padding-left: 1.4rem; font-size: 0.92rem; }
+
+/* la giornata a tavola */
+.pasti { display: grid; gap: 0.7rem; }
+.pasti-elenco { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 0.6rem; }
+.pasti-quote { display: flex; height: 18px; border-radius: 9px; overflow: hidden; background: #efe6d4; max-width: 28rem; }
+.pasti-quote > span { display: block; height: 100%; }
+.pasti-legenda { display: inline-flex; align-items: center; gap: 0.3rem; margin-right: 1rem; }
+.pasti-legenda > span { width: 0.8rem; height: 0.8rem; border-radius: 3px; display: inline-block; }
+
+/* dove cade l'ombra */
+.ombre { display: grid; gap: 0.7rem; }
+.foglio-ombre { width: 100%; max-width: 40rem; display: block; border-radius: 8px; border: 1.5px solid var(--bordo); touch-action: manipulation; cursor: crosshair; }

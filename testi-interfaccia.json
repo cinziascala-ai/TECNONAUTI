@@ -1544,6 +1544,128 @@
       "scegli": "Scegli un materiale e guarda quali requisiti soddisfa.",
       "nonVa": "Questo materiale non soddisfa tutti i requisiti: guarda quelli segnati con ✗ e provane un altro.",
       "tutti": "Ottimo! Hai trovato il materiale giusto per tutti e quattro i progetti. Non esiste un materiale migliore in assoluto: dipende sempre da che cosa deve fare l'oggetto."
+    },
+    "frantoio": {
+      "fasi": [
+        "Raccolta delle olive",
+        "Defogliazione e lavaggio",
+        "Frangitura: le olive diventano una pasta",
+        "Gramolatura: la pasta viene rimescolata",
+        "Estrazione: la centrifuga separa l'olio",
+        "Filtrazione e conservazione al buio"
+      ],
+      "sfidaQuantita": "Sfida 1: ottieni almeno {l} litri di olio extravergine da 100 kg di olive.",
+      "sfidaQualita": "Sfida 2: ottieni un olio extravergine estratto a freddo (al massimo {t} °C) con almeno {p} mg/kg di polifenoli.",
+      "raccolta": "Quando raccogli le olive?",
+      "mesi": {
+        "ottobre": "A ottobre, ancora verdi",
+        "novembre": "A novembre, invaiate",
+        "dicembre": "A dicembre, mature e nere"
+      },
+      "attesa": "Dopo quanto tempo le porti al frantoio?",
+      "attese": {
+        "6": "Entro 6 ore",
+        "24": "Dopo 1 giorno",
+        "72": "Dopo 3 giorni"
+      },
+      "temperatura": "Temperatura della gramolatura: {t} °C",
+      "freddo": "Fino a {t} °C l'olio si può chiamare «estratto a freddo».",
+      "caldo": "Sopra i {t} °C l'olio non si può più chiamare «estratto a freddo».",
+      "olio": "Olio ottenuto",
+      "litri": "{l} litri",
+      "acidita": "Acidità",
+      "polifenoli": "Polifenoli",
+      "mgkg": "{p} mg/kg",
+      "categorie": {
+        "extravergine": "Olio extravergine di oliva: acidità fino allo 0,8%.",
+        "vergine": "Olio vergine di oliva: acidità tra 0,8% e 2%. Buono, ma non extravergine.",
+        "lampante": "Olio lampante: acidità sopra il 2%. Non si può mangiare così: va raffinato."
+      },
+      "spiega": "Le olive mature danno più olio, ma con meno polifenoli, le sostanze che danno il gusto amaro e piccante e proteggono l'olio e la salute. Se le olive aspettano troppo prima del frantoio, si ammaccano e fermentano: l'acidità sale. Scaldando la pasta esce più olio, ma si perdono profumi e polifenoli. I numeri sono semplificati."
+    },
+    "pasti": {
+      "sfida": "Sfida: scegli i cinque pasti della giornata di un ragazzo di 12 anni, in modo che sia equilibrata. Devono essere rispettati tutti i criteri dell'elenco.",
+      "pasti": {
+        "colazione": "Colazione",
+        "spuntino": "Spuntino a metà mattina",
+        "pranzo": "Pranzo",
+        "merenda": "Merenda",
+        "cena": "Cena"
+      },
+      "piatti": {
+        "latteCereali": "Latte e cereali",
+        "lattePane": "Latte, pane e marmellata",
+        "yogurtFrutta": "Yogurt, frutta e noci",
+        "brioche": "Brioche e succo di frutta",
+        "niente": "Niente",
+        "frutto": "Un frutto",
+        "yogurt": "Uno yogurt",
+        "panino": "Panino al prosciutto",
+        "merendina": "Merendina confezionata",
+        "patatine": "Patatine in sacchetto",
+        "pastaPomodoro": "Pasta al pomodoro, insalata e frutta",
+        "pastaFagioli": "Pasta e fagioli, verdure e frutta",
+        "insalatona": "Insalatona con tonno, pane e frutta",
+        "cotoletta": "Cotoletta e patatine fritte",
+        "pizza": "Pizza e bibita gassata",
+        "minestrone": "Minestrone, pane e formaggio",
+        "pesce": "Pesce, patate, verdure e frutta",
+        "frittata": "Frittata, verdure e pane",
+        "hamburger": "Hamburger, patatine e bibita"
+      },
+      "dettaglio": "Circa {k} kcal · porzioni di frutta e verdura: {f}",
+      "totale": "Energia della giornata: circa {k} kcal",
+      "quoteDescrizione": "Le calorie vengono per il {c}% dai carboidrati, per il {p}% dalle proteine e per il {g}% dai grassi.",
+      "quota": {
+        "carboidrati": "carboidrati {p}%",
+        "proteine": "proteine {p}%",
+        "grassi": "grassi {p}%"
+      },
+      "criteri": {
+        "energia": "Energia tra {min} e {max} kcal (ora: {k})",
+        "carboidrati": "Carboidrati tra il {a}% e il {b}% delle calorie (ora: {p}%)",
+        "grassi": "Grassi tra il {a}% e il {b}% delle calorie (ora: {p}%)",
+        "fruttaVerdura": "Almeno {m} porzioni di frutta e verdura (ora: {n})",
+        "industriali": "Al massimo {m} cibo confezionato o da fast food (ora: {n})",
+        "colazione": "Una colazione vera: almeno il {m}% delle calorie (ora: {p}%)"
+      },
+      "consigli": {
+        "energia": "L'energia non va bene: se è troppa togli i cibi più grassi, se è poca aggiungi uno spuntino o una merenda.",
+        "carboidrati": "I carboidrati non vanno bene: sono la benzina del corpo e dovrebbero dare circa metà delle calorie, con pane, pasta, riso e legumi.",
+        "grassi": "Ci sono troppi grassi: fritti, patatine e fast food ne hanno moltissimi.",
+        "fruttaVerdura": "Mancano frutta e verdura: ne servono almeno 5 porzioni al giorno.",
+        "industriali": "Troppi cibi confezionati o da fast food: vanno bene ogni tanto, non tutti i giorni.",
+        "colazione": "Non saltare la colazione: dopo la notte il corpo e il cervello hanno bisogno di energia."
+      },
+      "riuscita": "Ottimo! La tua giornata è equilibrata: energia giusta, nutrienti ben distribuiti, tanta frutta e verdura.",
+      "spiega": "Ogni grammo di carboidrati o di proteine dà circa 4 kcal, ogni grammo di grassi circa 9 kcal. I valori dei piatti sono indicativi: il fabbisogno cambia con l'età, il corpo e il movimento che si fa."
+    },
+    "ombre": {
+      "prova": "Prova {n}",
+      "consegnaSole": "Il sole è alto {a}° sull'orizzonte. Tocca il terreno nel punto in cui finisce l'ombra del {o}, alto {h} quadretti.",
+      "consegnaLampada": "Una lampada è accesa a {y} quadretti da terra. Tocca il terreno nel punto in cui finisce l'ombra del {o}, alto {h} quadretti.",
+      "oggetti": {
+        "palo": "palo",
+        "cubo": "cubo"
+      },
+      "sole": "sole",
+      "lampada": "lampada",
+      "disegno": "Vista di fronte: il terreno con un righello da 0 a 10 quadretti, un oggetto e una sorgente di luce. Tocca il terreno per segnare la fine dell'ombra.",
+      "comeSi": "Immagina il raggio di luce che sfiora la cima dell'oggetto e prosegue fino a terra.",
+      "sbagliato": "Non è lì: hai toccato a {x} quadretti.",
+      "suggerimento": "Traccia con il dito il raggio che parte dal {s}, sfiora la cima del {o} e scende fino a terra: lì finisce l'ombra.",
+      "aiuto": "Segui il raggio tratteggiato: dove tocca il terreno finisce l'ombra.",
+      "giusto": "Giusto! L'ombra finisce a {x} quadretti.",
+      "spiegazioni": [
+        "Con il sole a 45° l'ombra è lunga quanto l'oggetto è alto.",
+        "Con il sole più basso l'ombra si allunga: qui è il doppio dell'altezza del palo. Al tramonto le ombre diventano lunghissime.",
+        "Con una lampada i raggi non sono paralleli: partono tutti da un punto e si allargano.",
+        "Più l'oggetto è lontano dalla lampada, o più la lampada è bassa, più l'ombra si allunga.",
+        "L'ombra del cubo comincia dallo spigolo lontano dal sole; la faccia dalla parte opposta alla luce è in ombra propria."
+      ],
+      "avanti": "Prossima prova",
+      "tutte": "Ottimo! Hai trovato tutte le ombre: con il sole i raggi sono paralleli, con la lampada partono da un punto.",
+      "spiega": "L'ombra propria è la parte dell'oggetto che non riceve luce; l'ombra portata è quella che l'oggetto proietta sul terreno. Per disegnarla si traccia il raggio di luce che passa per ogni spigolo dell'oggetto, fino a dove incontra il terreno."
     }
   },
   "quiz": {

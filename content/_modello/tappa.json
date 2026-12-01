@@ -79,7 +79,7 @@
 
   // Esperimenti e giochi. "ruolo": "esperimento" oppure "gioco".
   // Tipi disponibili: smista, memory, laboratorio-materiali, circuito-elettrico,
-  // costruzione-geometrica, solido-3d, assonometria, sviluppo-solido, simmetria, scala, sezione-solido, pianta, prospettiva, ponte, quotatura, leva, stampa-3d, reazione-nucleare, motore-termico, cruciverba, collega, crucipuzzle, indovina, casa-energia, viste-solido, progetto-design, foglio-disegno, etichetta-alimentare, rilievo, solido-ruotato, centrale, coding, ia-classificatore, lettering, tassellazione, lievitazione, trattamento-latte, pesca-sostenibile, curve-livello, mobilita, colore, concia, materiali-futuro (vedi la guida COME-AGGIUNGERE-CONTENUTI.md)
+  // costruzione-geometrica, solido-3d, assonometria, sviluppo-solido, simmetria, scala, sezione-solido, pianta, prospettiva, ponte, quotatura, leva, stampa-3d, reazione-nucleare, motore-termico, cruciverba, collega, crucipuzzle, indovina, casa-energia, viste-solido, progetto-design, foglio-disegno, etichetta-alimentare, rilievo, solido-ruotato, centrale, coding, ia-classificatore, lettering, tassellazione, lievitazione, trattamento-latte, pesca-sostenibile, curve-livello, mobilita, colore, concia, materiali-futuro, frantoio, pasti, ombre (vedi la guida COME-AGGIUNGERE-CONTENUTI.md)
   "attivita": [
     {
       "tipo": "smista",
@@ -124,6 +124,6 @@
     { "it": "legno", "en": "wood", "definizione": "materiale che si ricava dal fusto degli alberi" }
   ],
 
-  // Timbro del passaporto. Simboli: vetro, compasso, cubo, fulmine, ingranaggio, foglia, casa, stella, carta, legno, martello, poligono, spiga, barattolo, molecola, arco, assi, sole, onda, calamita, sviluppo, filo, vaso, simmetria, metro, pecora, rubinetto, sezione, pianta, petrolio, chip, motore, robot, prospettiva, ovale, ciclo, molla, bidone, acquedotto, citta, ponte, quota, leva, eolica, atomo, rete, stampante, pneumatico, termometro, tornio, cartello, blocchi, razzo, lampada, selce, squadra, casco, etichetta, sismografo, rilievo, rotazione, ciminiera, diga, mulino, pannello, fiamma, codice, cervello, scalpello, pennino, tassello, pagnotta, pesce, formaggio, livello, bicicletta, tavolozza, scarpa, grafene
+  // Timbro del passaporto. Simboli: vetro, compasso, cubo, fulmine, ingranaggio, foglia, casa, stella, carta, legno, martello, poligono, spiga, barattolo, molecola, arco, assi, sole, onda, calamita, sviluppo, filo, vaso, simmetria, metro, pecora, rubinetto, sezione, pianta, petrolio, chip, motore, robot, prospettiva, ovale, ciclo, molla, bidone, acquedotto, citta, ponte, quota, leva, eolica, atomo, rete, stampante, pneumatico, termometro, tornio, cartello, blocchi, razzo, lampada, selce, squadra, casco, etichetta, sismografo, rilievo, rotazione, ciminiera, diga, mulino, pannello, fiamma, codice, cervello, scalpello, pennino, tassello, pagnotta, pesce, formaggio, livello, bicicletta, tavolozza, scarpa, grafene, oliva, piatto, ombra
   "timbro": { "simbolo": "stella" }
 }
