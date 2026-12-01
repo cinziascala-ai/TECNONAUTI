@@ -35,8 +35,15 @@
   ],
   "attivita": [
     {
-      "tipo": "memory",
+      "tipo": "motore-termico",
       "ruolo": "esperimento",
+      "titolo": "Il motore in sezione",
+      "consegna": "Scegli un motore e fallo girare, oppure avanza una fase alla volta. Guarda il pistone, le valvole (o le luci del due tempi), la candela o l'iniettore e il colore dei gas: azzurro la miscela, bianco l'aria, arancione la combustione, grigio i gas di scarico. Osserva un ciclo completo di tutti e tre i motori: quanti giri fa l'albero in ogni ciclo?",
+      "motori": ["due-tempi", "quattro-tempi-benzina", "quattro-tempi-diesel"]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "gioco",
       "titolo": "Il motore a quattro tempi",
       "consegna": "Trova le coppie: ogni tempo e ogni parte del motore con quello che succede o che fa.",
       "coppie": [
