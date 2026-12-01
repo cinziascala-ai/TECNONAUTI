@@ -846,6 +846,48 @@
       "approvato": "Progetto approvato! Il cliente è soddisfatto.",
       "nonVa": "Il cliente non è convinto: {motivi}. Cambia qualche scelta e riprova.",
       "consegnati": "Progetti approvati: {n} di {tot}."
+    },
+    "foglio": {
+      "parti": "Le parti",
+      "nomiParti": {
+        "formati": "I formati",
+        "squadratura": "La squadratura",
+        "angoli": "Gli angoli con le squadrette"
+      },
+      "formati": "Scegli il formato",
+      "formatiDescrizione": "Un foglio A0 diviso a metà più volte: A1, A2, A3, A4, A5.",
+      "misure": "Il formato {f} misura {l} × {h} mm.",
+      "spiegaFormati": "Ogni formato si ottiene tagliando a metà il lato lungo del precedente: due A4 fanno un A3, due A3 fanno un A2. Le proporzioni restano sempre le stesse. Il formato A0 ha la superficie di un metro quadrato.",
+      "squadraturaDescrizione": "Foglio A4 orizzontale con i righelli in alto e a sinistra.",
+      "consegneBordi": {
+        "sinistro": "Tocca il righello in alto a 10 mm dal bordo sinistro: lì passa la prima linea della squadratura.",
+        "alto": "Tocca il righello a sinistra a 10 mm dal bordo in alto.",
+        "destro": "Ora tocca il righello in alto a 10 mm dal bordo destro. Il foglio è largo 297 mm: a quanti millimetri devi toccare?",
+        "basso": "Infine tocca il righello a sinistra a 10 mm dal bordo in basso. Il foglio è alto 210 mm."
+      },
+      "consegnaCartiglio": "La cornice è pronta! Ora tocca il punto del foglio dove va il cartiglio.",
+      "lineaGiusta": "Giusto! La linea sottile si traccia con la matita 2H.",
+      "lineaSbagliata": "Hai toccato a {mm} mm: la linea va a {giusto} mm. Riprova.",
+      "cartiglioGiusto": "Giusto: il cartiglio va nell'angolo in basso a destra, dentro la squadratura.",
+      "cartiglioSbagliato": "Non lì: il cartiglio si mette in un angolo preciso, quello che si vede subito quando il foglio è piegato o archiviato.",
+      "squadraturaFatta": "Squadratura completata! La cornice si ripassa con la matita HB e nel cartiglio scrivi i tuoi dati.",
+      "campi": {
+        "nome": "Nome e cognome",
+        "classe": "Classe",
+        "data": "Data",
+        "titolo": "Titolo della tavola",
+        "tavola": "Tavola n.",
+        "scala": "Scala"
+      },
+      "sfide": "Gli angoli da costruire",
+      "consegnaAngolo": "Con le due squadrette costruisci un angolo di {g}°: scegli quale angolo usare di ciascuna squadra e se accostarle o sovrapporle.",
+      "squadra45": "Squadra a 45°",
+      "squadra3060": "Squadra a 30° e 60°",
+      "come": "Come le metti",
+      "accosta": "Accostate (+)",
+      "sovrapponi": "Sovrapposte (−)",
+      "angoloOttenuto": "Hai ottenuto un angolo di {g}°.",
+      "angoloGiusto": "Esatto! {a}° {op} {b}° = {g}°."
     }
   },
   "quiz": {

@@ -503,3 +503,7 @@ html[data-stile] .scheda .tenue { color: #574639; }
 .barra-piena.sotto { background: #e0903e; }
 .barra-minimo { position: absolute; top: -4px; bottom: -4px; width: 3px; margin-left: -1.5px; background: #3b2f2a; }
 .avviso-testo { color: #a8432f; }
+
+/* squadra il foglio */
+.foglio-disegno, .foglio-formati, .foglio-squadratura, .foglio-angoli { display: grid; gap: 0.7rem; }
+.foglio-svg { width: 100%; display: block; border-radius: 10px; max-height: 56vh; }
