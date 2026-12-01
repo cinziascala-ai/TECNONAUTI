@@ -491,6 +491,27 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 - [ ] Premio Compasso d'Oro nato a Milano nel **1954**; Munari premiato più volte; *Da cosa nasce cosa* (1981) e le fasi del metodo progettuale (semplificate); le «macchine inutili» e i «libri illeggibili»; la moka del 1933.
 - [ ] **Progetta una lampada**: punteggi e costi sono inventati per far ragionare sui compromessi; i test controllano che ogni incarico abbia almeno una soluzione e che nessuna lampada vada bene per tutti e tre i clienti.
 
+## Quinte nuove tappe della classe prima
+
+- [ ] **Costumi**: per Ötzi uso «grecia-antica» (manca un costume preistorico: è il più vicino); «contemporaneo-laboratorio» per Lucia e Giorgia. **Guide**: Lucia e Giorgia sono inventate; Ötzi è un personaggio reale ricostruito, con parole immaginate (lo dice il narratore).
+- [ ] **Ordine**: la tappa sulla preistoria ha ordine 1 e quella sul foglio ordine 5, così vengono prima delle altre della classe prima.
+
+### Gli strumenti della preistoria – Ötzi
+
+- [ ] Ritrovamento il **19 settembre 1991** sul ghiacciaio del Similaun (Giogo di Tisa), a oltre 3200 m, vicino al confine tra Italia e Austria; età circa **5300 anni** (3350-3100 a.C. circa); conservato a Bolzano a circa −6 °C.
+- [ ] Equipaggiamento: ascia di rame quasi puro con manico di tasso, arco di tasso incompiuto, faretra di pelle di camoscio, pugnale di selce con manico di frassino, contenitori di corteccia di betulla, funghi (esca e poliporo della betulla), mantello d'erba, berretto di pelliccia d'orso, scarpe con suola di pelle d'orso e imbottitura di fieno; più di sessanta tatuaggi; morte per una freccia alla spalla.
+- [ ] Le date dei periodi della preistoria nella tabella sono semplificate.
+
+### Il foglio e gli strumenti
+
+- [ ] Squadratura a **10 mm** dai bordi e cartiglio in basso a destra: è la convenzione più diffusa a scuola, ma molti insegnanti usano misure o cartigli diversi. Confrontate con la vostra.
+- [ ] Formati UNI della serie A (A0 di 841 × 1189 mm, un metro quadrato) e tipi di linee secondo le norme (in forma semplice).
+
+### I mestieri della tecnologia
+
+- [ ] Luogo: un salone dell'orientamento a Verona (non nominato).
+- [ ] Emma Strada, prima ingegnera italiana, laureata al Politecnico di Torino nel **1908**; gli ITS Academy; i licei e gli indirizzi degli istituti tecnici (semplificati).
+
 ## Mappa
 
 - [ ] I contorni dei continenti della mappa disegnata dall'app sono **semplificati a mano**: sono adatti a localizzare le tappe, non a studiare la geografia. Sostituiteli con la vostra `mappa-mondo.png` quando sarà pronta.
