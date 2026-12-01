@@ -1,0 +1,80 @@
+// Prova finale: L'energia nucleare
+{
+  "titolo": "Prova finale: l'energia nucleare",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni particella alla sua descrizione.",
+      "coppie": [
+        { "sinistra": "Protone", "destra": "Nel nucleo, carica positiva" },
+        { "sinistra": "Neutrone", "destra": "Nel nucleo, senza carica" },
+        { "sinistra": "Elettrone", "destra": "Attorno al nucleo, carica negativa" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa succede nella fissione nucleare?",
+      "opzioni": [
+        "Due nuclei leggeri si uniscono",
+        "Un nucleo pesante si spezza in due nuclei più piccoli",
+        "Gli elettroni escono dall'atomo",
+        "L'acqua si trasforma in idrogeno"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Nel Sole avviene la fusione nucleare.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "A che cosa servono le barre di controllo in un reattore?",
+      "opzioni": ["A produrre vapore", "Ad assorbire i neutroni e regolare la reazione", "A raffreddare la turbina", "A contenere le scorie"],
+      "corretta": 1
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine il percorso dell'energia in una centrale nucleare.",
+      "elementi": ["La fissione produce calore nel reattore", "Il calore trasforma l'acqua in vapore", "Il vapore fa girare la turbina", "L'alternatore produce elettricità"]
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Ogni fissione libera nuovi [[neutroni]], che provocano altre fissioni: è la reazione a [[catena]].",
+      "banca": true,
+      "distrattori": ["elettroni", "spirale"]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Le scorie radioattive smettono di essere pericolose dopo pochi giorni.",
+      "corretta": false,
+      "spiegazione": "Molte scorie restano radioattive per migliaia di anni e vanno custodite in depositi sicuri."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa scoprirono i ragazzi di via Panisperna nel 1934?",
+      "opzioni": [
+        "La radioattività",
+        "Che i neutroni rallentati sono molto più efficaci nel provocare reazioni nucleari",
+        "L'elettrone",
+        "La fusione nucleare"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di questi è un vantaggio dell'energia nucleare?",
+      "opzioni": ["Non produce scorie", "Mentre funziona non emette anidride carbonica", "L'uranio è rinnovabile", "Le centrali costano poco"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa fa il moderatore in un reattore?",
+      "opzioni": ["Rallenta i neutroni", "Spegne il reattore", "Produce l'uranio", "Misura le radiazioni"],
+      "corretta": 0
+    }
+  ]
+}

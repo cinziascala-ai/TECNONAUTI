@@ -1,0 +1,99 @@
+// Tappa: L'energia nucleare – Enrico Fermi e i «ragazzi di via Panisperna», Roma, 1934 (classe terza, teoria)
+{
+  "id": "nucleare-panisperna",
+  "titolo": "L'energia nucleare",
+  "sottotitolo": "L'energia nascosta nel cuore dell'atomo",
+  "descrizione": "Nel laboratorio di via Panisperna a Roma, con Enrico Fermi, scopri com'è fatto l'atomo, che cosa sono la radioattività, la fissione e la fusione, come funziona una centrale nucleare e quali sono i suoi vantaggi e rischi.",
+  "classe": 3,
+  "area": "teoria",
+  "ordine": 150,
+  "luogo": { "nome": "Istituto di Fisica di via Panisperna", "citta": "Roma", "paese": "Italia", "lat": 41.8978, "lon": 12.4926 },
+  "epoca": { "etichetta": "Anni Trenta, 1934", "anno": 1934 },
+  "outfit": "ottocento",
+  "guida": {
+    "nome": "Enrico Fermi",
+    "ruolo": "Fisico, premio Nobel 1938",
+    "immagine": "guida-fermi.png",
+    "storico": true,
+    "aspetto": { "pelle": "#e9c2a0", "capelliForma": "corti", "capelliColore": "#2f2018" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Roma, ottobre 1934. In un vecchio palazzo in via Panisperna alcuni giovani fisici corrono lungo il corridoio con in mano dei piccoli cilindri d'argento: devono misurarli in fretta, prima che la radioattività svanisca." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Enrico Fermi. Bombardiamo gli atomi con i neutroni, particelle senza carica, e oggi abbiamo scoperto una cosa incredibile: se i neutroni passano prima nella paraffina e rallentano, l'effetto diventa cento volte più forte!" },
+      { "chi": "avatar", "testo": "Rallentano e funzionano meglio? Sembra il contrario di quello che pensavo!" },
+      { "chi": "guida", "testo": "Anche noi eravamo stupiti! Un neutrone lento ha più tempo per farsi catturare dal nucleo. Questa scoperta, qualche anno dopo, porterà al primo reattore nucleare. Vieni, ti spiego che cosa si nasconde dentro l'atomo." },
+      { "chi": "narratore", "testo": "Esplora il laboratorio: tocca i punti luminosi per scoprire i segreti dell'energia nucleare." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 28, "y": 56, "etichetta": "La sorgente di neutroni", "sezione": "la-fissione-nucleare" },
+    { "x": 52, "y": 40, "etichetta": "Il contatore Geiger", "sezione": "la-radioattivita" },
+    { "x": 76, "y": 60, "etichetta": "La fontana dei pesci rossi", "sezione": "i-ragazzi-di-via-panisperna" },
+    { "x": 64, "y": 24, "etichetta": "Lo schema del reattore", "sezione": "la-centrale-nucleare" }
+  ],
+  "attivita": [
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Fissione o fusione?",
+      "consegna": "Ogni frase descrive la fissione o la fusione nucleare: mettila nel contenitore giusto.",
+      "categorie": [
+        { "id": "fissione", "nome": "Fissione", "colore": "arancione", "descrizione": "un nucleo pesante si spezza" },
+        { "id": "fusione", "nome": "Fusione", "colore": "giallo", "descrizione": "due nuclei leggeri si uniscono" }
+      ],
+      "oggetti": [
+        { "nome": "Un neutrone spezza un nucleo di uranio", "icona": "💥", "categoria": "fissione" },
+        { "nome": "Avviene nelle centrali nucleari di oggi", "icona": "🏭", "categoria": "fissione" },
+        { "nome": "Produce scorie radioattive che durano migliaia di anni", "icona": "☢️", "categoria": "fissione" },
+        { "nome": "Può dare una reazione a catena", "icona": "🔗", "categoria": "fissione" },
+        { "nome": "Fa splendere il Sole e le stelle", "icona": "☀️", "categoria": "fusione" },
+        { "nome": "Unisce nuclei di idrogeno in elio", "icona": "🎈", "categoria": "fusione" },
+        { "nome": "Servono temperature di milioni di gradi", "icona": "🌡️", "categoria": "fusione" },
+        { "nome": "È studiata nel reattore sperimentale ITER", "icona": "🔬", "categoria": "fusione" }
+      ]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "gioco",
+      "titolo": "Le parole del nucleare",
+      "consegna": "Trova le coppie: ogni parola con il suo significato.",
+      "coppie": [
+        { "a": "Protone", "b": "Particella del nucleo con carica positiva" },
+        { "a": "Neutrone", "b": "Particella del nucleo senza carica" },
+        { "a": "Elettrone", "b": "Particella con carica negativa che gira attorno al nucleo" },
+        { "a": "Isotopi", "b": "Atomi dello stesso elemento con un numero diverso di neutroni" },
+        { "a": "Reazione a catena", "b": "Ogni fissione libera neutroni che provocano altre fissioni" },
+        { "a": "Moderatore", "b": "Sostanza che rallenta i neutroni, come l'acqua o la grafite" },
+        { "a": "Barre di controllo", "b": "Assorbono i neutroni e regolano il reattore" },
+        { "a": "Scorie", "b": "Materiali radioattivi che restano dopo l'uso del combustibile" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "I ragazzi di via Panisperna fecero le prove con la paraffina e anche nella **fontana con i pesci rossi** del giardino dell'istituto: l'acqua, come la paraffina, rallentava i neutroni.",
+    "Fermi ricevette il **premio Nobel** per la fisica nel **1938**. Da Stoccolma non tornò in Italia: andò negli Stati Uniti con la moglie Laura, che era ebrea, per sfuggire alle leggi razziali.",
+    "Il 2 dicembre **1942** a Chicago Fermi accese la **Chicago Pile-1**, il primo reattore nucleare della storia: una pila di blocchi di grafite e uranio costruita sotto le tribune di uno stadio."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "L'atomo è formato da un **nucleo** di protoni e neutroni e da elettroni che gli girano attorno. Il numero di protoni decide di quale elemento si tratta." },
+    { "materia": "storia", "testo": "Nel 1945 l'energia nucleare fu usata per le bombe atomiche su **Hiroshima** e **Nagasaki**: la scienza può essere usata per il bene o per il male." },
+    { "materia": "educazione-civica", "testo": "In Italia, con i **referendum** del 1987 e del 2011, i cittadini hanno deciso di non produrre energia elettrica con centrali nucleari." },
+    { "materia": "matematica", "testo": "La famosa formula di Einstein **E = mc²** dice che una piccolissima massa contiene un'enorme quantità di energia: c, la velocità della luce, è un numero grandissimo, e per di più si eleva al quadrato." },
+    { "materia": "inglese", "testo": "In inglese: **nuclear fission** e **nuclear fusion**; la centrale è la **nuclear power plant** e le scorie sono la **nuclear waste**." }
+  ],
+  "glossario": [
+    { "it": "atomo", "en": "atom" },
+    { "it": "nucleo", "en": "nucleus" },
+    { "it": "neutrone", "en": "neutron" },
+    { "it": "radioattività", "en": "radioactivity" },
+    { "it": "fissione", "en": "fission" },
+    { "it": "fusione", "en": "fusion" },
+    { "it": "reattore", "en": "reactor" },
+    { "it": "reazione a catena", "en": "chain reaction" },
+    { "it": "scorie radioattive", "en": "radioactive waste" },
+    { "it": "radiazioni", "en": "radiation" }
+  ],
+  "timbro": { "simbolo": "atomo" }
+}
