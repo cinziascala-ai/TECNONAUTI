@@ -512,6 +512,32 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 - [ ] Luogo: un salone dell'orientamento a Verona (non nominato).
 - [ ] Emma Strada, prima ingegnera italiana, laureata al Politecnico di Torino nel **1908**; gli ITS Academy; i licei e gli indirizzi degli istituti tecnici (semplificati).
 
+## Quinte nuove tappe della classe seconda
+
+- [ ] **Costumi**: «contemporaneo-laboratorio» per Chiara e Paolo; «ottocento» per Giovanni (1909); «settecento» per Étienne (circa 1800). **Guide**: tutte inventate.
+
+### Leggere l'etichetta – Parma
+
+- [ ] Sede dell'Autorità europea per la sicurezza alimentare (EFSA) a Parma; regole delle etichette secondo il regolamento europeo 1169/2011 (in forma semplice); 14 allergeni da evidenziare; differenza tra data di scadenza e termine minimo di conservazione.
+- [ ] I quattro prodotti dell'esperimento sono inventati, con valori nutrizionali verosimili ma non di prodotti reali.
+- [ ] Fabbisogno di energia di un ragazzo «circa 2000-2500 kcal al giorno»: valore indicativo.
+
+### Costruire contro i terremoti – Messina
+
+- [ ] Terremoto e maremoto del **28 dicembre 1908** (lo Stretto di Messina, decine di migliaia di vittime: la tappa non dà numeri precisi); prime norme antisismiche italiane del **1909**; le baracche abitate per decenni.
+- [ ] «Ogni grado di magnitudo vuol dire circa 30 volte più energia»; zone sismiche da 1 a 4; isolatori sismici di gomma e acciaio; il pendolo dei grattacieli.
+- [ ] La scena è pensata con un tono sereno di ricostruzione: controllate che sia adatta alla vostra classe.
+
+### Il rilievo dal vero
+
+- [ ] Misure dell'aula dell'esperimento inventate (640 × 520 cm); scala 1:50; tolleranza di 2 cm sulle misure.
+- [ ] Definizione storica del metro (fine Settecento, la decimilionesima parte del quarto di meridiano).
+
+### Solidi ruotati e inclinati – Parigi
+
+- [ ] Scuola politecnica fondata nel **1794**; Monge tra i fondatori; la geometria descrittiva tenuta a lungo riservata per usi militari; Monge nella spedizione d'Egitto con Napoleone.
+- [ ] **Ruota il solido**: la rotazione è attorno all'asse verticale passante per il centro del solido e l'inclinazione in avanti attorno a un asse orizzontale; il solido resta appoggiato al piano orizzontale.
+
 ## Mappa
 
 - [ ] I contorni dei continenti della mappa disegnata dall'app sono **semplificati a mano**: sono adatti a localizzare le tappe, non a studiare la geografia. Sostituiteli con la vostra `mappa-mondo.png` quando sarà pronta.
