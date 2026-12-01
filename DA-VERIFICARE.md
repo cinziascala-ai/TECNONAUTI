@@ -438,6 +438,17 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 - [ ] Prima stampa 3D nello spazio sulla Stazione spaziale internazionale (2014); temperatura dell'ugello (circa 200 °C per il PLA) e spessore degli strati (0,1-0,3 mm).
 - [ ] **Stampante 3D a cubetti**: il tempo di stampa stimato è indicativo (circa 45 secondi per cubetto); i supporti sono calcolati solo in verticale, sotto i cubetti che non hanno niente sotto.
 
+## Quarte nuove tappe della classe prima
+
+### La gomma – Milano, 1872
+
+- [ ] **Costume**: «ottocento». **Guida**: Giovanni Battista Pirelli (1848-1932), storico, con dialoghi inventati. La tappa nomina la fabbrica come fatto storico; nelle immagini non vanno marchi.
+- [ ] Fondazione della fabbrica a Milano nel **1872**; i primi prodotti (tubi, cinghie, guarnizioni), poi i cavi isolati (anche sottomarini) e gli pneumatici.
+- [ ] Vulcanizzazione scoperta da Charles Goodyear nel **1839**; pneumatico di John Boyd Dunlop nel **1888**.
+- [ ] «Più di metà della gomma usata nel mondo è sintetica» (le stime variano, circa il 55-60%).
+- [ ] La gomma naturale pura galleggia (densità circa 0,92 g/cm³); le palle di gomma dei Maya e degli Aztechi; l'origine della parola «caucciù» («albero che piange», etimologia popolare).
+- [ ] Nel laboratorio la gomma per cancellare e il pezzo di pneumatico affondano: dipende dai materiali aggiunti.
+
 ## Mappa
 
 - [ ] I contorni dei continenti della mappa disegnata dall'app sono **semplificati a mano**: sono adatti a localizzare le tappe, non a studiare la geografia. Sostituiteli con la vostra `mappa-mondo.png` quando sarà pronta.

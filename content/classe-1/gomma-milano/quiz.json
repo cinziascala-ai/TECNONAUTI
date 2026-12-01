@@ -1,0 +1,71 @@
+// Prova finale: La gomma
+{
+  "titolo": "Prova finale: la gomma",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Da dove si ricava la gomma naturale?",
+      "opzioni": ["Dal petrolio", "Dal lattice dell'albero della gomma", "Dalla corteccia della quercia da sughero", "Dalla sabbia"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa si aggiunge alla gomma nella vulcanizzazione?",
+      "opzioni": ["Sale", "Zucchero", "Zolfo", "Ferro"],
+      "corretta": 2
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "La gomma è un buon conduttore di elettricità.",
+      "corretta": false,
+      "spiegazione": "La gomma è un isolante: per questo ricopre i cavi elettrici."
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni proprietà della gomma a un uso.",
+      "coppie": [
+        { "sinistra": "Elasticità", "destra": "Elastici e palline che rimbalzano" },
+        { "sinistra": "Impermeabilità", "destra": "Stivali da pioggia" },
+        { "sinistra": "Isolamento elettrico", "destra": "Guanti dell'elettricista" },
+        { "sinistra": "Aderenza", "destra": "Suole delle scarpe da ginnastica" }
+      ]
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine le fasi per ottenere un oggetto di gomma naturale.",
+      "elementi": ["Si incide la corteccia e si raccoglie il lattice", "Il lattice coagula e diventa gomma grezza", "La gomma si mescola con zolfo e nerofumo", "Si modella negli stampi", "Si vulcanizza con il calore"]
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "La gomma fabbricata partendo dal petrolio si chiama gomma [[sintetica]]; quella dell'albero si chiama anche [[caucciù|caucciu]].",
+      "banca": true,
+      "distrattori": ["minerale", "lana"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Chi inventò lo pneumatico per la bicicletta, nel 1888?",
+      "opzioni": ["Charles Goodyear", "John Boyd Dunlop", "Alessandro Volta", "Henry Ford"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa si può fare con il granulato dei vecchi pneumatici?",
+      "opzioni": ["Nuove bottiglie per l'acqua", "Pavimenti antitrauma dei parchi giochi e piste di atletica", "Carta per quaderni", "Vetri per finestre"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Con il tempo la luce del sole e l'ossigeno fanno invecchiare la gomma, che diventa dura e si crepa.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "In che anno e in che città nacque la prima fabbrica italiana di articoli di gomma?",
+      "opzioni": ["Torino, 1899", "Milano, 1872", "Napoli, 1839", "Genova, 1888"],
+      "corretta": 1
+    }
+  ]
+}

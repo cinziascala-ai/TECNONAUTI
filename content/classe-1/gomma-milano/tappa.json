@@ -1,0 +1,97 @@
+// Tappa: La gomma – la prima fabbrica italiana di gomma, Milano, 1872 (classe prima, teoria)
+{
+  "id": "gomma-milano",
+  "titolo": "La gomma",
+  "sottotitolo": "Dall'albero della gomma allo pneumatico",
+  "descrizione": "Nella prima fabbrica italiana di articoli di gomma, a Milano, scopri da dove viene la gomma, come diventa elastica e resistente con la vulcanizzazione e come si ricicla.",
+  "classe": 1,
+  "area": "teoria",
+  "ordine": 150,
+  "luogo": { "nome": "La prima fabbrica di gomma", "citta": "Milano", "paese": "Italia", "lat": 45.4846, "lon": 9.2013 },
+  "epoca": { "etichetta": "1872", "anno": 1872 },
+  "outfit": "ottocento",
+  "guida": {
+    "nome": "Giovanni Battista Pirelli",
+    "ruolo": "Ingegnere e industriale",
+    "immagine": "guida-pirelli.png",
+    "storico": true,
+    "aspetto": { "pelle": "#efc6a4", "capelliForma": "corti", "capelliColore": "#3a2a20", "barba": true }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Milano, 1872. In un piccolo stabilimento alla periferia della città, una quarantina di operai lavora attorno a grandi rulli e caldaie. Nell'aria c'è un odore forte, di zolfo e di gomma calda." },
+      { "chi": "guida", "testo": "Benvenuto, {nome}! Sono Giovanni Battista Pirelli, ingegnere. Ho appena aperto la prima fabbrica italiana di articoli di gomma. Faremo tubi, cinghie, guarnizioni… e un giorno, chissà, le ruote delle biciclette." },
+      { "chi": "avatar", "testo": "La gomma? Ma da dove viene? E perché ha questo odore?" },
+      { "chi": "guida", "testo": "Viene dal lattice di un albero dell'Amazzonia. Da sola è appiccicosa e d'estate si scioglie; ma se la scaldiamo con lo zolfo diventa elastica e resistente. È la vulcanizzazione. Vieni a vedere!" },
+      { "chi": "narratore", "testo": "Esplora la fabbrica: tocca i punti luminosi per scoprire i segreti della gomma." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 24, "y": 56, "etichetta": "I pani di caucciù", "sezione": "da-dove-viene-la-gomma" },
+    { "x": 50, "y": 42, "etichetta": "La caldaia per la vulcanizzazione", "sezione": "la-vulcanizzazione" },
+    { "x": 76, "y": 60, "etichetta": "Tubi e cinghie", "sezione": "le-proprieta-della-gomma" },
+    { "x": 64, "y": 24, "etichetta": "La ruota di bicicletta", "sezione": "lo-pneumatico" }
+  ],
+  "attivita": [
+    {
+      "tipo": "laboratorio-materiali",
+      "ruolo": "esperimento",
+      "titolo": "La gomma alla prova",
+      "consegna": "Metti alla prova gomme diverse e altri materiali. Per ogni prova fai prima una previsione: galleggia? Conduce l'elettricità? È attratto dalla calamita? Una gomma ti farà una sorpresa!",
+      "prove": ["galleggia", "conduce", "magnetico"],
+      "materiali": [
+        { "id": "caucciu", "nome": "Pallina di gomma naturale (caucciù)", "colore": "#e8d6a8", "galleggia": true, "conduce": false, "magnetico": false, "spiegazione": "Sorpresa! La gomma naturale pura è un po' meno densa dell'acqua: galleggia." },
+        { "id": "pneumatico", "nome": "Pezzo di pneumatico", "colore": "#2f2f33", "galleggia": false, "conduce": false, "magnetico": false, "spiegazione": "Nello pneumatico la gomma è mescolata con nerofumo e altri materiali che la rendono più resistente e più pesante: affonda. Dentro ci sono anche fili d'acciaio, ma sono coperti dalla gomma." },
+        { "id": "gommino", "nome": "Gomma per cancellare", "colore": "#e7a0a0", "galleggia": false, "conduce": false, "magnetico": false, "spiegazione": "Le gomme per cancellare oggi sono quasi tutte di gomma sintetica o di plastica morbida, con polveri che le appesantiscono." },
+        { "id": "guanto", "nome": "Guanto di gomma dell'elettricista", "colore": "#e9c25a", "galleggia": false, "conduce": false, "magnetico": false, "spiegazione": "La gomma è un ottimo isolante elettrico: per questo protegge chi lavora sugli impianti." },
+        { "id": "rame", "nome": "Filo di rame", "colore": "#c27a46", "galleggia": false, "conduce": true, "magnetico": false, "spiegazione": "Il rame conduce benissimo l'elettricità: nei cavi elettrici è ricoperto di gomma o di plastica, che isolano." },
+        { "id": "chiodo", "nome": "Chiodo di ferro", "colore": "#8f9399", "galleggia": false, "conduce": true, "magnetico": true, "spiegazione": "Il ferro conduce ed è attratto dalla calamita, la gomma no." },
+        { "id": "sughero", "nome": "Tappo di sughero", "colore": "#c9a77d", "galleggia": true, "conduce": false, "magnetico": false, "spiegazione": "Anche il sughero è elastico e impermeabile, ma è un materiale vegetale diverso: è la corteccia di una quercia." }
+      ]
+    },
+    {
+      "tipo": "cruciverba",
+      "ruolo": "gioco",
+      "titolo": "Il cruciverba della gomma",
+      "consegna": "Completa il cruciverba con le parole della gomma. Tocca una definizione per andare alla sua parola.",
+      "parole": [
+        { "parola": "lattice", "definizione": "Il liquido bianco che esce dalla corteccia dell'albero della gomma" },
+        { "parola": "caucciu", "definizione": "Altro nome della gomma naturale" },
+        { "parola": "zolfo", "definizione": "Si aggiunge alla gomma nella vulcanizzazione" },
+        { "parola": "vulcanizzazione", "definizione": "Trattamento con zolfo e calore che rende la gomma elastica e resistente" },
+        { "parola": "elastica", "definizione": "Si dice della gomma che, tirata, torna come prima" },
+        { "parola": "pneumatico", "definizione": "La ruota di gomma gonfiata d'aria" },
+        { "parola": "isolante", "definizione": "Materiale che non lascia passare la corrente, come la gomma" },
+        { "parola": "sintetica", "definizione": "Gomma fabbricata partendo dal petrolio" },
+        { "parola": "guarnizione", "definizione": "Anello di gomma che chiude bene un rubinetto o un barattolo" },
+        { "parola": "granulato", "definizione": "Ciò che si ottiene triturando i vecchi pneumatici" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Gli antichi popoli dell'America centrale, come i Maya e gli Aztechi, usavano già la gomma per fare **palle rimbalzanti** per un gioco rituale, più di tremila anni fa.",
+    "La parola **caucciù** viene da una lingua indigena del Sud America e vuol dire più o meno «albero che piange»: il lattice cola dalla corteccia incisa come una lacrima.",
+    "In inglese la gomma per cancellare si chiama **rubber**, dal verbo *to rub*, «strofinare»: fu un chimico inglese, nel Settecento, a scoprire che la gomma cancellava la matita."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "La gomma è un **polimero**: le sue molecole sono lunghe catene. Con la vulcanizzazione lo zolfo crea dei «ponti» tra le catene, che così tornano a posto quando si smette di tirare." },
+    { "materia": "geografia", "testo": "L'albero della gomma (*Hevea brasiliensis*) viene dall'**Amazzonia**; oggi si coltiva soprattutto nel Sud-est asiatico, in Paesi come la Thailandia e l'Indonesia." },
+    { "materia": "storia", "testo": "Alla fine dell'Ottocento la corsa alla gomma portò allo sfruttamento crudele dei popoli dell'Amazzonia e del Congo, costretti a raccogliere il lattice." },
+    { "materia": "educazione-civica", "testo": "Gli **pneumatici fuori uso** non si possono abbandonare né bruciare: chi li vende deve raccoglierli e avviarli al riciclo." },
+    { "materia": "inglese", "testo": "In inglese la gomma è **rubber**, lo pneumatico **tyre** (o *tire*) e la vulcanizzazione **vulcanization**." }
+  ],
+  "glossario": [
+    { "it": "gomma", "en": "rubber" },
+    { "it": "lattice", "en": "latex" },
+    { "it": "vulcanizzazione", "en": "vulcanization" },
+    { "it": "pneumatico", "en": "tyre / tire" },
+    { "it": "camera d'aria", "en": "inner tube" },
+    { "it": "elastico", "en": "elastic" },
+    { "it": "impermeabile", "en": "waterproof" },
+    { "it": "guarnizione", "en": "seal / gasket" },
+    { "it": "gomma sintetica", "en": "synthetic rubber" },
+    { "it": "battistrada", "en": "tread", "definizione": "la parte dello pneumatico che tocca la strada" }
+  ],
+  "timbro": { "simbolo": "pneumatico" }
+}
