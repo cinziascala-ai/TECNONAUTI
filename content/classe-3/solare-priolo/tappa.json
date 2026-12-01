@@ -1,0 +1,84 @@
+// Tappa: Energia dal sole – fotovoltaico e solare termodinamico a Priolo Gargallo, oggi (classe terza, teoria)
+{
+  "id": "solare-priolo",
+  "titolo": "Energia dal sole",
+  "sottotitolo": "Fotovoltaico, solare termico e termodinamico",
+  "descrizione": "Tra gli specchi della centrale Archimede e i pannelli sui tetti della Sicilia scopri come la luce del sole diventa elettricità in una cella fotovoltaica, come scalda l'acqua di casa e perché contano la stagione, l'ora e l'orientamento dei pannelli.",
+  "classe": 3,
+  "area": "teoria",
+  "ordine": 230,
+  "luogo": { "nome": "Centrale solare Archimede", "citta": "Priolo Gargallo", "paese": "Italia", "lat": 37.1356, "lon": 15.1958 },
+  "epoca": { "etichetta": "Oggi", "anno": 2025 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Giorgio",
+    "ruolo": "Tecnico degli impianti solari",
+    "immagine": "guida-giorgio.png",
+    "storico": false,
+    "aspetto": { "pelle": "#d6a27a", "capelliForma": "rasati", "capelliColore": "#2b2420", "barba": true }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Priolo Gargallo, vicino a Siracusa, oggi. Il sole picchia forte. Lunghe file di specchi curvi seguono il cielo e concentrano la luce su un tubo che brilla. Accanto, un campo di pannelli blu scuri luccica in silenzio." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Giorgio, tecnico solare. Qui la luce del sole fa due lavori diversi: gli specchi scaldano un liquido fino a centinaia di gradi, i pannelli invece trasformano la luce direttamente in corrente, senza pezzi che si muovono." },
+      { "chi": "avatar", "testo": "E d'inverno, o quando è nuvoloso, funzionano lo stesso?" },
+      { "chi": "guida", "testo": "Producono meno. Contano la stagione, l'ora del giorno e anche da che parte guardano i pannelli. Prova a progettare un impianto sul tetto della scuola, e vedrai!" },
+      { "chi": "narratore", "testo": "Esplora l'impianto: tocca i punti luminosi per scoprire i segreti del sole." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 70, "y": 58, "etichetta": "I pannelli blu", "sezione": "il-fotovoltaico" },
+    { "x": 30, "y": 54, "etichetta": "Gli specchi curvi", "sezione": "il-solare-termodinamico" },
+    { "x": 50, "y": 16, "etichetta": "Il sole nel cielo", "sezione": "quanta-energia-arriva-dal-sole" },
+    { "x": 86, "y": 32, "etichetta": "Un tetto con i pannelli", "sezione": "il-solare-termico" }
+  ],
+  "attivita": [
+    {
+      "tipo": "centrale",
+      "ruolo": "esperimento",
+      "titolo": "Pannelli sul tetto",
+      "consegna": "Scegli quanti pannelli montare, la stagione e da che parte guardano. Muovi l'ora del giorno e osserva quanta potenza producono e quanta energia raccolgono in una giornata. Poi prova la sfida.",
+      "centrale": "solare"
+    },
+    {
+      "tipo": "indovina",
+      "ruolo": "gioco",
+      "titolo": "Indovina la parola del sole",
+      "consegna": "Leggi la definizione e indovina la parola, una lettera alla volta.",
+      "parole": [
+        { "parola": "fotovoltaico", "definizione": "Trasforma la luce direttamente in elettricità" },
+        { "parola": "silicio", "definizione": "Il materiale di cui sono fatte le celle" },
+        { "parola": "inverter", "definizione": "Trasforma la corrente continua in alternata" },
+        { "parola": "specchio", "definizione": "Concentra la luce nel solare termodinamico" },
+        { "parola": "collettore", "definizione": "Il pannello che scalda l'acqua di casa" },
+        { "parola": "irraggiamento", "definizione": "Quanta luce del sole arriva su un metro quadrato" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "La centrale **Archimede** di Priolo Gargallo, inaugurata nel **2010**, è stata la prima al mondo a usare i **sali fusi** per raccogliere il calore del sole: i sali restano caldi per ore e la centrale può produrre anche dopo il tramonto.",
+    "Il nome ricorda **Archimede** di Siracusa: secondo una leggenda, incendiò le navi romane concentrando la luce del sole con gli specchi.",
+    "In un'ora sulla Terra arriva dal Sole più energia di quella che tutta l'umanità consuma in un **anno**."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "Il Sole produce energia con la **fusione nucleare** dell'idrogeno; la sua luce arriva sulla Terra in circa **8 minuti** ed è la fonte di quasi tutte le altre energie: vento, acqua, biomasse, perfino i combustibili fossili." },
+    { "materia": "geografia", "testo": "In Italia il sole è più forte al **Sud** e nelle isole. Nel nostro emisfero i pannelli rendono di più se guardano a **sud**, inclinati di circa 30°." },
+    { "materia": "matematica", "testo": "L'energia è potenza per tempo: 10 pannelli da 400 W al sole pieno danno 4000 W = **4 kW**; se funzionassero così per 5 ore produrrebbero **20 kWh**." },
+    { "materia": "storia", "testo": "Le prime celle fotovoltaiche pratiche nacquero negli Stati Uniti nel **1954** e servirono prima di tutto ad alimentare i **satelliti** nello spazio." },
+    { "materia": "inglese", "testo": "In inglese il pannello fotovoltaico è il **solar panel** (o *PV panel*), la cella la **solar cell** e il solare termico il **solar thermal**." }
+  ],
+  "glossario": [
+    { "it": "fotovoltaico", "en": "photovoltaic (PV)" },
+    { "it": "pannello solare", "en": "solar panel" },
+    { "it": "cella solare", "en": "solar cell" },
+    { "it": "silicio", "en": "silicon" },
+    { "it": "corrente continua", "en": "direct current (DC)" },
+    { "it": "corrente alternata", "en": "alternating current (AC)" },
+    { "it": "inverter", "en": "inverter" },
+    { "it": "irraggiamento", "en": "solar irradiance" },
+    { "it": "solare termico", "en": "solar thermal" },
+    { "it": "solare termodinamico", "en": "concentrated solar power" }
+  ],
+  "timbro": { "simbolo": "pannello" }
+}

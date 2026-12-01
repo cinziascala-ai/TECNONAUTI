@@ -1,0 +1,68 @@
+// Prova finale: Energia dal sole
+{
+  "titolo": "Prova finale: energia dal sole",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa fa una cella fotovoltaica?",
+      "opzioni": ["Scalda l'acqua", "Trasforma la luce direttamente in elettricità", "Concentra la luce con gli specchi", "Fa girare una turbina"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Di che materiale sono fatte di solito le celle fotovoltaiche?",
+      "opzioni": ["Rame", "Silicio", "Legno", "Plastica"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "In Italia, da che parte conviene orientare i pannelli?",
+      "opzioni": ["A nord", "A sud", "Verso il basso", "Non conta"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Il solare termico produce elettricità per le prese di casa.",
+      "corretta": false,
+      "spiegazione": "Il solare termico scalda l'acqua; l'elettricità la produce il fotovoltaico."
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "I pannelli producono corrente [[continua]]; l'[[inverter]] la trasforma in corrente alternata.",
+      "banca": true,
+      "distrattori": ["nucleare", "alternatore"]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "D'inverno un impianto fotovoltaico produce meno energia che d'estate.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché la centrale Archimede usa i sali fusi?",
+      "opzioni": ["Per salare l'acqua", "Per conservare il calore e usarlo anche dopo il tramonto", "Per pulire gli specchi", "Per raffreddare i pannelli"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Circa quanta della luce che riceve trasforma in elettricità un pannello fotovoltaico?",
+      "opzioni": ["Il 2%", "Il 20%", "L'80%", "Il 100%"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "10 pannelli da 400 W al sole pieno producono una potenza di:",
+      "opzioni": ["40 W", "400 W", "4 kW", "40 kW"],
+      "corretta": 2
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Qual è il principale svantaggio dell'energia solare?",
+      "opzioni": ["Inquina l'aria", "Di notte non si produce e con le nuvole molto meno", "È rumorosa", "Si esaurisce presto"],
+      "corretta": 1
+    }
+  ]
+}
