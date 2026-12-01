@@ -1,0 +1,76 @@
+// Prova finale: Costruire contro i terremoti
+{
+  "titolo": "Prova finale: costruire contro i terremoti",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni parola al suo significato.",
+      "coppie": [
+        { "sinistra": "Ipocentro", "destra": "Punto sotto terra dove comincia la rottura" },
+        { "sinistra": "Epicentro", "destra": "Punto della superficie sopra l'ipocentro" },
+        { "sinistra": "Faglia", "destra": "Frattura nelle rocce" },
+        { "sinistra": "Sismografo", "destra": "Strumento che registra le onde" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa misura la magnitudo?",
+      "opzioni": ["I danni agli edifici", "L'energia liberata dal terremoto", "La durata della scossa", "La profondità del mare"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Un edificio antisismico è un edificio che non si muove per niente durante il terremoto.",
+      "corretta": false,
+      "spiegazione": "Un edificio antisismico si deforma e oscilla, ma senza crollare."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Durante un terremoto il terreno si muove soprattutto…",
+      "opzioni": ["In verticale", "In orizzontale, avanti e indietro", "Solo verso l'alto", "Non si muove"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa fanno gli isolatori sismici?",
+      "opzioni": [
+        "Isolano la casa dal freddo",
+        "Separano l'edificio dal terreno che trema, riducendo le scosse",
+        "Bloccano le onde del mare",
+        "Misurano i terremoti"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "La scala [[Mercalli]] misura gli effetti del terremoto; in cima ai muri si costruisce un [[cordolo]] che li collega.",
+      "banca": true,
+      "distrattori": ["Celsius", "balcone"]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Gli edifici vecchi si possono rinforzare per renderli più sicuri.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di queste caratteristiche rende un edificio più a rischio?",
+      "opzioni": ["Pianta regolare e simmetrica", "Muri collegati da catene", "Un piano aggiunto senza calcoli", "Una struttura leggera in legno"],
+      "corretta": 2
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa successe a Messina nel 1909, dopo il terremoto?",
+      "opzioni": ["Fu abbandonata per sempre", "Furono approvate le prime norme antisismiche italiane", "Fu costruito il ponte sullo Stretto", "Fu spostata in Calabria"],
+      "corretta": 1
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine che cosa succede in un terremoto.",
+      "elementi": ["Le placche si spingono e le rocce si deformano", "Le rocce si rompono lungo una faglia", "Dall'ipocentro partono le onde sismiche", "Le onde arrivano in superficie e scuotono gli edifici"]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+// Tappa: Costruire contro i terremoti – Messina, la ricostruzione dopo il terremoto del 28 dicembre 1908 (classe seconda, teoria)
+{
+  "id": "terremoti-messina",
+  "titolo": "Costruire contro i terremoti",
+  "sottotitolo": "Come si progettano edifici sicuri",
+  "descrizione": "A Messina, negli anni della ricostruzione dopo il grande terremoto del 1908, scopri che cos'è un terremoto, come si misura, come danneggia gli edifici e come si costruisce in modo sicuro.",
+  "classe": 2,
+  "area": "teoria",
+  "ordine": 190,
+  "luogo": { "nome": "Messina", "citta": "Messina", "paese": "Italia", "lat": 38.1938, "lon": 15.554 },
+  "epoca": { "etichetta": "La ricostruzione, 1909", "anno": 1909 },
+  "outfit": "ottocento",
+  "guida": {
+    "nome": "Giovanni",
+    "ruolo": "Ingegnere della ricostruzione",
+    "immagine": "guida-giovanni.png",
+    "storico": false,
+    "aspetto": { "pelle": "#d9a47c", "capelliForma": "corti", "capelliColore": "#2f2018", "barba": true }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Messina, 1909. Pochi mesi dopo il terremoto e il maremoto che hanno distrutto la città, tra le macerie sorgono file di casette di legno. Squadre di operai lavorano a nuovi edifici bassi e robusti." },
+      { "chi": "guida", "testo": "Buongiorno, {nome}. Sono Giovanni, ingegnere. Il terremoto ha fatto crollare quasi tutte le case: erano di pietra, alte, senza niente che tenesse insieme i muri. Ora lo Stato ha scritto le prime regole per costruire in modo sicuro." },
+      { "chi": "avatar", "testo": "Ma si può davvero costruire una casa che resiste a un terremoto?" },
+      { "chi": "guida", "testo": "Non si può fermare il terremoto, ma si può costruire in modo che la casa non crolli e le persone si salvino. Vieni, ti spiego come si muove la terra e come si difendono gli edifici." },
+      { "chi": "narratore", "testo": "Esplora il cantiere: tocca i punti luminosi per scoprire come si costruisce contro i terremoti." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 24, "y": 56, "etichetta": "Il sismografo", "sezione": "come-si-misura-un-terremoto" },
+    { "x": 50, "y": 44, "etichetta": "La casetta con lo scheletro di legno", "sezione": "costruire-contro-i-terremoti" },
+    { "x": 76, "y": 58, "etichetta": "Il muro lesionato", "sezione": "come-un-terremoto-danneggia-gli-edifici" },
+    { "x": 64, "y": 24, "etichetta": "Lo Stretto di Messina", "sezione": "l-italia-un-paese-sismico" }
+  ],
+  "attivita": [
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Sicuro o a rischio?",
+      "consegna": "Ogni caratteristica rende un edificio più sicuro durante un terremoto, oppure più a rischio? Mettila nel contenitore giusto.",
+      "categorie": [
+        { "id": "sicuro", "nome": "Più sicuro", "colore": "verde" },
+        { "id": "rischio", "nome": "Più a rischio", "colore": "rosso" }
+      ],
+      "oggetti": [
+        { "nome": "Pianta regolare e simmetrica", "icona": "⬜", "categoria": "sicuro" },
+        { "nome": "Muri collegati da cordoli e catene", "icona": "🔗", "categoria": "sicuro" },
+        { "nome": "Pilastri in cemento armato con tante staffe", "icona": "🏗️", "categoria": "sicuro" },
+        { "nome": "Isolatori sismici sotto l'edificio", "icona": "🧽", "categoria": "sicuro", "spiegazione": "Gli isolatori sono grossi cuscinetti di gomma e acciaio: il terreno si muove, l'edificio quasi no." },
+        { "nome": "Struttura leggera in legno o acciaio", "icona": "🪵", "categoria": "sicuro" },
+        { "nome": "Muri di pietre tenute insieme da malta povera", "icona": "🪨", "categoria": "rischio" },
+        { "nome": "Un piano in più aggiunto senza calcoli", "icona": "⬆️", "categoria": "rischio" },
+        { "nome": "Piano terra tutto aperto, con pochi pilastri", "icona": "🅿️", "categoria": "rischio", "spiegazione": "Si chiama «piano debole»: durante la scossa i pilastri del piano terra possono cedere." },
+        { "nome": "Tetto pesante di tegole e travi non fissate", "icona": "🏚️", "categoria": "rischio" },
+        { "nome": "Pianta a L irregolare, senza giunti", "icona": "📐", "categoria": "rischio" }
+      ]
+    },
+    {
+      "tipo": "cruciverba",
+      "ruolo": "gioco",
+      "titolo": "Il cruciverba dei terremoti",
+      "consegna": "Completa il cruciverba con le parole dei terremoti. Tocca una definizione per andare alla sua parola.",
+      "parole": [
+        { "parola": "epicentro", "definizione": "Il punto della superficie sopra l'ipocentro, dove la scossa arriva per prima" },
+        { "parola": "ipocentro", "definizione": "Il punto sotto terra dove comincia la rottura" },
+        { "parola": "faglia", "definizione": "Frattura nelle rocce lungo la quale scorrono i blocchi" },
+        { "parola": "sismografo", "definizione": "Strumento che registra le onde del terremoto" },
+        { "parola": "magnitudo", "definizione": "Misura dell'energia liberata dal terremoto" },
+        { "parola": "isolatore", "definizione": "Cuscinetto sotto l'edificio che lo separa dal terreno che trema" },
+        { "parola": "maremoto", "definizione": "Onda gigante causata da un terremoto sotto il mare" },
+        { "parola": "placca", "definizione": "Grande pezzo della crosta terrestre che si muove lentamente" },
+        { "parola": "cordolo", "definizione": "Trave in cemento armato che collega i muri in cima" },
+        { "parola": "prevenzione", "definizione": "Ciò che si fa prima per ridurre i danni" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Dopo il terremoto del 1908 molti messinesi vissero per anni nelle **baracche** di legno inviate da tutto il mondo; alcuni quartieri di baracche sono rimasti abitati per decenni.",
+    "In Giappone molti grattacieli hanno in cima un enorme **pendolo** di acciaio, che oscilla al contrario dell'edificio e ne riduce il movimento.",
+    "Gli **isolatori sismici** usati oggi sono strati alternati di gomma e acciaio: si deformano di lato come un panino schiacciato, ma reggono il peso dell'edificio."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "La crosta terrestre è divisa in **placche** che si muovono di pochi centimetri all'anno: dove si scontrano o scorrono si accumula energia, che si libera con i terremoti." },
+    { "materia": "geografia", "testo": "In Italia le zone a più alto rischio sismico sono lungo l'**Appennino**, in Calabria, in Sicilia orientale e in Friuli." },
+    { "materia": "storia", "testo": "Il terremoto di Messina e Reggio Calabria del **28 dicembre 1908** è uno dei più gravi della storia d'Europa: con il maremoto che seguì causò decine di migliaia di vittime." },
+    { "materia": "educazione-civica", "testo": "La **Protezione civile** e l'Istituto nazionale di geofisica e vulcanologia (INGV) studiano i terremoti e informano i cittadini su come prepararsi." },
+    { "materia": "inglese", "testo": "In inglese il terremoto è l'**earthquake**, il maremoto lo **tsunami** (parola giapponese) e l'edilizia antisismica la **earthquake-resistant construction**." }
+  ],
+  "glossario": [
+    { "it": "terremoto", "en": "earthquake" },
+    { "it": "scossa", "en": "tremor / shock" },
+    { "it": "epicentro", "en": "epicentre" },
+    { "it": "faglia", "en": "fault" },
+    { "it": "onde sismiche", "en": "seismic waves" },
+    { "it": "sismografo", "en": "seismograph" },
+    { "it": "maremoto", "en": "tsunami" },
+    { "it": "antisismico", "en": "earthquake-resistant" },
+    { "it": "isolatore sismico", "en": "base isolator" },
+    { "it": "prevenzione", "en": "prevention" }
+  ],
+  "timbro": { "simbolo": "sismografo" }
+}
