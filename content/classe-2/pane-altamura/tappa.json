@@ -1,0 +1,87 @@
+// Tappa: Il pane e i cereali – un forno di Altamura, oggi (classe seconda, teoria)
+{
+  "id": "pane-altamura",
+  "titolo": "Il pane e i cereali",
+  "sottotitolo": "Dal chicco di grano alla pagnotta",
+  "descrizione": "In un forno di Altamura, la città del famoso pane di semola, scopri come sono fatti i cereali, come il grano diventa farina nel mulino, che cosa succede nell'impasto durante la lievitazione e la cottura e come si conserva il pane senza sprecarlo.",
+  "classe": 2,
+  "area": "teoria",
+  "ordine": 200,
+  "luogo": { "nome": "Un forno del centro storico", "citta": "Altamura", "paese": "Italia", "lat": 40.827, "lon": 16.553 },
+  "epoca": { "etichetta": "Oggi", "anno": 2025 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Nunzio",
+    "ruolo": "Fornaio",
+    "immagine": "guida-nunzio.png",
+    "storico": false,
+    "aspetto": { "pelle": "#d9a982", "capelliForma": "corti", "capelliColore": "#8d8a85", "barba": true }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Altamura, prima dell'alba. Nella via stretta si sente un profumo caldo di crosta. Dentro il forno a legna, grandi pagnotte dorate a forma di cappello stanno finendo di cuocere." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Nunzio, fornaio da quarant'anni. Il nostro pane si fa con la semola di grano duro delle Murge, acqua, sale e lievito madre. Niente altro! Eppure ogni pagnotta resta buona per giorni." },
+      { "chi": "avatar", "testo": "Ma come fa un impasto così semplice a diventare morbido e pieno di buchi?" },
+      { "chi": "guida", "testo": "Merito del glutine e del lievito: il lievito fa le bolle, il glutine le trattiene. Ma bisogna dargli il tempo e il calore giusti. Vieni, ti faccio provare." },
+      { "chi": "narratore", "testo": "Esplora il forno: tocca i punti luminosi per scoprire i segreti del pane." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 20, "y": 56, "etichetta": "I sacchi di semola", "sezione": "dal-chicco-alla-farina" },
+    { "x": 42, "y": 40, "etichetta": "Le spighe sul muro", "sezione": "i-cereali" },
+    { "x": 62, "y": 62, "etichetta": "L'impasto che riposa", "sezione": "come-si-fa-il-pane" },
+    { "x": 84, "y": 46, "etichetta": "Il forno a legna", "sezione": "la-cottura" }
+  ],
+  "attivita": [
+    {
+      "tipo": "lievitazione",
+      "ruolo": "esperimento",
+      "titolo": "La lievitazione dell'impasto",
+      "consegna": "Scegli quanto lievito mettere, a che temperatura tenere l'impasto e per quanto tempo. Guarda come cresce e prova le due sfide: una lievitazione veloce e una lenta, con pochissimo lievito."
+    },
+    {
+      "tipo": "crucipuzzle",
+      "ruolo": "gioco",
+      "titolo": "Il crucipuzzle del forno",
+      "consegna": "Trova nella griglia le parole del pane e dei cereali.",
+      "parole": [
+        { "parola": "frumento", "definizione": "il cereale del pane e della pasta" },
+        { "parola": "semola", "definizione": "farina di grano duro" },
+        { "parola": "crusca", "definizione": "la buccia del chicco" },
+        { "parola": "glutine", "definizione": "rete elastica che trattiene il gas" },
+        { "parola": "lievito", "definizione": "fa crescere l'impasto" },
+        { "parola": "mulino", "definizione": "dove si macina il grano" },
+        { "parola": "crosta", "definizione": "la parte esterna, dorata" },
+        { "parola": "mollica", "definizione": "la parte interna, morbida" },
+        { "parola": "amido", "definizione": "lo zucchero di riserva del chicco" },
+        { "parola": "forno", "definizione": "dove cuoce il pane" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Il **pane di Altamura** è stato il primo pane in Europa a ottenere la **DOP**, la Denominazione di Origine Protetta, nel 2003.",
+    "Un tempo ogni famiglia di Altamura portava la sua pagnotta al forno pubblico, segnata con le iniziali di un **timbro di legno** per riconoscerla dopo la cottura.",
+    "Ogni giorno in Italia si buttano tonnellate di pane: con quello raffermo si possono fare pangrattato, bruschette, canederli, pappa al pomodoro e panzanella."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "Il lievito è un **fungo** unicellulare: con la **fermentazione** trasforma gli zuccheri in anidride carbonica e alcol. In forno l'alcol evapora." },
+    { "materia": "storia", "testo": "La coltivazione dei cereali, circa 10 000 anni fa nella **Mezzaluna fertile**, è stata una delle grandi svolte della storia: con l'agricoltura nacquero i primi villaggi." },
+    { "materia": "geografia", "testo": "Il **grano duro** cresce bene nei climi caldi e asciutti, come quelli della Puglia, della Sicilia e della Basilicata; il **grano tenero** preferisce la pianura del Nord." },
+    { "materia": "educazione-civica", "testo": "Ridurre lo **spreco di cibo** è uno degli obiettivi dell'Agenda 2030: il pane avanzato si può congelare o riutilizzare in tante ricette." },
+    { "materia": "inglese", "testo": "In inglese il pane è **bread**, la farina **flour**, il lievito **yeast** e il frumento **wheat**." }
+  ],
+  "glossario": [
+    { "it": "pane", "en": "bread" },
+    { "it": "cereali", "en": "cereals / grains" },
+    { "it": "frumento", "en": "wheat" },
+    { "it": "farina", "en": "flour" },
+    { "it": "lievito", "en": "yeast" },
+    { "it": "lievito madre", "en": "sourdough starter" },
+    { "it": "impasto", "en": "dough" },
+    { "it": "mulino", "en": "mill" },
+    { "it": "crosta", "en": "crust" },
+    { "it": "mollica", "en": "crumb" }
+  ],
+  "timbro": { "simbolo": "pagnotta" }
+}

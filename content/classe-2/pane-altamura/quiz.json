@@ -1,0 +1,66 @@
+// Prova finale: Il pane e i cereali
+{
+  "titolo": "Prova finale: il pane e i cereali",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Da quale cereale si ricava la semola per la pasta?",
+      "opzioni": ["Frumento tenero", "Frumento duro", "Mais", "Riso"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale parte del chicco è più ricca di fibre?",
+      "opzioni": ["La crusca", "L'endosperma", "Il germe", "La paglia"],
+      "corretta": 0
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine il viaggio del grano.",
+      "elementi": ["Mietitrebbiatura", "Stoccaggio nei silos", "Pulitura", "Molitura", "Setacciatura"]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "La farina 00 è più raffinata della farina integrale.",
+      "corretta": true
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Il lievito produce [[anidride carbonica]]; la rete elastica del [[glutine]] trattiene le bolle di gas.",
+      "banca": true,
+      "distrattori": ["ossigeno", "amido"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa succede al lievito sopra i 45 °C?",
+      "opzioni": ["Lavora più in fretta", "Muore", "Diventa farina", "Produce più glutine"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Il lievito madre è un impasto di farina e acqua fermentato naturalmente.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Come si forma la crosta del pane?",
+      "opzioni": ["Con il sale", "In forno, la superficie calda e asciutta si colora", "Con il lievito", "Raffreddando il pane in frigorifero"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di queste idee aiuta a non sprecare il pane?",
+      "opzioni": ["Buttarlo appena è raffermo", "Congelarlo a fette e usare quello raffermo per altre ricette", "Tenerlo al sole", "Comprarne sempre di più"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa ha ottenuto per primo in Europa il pane di Altamura?",
+      "opzioni": ["Il premio Nobel", "La DOP", "Un record di peso", "Il marchio bio"],
+      "corretta": 1
+    }
+  ]
+}
