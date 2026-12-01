@@ -1,0 +1,67 @@
+// Prova finale: Il latte e il formaggio
+{
+  "titolo": "Prova finale: il latte e il formaggio",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Di che cosa è fatto per la maggior parte il latte?",
+      "opzioni": ["Grassi", "Acqua", "Proteine", "Zucchero"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale trattamento si usa per il latte fresco?",
+      "opzioni": ["Circa 72 °C per 15 secondi", "Circa 140 °C per 2 secondi", "120 °C per un'ora", "Nessun trattamento"],
+      "corretta": 0
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Il latte UHT, nella confezione chiusa, si può conservare per mesi fuori dal frigorifero.",
+      "corretta": true
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Più a lungo si scalda il latte, più conserva il suo gusto e le vitamine.",
+      "corretta": false,
+      "spiegazione": "Il calore prolungato rovina il gusto e le vitamine: si scalda molto, ma per pochissimo tempo."
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Il [[caglio]] fa coagulare la caseina e si forma la [[cagliata]]; la parte liquida che resta si chiama siero.",
+      "banca": true,
+      "distrattori": ["lievito", "panna"]
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine le fasi per fare il formaggio.",
+      "elementi": ["Si aggiunge il caglio al latte", "La cagliata si rompe in granuli", "La massa va nelle fascere", "Le forme si salano", "Le forme stagionano"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Come si ottiene il burro?",
+      "opzioni": ["Sbattendo a lungo la panna", "Scaldando il siero", "Aggiungendo il caglio", "Congelando il latte"],
+      "corretta": 0
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa sono le spore?",
+      "opzioni": ["Le gocce di grasso del latte", "Forme molto resistenti dei batteri", "Le vitamine", "Gli stampi del formaggio"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quanto stagiona almeno il Parmigiano Reggiano?",
+      "opzioni": ["1 settimana", "1 mese", "12 mesi", "10 anni"],
+      "corretta": 2
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Da chi prende il nome la pastorizzazione?",
+      "opzioni": ["Dai pastori", "Dallo scienziato Louis Pasteur", "Dalla pasta", "Da una città francese"],
+      "corretta": 1
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+// Tappa: Il latte e il formaggio – un caseificio del Parmigiano Reggiano, oggi (classe seconda, teoria)
+{
+  "id": "latte-parmigiano",
+  "titolo": "Il latte e il formaggio",
+  "sottotitolo": "Dalla stalla alla forma stagionata",
+  "descrizione": "In un caseificio del Parmigiano Reggiano scopri com'è fatto il latte, come si rende sicuro con la pastorizzazione e l'UHT, che differenza c'è tra latte fresco e a lunga conservazione e come il latte diventa yogurt, burro e formaggio.",
+  "classe": 2,
+  "area": "teoria",
+  "ordine": 210,
+  "luogo": { "nome": "Caseificio del Parmigiano Reggiano", "citta": "Bibbiano (Reggio Emilia)", "paese": "Italia", "lat": 44.663, "lon": 10.473 },
+  "epoca": { "etichetta": "Oggi", "anno": 2025 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Ivano",
+    "ruolo": "Casaro",
+    "immagine": "guida-ivano.png",
+    "storico": false,
+    "aspetto": { "pelle": "#efc6a4", "capelliForma": "rasati", "capelliColore": "#6b5a48" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Pianura emiliana, all'alba. In una grande sala piastrellata, file di caldaie di rame a forma di campana sono piene di latte caldo. Più in là, in un magazzino altissimo, migliaia di forme dorate riposano sugli scaffali." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Ivano, il casaro. Il latte di ieri sera e di stamattina è arrivato dalle stalle qui vicino. Per il Parmigiano Reggiano usiamo latte crudo: non lo scaldiamo prima, perché i suoi fermenti naturali danno il sapore." },
+      { "chi": "avatar", "testo": "Ma il latte che bevo a casa è diverso?" },
+      { "chi": "guida", "testo": "Quello da bere va reso sicuro, scaldandolo: si chiama pastorizzazione. Ma attenzione, troppo calore rovina il gusto e le vitamine. Vieni, prova a trovare la temperatura giusta." },
+      { "chi": "narratore", "testo": "Esplora il caseificio: tocca i punti luminosi per scoprire i segreti del latte." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 18, "y": 52, "etichetta": "Il bidone del latte", "sezione": "com-e-fatto-il-latte" },
+    { "x": 40, "y": 62, "etichetta": "L'impianto di pastorizzazione", "sezione": "rendere-sicuro-il-latte" },
+    { "x": 62, "y": 56, "etichetta": "Le caldaie di rame", "sezione": "come-nasce-il-formaggio" },
+    { "x": 84, "y": 34, "etichetta": "Il magazzino di stagionatura", "sezione": "il-parmigiano-reggiano" }
+  ],
+  "attivita": [
+    {
+      "tipo": "trattamento-latte",
+      "ruolo": "esperimento",
+      "titolo": "Il trattamento del latte",
+      "consegna": "Scegli la temperatura e il tempo del trattamento. Guarda quanti batteri e quante spore vengono eliminati e quanto gusto resta. Trova un trattamento per il latte fresco e uno per il latte UHT."
+    },
+    {
+      "tipo": "collega",
+      "ruolo": "gioco",
+      "titolo": "Dal latte a...",
+      "consegna": "Collega ogni prodotto a come si ottiene.",
+      "coppie": [
+        { "sinistra": "Yogurt", "destra": "latte fermentato da batteri lattici" },
+        { "sinistra": "Panna", "destra": "la parte grassa che affiora dal latte" },
+        { "sinistra": "Burro", "destra": "panna sbattuta a lungo" },
+        { "sinistra": "Formaggio", "destra": "cagliata separata dal siero e stagionata" },
+        { "sinistra": "Ricotta", "destra": "proteine del siero riscaldato" },
+        { "sinistra": "Latte UHT", "destra": "scaldato a circa 140 °C per pochi secondi" },
+        { "sinistra": "Latte fresco", "destra": "pastorizzato a circa 72 °C per 15 secondi" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Per fare una forma di **Parmigiano Reggiano** di circa 40 kg servono più di **500 litri** di latte, e la stagionatura dura almeno **12 mesi**.",
+    "La **pastorizzazione** prende il nome dallo scienziato francese **Louis Pasteur**, che nell'Ottocento scoprì che un leggero riscaldamento uccide i microbi che fanno andare a male vino e birra.",
+    "Le forme di Parmigiano Reggiano sono così preziose che alcune banche emiliane le accettano come **garanzia** per i prestiti, custodendole in magazzini speciali."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "Lo **yogurt** nasce dalla **fermentazione lattica**: i batteri trasformano il lattosio in acido lattico, che fa coagulare le proteine e rende il latte denso e acidulo." },
+    { "materia": "storia", "testo": "Il Parmigiano Reggiano nacque nel **Medioevo** nei monasteri benedettini e cistercensi della pianura tra Parma e Reggio Emilia." },
+    { "materia": "geografia", "testo": "La zona di produzione del Parmigiano Reggiano comprende le province di **Parma, Reggio Emilia, Modena** e parte di quelle di Bologna e Mantova." },
+    { "materia": "matematica", "testo": "Se servono 550 litri di latte per una forma da 40 kg, per 1 kg di formaggio servono circa 550 : 40 ≈ **14 litri** di latte." },
+    { "materia": "inglese", "testo": "In inglese il latte è **milk**, il formaggio **cheese**, il burro **butter** e la panna **cream**." }
+  ],
+  "glossario": [
+    { "it": "latte", "en": "milk" },
+    { "it": "formaggio", "en": "cheese" },
+    { "it": "burro", "en": "butter" },
+    { "it": "panna", "en": "cream" },
+    { "it": "caseificio", "en": "dairy" },
+    { "it": "pastorizzazione", "en": "pasteurisation" },
+    { "it": "caglio", "en": "rennet" },
+    { "it": "cagliata", "en": "curd" },
+    { "it": "siero", "en": "whey" },
+    { "it": "stagionatura", "en": "ageing" }
+  ],
+  "timbro": { "simbolo": "formaggio" }
+}
