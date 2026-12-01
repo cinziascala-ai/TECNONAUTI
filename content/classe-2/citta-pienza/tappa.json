@@ -1,0 +1,107 @@
+// Tappa: La città e il territorio – Bernardo Rossellino e la «città ideale» di Pio II, Pienza, 1459 (classe seconda, teoria)
+{
+  "id": "citta-pienza",
+  "titolo": "La città e il territorio",
+  "sottotitolo": "Come si progettano i luoghi in cui viviamo",
+  "descrizione": "A Pienza, la «città ideale» del Rinascimento, con l'architetto Bernardo Rossellino scopri come nascono e cambiano le città, quali servizi e infrastrutture servono e come si pianifica il territorio.",
+  "classe": 2,
+  "area": "teoria",
+  "ordine": 110,
+  "luogo": { "nome": "Piazza Pio II", "citta": "Pienza (Siena)", "paese": "Italia", "lat": 43.0766, "lon": 11.6786 },
+  "epoca": { "etichetta": "Rinascimento, 1459", "anno": 1459 },
+  "outfit": "rinascimento",
+  "guida": {
+    "nome": "Bernardo Rossellino",
+    "ruolo": "Architetto e scultore",
+    "immagine": "guida-rossellino.png",
+    "storico": true,
+    "aspetto": { "pelle": "#e4b58f", "capelliForma": "corti", "capelliColore": "#5a3a26", "taglio": "veste" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Corsignano, in Val d'Orcia, 1459. Su una collina c'è un piccolo borgo medievale. Muratori e scalpellini lavorano attorno a una piazza nuova, mentre un uomo vestito di rosso guarda il progetto su un grande foglio." },
+      { "chi": "guida", "testo": "Benvenuto, {nome}! Sono Bernardo Rossellino, architetto. Il papa Pio II è nato qui e vuole trasformare il suo paese in una città perfetta: la chiamerà Pienza, dal suo nome." },
+      { "chi": "avatar", "testo": "Una città perfetta? E come si progetta una città?" },
+      { "chi": "guida", "testo": "Bisogna pensare a tutto: la chiesa, il palazzo, il municipio, il pozzo, le strade, la vista sulla valle. Ogni cosa al suo posto, in armonia. Vieni, ti spiego come si progetta una città, allora come oggi." },
+      { "chi": "narratore", "testo": "Esplora la piazza: tocca i punti luminosi per scoprire i segreti della città." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 50, "y": 40, "etichetta": "La piazza e il duomo", "sezione": "pienza-la-citta-ideale" },
+    { "x": 24, "y": 60, "etichetta": "Il pozzo della piazza", "sezione": "servizi-e-infrastrutture" },
+    { "x": 76, "y": 50, "etichetta": "Il palazzo comunale", "sezione": "le-parti-della-citta" },
+    { "x": 84, "y": 24, "etichetta": "La vista sulla Val d'Orcia", "sezione": "la-pianificazione-del-territorio" }
+  ],
+  "attivita": [
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Che cosa serve a una città?",
+      "consegna": "Metti ogni elemento nel gruppo giusto: servizi per i cittadini, infrastrutture per muoversi, reti tecnologiche o verde pubblico.",
+      "categorie": [
+        { "id": "servizi", "nome": "Servizi", "colore": "arancione", "descrizione": "luoghi dove si ricevono servizi" },
+        { "id": "trasporti", "nome": "Infrastrutture di trasporto", "colore": "grigio", "descrizione": "per muoversi" },
+        { "id": "reti", "nome": "Reti tecnologiche", "colore": "blu", "descrizione": "portano acqua, energia, informazioni" },
+        { "id": "verde", "nome": "Verde pubblico", "colore": "verde" }
+      ],
+      "oggetti": [
+        { "nome": "Scuola", "icona": "🏫", "categoria": "servizi" },
+        { "nome": "Ospedale", "icona": "🏥", "categoria": "servizi" },
+        { "nome": "Biblioteca", "icona": "📚", "categoria": "servizi" },
+        { "nome": "Municipio", "icona": "🏛️", "categoria": "servizi" },
+        { "nome": "Stazione ferroviaria", "icona": "🚉", "categoria": "trasporti" },
+        { "nome": "Pista ciclabile", "icona": "🚲", "categoria": "trasporti" },
+        { "nome": "Fermata dell'autobus", "icona": "🚏", "categoria": "trasporti" },
+        { "nome": "Rete idrica", "icona": "🚰", "categoria": "reti" },
+        { "nome": "Linee elettriche", "icona": "⚡", "categoria": "reti" },
+        { "nome": "Fibra ottica", "icona": "🌐", "categoria": "reti" },
+        { "nome": "Fognatura", "icona": "🕳️", "categoria": "reti" },
+        { "nome": "Parco giochi", "icona": "🛝", "categoria": "verde" },
+        { "nome": "Viale alberato", "icona": "🌳", "categoria": "verde" },
+        { "nome": "Orti urbani", "icona": "🥬", "categoria": "verde" }
+      ]
+    },
+    {
+      "tipo": "memory",
+      "ruolo": "gioco",
+      "titolo": "Le parole della città",
+      "consegna": "Trova le coppie: ogni parola dell'urbanistica con il suo significato.",
+      "coppie": [
+        { "a": "Urbanistica", "b": "La disciplina che studia e progetta le città e il territorio" },
+        { "a": "Piano regolatore", "b": "Il documento del Comune che decide come usare ogni zona" },
+        { "a": "Centro storico", "b": "La parte più antica della città" },
+        { "a": "Periferia", "b": "La parte esterna della città, lontana dal centro" },
+        { "a": "Infrastrutture", "b": "Strade, ferrovie, reti per acqua, energia e comunicazioni" },
+        { "a": "ZTL", "b": "Zona a traffico limitato, dove le auto non possono entrare liberamente" },
+        { "a": "Consumo di suolo", "b": "Terreno naturale o agricolo coperto da edifici e asfalto" },
+        { "a": "Città ideale", "b": "Città progettata tutta insieme, in modo razionale e armonioso" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Pienza fu costruita in appena **tre anni**, dal 1459 al 1462: è considerata il primo esempio di città progettata secondo i principi del Rinascimento. Dal **1996** il suo centro storico è patrimonio dell'umanità UNESCO.",
+    "Le vie di Pienza hanno nomi romantici: via dell'**Amore**, via del **Bacio**, via **Buia**.",
+    "Oggi più di metà delle persone del mondo vive in città; secondo l'ONU nel 2050 saranno circa due persone su tre."
+  ],
+  "ponti": [
+    { "materia": "storia", "testo": "Pio II, il papa umanista **Enea Silvio Piccolomini**, era nato a Corsignano nel 1405. Volle ricostruire il paese natale e gli diede il suo nome: Pienza, la «città di Pio»." },
+    { "materia": "geografia", "testo": "La **Val d'Orcia**, con le sue colline, i cipressi e i poderi, è un paesaggio disegnato dall'uomo: è anch'essa patrimonio UNESCO." },
+    { "materia": "arte", "testo": "Nel Rinascimento si dipingevano tavole con vedute di **città ideali**, perfettamente simmetriche: la più famosa è a Urbino." },
+    { "materia": "educazione-civica", "testo": "Il **piano regolatore** si discute in consiglio comunale e i cittadini possono presentare osservazioni: decidere come cresce la città riguarda tutti." },
+    { "materia": "inglese", "testo": "L'urbanistica in inglese è **urban planning**; la periferia sono i **suburbs** e il centro storico è l'**old town** o **historic centre**." }
+  ],
+  "glossario": [
+    { "it": "città", "en": "city / town" },
+    { "it": "territorio", "en": "territory / land" },
+    { "it": "urbanistica", "en": "urban planning" },
+    { "it": "piano regolatore", "en": "master plan / zoning plan" },
+    { "it": "quartiere", "en": "neighbourhood" },
+    { "it": "periferia", "en": "suburbs / outskirts" },
+    { "it": "infrastrutture", "en": "infrastructure" },
+    { "it": "servizi pubblici", "en": "public services" },
+    { "it": "trasporto pubblico", "en": "public transport" },
+    { "it": "consumo di suolo", "en": "land take", "definizione": "trasformazione di terreno naturale o agricolo in superficie costruita o asfaltata" }
+  ],
+  "timbro": { "simbolo": "citta" }
+}

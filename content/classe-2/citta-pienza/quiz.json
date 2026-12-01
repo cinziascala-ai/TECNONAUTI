@@ -1,0 +1,82 @@
+// Prova finale: La città e il territorio
+{
+  "titolo": "Prova finale: la città e il territorio",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Come si chiamavano le due strade principali delle città romane?",
+      "opzioni": ["Via e piazza", "Cardo e decumano", "Foro e mura", "Corso e viale"],
+      "corretta": 1
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni elemento al suo gruppo.",
+      "coppie": [
+        { "sinistra": "Ospedale", "destra": "Servizi" },
+        { "sinistra": "Ferrovia", "destra": "Infrastrutture di trasporto" },
+        { "sinistra": "Rete del gas", "destra": "Reti tecnologiche" },
+        { "sinistra": "Parco giochi", "destra": "Verde pubblico" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa stabilisce il piano regolatore di un Comune?",
+      "opzioni": [
+        "Gli orari dei negozi",
+        "Come si può usare e costruire ogni zona del territorio",
+        "Il prezzo delle case",
+        "I nomi delle vie"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Le reti tecnologiche, come fognature e rete idrica, si trovano quasi sempre sotto le strade.",
+      "corretta": true
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "La parte più antica della città è il centro [[storico]]; la parte esterna, cresciuta più di recente, è la [[periferia]].",
+      "banca": true,
+      "distrattori": ["piazza", "collina"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cos'è il consumo di suolo?",
+      "opzioni": [
+        "L'erosione delle spiagge",
+        "Il terreno naturale o agricolo coperto da edifici e asfalto",
+        "Il concime usato nei campi",
+        "Lo spazio occupato dalle auto parcheggiate"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di queste azioni rende una città più sostenibile?",
+      "opzioni": ["Costruire nuovi parcheggi in centro", "Potenziare autobus, tram e piste ciclabili", "Tagliare gli alberi dei viali", "Asfaltare i parchi"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Le città medievali avevano sempre una pianta a scacchiera, con strade dritte e larghe.",
+      "corretta": false,
+      "spiegazione": "Le città medievali avevano strade strette e tortuose, chiuse dalle mura; la pianta a scacchiera è tipica delle città romane."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Chi volle trasformare Corsignano nella città di Pienza?",
+      "opzioni": ["L'imperatore Augusto", "Il papa Pio II", "Lorenzo il Magnifico", "Napoleone"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cos'è una ZTL?",
+      "opzioni": ["Una zona a traffico limitato", "Una zona turistica di lusso", "Una zona industriale", "Una zona terremotata"],
+      "corretta": 0
+    }
+  ]
+}
