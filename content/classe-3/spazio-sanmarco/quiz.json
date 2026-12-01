@@ -1,0 +1,77 @@
+// Prova finale: L'esplorazione spaziale
+{
+  "titolo": "Prova finale: l'esplorazione spaziale",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Su quale principio funziona il razzo?",
+      "opzioni": ["Galleggiamento", "Azione e reazione", "Magnetismo", "Fotosintesi"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Il razzo non può funzionare nel vuoto perché non c'è aria contro cui spingere.",
+      "corretta": false,
+      "spiegazione": "Il razzo si muove lanciando indietro i gas di scarico e porta con sé l'ossigeno: funziona anche nel vuoto."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché i razzi hanno più stadi?",
+      "opzioni": [
+        "Per essere più belli",
+        "Perché gli stadi vuoti si staccano e il razzo diventa più leggero",
+        "Per portare più astronauti",
+        "Per non bruciare nell'atmosfera"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni satellite al suo lavoro.",
+      "coppie": [
+        { "sinistra": "Galileo", "destra": "Navigazione" },
+        { "sinistra": "Satellite geostazionario TV", "destra": "Comunicazioni" },
+        { "sinistra": "Satellite meteorologico", "destra": "Previsioni del tempo" },
+        { "sinistra": "Telescopio spaziale", "destra": "Osservare l'universo" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché un satellite geostazionario sembra fermo nel cielo?",
+      "opzioni": ["Perché è spento", "Perché fa un giro in 24 ore, come la Terra", "Perché è appeso a un filo", "Perché è sopra il Polo Nord"],
+      "corretta": 1
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "La Stazione spaziale internazionale gira a circa [[400]] km di altezza; il satellite geostazionario a circa [[36000|36.000|36 000]] km.",
+      "banca": false,
+      "distrattori": []
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Sulla Stazione spaziale gli oggetti galleggiano perché la stazione e gli astronauti cadono insieme intorno alla Terra.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa sono i detriti spaziali?",
+      "opzioni": ["Meteoriti che cadono sulla Terra", "Pezzi di vecchi satelliti e razzi che restano in orbita", "Le stelle cadenti", "La polvere della Luna"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quando fu lanciato il San Marco 1, il primo satellite italiano?",
+      "opzioni": ["Nel 1957", "Nel 1964", "Nel 1969", "Nel 2000"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cos'è un rover?",
+      "opzioni": ["Un razzo con gli astronauti", "Un robot con le ruote che esplora la superficie di un pianeta", "Un satellite per la TV", "Una stazione spaziale"],
+      "corretta": 1
+    }
+  ]
+}

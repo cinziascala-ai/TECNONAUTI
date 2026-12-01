@@ -1,0 +1,102 @@
+// Tappa: L'esplorazione spaziale – Luigi Broglio e il lancio del satellite San Marco 1, 15 dicembre 1964 (classe terza, teoria)
+{
+  "id": "spazio-sanmarco",
+  "titolo": "L'esplorazione spaziale",
+  "sottotitolo": "Razzi, satelliti e stazioni nello spazio",
+  "descrizione": "Con Luigi Broglio, il giorno del lancio del primo satellite italiano, scopri come funzionano i razzi, che cosa sono le orbite, a che cosa servono i satelliti e come si vive sulla Stazione spaziale.",
+  "classe": 3,
+  "area": "teoria",
+  "ordine": 180,
+  "luogo": { "nome": "Base di lancio di Wallops Island", "citta": "Virginia", "paese": "Stati Uniti", "lat": 37.8402, "lon": -75.4881 },
+  "epoca": { "etichetta": "15 dicembre 1964", "anno": 1964 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Luigi Broglio",
+    "ruolo": "Ingegnere aeronautico, padre dello spazio italiano",
+    "immagine": "guida-broglio.png",
+    "storico": true,
+    "aspetto": { "pelle": "#e9c2a0", "capelliForma": "corti", "capelliColore": "#7d756b", "occhiali": "rettangolari" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Wallops Island, Stati Uniti, 15 dicembre 1964. Sulla rampa c'è un razzo bianco e sottile. Nella sala di controllo un gruppo di tecnici italiani fissa gli strumenti: tre, due, uno…" },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Luigi Broglio. Sopra quel razzo c'è il San Marco 1, il primo satellite costruito in Italia. Se tutto va bene, tra pochi minuti girerà intorno alla Terra!" },
+      { "chi": "avatar", "testo": "E come fa a restare lassù senza cadere?" },
+      { "chi": "guida", "testo": "Cade, in realtà! Ma va così veloce che, mentre cade, la Terra gli curva sotto: così continua a girarle intorno. È un'orbita. Vieni, ti spiego come si arriva nello spazio e che cosa ci facciamo." },
+      { "chi": "narratore", "testo": "Esplora la base di lancio: tocca i punti luminosi per scoprire i segreti dello spazio." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 50, "y": 34, "etichetta": "Il razzo sulla rampa", "sezione": "come-si-arriva-nello-spazio-i-razzi" },
+    { "x": 24, "y": 56, "etichetta": "Il satellite San Marco", "sezione": "il-san-marco-1-e-l-italia-nello-spazio" },
+    { "x": 78, "y": 28, "etichetta": "Il cielo e le orbite", "sezione": "le-orbite-e-i-satelliti" },
+    { "x": 74, "y": 64, "etichetta": "La sala di controllo", "sezione": "lo-spazio-nella-vita-di-tutti-i-giorni" }
+  ],
+  "attivita": [
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "A che cosa serve questo satellite?",
+      "consegna": "Metti ogni satellite o missione nel contenitore giusto, secondo il suo lavoro.",
+      "categorie": [
+        { "id": "comunicazioni", "nome": "Comunicazioni", "colore": "blu", "descrizione": "televisione, telefono, Internet" },
+        { "id": "meteo", "nome": "Meteo e ambiente", "colore": "azzurro", "descrizione": "nuvole, temperature, ghiacci" },
+        { "id": "navigazione", "nome": "Navigazione", "colore": "verde", "descrizione": "dire dove ti trovi" },
+        { "id": "scienza", "nome": "Scienza ed esplorazione", "colore": "viola", "descrizione": "studiare l'universo e i pianeti" }
+      ],
+      "oggetti": [
+        { "nome": "Satellite geostazionario per la TV", "icona": "📺", "categoria": "comunicazioni", "spiegazione": "Sta sempre sopra lo stesso punto della Terra, a circa 36 000 km di altezza: le antenne paraboliche restano puntate su di lui." },
+        { "nome": "Costellazione di satelliti per Internet", "icona": "🌐", "categoria": "comunicazioni" },
+        { "nome": "Satellite che fotografa le nuvole per le previsioni", "icona": "☁️", "categoria": "meteo" },
+        { "nome": "Satellite che misura lo scioglimento dei ghiacciai", "icona": "🧊", "categoria": "meteo" },
+        { "nome": "Satellite che controlla gli incendi dei boschi", "icona": "🔥", "categoria": "meteo" },
+        { "nome": "Satelliti del sistema europeo Galileo", "icona": "🧭", "categoria": "navigazione", "spiegazione": "Come il GPS americano, permettono al telefono di sapere dove si trova." },
+        { "nome": "Satelliti GPS per il navigatore dell'auto", "icona": "🚗", "categoria": "navigazione" },
+        { "nome": "Telescopio spaziale che osserva le galassie", "icona": "🔭", "categoria": "scienza" },
+        { "nome": "Rover che esplora Marte", "icona": "🤖", "categoria": "scienza" },
+        { "nome": "Sonda che vola verso Giove", "icona": "🪐", "categoria": "scienza" }
+      ]
+    },
+    {
+      "tipo": "collega",
+      "ruolo": "gioco",
+      "titolo": "Collega le parole dello spazio",
+      "consegna": "Unisci ogni parola alla sua definizione tracciando una linea.",
+      "coppie": [
+        { "sinistra": "Orbita", "destra": "Il percorso di un corpo che gira intorno a un altro" },
+        { "sinistra": "Satellite", "destra": "Corpo che gira intorno a un pianeta" },
+        { "sinistra": "Razzo", "destra": "Veicolo spinto dai gas espulsi all'indietro" },
+        { "sinistra": "Sonda", "destra": "Veicolo senza equipaggio che esplora il Sistema solare" },
+        { "sinistra": "Stadio", "destra": "Parte del razzo che si stacca quando ha finito il carburante" },
+        { "sinistra": "Gravità", "destra": "La forza che attira i corpi verso la Terra" },
+        { "sinistra": "Detriti spaziali", "destra": "Pezzi di vecchi satelliti e razzi che restano in orbita" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "La Stazione spaziale internazionale gira intorno alla Terra a circa **28 000 km/h**: fa un giro completo in un'ora e mezza, e gli astronauti vedono **16 albe** e 16 tramonti al giorno.",
+    "Nel 2014-2015 l'astronauta italiana **Samantha Cristoforetti** ha passato quasi 200 giorni nello spazio e ha preparato il primo caffè espresso in orbita, con una macchina speciale.",
+    "Intorno alla Terra girano milioni di **detriti spaziali**: anche un frammento di vernice, a quelle velocità, può danneggiare un satellite."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "Il razzo funziona per il **principio di azione e reazione**: i gas spinti con forza verso il basso spingono il razzo verso l'alto, anche nel vuoto." },
+    { "materia": "storia", "testo": "Nel 1957 l'Unione Sovietica lanciò lo **Sputnik**, il primo satellite artificiale; nel 1961 Jurij Gagarin fu il primo uomo nello spazio; nel 1969 gli astronauti dell'**Apollo 11** camminarono sulla Luna." },
+    { "materia": "geografia", "testo": "I satelliti fotografano la Terra ogni giorno: servono per fare le **carte geografiche**, controllare i raccolti, seguire le alluvioni e i terremoti." },
+    { "materia": "matematica", "testo": "Il satellite geostazionario fa un giro in **24 ore**, come la Terra su sé stessa: per questo sembra fermo nel cielo." },
+    { "materia": "inglese", "testo": "In inglese lo spazio è **space**, il razzo **rocket**, il lancio **launch** e il conto alla rovescia **countdown**." }
+  ],
+  "glossario": [
+    { "it": "spazio", "en": "space" },
+    { "it": "razzo", "en": "rocket" },
+    { "it": "satellite", "en": "satellite" },
+    { "it": "orbita", "en": "orbit" },
+    { "it": "lancio", "en": "launch" },
+    { "it": "sonda", "en": "probe" },
+    { "it": "astronauta", "en": "astronaut" },
+    { "it": "stazione spaziale", "en": "space station" },
+    { "it": "gravità", "en": "gravity" },
+    { "it": "conto alla rovescia", "en": "countdown" }
+  ],
+  "timbro": { "simbolo": "razzo" }
+}
