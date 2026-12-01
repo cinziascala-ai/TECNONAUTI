@@ -10,22 +10,26 @@ const K = T.attivita.lievitazione;
 const num = (n: number, c = 1) => n.toLocaleString('it-IT', { maximumFractionDigits: c });
 
 function Ciotola({ volume, crescita, morto, temperatura }: { volume: number; crescita: number; morto: boolean; temperatura: number }) {
-  const W = 320, H = 240, base = 200, larg = 200, cx = 140;
-  const alto = 34 * volume; // l'impasto: una cupola che sale con il volume
+  const W = 320, H = 240, bordo = 170, larg = 200, cx = 140;
+  // l'impasto: una cupola che spunta dal bordo della ciotola e sale con il volume
+  const cima = (v: number) => bordo - 12 - (v - 1) * 62;
+  const top = cima(volume);
+  // punto di controllo della curva di Bézier perché la cima della cupola sia proprio a «top»
+  const c = (top - 0.25 * (bordo + 6)) / 0.75;
   const bolle = Math.min(28, Math.round(crescita * 12));
   const caldo = temperatura >= 45 ? '#c8302a' : temperatura >= 30 ? '#ee7d2d' : temperatura >= 15 ? '#e8c23a' : '#5b9bc0';
   return (
     <svg viewBox={`0 0 ${W} ${H}`} className="foglio-alimenti" role="img" aria-label={fmt(K.ciotolaDescrizione, { v: num(volume) })}>
       <rect width={W} height={H} fill="#fffdf8" />
-      <path d={`M${cx - larg / 2} ${base - alto * 0.4} Q${cx - larg / 2 + 10} ${base - alto * 1.15} ${cx} ${base - alto * 1.25} Q${cx + larg / 2 - 10} ${base - alto * 1.15} ${cx + larg / 2} ${base - alto * 0.4} Z`} fill={morto ? '#e2d3b5' : '#f3dca6'} stroke="#b88b4a" strokeWidth="2" />
+      <path d={`M${cx - larg / 2 + 4} ${bordo + 6} C${cx - larg / 2 + 4} ${c} ${cx + larg / 2 - 4} ${c} ${cx + larg / 2 - 4} ${bordo + 6} Z`} fill={morto ? '#e2d3b5' : '#f3dca6'} stroke="#b88b4a" strokeWidth="2" />
       {Array.from({ length: bolle }, (_, i) => {
-        const x = cx - larg / 2 + 20 + ((i * 37) % (larg - 40));
-        const y = base - alto * (0.45 + ((i * 53) % 60) / 100);
+        const x = cx - larg / 2 + 34 + ((i * 37) % (larg - 68));
+        const y = bordo - 4 - ((i * 53) % 100) / 100 * (bordo - top) * 0.6;
         return <circle key={i} cx={x} cy={y} r={2 + (i % 3)} fill="#fff8e6" stroke="#d4b27a" strokeWidth="1" />;
       })}
-      <path d={`M${cx - larg / 2 - 10} ${base - 40} L${cx - larg / 2 + 10} ${base + 20} L${cx + larg / 2 - 10} ${base + 20} L${cx + larg / 2 + 10} ${base - 40} Z`} fill="#9bb7c9" stroke="#3b2f2a" strokeWidth="2" />
-      <line x1={cx - larg / 2 - 18} y1={base - 34 * 2 * 1.25} x2={cx + larg / 2 + 18} y2={base - 34 * 2 * 1.25} stroke="#7aa35a" strokeWidth="1.5" strokeDasharray="6 4" />
-      <text x={cx + larg / 2 + 20} y={base - 34 * 2 * 1.25 + 4} fontSize="11" fill="#4d7a3a">{K.doppio}</text>
+      <path d={`M${cx - larg / 2 - 10} ${bordo} L${cx - larg / 2 + 14} ${bordo + 56} L${cx + larg / 2 - 14} ${bordo + 56} L${cx + larg / 2 + 10} ${bordo} Z`} fill="#9bb7c9" stroke="#3b2f2a" strokeWidth="2" />
+      <line x1={cx - larg / 2 - 18} y1={cima(2)} x2={cx + larg / 2 + 18} y2={cima(2)} stroke="#7aa35a" strokeWidth="1.5" strokeDasharray="6 4" />
+      <text x={cx - larg / 2 - 18} y={cima(2) - 6} fontSize="11" fill="#4d7a3a">{K.doppio}</text>
       <g transform="translate(282 40)">
         <rect x="-7" y="0" width="14" height="140" rx="7" fill="#fff" stroke="#3b2f2a" strokeWidth="1.5" />
         <rect x="-4" y={140 - (Math.min(50, Math.max(0, temperatura)) / 50) * 130} width="8" height={(Math.min(50, Math.max(0, temperatura)) / 50) * 130} fill={caldo} />

@@ -40,7 +40,7 @@ export default function TrattamentoLatte({ onCompletata }: PropsAttivita<Attivit
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [temp, k]);
   // le barre: 5 potenze di 10 per i patogeni e 9 per le spore riempiono la barra
-  const potenze = (x: number) => (x >= 1000 ? K.moltissimi : fmt(K.potenze, { n: x.toLocaleString('it-IT', { maximumFractionDigits: 1 }) }));
+  const potenze = (x: number) => (x >= 30 ? K.moltissimi : fmt(K.potenze, { n: x.toLocaleString('it-IT', { maximumFractionDigits: 1 }) }));
   const tipo = r.sterile ? (r.gusto >= 60 ? 'uht' : 'cotto') : r.sicuro ? 'pastorizzato' : 'crudo';
 
   return (

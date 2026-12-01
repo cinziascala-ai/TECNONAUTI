@@ -1193,10 +1193,10 @@
       "sfidaLenta": "Sfida 2: fai raddoppiare l'impasto usando al massimo 5 g di lievito per kg di farina (puoi aspettare di più).",
       "lievito": "Lievito di birra: {g} g per kg di farina",
       "temperatura": "Temperatura dell'impasto: {t} °C",
-      "tempo": "Tempo di lievitazione: {h} ore",
-      "ciotolaDescrizione": "La ciotola con l'impasto: il volume è {v} volte quello iniziale.",
+      "tempo": "Tempo di lievitazione (ore): {h}",
+      "ciotolaDescrizione": "La ciotola con l'impasto: il volume è {v} × quello iniziale.",
       "doppio": "doppio",
-      "volume": "Volume dell'impasto: {v} volte quello iniziale.",
+      "volume": "Volume dell'impasto: {v} × quello iniziale.",
       "co2": "Anidride carbonica prodotta: circa {l} litri per kg di farina.",
       "stati": {
         "fermo": "L'impasto non cresce: il lievito è troppo poco, fa troppo freddo o il tempo è troppo breve.",
@@ -1219,7 +1219,7 @@
       "spore": "Spore eliminate",
       "gusto": "Gusto e vitamine conservati",
       "potenze": "{n} potenze di 10",
-      "moltissimi": "tutti",
+      "moltissimi": "più di 30 potenze di 10",
       "tipi": {
         "crudo": "Latte non sicuro: ci sono ancora troppi batteri pericolosi.",
         "pastorizzato": "Latte pastorizzato: sicuro da bere, ma restano le spore.",
