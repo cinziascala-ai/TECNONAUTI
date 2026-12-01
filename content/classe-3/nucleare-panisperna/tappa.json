@@ -35,6 +35,20 @@
   ],
   "attivita": [
     {
+      "tipo": "reazione-nucleare",
+      "ruolo": "esperimento",
+      "titolo": "Il reattore: fissione e reazione a catena",
+      "consegna": "Spara un neutrone nel reattore e guarda che cosa succede ai nuclei di uranio-235 (arancioni). Poi fai le prove: togli il moderatore, abbassa le barre di controllo, diminuisci l'uranio-235. Quando la reazione si spegne? Quando cresce troppo? Ottieni una reazione a catena di almeno 12 fissioni.",
+      "reazione": "fissione"
+    },
+    {
+      "tipo": "reazione-nucleare",
+      "ruolo": "esperimento",
+      "titolo": "La macchina del Sole: fusione nel plasma",
+      "consegna": "Nel plasma ci sono nuclei di deuterio (azzurri) e di trizio (verdi). Scaldalo poco alla volta: a che temperatura cominciano a fondersi? Poi spegni il campo magnetico: che cosa succede al plasma? Ottieni almeno 5 fusioni.",
+      "reazione": "fusione"
+    },
+    {
       "tipo": "smista",
       "ruolo": "gioco",
       "titolo": "Fissione o fusione?",
