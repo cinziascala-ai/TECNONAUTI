@@ -1,6 +1,7 @@
 // Schemi dei file dei contenuti (tappa.json, quiz.json, premi.json).
 // Ogni campo ha un commento: è la "regola" che il file deve rispettare.
 import { z } from 'zod';
+import { creaCruciverba, creaCrucipuzzle, normalizzaParola } from '../attivita/parole/parole';
 import { ACCESSORI, COSTRUZIONI, FIGURE, MATERIE, MOTORI_TERMICI, SIMBOLI_TIMBRO, SOLIDI, STANZE, STRUTTURE_PONTE, TAVOLE_QUOTATURA, TRASFORMAZIONI, VISTE_ASSONOMETRIA } from './elenchi';
 
 const testo = z.string().trim().min(1, 'non può essere vuoto');
@@ -387,11 +388,68 @@ const motoreTermico = z
   })
   .strict();
 
-export const schemaAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido, assonometria, sviluppo, simmetria, scala, sezioneSolido, pianta, prospettiva, ponte, quotatura, leva, stampa3d, reazioneNucleare, motoreTermico], {
+// ---------- Giochi di parole ----------
+
+/** Parola per i giochi: dopo aver tolto spazi, accenti e apostrofi deve avere da 3 a 15 lettere. */
+const parolaGioco = testo.refine((p) => normalizzaParola(p).length >= 3 && normalizzaParola(p).length <= 15, {
+  message: 'la parola, senza spazi né apostrofi, deve avere da 3 a 15 lettere',
+});
+const voceDefinita = z.object({ parola: parolaGioco, definizione: testo }).strict();
+const paroleDiverse = (v: { parola: string }[]) => new Set(v.map((x) => normalizzaParola(x.parola))).size === v.length;
+
+const cruciverba = z
+  .object({
+    tipo: z.literal('cruciverba'),
+    ...baseAttivita,
+    parole: z.array(voceDefinita).min(4).max(14).refine(paroleDiverse, { message: 'ci sono parole ripetute' }),
+  })
+  .strict();
+
+const collega = z
+  .object({
+    tipo: z.literal('collega'),
+    ...baseAttivita,
+    coppie: z.array(z.object({ sinistra: testo, destra: testo }).strict()).min(3).max(8),
+  })
+  .strict();
+
+const crucipuzzle = z
+  .object({
+    tipo: z.literal('crucipuzzle'),
+    ...baseAttivita,
+    parole: z.array(z.object({ parola: parolaGioco, definizione: testo.optional() }).strict()).min(4).max(12).refine(paroleDiverse, { message: 'ci sono parole ripetute' }),
+    diagonali: z.boolean().default(true),
+    rovesciate: z.boolean().default(false),
+  })
+  .strict();
+
+const indovina = z
+  .object({
+    tipo: z.literal('indovina'),
+    ...baseAttivita,
+    parole: z.array(voceDefinita).min(3).max(10),
+    errori: z.number().int().min(3).max(10).default(6),
+  })
+  .strict();
+
+const unioneAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido, assonometria, sviluppo, simmetria, scala, sezioneSolido, pianta, prospettiva, ponte, quotatura, leva, stampa3d, reazioneNucleare, motoreTermico, cruciverba, collega, crucipuzzle, indovina], {
   errorMap: (issue, ctx) =>
     issue.code === 'invalid_union_discriminator'
       ? { message: `"tipo" non valido. Tipi possibili: ${issue.options.join(', ')}` }
       : { message: ctx.defaultError },
+});
+
+/** Controlli in più per i giochi di parole: tutte le parole devono stare nello schema del cruciverba e nella griglia del crucipuzzle. */
+export const schemaAttivita = unioneAttivita.superRefine((a, ctx) => {
+  if (a.tipo === 'cruciverba') {
+    const sc = creaCruciverba(a.parole.map((p) => p.parola));
+    if (sc.escluse.length)
+      ctx.addIssue({ code: 'custom', path: ['parole'], message: `queste parole non si incrociano con le altre nello schema: ${sc.escluse.map((i) => a.parole[i].parola).join(', ')}. Cambiale o aggiungine altre con lettere in comune` });
+  }
+  if (a.tipo === 'crucipuzzle') {
+    const g = creaCrucipuzzle(a.parole.map((p) => p.parola), a.titolo, { diagonali: a.diagonali, rovesciate: a.rovesciate });
+    if (g.escluse.length) ctx.addIssue({ code: 'custom', path: ['parole'], message: 'troppe parole o parole troppo lunghe per la griglia: togline qualcuna' });
+  }
 });
 
 export const schemaTappa = z

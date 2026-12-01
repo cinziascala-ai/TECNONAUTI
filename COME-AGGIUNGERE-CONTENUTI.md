@@ -204,6 +204,10 @@ Ogni attività è un componente riutilizzabile: **cambiando solo il testo nel fi
 | `stampa-3d` | `griglia`: lato del piano di stampa, da 4 a 8 caselle (se manca, 6) | si costruisce un oggetto a cubetti e lo si vede stampare strato per strato, con i supporti sotto le parti a sbalzo |
 | `reazione-nucleare` | `reazione`: `fissione` (reattore con uranio-235 e 238, moderatore e barre di controllo) oppure `fusione` (plasma di deuterio e trizio, temperatura e campo magnetico) | simulazione della reazione a catena o della fusione |
 | `motore-termico` | `motori`: `due-tempi`, `quattro-tempi-benzina`, `quattro-tempi-diesel` (se manca, tutti) | motore in sezione animato: pistone, biella, albero, valvole o luci, candela o iniettore, fase per fase |
+| `cruciverba` | `parole`: da 4 a 14 voci `{ "parola": "...", "definizione": "..." }` | cruciverba: lo schema si costruisce da solo; il controllo dei contenuti avvisa se una parola non si incrocia con le altre |
+| `collega` | `coppie`: da 3 a 8 voci `{ "sinistra": "parola", "destra": "definizione" }` | si collega ogni parola alla sua definizione tracciando una linea |
+| `crucipuzzle` | `parole`: da 4 a 12 voci `{ "parola": "...", "definizione": "..." }` (definizione facoltativa); `diagonali` (se manca, `true`); `rovesciate` (se manca, `false`) | parole nascoste in una griglia di lettere |
+| `indovina` | `parole`: da 3 a 10 voci `{ "parola": "...", "definizione": "..." }`; `errori` permessi per parola, da 3 a 10 (se manca, 6) | indovinare la parola lettera per lettera dalla definizione; a ogni parola indovinata parte un razzo |
 
 Colori per `smista`: `verde`, `blu`, `giallo`, `grigio`, `marrone`, `rosso`, `bianco`, `viola`, `arancione`, `azzurro`.
 

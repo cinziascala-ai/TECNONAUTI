@@ -424,3 +424,51 @@ html[data-stile] .scheda .tenue { color: #574639; }
 /* motore in sezione */
 .motore-termico { display: grid; gap: 0.7rem; }
 .foglio-motore { width: 100%; display: block; border-radius: 10px; max-height: 62vh; }
+
+/* giochi di parole */
+.cruciverba, .collega, .crucipuzzle, .indovina { display: grid; gap: 0.7rem; }
+.senza-punti { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.25rem; }
+.cruciverba-corpo { display: grid; grid-template-columns: auto minmax(14rem, 1fr); gap: 1rem; align-items: start; }
+@media (max-width: 760px) { .cruciverba-corpo { grid-template-columns: minmax(0, 1fr); } }
+.cruciverba-schema { display: grid; gap: 2px; overflow-x: auto; padding: 2px; }
+.cella-vuota { aspect-ratio: 1; }
+.cella-cruci { position: relative; aspect-ratio: 1; background: #fff; border: 1.5px solid var(--inchiostro); border-radius: 3px; }
+.cella-cruci.evidenziata { background: var(--ocra-chiaro); }
+.cella-cruci.sbagliata { background: #f6d2cc; }
+.cella-cruci input { width: 100%; height: 100%; border: 0; background: transparent; text-align: center; font-weight: 800; font-size: 1.05rem; text-transform: uppercase; padding: 0; color: var(--inchiostro); }
+.cella-cruci input:focus { outline: 3px solid var(--ocra); outline-offset: -2px; }
+.numero-cella { position: absolute; top: 1px; left: 2px; font-size: 0.6rem; font-weight: 700; pointer-events: none; }
+.cruciverba-definizioni h4 { margin: 0.4rem 0 0.2rem; }
+.definizione { text-align: left; background: none; border: 0; padding: 0.25rem 0.4rem; border-radius: 6px; cursor: pointer; font: inherit; color: inherit; width: 100%; }
+.definizione.attiva { background: var(--ocra-chiaro); }
+.definizione.fatta { text-decoration: line-through; opacity: 0.65; }
+.collega-colonne { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem 3.5rem; touch-action: none; }
+.collega-linee { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; z-index: 1; }
+.collega-colonna { display: grid; gap: 0.5rem; align-content: start; }
+.collega-voce { position: relative; text-align: left; padding: 0.55rem 0.8rem; border: 1.5px solid var(--inchiostro); border-radius: 10px; background: #fff; font: inherit; cursor: pointer; min-height: 2.75rem; }
+.collega-voce.scelta { outline: 3px solid var(--ocra); }
+.collega-voce.fatta { background: #e3f1e6; border-color: #2f7d4f; cursor: default; color: inherit; }
+.punto-collega { position: absolute; top: 50%; width: 12px; height: 12px; margin-top: -6px; border-radius: 50%; background: var(--ocra); border: 2px solid var(--inchiostro); }
+.punto-collega.destro { right: -7px; }
+.punto-collega.sinistro { left: -7px; }
+.crucipuzzle-corpo { display: grid; grid-template-columns: minmax(0, 3fr) minmax(12rem, 2fr); gap: 1rem; align-items: start; }
+@media (max-width: 760px) { .crucipuzzle-corpo { grid-template-columns: minmax(0, 1fr); } }
+.crucipuzzle-griglia { display: grid; gap: 2px; user-select: none; touch-action: none; max-width: 34rem; }
+.lettera-cruci { aspect-ratio: 1; display: grid; place-items: center; font-weight: 800; font-size: clamp(0.75rem, 2.2vw, 1.05rem); background: #fff; border: 1px solid var(--bordo); border-radius: 4px; cursor: pointer; }
+.lettera-cruci.selezionata { outline: 3px solid var(--ocra); outline-offset: -2px; background: var(--ocra-chiaro); }
+.crucipuzzle-elenco li.fatta strong { text-decoration: line-through; }
+.pallino { display: inline-block; width: 0.8rem; height: 0.8rem; border-radius: 50%; border: 1.5px solid var(--inchiostro); margin-right: 0.4rem; vertical-align: middle; }
+.indovina-corpo { display: grid; grid-template-columns: 8rem minmax(0, 1fr); gap: 1rem; align-items: center; }
+.razzo { width: 100%; overflow: hidden; }
+.indovina > .pulsante { justify-self: start; }
+.razzo .razzo-corpo { transition: transform 1.6s ease-in; }
+.razzo.parte .razzo-corpo { transform: translateY(-140px); }
+.ridotte .razzo .razzo-corpo { transition: none; }
+.parola-da-indovinare { display: flex; flex-wrap: wrap; gap: 0.3rem; margin: 0.3rem 0; }
+.casella-lettera { width: 2rem; height: 2.4rem; border-bottom: 3px solid var(--inchiostro); display: grid; place-items: center; font-weight: 800; font-size: 1.3rem; }
+.casella-lettera.mancata { color: #a8432f; }
+.separatore { width: 0.8rem; }
+.tastiera-lettere { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.tasto-lettera { width: 2.6rem; height: 2.75rem; border-radius: 8px; border: 1.5px solid var(--inchiostro); background: #fff; font-weight: 800; font-size: 1.05rem; cursor: pointer; }
+.tasto-lettera.giusta { background: #e3f1e6; border-color: #2f7d4f; }
+.tasto-lettera.sbagliata { background: #f6d2cc; border-color: #a8432f; }

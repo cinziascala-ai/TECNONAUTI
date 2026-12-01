@@ -684,6 +684,38 @@
           "testo": "Sopra il pistone la miscela viene compressa. Sotto, nel carter, il pistone che sale crea una depressione e la valvola lamellare lascia entrare nuova miscela."
         }
       }
+    },
+    "parole": {
+      "schema": "Schema del cruciverba",
+      "casella": "Casella riga {r}, colonna {c}",
+      "orizzontali": "Orizzontali",
+      "verticali": "Verticali",
+      "controlla": "Controlla",
+      "aiuto": "Aiuto: una lettera",
+      "soluzione": "Mostra la soluzione",
+      "nascondiSoluzione": "Nascondi la soluzione",
+      "completato": "Cruciverba completato! Bravissimo.",
+      "controllate": "Le lettere sbagliate sono in rosso.",
+      "istruzioniCollega": "Trascina una linea da ogni parola alla sua definizione (oppure tocca la parola e poi la definizione).",
+      "collegate": "Collegate: {n} di {tot}.",
+      "collegatoTutto": "Tutto collegato! Errori: {e}.",
+      "istruzioniCrucipuzzle": "Trova le parole nascoste: in orizzontale, in verticale e in diagonale. Trascina dalla prima all'ultima lettera, oppure tocca la prima e poi l'ultima.",
+      "istruzioniCrucipuzzleRovesciate": "Trova le parole nascoste: in orizzontale, in verticale, in diagonale, anche scritte al contrario. Trascina dalla prima all'ultima lettera, oppure tocca la prima e poi l'ultima.",
+      "grigliaLettere": "Griglia di lettere",
+      "trovata": "Trovata: {p}!",
+      "nonTrovata": "Qui non c'è una parola dell'elenco. Riprova.",
+      "contaTrovate": "Parole trovate: {n} di {tot}.",
+      "tutteTrovate": "Hai trovato tutte le parole!",
+      "parolaN": "Parola {n} di {tot}",
+      "lettereParola": "Parola di {n} lettere",
+      "tentativi": "Errori ancora possibili: {n}",
+      "indovinata": "Indovinata! Il razzo parte!",
+      "persa": "Peccato: la parola era «{p}».",
+      "razzoPartito": "Il razzo è partito",
+      "tastiera": "Lettere",
+      "prossima": "Parola successiva",
+      "ricomincia": "Ricomincia",
+      "punteggio": "Parole indovinate: {n} di {tot}."
     }
   },
   "quiz": {

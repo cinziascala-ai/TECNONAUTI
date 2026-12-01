@@ -42,6 +42,10 @@ const COMPONENTI: Record<Attivita['tipo'], LazyExoticComponent<ComponentType<Pro
   'stampa-3d': lazy(() => import('./stampa3d/Stampa3D')),
   'reazione-nucleare': lazy(() => import('./nucleare/ReazioneNucleare')),
   'motore-termico': lazy(() => import('./motore/MotoreTermico')),
+  cruciverba: lazy(() => import('./parole/Cruciverba')),
+  collega: lazy(() => import('./parole/Collega')),
+  crucipuzzle: lazy(() => import('./parole/Crucipuzzle')),
+  indovina: lazy(() => import('./parole/Indovina')),
 };
 
 export function VistaAttivita({ attivita, indice, chiaveTappa }: { attivita: Attivita; indice: number; chiaveTappa: string }) {
