@@ -716,6 +716,50 @@
       "prossima": "Parola successiva",
       "ricomincia": "Ricomincia",
       "punteggio": "Parole indovinate: {n} di {tot}."
+    },
+    "casa": {
+      "descrizione": "La casa in sezione, con le frecce rosse del calore che esce da pareti, tetto e finestre.",
+      "sfida": "Sfida: porta la casa almeno in classe B. Quale strada costa meno?",
+      "interventi": "Interventi sulla casa",
+      "impianto": "Impianto di riscaldamento",
+      "nomi": {
+        "cappotto": "Cappotto termico sulle pareti",
+        "tetto": "Isolamento del tetto",
+        "finestre": "Finestre con doppio vetro",
+        "valvole": "Valvole termostatiche sui termosifoni",
+        "solareTermico": "Pannello solare termico per l'acqua calda",
+        "fotovoltaico": "Pannelli fotovoltaici",
+        "led": "Lampadine LED ed elettrodomestici efficienti",
+        "caldaia": "Vecchia caldaia a gas",
+        "condensazione": "Caldaia a condensazione",
+        "pompa": "Pompa di calore"
+      },
+      "classe": "Classe energetica: {c}.",
+      "riuscita": "Ce l'hai fatta: la casa consuma molto meno!",
+      "numeri": "Calore che serve: {q} kWh/m² all'anno · energia non rinnovabile: {ep} kWh/m² all'anno · bolletta: circa {b} all'anno (risparmi {r}) · CO₂: {co2} kg all'anno · spesa per gli interventi: {s}.",
+      "nota": "I numeri sono indicativi, per una casa di 100 m² in una zona fredda. La classe energetica vera si calcola con l'attestato di prestazione energetica (APE)."
+    },
+    "viste": {
+      "modo": "Che cosa vuoi fare",
+      "sfide": "Sfide",
+      "libero": "Costruisci liberamente",
+      "sfida": "Sfida {n}",
+      "consegnaSfida": "Guarda le tre viste da ottenere e costruisci il solido sulla pianta: quando le tue viste sono uguali, la sfida è risolta.",
+      "strumento": "Strumento",
+      "metti": "Metti un blocchetto",
+      "togli": "Togli un blocchetto",
+      "pianta": "La pianta: tocca una casella per alzare o abbassare la pila",
+      "cella": "Colonna {c}, riga {r}: {h} blocchetti",
+      "istruzioni": "Il numero è l'altezza della pila. In alto c'è il retro del solido, in basso il davanti, dalla parte di chi guarda il prospetto.",
+      "isometrica": "Il tuo solido in assonometria",
+      "daOttenere": "Le viste da ottenere",
+      "tue": "Le viste del tuo solido",
+      "vistaLibera": "Le tre viste del tuo solido: prospetto (P.V.), profilo da sinistra (P.L.) e pianta (P.O.)",
+      "svuota": "Svuota",
+      "soluzione": "Mostra la soluzione",
+      "giusto": "Esatto! Le viste coincidono.",
+      "risolte": "Sfide risolte: {n} di {tot}. Ne servono almeno tre.",
+      "spiegaLibero": "Le linee spesse sono gli spigoli in vista, quelle tratteggiate gli spigoli nascosti dietro altre parti del solido."
     }
   },
   "quiz": {

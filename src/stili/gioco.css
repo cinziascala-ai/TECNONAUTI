@@ -472,3 +472,20 @@ html[data-stile] .scheda .tenue { color: #574639; }
 .tasto-lettera { width: 2.6rem; height: 2.75rem; border-radius: 8px; border: 1.5px solid var(--inchiostro); background: #fff; font-weight: 800; font-size: 1.05rem; cursor: pointer; }
 .tasto-lettera.giusta { background: #e3f1e6; border-color: #2f7d4f; }
 .tasto-lettera.sbagliata { background: #f6d2cc; border-color: #a8432f; }
+
+/* casa ecologica */
+.casa-ecologica { display: grid; gap: 0.7rem; }
+.casa-banco { display: grid; grid-template-columns: minmax(0, 3fr) minmax(8rem, 1fr); gap: 0.8rem; align-items: center; }
+.foglio-casa { width: 100%; display: block; border-radius: 10px; max-height: 52vh; }
+.etichetta-energia { width: 100%; max-width: 14rem; }
+.casa-scelte { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 0.8rem; }
+.casa-scelte fieldset { border: 1.5px solid var(--bordo); border-radius: var(--raggio); padding: 0.5rem 0.8rem; display: grid; gap: 0.3rem; align-content: start; }
+
+/* dalle viste al solido */
+.viste-solido { display: grid; gap: 0.7rem; }
+.viste-banco { display: grid; grid-template-columns: minmax(12rem, 1fr) minmax(0, 2fr); gap: 1rem; align-items: start; }
+@media (max-width: 760px) { .viste-banco { grid-template-columns: minmax(0, 1fr); } }
+.viste-tavole { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 0.8rem; }
+.viste-tavole figure { margin: 0; }
+.foglio-viste { width: 100%; display: block; border-radius: 10px; }
+.foglio-viste-iso { width: 100%; max-width: 14rem; display: block; margin-top: 0.5rem; }

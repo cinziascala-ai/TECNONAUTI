@@ -208,6 +208,8 @@ Ogni attività è un componente riutilizzabile: **cambiando solo il testo nel fi
 | `collega` | `coppie`: da 3 a 8 voci `{ "sinistra": "parola", "destra": "definizione" }` | si collega ogni parola alla sua definizione tracciando una linea |
 | `crucipuzzle` | `parole`: da 4 a 12 voci `{ "parola": "...", "definizione": "..." }` (definizione facoltativa); `diagonali` (se manca, `true`); `rovesciate` (se manca, `false`) | parole nascoste in una griglia di lettere |
 | `indovina` | `parole`: da 3 a 10 voci `{ "parola": "...", "definizione": "..." }`; `errori` permessi per parola, da 3 a 10 (se manca, 6) | indovinare la parola lettera per lettera dalla definizione; a ogni parola indovinata parte un razzo |
+| `casa-energia` | nessun campo in più | «migliora la casa»: interventi di isolamento, impianti e rinnovabili, con consumi, bolletta e classe energetica (si completa arrivando in classe B) |
+| `viste-solido` | `sfide`: `true` o `false` (se manca, `true`) | solido a blocchetti con le tre proiezioni ortogonali (P.V., P.L., P.O.) e gli spigoli nascosti; nelle sfide si ricostruisce il solido dalle viste |
 
 Colori per `smista`: `verde`, `blu`, `giallo`, `grigio`, `marrone`, `rosso`, `bianco`, `viola`, `arancione`, `azzurro`.
 
