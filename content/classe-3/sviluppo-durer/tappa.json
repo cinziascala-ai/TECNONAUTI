@@ -56,6 +56,42 @@
         { "a": "Area laterale", "b": "Somma delle aree delle facce laterali" },
         { "a": "Linguetta", "b": "Striscia in più da incollare per chiudere il modello" }
       ]
+    },
+    {
+      "tipo": "collega",
+      "ruolo": "gioco",
+      "titolo": "Collega le parole dello sviluppo",
+      "consegna": "Unisci ogni parola alla sua definizione tracciando una linea.",
+      "coppie": [
+        {
+          "sinistra": "Sviluppo",
+          "destra": "Le facce di un solido aperte e distese su un piano"
+        },
+        {
+          "sinistra": "Faccia",
+          "destra": "Ciascuno dei poligoni che delimitano un poliedro"
+        },
+        {
+          "sinistra": "Spigolo",
+          "destra": "Il lato in comune tra due facce"
+        },
+        {
+          "sinistra": "Vertice",
+          "destra": "Il punto in cui si incontrano tre o più spigoli"
+        },
+        {
+          "sinistra": "Linguetta",
+          "destra": "Piccola aletta di carta che serve a incollare lo sviluppo"
+        },
+        {
+          "sinistra": "Poliedro",
+          "destra": "Solido delimitato solo da facce piane"
+        },
+        {
+          "sinistra": "Solido di rotazione",
+          "destra": "Solido ottenuto facendo ruotare una figura piana attorno a un asse"
+        }
+      ]
     }
   ],
   "curiosita": [

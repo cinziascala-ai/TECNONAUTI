@@ -75,6 +75,54 @@
         { "a": "Distillazione frazionata", "b": "Separa il petrolio in frazioni scaldandolo" },
         { "a": "Marea nera", "b": "Petrolio versato in mare da una nave o da un pozzo" }
       ]
+    },
+    {
+      "tipo": "crucipuzzle",
+      "ruolo": "gioco",
+      "titolo": "Il crucipuzzle dei combustibili fossili",
+      "consegna": "Trova nella griglia le parole dei combustibili fossili.",
+      "parole": [
+        {
+          "parola": "petrolio",
+          "definizione": "liquido scuro estratto dal sottosuolo"
+        },
+        {
+          "parola": "metano",
+          "definizione": "il gas naturale"
+        },
+        {
+          "parola": "carbone",
+          "definizione": "combustibile fossile solido"
+        },
+        {
+          "parola": "giacimento",
+          "definizione": "luogo in cui si trova il petrolio"
+        },
+        {
+          "parola": "raffineria",
+          "definizione": "impianto che divide il petrolio"
+        },
+        {
+          "parola": "benzina",
+          "definizione": "carburante delle automobili"
+        },
+        {
+          "parola": "gasolio",
+          "definizione": "carburante dei motori Diesel"
+        },
+        {
+          "parola": "trivella",
+          "definizione": "macchina che scava i pozzi"
+        },
+        {
+          "parola": "greggio",
+          "definizione": "il petrolio appena estratto"
+        },
+        {
+          "parola": "oleodotto",
+          "definizione": "tubazione per il petrolio"
+        }
+      ]
     }
   ],
   "curiosita": [

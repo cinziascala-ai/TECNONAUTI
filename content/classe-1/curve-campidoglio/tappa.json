@@ -57,6 +57,54 @@
         { "a": "Asse minore", "b": "La larghezza dell'ovale" },
         { "a": "Ellisse", "b": "Curva simile all'ovale, ma che non è fatta di archi di circonferenza" }
       ]
+    },
+    {
+      "tipo": "crucipuzzle",
+      "ruolo": "gioco",
+      "titolo": "Il crucipuzzle delle curve",
+      "consegna": "Trova nella griglia le parole delle curve policentriche.",
+      "parole": [
+        {
+          "parola": "ovale",
+          "definizione": "curva chiusa con quattro centri"
+        },
+        {
+          "parola": "ovolo",
+          "definizione": "curva a forma di uovo"
+        },
+        {
+          "parola": "spirale",
+          "definizione": "curva aperta che si allarga"
+        },
+        {
+          "parola": "arco",
+          "definizione": "parte di circonferenza"
+        },
+        {
+          "parola": "raccordo",
+          "definizione": "passaggio da un arco all'altro senza spigoli"
+        },
+        {
+          "parola": "centro",
+          "definizione": "punto in cui si punta il compasso"
+        },
+        {
+          "parola": "compasso",
+          "definizione": "strumento per tracciare archi"
+        },
+        {
+          "parola": "tangente",
+          "definizione": "retta che tocca la curva in un punto"
+        },
+        {
+          "parola": "raggio",
+          "definizione": "distanza tra il centro e la curva"
+        },
+        {
+          "parola": "asse",
+          "definizione": "retta di simmetria"
+        }
+      ]
     }
   ],
   "curiosita": [

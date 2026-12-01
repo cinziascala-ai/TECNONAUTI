@@ -74,6 +74,54 @@
         { "nome": "Buccia di banana", "icona": "🍌", "categoria": "organico" },
         { "nome": "Torsolo di mela", "icona": "🍎", "categoria": "organico" }
       ]
+    },
+    {
+      "tipo": "crucipuzzle",
+      "ruolo": "gioco",
+      "titolo": "Il crucipuzzle del vetro",
+      "consegna": "Trova nella griglia le parole del vetro.",
+      "parole": [
+        {
+          "parola": "vetro",
+          "definizione": "materiale trasparente e fragile"
+        },
+        {
+          "parola": "sabbia",
+          "definizione": "materia prima del vetro"
+        },
+        {
+          "parola": "silice",
+          "definizione": "il componente principale della sabbia"
+        },
+        {
+          "parola": "fornace",
+          "definizione": "il forno dei vetrai"
+        },
+        {
+          "parola": "canna",
+          "definizione": "tubo per soffiare il vetro"
+        },
+        {
+          "parola": "cristallo",
+          "definizione": "vetro pregiato e brillante"
+        },
+        {
+          "parola": "murrina",
+          "definizione": "vetro a mosaico di Murano"
+        },
+        {
+          "parola": "riciclo",
+          "definizione": "il vetro si può rifondere all'infinito"
+        },
+        {
+          "parola": "fusione",
+          "definizione": "passaggio da solido a liquido"
+        },
+        {
+          "parola": "vetraio",
+          "definizione": "chi lavora il vetro"
+        }
+      ]
     }
   ],
   "curiosita": [

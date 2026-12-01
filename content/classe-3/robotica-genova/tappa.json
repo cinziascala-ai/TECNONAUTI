@@ -74,6 +74,42 @@
         { "a": "Drone", "b": "Robot volante comandato a distanza o autonomo" },
         { "a": "Apprendimento automatico", "b": "Il computer impara da tanti esempi invece che da regole scritte" }
       ]
+    },
+    {
+      "tipo": "indovina",
+      "ruolo": "gioco",
+      "titolo": "Indovina la parola del robot",
+      "consegna": "Leggi la definizione e indovina la parola una lettera alla volta. A ogni parola indovinata il razzo parte!",
+      "parole": [
+        {
+          "parola": "sensore",
+          "definizione": "Dispositivo che misura qualcosa dell'ambiente, come la luce o la distanza, e lo comunica al robot"
+        },
+        {
+          "parola": "attuatore",
+          "definizione": "Parte che fa muovere il robot, per esempio un motore"
+        },
+        {
+          "parola": "algoritmo",
+          "definizione": "Sequenza di istruzioni precise per risolvere un problema"
+        },
+        {
+          "parola": "pinza",
+          "definizione": "La «mano» di molti robot industriali"
+        },
+        {
+          "parola": "automazione",
+          "definizione": "Uso di macchine che lavorano da sole, senza l'intervento continuo dell'uomo"
+        },
+        {
+          "parola": "programma",
+          "definizione": "Insieme di istruzioni scritte per il computer del robot"
+        },
+        {
+          "parola": "umanoide",
+          "definizione": "Robot che ha la forma di una persona"
+        }
+      ]
     }
   ],
   "curiosita": [

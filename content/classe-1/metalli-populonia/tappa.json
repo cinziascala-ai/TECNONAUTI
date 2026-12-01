@@ -71,6 +71,46 @@
         { "nome": "Anello d'oro", "icona": "💍", "categoria": "nonferrosi" },
         { "nome": "Rotaie del treno", "icona": "🛤️", "categoria": "ferrosi", "spiegazione": "Le rotaie sono di acciaio molto resistente." }
       ]
+    },
+    {
+      "tipo": "indovina",
+      "ruolo": "gioco",
+      "titolo": "Indovina il metallo",
+      "consegna": "Leggi la definizione e indovina la parola una lettera alla volta. A ogni parola indovinata il razzo parte!",
+      "parole": [
+        {
+          "parola": "ferro",
+          "definizione": "Il metallo più usato, attratto dalla calamita"
+        },
+        {
+          "parola": "rame",
+          "definizione": "Metallo rossiccio usato nei fili elettrici"
+        },
+        {
+          "parola": "bronzo",
+          "definizione": "Lega di rame e stagno"
+        },
+        {
+          "parola": "acciaio",
+          "definizione": "Lega di ferro e carbonio, molto resistente"
+        },
+        {
+          "parola": "alluminio",
+          "definizione": "Metallo leggero con cui si fanno le lattine"
+        },
+        {
+          "parola": "minerale",
+          "definizione": "Roccia da cui si estrae un metallo"
+        },
+        {
+          "parola": "altoforno",
+          "definizione": "Grande forno in cui dal minerale di ferro si ottiene la ghisa"
+        },
+        {
+          "parola": "lega",
+          "definizione": "Miscuglio di un metallo con altri elementi"
+        }
+      ]
     }
   ],
   "curiosita": [

@@ -73,6 +73,46 @@
         { "a": "Phishing", "b": "Un messaggio falso che cerca di rubarti dati e password" },
         { "a": "Fibra ottica", "b": "Un cavo di vetro sottilissimo in cui i dati viaggiano come luce" }
       ]
+    },
+    {
+      "tipo": "collega",
+      "ruolo": "gioco",
+      "titolo": "Collega le parole della rete",
+      "consegna": "Unisci ogni parola della rete alla sua definizione tracciando una linea.",
+      "coppie": [
+        {
+          "sinistra": "Wi-Fi",
+          "destra": "Collegamento alla rete senza fili, con le onde radio"
+        },
+        {
+          "sinistra": "Server",
+          "destra": "Computer che offre pagine e servizi agli altri computer"
+        },
+        {
+          "sinistra": "Cloud",
+          "destra": "Spazio su computer lontani dove si salvano file e foto"
+        },
+        {
+          "sinistra": "Malware",
+          "destra": "Programma dannoso che può rubare dati o rovinare il dispositivo"
+        },
+        {
+          "sinistra": "URL",
+          "destra": "L'indirizzo di una pagina web"
+        },
+        {
+          "sinistra": "Streaming",
+          "destra": "Guardare o ascoltare un contenuto mentre arriva, senza scaricarlo tutto"
+        },
+        {
+          "sinistra": "Spam",
+          "destra": "Messaggi pubblicitari indesiderati, mandati a moltissime persone"
+        },
+        {
+          "sinistra": "Password",
+          "destra": "Parola segreta che protegge un account"
+        }
+      ]
     }
   ],
   "curiosita": [

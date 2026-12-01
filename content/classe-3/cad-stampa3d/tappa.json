@@ -56,6 +56,46 @@
         { "a": "Supporti", "b": "Sostegni provvisori sotto le parti a sbalzo, da togliere alla fine" },
         { "a": "Fabbricazione additiva", "b": "Si costruisce aggiungendo materiale, invece di toglierlo" }
       ]
+    },
+    {
+      "tipo": "collega",
+      "ruolo": "gioco",
+      "titolo": "Collega le parole della fabbricazione digitale",
+      "consegna": "Unisci ogni parola alla sua definizione tracciando una linea.",
+      "coppie": [
+        {
+          "sinistra": "Estrusione",
+          "destra": "Trasforma una figura piana in un solido, spingendola in altezza"
+        },
+        {
+          "sinistra": "Rivoluzione",
+          "destra": "Fa ruotare una figura attorno a un asse, come al tornio"
+        },
+        {
+          "sinistra": "Prototipo",
+          "destra": "Primo esemplare di un oggetto, per provarlo prima di produrlo"
+        },
+        {
+          "sinistra": "Riempimento",
+          "destra": "La struttura leggera a griglia dentro l'oggetto stampato"
+        },
+        {
+          "sinistra": "Fresa CNC",
+          "destra": "Macchina che toglie materiale da un blocco seguendo il file del computer"
+        },
+        {
+          "sinistra": "Taglio laser",
+          "destra": "Un raggio di luce potente taglia o incide legno, cartone e plastica"
+        },
+        {
+          "sinistra": "Resina",
+          "destra": "Liquido che si indurisce con la luce, strato dopo strato"
+        },
+        {
+          "sinistra": "FabLab",
+          "destra": "Laboratorio aperto a tutti, con stampanti 3D, frese e taglio laser"
+        }
+      ]
     }
   ],
   "curiosita": [

@@ -76,6 +76,54 @@
         { "a": "Apicoltura", "b": "Allevamento delle api" },
         { "a": "Acquacoltura", "b": "Allevamento di pesci, molluschi e crostacei" }
       ]
+    },
+    {
+      "tipo": "cruciverba",
+      "ruolo": "gioco",
+      "titolo": "Il cruciverba dell'allevamento",
+      "consegna": "Completa il cruciverba con le parole dell'allevamento. Tocca una definizione per andare alla sua parola.",
+      "parole": [
+        {
+          "parola": "tratturo",
+          "definizione": "Larga via erbosa percorsa dalle greggi"
+        },
+        {
+          "parola": "transumanza",
+          "definizione": "Spostamento stagionale delle greggi tra la pianura e la montagna"
+        },
+        {
+          "parola": "pastore",
+          "definizione": "Chi custodisce e guida il gregge"
+        },
+        {
+          "parola": "pecora",
+          "definizione": "Animale allevato per la lana, il latte e la carne"
+        },
+        {
+          "parola": "lana",
+          "definizione": "Fibra che si ottiene tosando le pecore"
+        },
+        {
+          "parola": "latte",
+          "definizione": "Alimento prodotto da mucche, capre e pecore"
+        },
+        {
+          "parola": "formaggio",
+          "definizione": "Si ottiene facendo cagliare il latte"
+        },
+        {
+          "parola": "mangime",
+          "definizione": "Cibo preparato per gli animali d'allevamento"
+        },
+        {
+          "parola": "stalla",
+          "definizione": "Edificio in cui vivono le mucche"
+        },
+        {
+          "parola": "pascolo",
+          "definizione": "Prato dove gli animali mangiano erba"
+        }
+      ]
     }
   ],
   "curiosita": [

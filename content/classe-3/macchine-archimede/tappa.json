@@ -63,6 +63,46 @@
         { "nome": "Canna da pesca", "icona": "🎣", "categoria": "terzo" },
         { "nome": "Avambraccio che solleva un peso", "icona": "💪", "categoria": "terzo", "spiegazione": "Il gomito è il fulcro, il bicipite tira vicino al gomito, il peso è nella mano." }
       ]
+    },
+    {
+      "tipo": "indovina",
+      "ruolo": "gioco",
+      "titolo": "Indovina la macchina",
+      "consegna": "Leggi la definizione e indovina la parola una lettera alla volta. A ogni parola indovinata il razzo parte!",
+      "parole": [
+        {
+          "parola": "leva",
+          "definizione": "Asta rigida che ruota attorno a un punto fisso"
+        },
+        {
+          "parola": "fulcro",
+          "definizione": "Il punto fisso attorno a cui ruota la leva"
+        },
+        {
+          "parola": "carrucola",
+          "definizione": "Ruota con una gola in cui scorre una fune"
+        },
+        {
+          "parola": "cuneo",
+          "definizione": "Due piani inclinati uniti: come la lama dell'ascia"
+        },
+        {
+          "parola": "vite",
+          "definizione": "Piano inclinato avvolto attorno a un cilindro"
+        },
+        {
+          "parola": "paranco",
+          "definizione": "Insieme di carrucole fisse e mobili"
+        },
+        {
+          "parola": "braccio",
+          "definizione": "Distanza tra il fulcro e il punto in cui agisce una forza"
+        },
+        {
+          "parola": "potenza",
+          "definizione": "La forza che applichiamo alla macchina"
+        }
+      ]
     }
   ],
   "curiosita": [

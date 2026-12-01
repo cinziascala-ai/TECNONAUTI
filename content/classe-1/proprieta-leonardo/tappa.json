@@ -79,6 +79,54 @@
         { "nome": "Infiammabilità", "categoria": "chimiche" },
         { "nome": "Tossicità", "categoria": "chimiche", "spiegazione": "Alcuni materiali possono rilasciare sostanze dannose: per esempio il piombo non si usa più nelle tubature dell'acqua." }
       ]
+    },
+    {
+      "tipo": "cruciverba",
+      "ruolo": "gioco",
+      "titolo": "Il cruciverba delle proprietà",
+      "consegna": "Completa il cruciverba con le proprietà dei materiali. Tocca una definizione per andare alla sua parola.",
+      "parole": [
+        {
+          "parola": "densità",
+          "definizione": "Massa contenuta in un certo volume: decide se un materiale galleggia"
+        },
+        {
+          "parola": "durezza",
+          "definizione": "Resistenza a farsi graffiare"
+        },
+        {
+          "parola": "elasticità",
+          "definizione": "Capacità di tornare alla forma iniziale quando la forza smette di agire"
+        },
+        {
+          "parola": "fragilità",
+          "definizione": "Un materiale con questa proprietà si rompe di colpo, come il vetro"
+        },
+        {
+          "parola": "tenacità",
+          "definizione": "Capacità di assorbire urti senza rompersi"
+        },
+        {
+          "parola": "duttilità",
+          "definizione": "Capacità di essere tirato in fili sottili"
+        },
+        {
+          "parola": "malleabilità",
+          "definizione": "Capacità di essere ridotto in fogli sottili"
+        },
+        {
+          "parola": "conduttore",
+          "definizione": "Materiale che lascia passare bene il calore o la corrente"
+        },
+        {
+          "parola": "isolante",
+          "definizione": "Materiale che non lascia passare il calore o la corrente"
+        },
+        {
+          "parola": "corrosione",
+          "definizione": "La ruggine ne è un esempio"
+        }
+      ]
     }
   ],
   "curiosita": [

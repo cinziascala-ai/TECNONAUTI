@@ -72,6 +72,54 @@
         { "nome": "Pala eolica", "icona": "💨", "categoria": "generatore" },
         { "nome": "Centrale idroelettrica", "icona": "💧", "categoria": "generatore", "spiegazione": "L'acqua fa girare la turbina, che fa girare l'alternatore." }
       ]
+    },
+    {
+      "tipo": "cruciverba",
+      "ruolo": "gioco",
+      "titolo": "Il cruciverba del magnetismo",
+      "consegna": "Completa il cruciverba con le parole del magnetismo e dei motori elettrici. Tocca una definizione per andare alla sua parola.",
+      "parole": [
+        {
+          "parola": "calamita",
+          "definizione": "Oggetto che attira il ferro"
+        },
+        {
+          "parola": "polo",
+          "definizione": "Ciascuna delle due estremità di una calamita, nord o sud"
+        },
+        {
+          "parola": "bussola",
+          "definizione": "Strumento con un ago magnetico che indica il nord"
+        },
+        {
+          "parola": "elettromagnete",
+          "definizione": "Calamita che funziona solo quando la corrente passa in una bobina"
+        },
+        {
+          "parola": "bobina",
+          "definizione": "Filo di rame avvolto a spirale"
+        },
+        {
+          "parola": "dinamo",
+          "definizione": "Macchina che trasforma il movimento in corrente elettrica"
+        },
+        {
+          "parola": "motore",
+          "definizione": "Macchina che trasforma l'energia elettrica in movimento"
+        },
+        {
+          "parola": "induzione",
+          "definizione": "Fenomeno per cui una calamita che si muove vicino a un filo fa nascere la corrente"
+        },
+        {
+          "parola": "ferro",
+          "definizione": "Il metallo più attratto dalla calamita"
+        },
+        {
+          "parola": "rotore",
+          "definizione": "La parte del motore elettrico che gira"
+        }
+      ]
     }
   ],
   "curiosita": [
