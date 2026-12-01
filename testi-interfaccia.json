@@ -981,7 +981,7 @@
       "sfide": {
         "termoelettrica": "Sfida: la città chiede 500 MW. Producili scegliendo il combustibile che emette meno CO₂.",
         "idroelettrica": "Sfida: produci almeno 100 MW scegliendo la portata dell'acqua e il salto tra il lago e la centrale.",
-        "eolica": "Sfida: con il vento a 8 m/s, produci almeno 10 MW scegliendo il rotore e il numero di pale.",
+        "eolica": "Sfida: con il vento a 8 m/s, produci almeno 10 MW scegliendo il rotore e quanti aerogeneratori costruire.",
         "solare": "Sfida: in una giornata d'inverno, con i pannelli verso sud, produci almeno 8 kWh, quanto serve a una casa in un giorno.",
         "rifiuti": "Sfida: porta la raccolta differenziata almeno al 65%, l'obiettivo di legge, e usa il calore dell'impianto per scaldare le case."
       },
@@ -1014,7 +1014,7 @@
       "pompaggio": "Di notte: pompaggio",
       "pompaggioSpiega": "Di notte l'energia in più della rete riporta l'acqua nel lago in alto: si recupera circa il {r}%.",
       "potenza": "Potenza: {p} MW",
-      "potenzaPala": "Potenza di una pala: {p} MW",
+      "potenzaPala": "Potenza di un aerogeneratore: {p} MW",
       "potenzaKw": "Potenza in questo momento: {p} kW",
       "case": "Case alimentate in un anno: circa {n}",
       "formulaIdro": "P = 9,81 × portata × salto × rendimento (0,9): più acqua e più salto, più energia.",
@@ -1051,7 +1051,7 @@
         "gas": "Gas naturale",
         "cicloCombinato": "Gas in ciclo combinato"
       },
-      "perdite": "Più di metà dell'energia si perde in calore: {p} MW (rendimento {r}%).",
+      "perdite": "Energia persa in calore: {p} MW (rendimento {r}%: solo questa parte diventa elettricità).",
       "consumoOra": "Combustibile bruciato in un'ora: {t} t",
       "co2Ora": "CO₂ emessa in un'ora: {t} t",
       "differenziata": "Raccolta differenziata della città: {d}%",
