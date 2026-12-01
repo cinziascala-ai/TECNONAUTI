@@ -1,0 +1,68 @@
+// Prova finale: Tassellazioni e moduli
+{
+  "titolo": "Prova finale: tassellazioni e moduli",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cos'è una tassellazione?",
+      "opzioni": ["Un tipo di matita", "Un modo di coprire il piano con figure ripetute, senza buchi né sovrapposizioni", "Un disegno in prospettiva", "Una figura con tanti lati"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quanto deve fare la somma degli angoli intorno a un vertice della tassellazione?",
+      "opzioni": ["90°", "180°", "270°", "360°"],
+      "corretta": 3
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di questi poligoni regolari NON copre il piano da solo?",
+      "opzioni": ["Triangolo equilatero", "Quadrato", "Pentagono", "Esagono"],
+      "corretta": 2
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Intorno a un vertice stanno esattamente 3 esagoni regolari.",
+      "corretta": true
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "L'angolo interno dell'ottagono regolare misura [[135]]°: per coprire il piano gli ottagoni hanno bisogno dei [[quadrati]].",
+      "banca": true,
+      "distrattori": ["120", "pentagoni"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Spostare un modulo lungo una direzione, senza girarlo, si chiama:",
+      "opzioni": ["Rotazione", "Traslazione", "Simmetria", "Ingrandimento"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Con il metodo «rosicchia e sposta» l'area del modulo cambia.",
+      "corretta": false,
+      "spiegazione": "Quello che si toglie da un lato si aggiunge al lato opposto: l'area resta uguale."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quanti triangoli equilateri stanno intorno a un vertice?",
+      "opzioni": ["3", "4", "6", "8"],
+      "corretta": 2
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Chi erano i Cosmati?",
+      "opzioni": ["Astronomi", "Marmorari che facevano pavimenti a mosaico geometrico", "Pittori di affreschi", "Costruttori di ponti"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Dove si trova in natura una tassellazione di esagoni?",
+      "opzioni": ["Nelle foglie dell'acero", "Nelle celle degli alveari", "Nelle onde del mare", "Nelle nuvole"],
+      "corretta": 1
+    }
+  ]
+}

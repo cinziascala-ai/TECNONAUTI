@@ -1,0 +1,83 @@
+// Tappa: Tassellazioni e moduli – i pavimenti cosmateschi della cattedrale di Anagni, XIII secolo (classe prima, disegno)
+{
+  "id": "tassellazioni-anagni",
+  "titolo": "Tassellazioni e moduli",
+  "sottotitolo": "Coprire il piano senza buchi",
+  "descrizione": "Sul pavimento a mosaico della cripta di Anagni, insieme a un maestro cosmatesco, scopri che cos'è una tassellazione, quali poligoni regolari coprono il piano da soli e come si inventa un modulo che si incastra con traslazioni, rotazioni e simmetrie.",
+  "classe": 1,
+  "area": "disegno",
+  "ordine": 190,
+  "luogo": { "nome": "Cattedrale di Anagni", "citta": "Anagni", "paese": "Italia", "lat": 41.7436, "lon": 13.1583 },
+  "epoca": { "etichetta": "1231", "anno": 1231 },
+  "outfit": "rinascimento",
+  "guida": {
+    "nome": "Cosma",
+    "ruolo": "Maestro marmoraro",
+    "immagine": "guida-cosma.png",
+    "storico": true,
+    "aspetto": { "pelle": "#d6a27a", "capelliForma": "corti", "capelliColore": "#4a3324", "barba": true }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Anagni, 1231. Nella cripta della cattedrale, alla luce delle candele, alcuni artigiani sistemano migliaia di piccoli pezzi di marmo colorato: rossi, verdi, bianchi. Pian piano compaiono stelle, ruote, triangoli e quadrati che si ripetono." },
+      { "chi": "guida", "testo": "Benvenuto, {nome}! Sono Cosma, maestro marmoraro di Roma. Con la mia famiglia facciamo pavimenti come questo: tagliamo le pietre in forme semplici e le accostiamo senza lasciare nemmeno una fessura." },
+      { "chi": "avatar", "testo": "Ma come fate a sapere quali forme si incastrano?" },
+      { "chi": "guida", "testo": "È tutta una questione di angoli! Triangoli, quadrati ed esagoni stanno bene da soli; altre forme hanno bisogno di compagnia. Vieni, prova anche tu a coprire il pavimento." },
+      { "chi": "narratore", "testo": "Esplora la cripta: tocca i punti luminosi per scoprire i segreti delle tassellazioni." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 26, "y": 66, "etichetta": "Il pavimento a triangoli", "sezione": "che-cos-e-una-tassellazione" },
+    { "x": 50, "y": 52, "etichetta": "La ruota di marmo", "sezione": "i-poligoni-regolari-che-coprono-il-piano" },
+    { "x": 74, "y": 70, "etichetta": "Gli ottagoni e i quadrati", "sezione": "le-tassellazioni-semiregolari" },
+    { "x": 84, "y": 34, "etichetta": "I pezzi da tagliare", "sezione": "moduli-e-trasformazioni" }
+  ],
+  "attivita": [
+    {
+      "tipo": "tassellazione",
+      "ruolo": "esperimento",
+      "titolo": "Coprire il pavimento",
+      "consegna": "Prima prova i poligoni regolari intorno a un vertice e scopri quali coprono il piano da soli. Poi inventa un modulo: modifica due lati del quadrato e guarda come le piastrelle continuano a incastrarsi."
+    },
+    {
+      "tipo": "indovina",
+      "ruolo": "gioco",
+      "titolo": "Indovina la parola del pavimento",
+      "consegna": "Leggi la definizione e indovina la parola, una lettera alla volta.",
+      "parole": [
+        { "parola": "modulo", "definizione": "La forma base che si ripete" },
+        { "parola": "traslazione", "definizione": "Spostare una figura senza girarla" },
+        { "parola": "rotazione", "definizione": "Girare una figura intorno a un punto" },
+        { "parola": "esagono", "definizione": "Il poligono delle celle delle api" },
+        { "parola": "mosaico", "definizione": "Immagine fatta di tanti piccoli pezzi accostati" },
+        { "parola": "vertice", "definizione": "Il punto dove si incontrano i lati" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "I **Cosmati** erano famiglie di marmorari romani dei secoli XII e XIII: riusavano il marmo colorato delle rovine antiche, tagliandolo in piccoli pezzi geometrici.",
+    "Le **api** costruiscono le celle esagonali: l'esagono copre il piano senza buchi e, a parità di area, usa meno cera di triangoli e quadrati.",
+    "L'artista olandese **M. C. Escher**, che visse a lungo in Italia, trasformava i moduli di una tassellazione in pesci, uccelli e lucertole che si incastrano perfettamente."
+  ],
+  "ponti": [
+    { "materia": "matematica", "testo": "Un poligono regolare copre il piano da solo solo se il suo angolo interno sta un numero intero di volte in **360°**: succede per 60° (triangolo), 90° (quadrato) e 120° (esagono)." },
+    { "materia": "arte", "testo": "I pavimenti cosmateschi, i mosaici romani e le decorazioni islamiche dell'Alhambra usano tassellazioni sempre più complesse." },
+    { "materia": "scienze", "testo": "In natura si trovano tassellazioni negli **alveari**, nelle scaglie dei serpenti, nelle colonne di basalto che si spaccano in prismi esagonali." },
+    { "materia": "storia", "testo": "La cattedrale di **Anagni** fu molto legata ai papi del Medioevo: nella città è ricordato lo «schiaffo» al papa Bonifacio VIII del 1303." },
+    { "materia": "inglese", "testo": "In inglese la tassellazione è la **tessellation**, la piastrella la **tile** e il modulo il **pattern unit**." }
+  ],
+  "glossario": [
+    { "it": "tassellazione", "en": "tessellation" },
+    { "it": "piastrella", "en": "tile" },
+    { "it": "modulo", "en": "module" },
+    { "it": "poligono regolare", "en": "regular polygon" },
+    { "it": "vertice", "en": "vertex" },
+    { "it": "angolo interno", "en": "interior angle" },
+    { "it": "traslazione", "en": "translation" },
+    { "it": "rotazione", "en": "rotation" },
+    { "it": "simmetria", "en": "reflection" },
+    { "it": "mosaico", "en": "mosaic" }
+  ],
+  "timbro": { "simbolo": "tassello" }
+}
