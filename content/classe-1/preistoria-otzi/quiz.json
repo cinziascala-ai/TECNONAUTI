@@ -1,0 +1,79 @@
+// Prova finale: Gli strumenti della preistoria
+{
+  "titolo": "Prova finale: gli strumenti della preistoria",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cos'è la tecnologia?",
+      "opzioni": [
+        "Solo l'uso dei computer",
+        "L'insieme di conoscenze e strumenti con cui l'uomo trasforma i materiali per soddisfare i suoi bisogni",
+        "Lo studio delle stelle",
+        "Una materia nata nel Novecento"
+      ],
+      "corretta": 1
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni bisogno al suo tipo.",
+      "coppie": [
+        { "sinistra": "Mangiare", "destra": "Primario" },
+        { "sinistra": "Ripararsi dal freddo", "destra": "Primario" },
+        { "sinistra": "Viaggiare per divertimento", "destra": "Secondario" },
+        { "sinistra": "Ascoltare musica", "destra": "Secondario" }
+      ]
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine i periodi, dal più antico.",
+      "elementi": ["Paleolitico", "Neolitico", "Età del rame", "Età del bronzo", "Età del ferro"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Perché la selce era la pietra preferita per gli strumenti?",
+      "opzioni": ["Perché galleggia", "Perché si scheggia in lame taglienti", "Perché è morbida", "Perché è colorata"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "L'agricoltura e la ceramica nascono nel Neolitico.",
+      "corretta": true
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Il bronzo è una lega di rame e [[stagno]]; la lama dell'ascia di Ötzi era di [[rame]].",
+      "banca": true,
+      "distrattori": ["ferro", "oro"]
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni materiale alla sua origine.",
+      "coppie": [
+        { "sinistra": "Corteccia di betulla", "destra": "Vegetale" },
+        { "sinistra": "Pelle di capra", "destra": "Animale" },
+        { "sinistra": "Selce", "destra": "Minerale" }
+      ]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Ötzi visse circa 500 anni fa.",
+      "corretta": false,
+      "spiegazione": "Ötzi visse circa 5300 anni fa, nell'età del rame."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa portava Ötzi nel contenitore di corteccia di betulla?",
+      "opzioni": ["Acqua", "Le braci per accendere il fuoco", "Monete", "Frecce"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Dove è conservato oggi Ötzi?",
+      "opzioni": ["A Roma", "A Bolzano, nel Museo archeologico dell'Alto Adige", "A Vienna", "Nel ghiacciaio"],
+      "corretta": 1
+    }
+  ]
+}

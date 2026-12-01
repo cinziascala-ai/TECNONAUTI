@@ -1,0 +1,101 @@
+// Tappa: Gli strumenti della preistoria – Ötzi, l'uomo venuto dal ghiaccio, Alpi Venoste, circa 3300 a.C. (classe prima, teoria)
+{
+  "id": "preistoria-otzi",
+  "titolo": "Gli strumenti della preistoria",
+  "sottotitolo": "I bisogni dell'uomo e le prime tecnologie",
+  "descrizione": "Sulle Alpi, con Ötzi, l'uomo dell'età del rame trovato nel ghiaccio, scopri che cos'è la tecnologia: i bisogni dell'uomo, i primi strumenti e i materiali con cui erano fatti.",
+  "classe": 1,
+  "area": "teoria",
+  "ordine": 1,
+  "luogo": { "nome": "Ghiacciaio del Similaun", "citta": "Val Senales (Bolzano)", "paese": "Italia", "lat": 46.7789, "lon": 10.8403 },
+  "epoca": { "etichetta": "Età del rame, circa 3300 a.C.", "anno": -3300 },
+  "outfit": "grecia-antica",
+  "guida": {
+    "nome": "Ötzi",
+    "ruolo": "Uomo dell'età del rame (personaggio ricostruito)",
+    "immagine": "guida-otzi.png",
+    "storico": true,
+    "aspetto": { "pelle": "#c98d62", "capelliForma": "lunghi", "capelliColore": "#2a1c14", "barba": true, "taglio": "veste" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Alpi, più di cinquemila anni fa. Su un passo di montagna coperto di neve cammina un uomo con un mantello di pelle, un arco più alto di lui, una faretra piena di frecce e una piccola ascia dalla lama lucente." },
+      { "chi": "guida", "testo": "Fermati, {nome}, qui il vento è forte. Gli archeologi del tuo tempo mi chiamano Ötzi: mi hanno trovato nel ghiaccio, con tutto quello che portavo. Ogni oggetto che vedi l'ho fatto io, o qualcuno del mio villaggio." },
+      { "chi": "avatar", "testo": "Ma senza fabbriche e senza negozi, come si fa a costruire tutto?" },
+      { "chi": "guida", "testo": "Si guarda la natura! Pietra, legno, pelle, osso, corteccia, e il rame, il metallo nuovo. Per ogni bisogno, un'idea e un materiale. È questa la tecnologia. Vieni, ti faccio vedere il mio equipaggiamento." },
+      { "chi": "narratore", "testo": "Esplora il passo di montagna: tocca i punti luminosi per scoprire gli strumenti della preistoria. Le parole di Ötzi sono immaginate: nessuno sa che lingua parlasse." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 50, "y": 44, "etichetta": "L'ascia di rame", "sezione": "l-equipaggiamento-di-otzi" },
+    { "x": 24, "y": 58, "etichetta": "Il fuoco nel bivacco", "sezione": "i-bisogni-dell-uomo" },
+    { "x": 76, "y": 52, "etichetta": "Le frecce con la punta di selce", "sezione": "l-eta-della-pietra" },
+    { "x": 64, "y": 24, "etichetta": "Il ghiacciaio", "sezione": "otzi-l-uomo-venuto-dal-ghiaccio" }
+  ],
+  "attivita": [
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Di che cosa è fatto?",
+      "consegna": "Gli oggetti di Ötzi erano fatti con materiali presi dalla natura. Metti ognuno nel contenitore del suo materiale principale.",
+      "categorie": [
+        { "id": "vegetale", "nome": "Origine vegetale", "colore": "verde", "descrizione": "legno, corteccia, erba, fibre" },
+        { "id": "animale", "nome": "Origine animale", "colore": "marrone", "descrizione": "pelle, pelliccia, osso, corno, tendini" },
+        { "id": "minerale", "nome": "Origine minerale", "colore": "grigio", "descrizione": "pietra e metallo" }
+      ],
+      "oggetti": [
+        { "nome": "Arco di legno di tasso", "icona": "🏹", "categoria": "vegetale" },
+        { "nome": "Contenitore di corteccia di betulla", "icona": "🪣", "categoria": "vegetale", "spiegazione": "Ötzi ci portava le braci per accendere il fuoco." },
+        { "nome": "Mantello d'erba intrecciata", "icona": "🌾", "categoria": "vegetale" },
+        { "nome": "Manico dell'ascia in legno di tasso", "icona": "🪵", "categoria": "vegetale" },
+        { "nome": "Gambali di pelle di capra", "icona": "🐐", "categoria": "animale" },
+        { "nome": "Berretto di pelliccia d'orso", "icona": "🐻", "categoria": "animale" },
+        { "nome": "Faretra di pelle di camoscio", "icona": "🎯", "categoria": "animale" },
+        { "nome": "Punteruolo d'osso", "icona": "🦴", "categoria": "animale" },
+        { "nome": "Punta di freccia di selce", "icona": "🪨", "categoria": "minerale", "spiegazione": "La selce si scheggia in lame taglienti come rasoi." },
+        { "nome": "Pugnale di selce", "icona": "🗡️", "categoria": "minerale" },
+        { "nome": "Lama dell'ascia di rame", "icona": "🪓", "categoria": "minerale", "spiegazione": "Il rame era il metallo nuovo: la sua età si chiama età del rame." }
+      ]
+    },
+    {
+      "tipo": "collega",
+      "ruolo": "gioco",
+      "titolo": "Il bisogno e lo strumento",
+      "consegna": "Ogni strumento nasce da un bisogno: collega il bisogno allo strumento che lo soddisfa.",
+      "coppie": [
+        { "sinistra": "Procurarsi il cibo cacciando", "destra": "Arco e frecce" },
+        { "sinistra": "Tagliare la carne e le pelli", "destra": "Pugnale di selce" },
+        { "sinistra": "Abbattere alberi e lavorare il legno", "destra": "Ascia" },
+        { "sinistra": "Ripararsi dal freddo", "destra": "Mantello e scarpe imbottite di fieno" },
+        { "sinistra": "Portare con sé il fuoco", "destra": "Contenitore di corteccia con le braci" },
+        { "sinistra": "Cucire le pelli", "destra": "Punteruolo d'osso e tendini" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Ötzi fu trovato il **19 settembre 1991** da due escursionisti tedeschi, sul confine tra Italia e Austria. All'inizio si pensava fosse un alpinista morto da poco: era morto più di **5000 anni** prima.",
+    "Sulla pelle di Ötzi ci sono più di **sessanta tatuaggi**, piccole linee e croci fatte con il carbone: forse erano una cura per i dolori alle articolazioni.",
+    "Nelle scarpe di Ötzi c'era del **fieno** per tenere caldi i piedi; la suola era di pelle d'orso e la tomaia di pelle di cervo. Alcuni ricercatori le hanno ricostruite e ci hanno camminato in montagna: funzionano!"
+  ],
+  "ponti": [
+    { "materia": "storia", "testo": "La **preistoria** si divide in età della pietra (Paleolitico, Mesolitico, Neolitico) ed età dei metalli (rame, bronzo, ferro). Ötzi visse nell'età del rame, alla fine del Neolitico." },
+    { "materia": "scienze", "testo": "Il corpo di Ötzi si è conservato perché il ghiaccio lo ha **mummificato** in modo naturale: il freddo e il secco hanno impedito che si decomponesse." },
+    { "materia": "geografia", "testo": "Il punto in cui fu trovato Ötzi, a oltre 3200 metri di quota, è a pochi metri dal **confine** tra Italia e Austria: i geografi dovettero misurarlo con cura per decidere a chi spettava." },
+    { "materia": "arte", "testo": "Ötzi è conservato a **Bolzano**, nel Museo archeologico dell'Alto Adige, in una cella frigorifera a −6 °C; gli artisti ne hanno ricostruito l'aspetto con un modello a grandezza naturale." },
+    { "materia": "inglese", "testo": "In inglese la preistoria è la **prehistory**, lo strumento il **tool** e l'età del rame la **Copper Age**." }
+  ],
+  "glossario": [
+    { "it": "tecnologia", "en": "technology" },
+    { "it": "strumento", "en": "tool" },
+    { "it": "bisogno", "en": "need" },
+    { "it": "preistoria", "en": "prehistory" },
+    { "it": "selce", "en": "flint" },
+    { "it": "ascia", "en": "axe" },
+    { "it": "arco", "en": "bow" },
+    { "it": "freccia", "en": "arrow" },
+    { "it": "rame", "en": "copper" },
+    { "it": "archeologo", "en": "archaeologist" }
+  ],
+  "timbro": { "simbolo": "selce" }
+}
