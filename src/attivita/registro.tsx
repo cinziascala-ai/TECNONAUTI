@@ -62,6 +62,7 @@ const COMPONENTI: Record<Attivita['tipo'], LazyExoticComponent<ComponentType<Pro
   'trattamento-latte': lazy(() => import('./alimenti/TrattamentoLatte')),
   'pesca-sostenibile': lazy(() => import('./pesca/PescaSostenibile')),
   'curve-livello': lazy(() => import('./curve/CurveLivello')),
+  mobilita: lazy(() => import('./mobilita/Mobilita')),
 };
 
 export function VistaAttivita({ attivita, indice, chiaveTappa }: { attivita: Attivita; indice: number; chiaveTappa: string }) {

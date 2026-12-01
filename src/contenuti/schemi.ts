@@ -457,7 +457,9 @@ const trattamentoLatte = z.object({ tipo: z.literal('trattamento-latte'), ...bas
 const pescaSostenibile = z.object({ tipo: z.literal('pesca-sostenibile'), ...baseAttivita }).strict();
 const curveLivello = z.object({ tipo: z.literal('curve-livello'), ...baseAttivita }).strict();
 
-const unioneAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido, assonometria, sviluppo, simmetria, scala, sezioneSolido, pianta, prospettiva, ponte, quotatura, leva, stampa3d, reazioneNucleare, motoreTermico, cruciverba, collega, crucipuzzle, indovina, casaEnergia, visteSolido, progettoDesign, foglioDisegno, etichetta, rilievo, solidoRuotato, centrale, coding, iaClassificatore, lettering, tassellazione, lievitazione, trattamentoLatte, pescaSostenibile, curveLivello], {
+const mobilita = z.object({ tipo: z.literal('mobilita'), ...baseAttivita }).strict();
+
+const unioneAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido, assonometria, sviluppo, simmetria, scala, sezioneSolido, pianta, prospettiva, ponte, quotatura, leva, stampa3d, reazioneNucleare, motoreTermico, cruciverba, collega, crucipuzzle, indovina, casaEnergia, visteSolido, progettoDesign, foglioDisegno, etichetta, rilievo, solidoRuotato, centrale, coding, iaClassificatore, lettering, tassellazione, lievitazione, trattamentoLatte, pescaSostenibile, curveLivello, mobilita], {
   errorMap: (issue, ctx) =>
     issue.code === 'invalid_union_discriminator'
       ? { message: `"tipo" non valido. Tipi possibili: ${issue.options.join(', ')}` }

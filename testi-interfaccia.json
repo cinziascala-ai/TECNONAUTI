@@ -1281,6 +1281,36 @@
       "asseQuota": "quota (m)",
       "profiloSpiega": "Per disegnare il profilo a mano si segnano su una striscia di carta i punti dove la sezione taglia le curve, con la loro quota, e poi si riportano su un grafico. Qui le altezze sono esagerate rispetto alle distanze, per vedere meglio le forme.",
       "legenda": "Le curve di livello uniscono i punti alla stessa quota, ogni {e} m (equidistanza). Le curve più spesse, ogni {d} m, sono le direttrici e hanno la quota scritta."
+    },
+    "mobilita": {
+      "sfida": "Sfida: organizza la settimana della famiglia. La CO₂ deve scendere al massimo al {q}% di quella con tutti i viaggi in auto a benzina, nessun viaggio deve durare troppo e la famiglia deve camminare o pedalare almeno {m} minuti in tutto.",
+      "tragitti": {
+        "scuola": "Tu vai a scuola",
+        "lavoroMamma": "La mamma va al lavoro, in un'altra città",
+        "lavoroPapa": "Il papà va al lavoro, in città",
+        "spesa": "La spesa al mercato, in due",
+        "gita": "La gita della domenica, in quattro"
+      },
+      "dettagli": "{km} km, {v} viaggi alla settimana, {p} persone. Tempo massimo: {m} minuti.",
+      "mezzi": {
+        "piedi": "A piedi",
+        "bici": "In bici",
+        "autobus": "In autobus",
+        "treno": "In treno",
+        "autoBenzina": "Auto a benzina",
+        "autoElettrica": "Auto elettrica"
+      },
+      "viaggio": "Un viaggio: {t} minuti, {c} kg di CO₂, {e} €.",
+      "troppoLento": "Troppo lento!",
+      "totaleCo2": "CO₂ della settimana: {c} kg, contro {r} kg con tutti i viaggi in auto a benzina ({p}%).",
+      "barraDescrizione": "La CO₂ della settimana è il {p}% di quella con tutti i viaggi in auto a benzina.",
+      "limite": "obiettivo",
+      "totali": "Spesa: {e} € · Energia: {k} kWh · Movimento: {m} minuti a piedi o in bici.",
+      "riuscita": "Ottimo! La famiglia inquina molto meno, arriva in tempo, spende meno e si muove di più.",
+      "lenti": "Qualche viaggio dura troppo: per quel tragitto scegli un mezzo più veloce.",
+      "troppaCo2": "La CO₂ è ancora troppa: dove puoi, prova i mezzi pubblici, la bici o l'auto elettrica, e condividi l'auto.",
+      "pocoMovimento": "La CO₂ va bene, ma la famiglia si muove troppo poco: per i tragitti corti prova a piedi o in bici.",
+      "spiega": "L'auto inquina lo stesso con una o quattro persone a bordo, mentre i biglietti di autobus e treno si pagano a testa: per questo conviene viaggiare in tanti. L'auto elettrica non emette gas di scarico, ma l'elettricità che usa viene in parte da centrali a gas."
     }
   },
   "quiz": {

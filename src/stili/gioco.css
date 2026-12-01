@@ -605,3 +605,12 @@ html[data-stile] .scheda .tenue { color: #574639; }
 .barra-fondo { display: block; height: 14px; border-radius: 7px; background: #efe6d4; overflow: hidden; }
 .barra-fondo > span { display: block; height: 100%; transition: width 0.3s; }
 .foglio-curve { width: 100%; max-width: 40rem; display: block; border-radius: 8px; touch-action: manipulation; }
+
+/* mobilità sostenibile */
+.mobilita { display: grid; gap: 0.7rem; }
+.mobilita-tragitti { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 0.6rem; }
+.mobilita-tragitto { border: 1.5px solid var(--bordo); border-radius: 12px; padding: 0.5rem 0.7rem; display: grid; gap: 0.35rem; margin: 0; }
+.mobilita-tragitto legend { font-weight: 700; padding: 0 0.3rem; }
+.mobilita-tragitto.lento { border-color: #c8502a; background: #fff3ee; }
+.mobilita-tragitto p { margin: 0; }
+.foglio-mobilita { width: 100%; max-width: 28rem; display: block; }

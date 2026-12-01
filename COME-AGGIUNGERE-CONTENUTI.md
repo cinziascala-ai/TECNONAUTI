@@ -224,6 +224,7 @@ Ogni attività è un componente riutilizzabile: **cambiando solo il testo nel fi
 | `trattamento-latte` | nessun campo in più | «il trattamento del latte»: temperatura e tempo per il latte fresco pastorizzato e per il latte UHT |
 | `pesca-sostenibile` | nessun campo in più | «pesca sostenibile»: vent'anni di pesca scegliendo la quota e la rete, senza far crollare la popolazione |
 | `curve-livello` | nessun campo in più | «curve di livello»: trovare la cima, confrontare due sentieri e costruire il profilo di una sezione |
+| `mobilita` | nessun campo in più | «la settimana della famiglia»: si sceglie il mezzo per ogni spostamento, riducendo la CO₂ senza perdere tempo e muovendosi di più |
 
 Colori per `smista`: `verde`, `blu`, `giallo`, `grigio`, `marrone`, `rosso`, `bianco`, `viola`, `arancione`, `azzurro`.
 
