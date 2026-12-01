@@ -1,0 +1,93 @@
+// Tappa: Le macchine semplici – Archimede a Siracusa, circa 240 a.C. (classe terza, teoria)
+{
+  "id": "macchine-archimede",
+  "titolo": "Le macchine semplici",
+  "sottotitolo": "Leve, carrucole e piani inclinati",
+  "descrizione": "Nel porto di Siracusa, con Archimede, scopri le macchine semplici: la leva e i suoi tre generi, la carrucola e il paranco, il piano inclinato, il cuneo e la vite.",
+  "classe": 3,
+  "area": "teoria",
+  "ordine": 130,
+  "luogo": { "nome": "Porto di Siracusa", "citta": "Siracusa", "paese": "Italia", "lat": 37.0596, "lon": 15.2908 },
+  "epoca": { "etichetta": "Età ellenistica, circa 240 a.C.", "anno": -240 },
+  "outfit": "grecia-antica",
+  "guida": {
+    "nome": "Archimede",
+    "ruolo": "Matematico, fisico e inventore",
+    "immagine": "guida-archimede.png",
+    "storico": true,
+    "aspetto": { "pelle": "#d6a27a", "capelliForma": "ricci", "capelliColore": "#8c8c8c", "barba": true, "taglio": "veste" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Siracusa, intorno al 240 a.C. Sulla spiaggia del porto c'è una nave enorme, appena costruita: decine di uomini tirano le funi, ma lo scafo non si muove di un dito." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Io sono Archimede. Il re Gerone dice che questa nave non si potrà mai varare. Io gli ho promesso che la sposterò da solo." },
+      { "chi": "avatar", "testo": "Da solo? Ma servono cento persone!" },
+      { "chi": "guida", "testo": "Con le macchine giuste no! Una leva, una serie di carrucole, una vite: sono macchine semplici, ma moltiplicano la forza. Datemi un punto d'appoggio e solleverò il mondo! Vieni, ti mostro come." },
+      { "chi": "narratore", "testo": "Esplora il porto: tocca i punti luminosi per scoprire i segreti delle macchine semplici." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 26, "y": 60, "etichetta": "La lunga leva", "sezione": "la-leva" },
+    { "x": 50, "y": 34, "etichetta": "Le carrucole della nave", "sezione": "la-carrucola-e-il-paranco" },
+    { "x": 76, "y": 62, "etichetta": "La rampa di legno", "sezione": "il-piano-inclinato-il-cuneo-e-la-vite" },
+    { "x": 84, "y": 30, "etichetta": "Archimede e il re", "sezione": "archimede-di-siracusa" }
+  ],
+  "attivita": [
+    {
+      "tipo": "leva",
+      "ruolo": "esperimento",
+      "titolo": "Il banco di Archimede",
+      "consegna": "Risolvi le cinque sfide: cambia la potenza o sposta il fulcro finché la leva resta orizzontale, in equilibrio. Ricorda la regola: P × bP = R × bR. Poi prova la leva libera, per scoprire i tre generi, e le carrucole.",
+      "carrucole": true
+    },
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "Che genere di leva?",
+      "consegna": "Guarda dove sono il fulcro, la resistenza e la potenza in ogni oggetto e mettilo nel genere giusto.",
+      "categorie": [
+        { "id": "primo", "nome": "Primo genere", "colore": "blu", "descrizione": "fulcro in mezzo" },
+        { "id": "secondo", "nome": "Secondo genere", "colore": "verde", "descrizione": "resistenza in mezzo" },
+        { "id": "terzo", "nome": "Terzo genere", "colore": "arancione", "descrizione": "potenza in mezzo" }
+      ],
+      "oggetti": [
+        { "nome": "Forbici", "icona": "✂️", "categoria": "primo", "spiegazione": "Il perno è il fulcro, tra le dita (potenza) e la carta (resistenza)." },
+        { "nome": "Altalena a bilico", "icona": "⚖️", "categoria": "primo" },
+        { "nome": "Tenaglie", "icona": "🔧", "categoria": "primo" },
+        { "nome": "Bilancia a due piatti", "icona": "⚖️", "categoria": "primo" },
+        { "nome": "Carriola", "icona": "🛒", "categoria": "secondo", "spiegazione": "La ruota è il fulcro, il carico sta in mezzo, le mani sollevano i manici." },
+        { "nome": "Schiaccianoci", "icona": "🌰", "categoria": "secondo" },
+        { "nome": "Apribottiglie", "icona": "🍾", "categoria": "secondo" },
+        { "nome": "Pinzette", "icona": "🤏", "categoria": "terzo", "spiegazione": "Le dita premono in mezzo, tra la cerniera e le punte: sono svantaggiose ma precise." },
+        { "nome": "Canna da pesca", "icona": "🎣", "categoria": "terzo" },
+        { "nome": "Avambraccio che solleva un peso", "icona": "💪", "categoria": "terzo", "spiegazione": "Il gomito è il fulcro, il bicipite tira vicino al gomito, il peso è nella mano." }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Secondo Plutarco, Archimede riuscì a far muovere da solo una grande nave tirata a secco, usando un sistema di carrucole: il re Gerone ne fu così colpito da dire che d'ora in poi bisognava credere a tutto ciò che Archimede diceva.",
+    "La **vite di Archimede** è un tubo con dentro una spirale: girandola, l'acqua sale. Si usa ancora oggi per sollevare acqua e fanghi negli impianti di depurazione.",
+    "Archimede difese Siracusa dall'assedio dei Romani con macchine da guerra, come grandi gru che sollevavano le navi nemiche. Morì nel 212 a.C., quando la città fu conquistata."
+  ],
+  "ponti": [
+    { "materia": "matematica", "testo": "La legge della leva è una **proporzione**: P : R = bR : bP. Se il braccio della potenza è il doppio, basta metà della forza." },
+    { "materia": "scienze", "testo": "Il nostro corpo è pieno di leve: le ossa sono i bracci, le articolazioni i fulcri, i muscoli forniscono la potenza." },
+    { "materia": "storia", "testo": "Siracusa era una delle città più ricche e potenti del mondo greco; fu conquistata dai Romani durante la seconda guerra punica." },
+    { "materia": "italiano", "testo": "«Eureka!», cioè «Ho trovato!», è la parola che, secondo la leggenda, Archimede gridò uscendo dal bagno quando scoprì il principio della spinta dei liquidi." },
+    { "materia": "inglese", "testo": "In inglese la leva è la **lever**, il fulcro il **fulcrum**, la carrucola la **pulley** e il piano inclinato l'**inclined plane**." }
+  ],
+  "glossario": [
+    { "it": "macchina semplice", "en": "simple machine" },
+    { "it": "leva", "en": "lever" },
+    { "it": "fulcro", "en": "fulcrum" },
+    { "it": "potenza", "en": "effort", "definizione": "la forza che si applica alla macchina" },
+    { "it": "resistenza", "en": "load", "definizione": "la forza (o il peso) da vincere" },
+    { "it": "braccio", "en": "arm" },
+    { "it": "carrucola", "en": "pulley" },
+    { "it": "piano inclinato", "en": "inclined plane" },
+    { "it": "cuneo", "en": "wedge" },
+    { "it": "vite", "en": "screw" }
+  ],
+  "timbro": { "simbolo": "leva" }
+}

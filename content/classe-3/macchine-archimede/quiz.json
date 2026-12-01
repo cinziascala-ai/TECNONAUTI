@@ -1,0 +1,71 @@
+// Prova finale: Le macchine semplici
+{
+  "titolo": "Prova finale: le macchine semplici",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Qual è la condizione di equilibrio della leva?",
+      "opzioni": ["P + bP = R + bR", "P × bP = R × bR", "P = R sempre", "bP = bR sempre"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Su un'altalena un bambino di 20 kg siede a 3 m dal fulcro. A che distanza deve sedersi un amico di 30 kg per stare in equilibrio?",
+      "opzioni": ["1 m", "2 m", "3 m", "4,5 m"],
+      "corretta": 1
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni genere di leva alla sua caratteristica.",
+      "coppie": [
+        { "sinistra": "Primo genere", "destra": "Il fulcro sta in mezzo" },
+        { "sinistra": "Secondo genere", "destra": "La resistenza sta in mezzo" },
+        { "sinistra": "Terzo genere", "destra": "La potenza sta in mezzo" }
+      ]
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Le leve di secondo genere sono sempre vantaggiose.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Di che genere sono le pinzette?",
+      "opzioni": ["Primo", "Secondo", "Terzo", "Non sono una leva"],
+      "corretta": 2
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Con una carrucola mobile, quanta forza serve per sollevare 40 kg?",
+      "opzioni": ["40 kg", "20 kg", "10 kg", "80 kg"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "La carrucola fissa dimezza la forza necessaria.",
+      "corretta": false,
+      "spiegazione": "La carrucola fissa non riduce la forza: cambia solo la direzione in cui si tira."
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "La vite è un piano [[inclinato]] avvolto attorno a un cilindro; il coltello e l'ascia sono [[cunei]].",
+      "banca": true,
+      "distrattori": ["verticale", "leve"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa si «paga» usando una macchina semplice che riduce la forza?",
+      "opzioni": ["Niente: si guadagna sempre", "Bisogna fare uno spostamento più lungo", "Serve più energia elettrica", "La macchina si rompe presto"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "A chi è attribuita la frase «Datemi un punto d'appoggio e solleverò il mondo»?",
+      "opzioni": ["Leonardo da Vinci", "Archimede", "Galileo Galilei", "Pitagora"],
+      "corretta": 1
+    }
+  ]
+}
