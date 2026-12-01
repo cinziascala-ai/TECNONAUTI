@@ -1,0 +1,67 @@
+// Prova finale: La mobilità sostenibile
+{
+  "titolo": "Prova finale: la mobilità sostenibile",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di questi mezzi emette meno CO₂ per persona e per km?",
+      "opzioni": ["Auto a benzina con una persona", "Bicicletta", "Autobus", "Auto elettrica con una persona"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Un'auto emette 160 g di CO₂ per km e a bordo ci sono 4 persone. Quanti grammi per km a persona?",
+      "opzioni": ["40 g", "160 g", "640 g", "4 g"],
+      "corretta": 0
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "L'auto elettrica non emette gas di scarico mentre viaggia.",
+      "corretta": true
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Un'auto elettrica è sempre a emissioni zero, qualunque sia l'origine dell'elettricità.",
+      "corretta": false,
+      "spiegazione": "Se l'elettricità viene da centrali a combustibili fossili, la CO₂ si emette nella centrale."
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Quanti km fa un'auto elettrica con una carica si chiama [[autonomia]]; condividere l'auto con chi fa lo stesso percorso si chiama [[car pooling]].",
+      "banca": true,
+      "distrattori": ["cilindrata", "car wash"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa vuol dire intermodalità?",
+      "opzioni": ["Usare sempre lo stesso mezzo", "Combinare più mezzi nello stesso viaggio", "Viaggiare solo di notte", "Cambiare auto ogni anno"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Qual è un vantaggio del motore elettrico rispetto a quello a benzina?",
+      "opzioni": ["Ha un rendimento molto più alto", "Pesa di più", "Fa più rumore", "Usa più carburante"],
+      "corretta": 0
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Per un tragitto di 2 km in città, quale scelta è più sostenibile e spesso anche veloce?",
+      "opzioni": ["L'auto a benzina", "La bici", "L'aereo", "Un taxi da solo"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Un autobus pieno occupa meno spazio delle auto necessarie a trasportare le stesse persone.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa sono le zone 30?",
+      "opzioni": ["Parcheggi da 30 posti", "Zone dove le auto devono andare al massimo a 30 km/h", "Strade lunghe 30 km", "Aree vietate ai pedoni"],
+      "corretta": 1
+    }
+  ]
+}

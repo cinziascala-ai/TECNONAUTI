@@ -1,0 +1,87 @@
+// Tappa: La mobilità sostenibile – Torino, oggi (classe terza, teoria)
+{
+  "id": "mobilita-torino",
+  "titolo": "La mobilità sostenibile",
+  "sottotitolo": "Muoversi inquinando meno",
+  "descrizione": "Nella città dell'automobile italiana scopri quanto inquinano i diversi mezzi di trasporto, come funziona un'auto elettrica, perché contano i mezzi pubblici, la bici e la condivisione, e come organizzare gli spostamenti di una famiglia in modo più sostenibile.",
+  "classe": 3,
+  "area": "teoria",
+  "ordine": 270,
+  "luogo": { "nome": "Lingotto", "citta": "Torino", "paese": "Italia", "lat": 45.0336, "lon": 7.6667 },
+  "epoca": { "etichetta": "Oggi", "anno": 2025 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Federica",
+    "ruolo": "Ingegnera dei trasporti",
+    "immagine": "guida-federica.png",
+    "storico": false,
+    "aspetto": { "pelle": "#e8b994", "capelliForma": "lunghi", "capelliColore": "#8a5a34", "occhiali": "rettangolari" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Torino, oggi. Sul tetto di una vecchia fabbrica di automobili c'è ancora la pista dove si provavano le auto. Sotto, nelle strade, passano tram, biciclette, autobus elettrici e una lunga coda di macchine ferme al semaforo." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Federica, ingegnera dei trasporti. Qui un tempo si costruivano migliaia di auto al giorno. Oggi il mio lavoro è aiutare la città a muoversi meglio: meno traffico, meno smog, meno incidenti." },
+      { "chi": "avatar", "testo": "Basta comprare tutti un'auto elettrica, no?" },
+      { "chi": "guida", "testo": "Aiuta, ma non basta: anche un'auto elettrica occupa spazio e sta in coda. La vera domanda è: qual è il mezzo giusto per ogni viaggio? Vieni, organizziamo insieme la settimana di una famiglia." },
+      { "chi": "narratore", "testo": "Esplora la città: tocca i punti luminosi per scoprire i segreti della mobilità sostenibile." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 24, "y": 64, "etichetta": "La coda di auto", "sezione": "il-problema-dei-trasporti" },
+    { "x": 46, "y": 52, "etichetta": "Il tram e l'autobus", "sezione": "i-mezzi-a-confronto" },
+    { "x": 68, "y": 66, "etichetta": "La colonnina di ricarica", "sezione": "l-auto-elettrica" },
+    { "x": 84, "y": 44, "etichetta": "Le bici in condivisione", "sezione": "condividere-e-combinare" }
+  ],
+  "attivita": [
+    {
+      "tipo": "mobilita",
+      "ruolo": "esperimento",
+      "titolo": "La settimana della famiglia",
+      "consegna": "Per ogni spostamento della settimana scegli un mezzo: a piedi, in bici, in autobus, in treno, in auto a benzina o elettrica. Guarda tempi, CO₂ e costi, e trova una combinazione che inquini poco, sia abbastanza veloce e faccia muovere la famiglia."
+    },
+    {
+      "tipo": "crucipuzzle",
+      "ruolo": "gioco",
+      "titolo": "Il crucipuzzle della città",
+      "consegna": "Trova nella griglia le parole della mobilità sostenibile.",
+      "parole": [
+        { "parola": "bicicletta", "definizione": "si muove con la forza delle gambe" },
+        { "parola": "tram", "definizione": "corre sui binari in mezzo alla città" },
+        { "parola": "batteria", "definizione": "accumula l'energia dell'auto elettrica" },
+        { "parola": "ricarica", "definizione": "si fa alla colonnina" },
+        { "parola": "traffico", "definizione": "troppe auto nello stesso momento" },
+        { "parola": "smog", "definizione": "inquinamento dell'aria in città" },
+        { "parola": "metropolitana", "definizione": "il treno che corre sotto la città" },
+        { "parola": "sharing", "definizione": "usare un mezzo condiviso" },
+        { "parola": "autonomia", "definizione": "quanti km fa un'auto elettrica con una carica" },
+        { "parola": "pedone", "definizione": "chi va a piedi" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Sul tetto del **Lingotto**, l'enorme fabbrica di automobili inaugurata a Torino negli anni Venti, c'è ancora la **pista di prova**: le auto salivano dalla catena di montaggio fino al tetto attraverso grandi rampe a spirale.",
+    "Un'automobile resta **ferma parcheggiata** per circa il 95% del tempo: per questo l'auto condivisa (car sharing) può sostituirne molte.",
+    "Un autobus pieno porta tante persone quante **40-50 automobili**, occupando lo spazio di tre."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "I gas di scarico delle auto contengono **anidride carbonica**, che aumenta l'effetto serra, e **polveri sottili** e ossidi di azoto, che fanno male ai polmoni." },
+    { "materia": "geografia", "testo": "Nelle città dove si va molto in bici, come Amsterdam e Copenaghen, ci sono **piste ciclabili** sicure, parcheggi per bici alle stazioni e strade dove le auto vanno piano." },
+    { "materia": "matematica", "testo": "Un'auto emette circa 170 g di CO₂ per km. Se a bordo ci sono 4 persone, ognuna è responsabile di 170 : 4 ≈ **43 g/km**: viaggiare in compagnia conviene." },
+    { "materia": "educazione-fisica", "testo": "Ai ragazzi si consiglia almeno **un'ora di movimento al giorno**: andare a scuola a piedi o in bici è un modo semplice per farla." },
+    { "materia": "inglese", "testo": "In inglese i mezzi pubblici sono il **public transport**, la pista ciclabile la **cycle lane** e l'auto elettrica l'**electric vehicle (EV)**." }
+  ],
+  "glossario": [
+    { "it": "mobilità sostenibile", "en": "sustainable mobility" },
+    { "it": "mezzi pubblici", "en": "public transport" },
+    { "it": "auto elettrica", "en": "electric car" },
+    { "it": "colonnina di ricarica", "en": "charging station" },
+    { "it": "autonomia", "en": "range" },
+    { "it": "pista ciclabile", "en": "cycle lane" },
+    { "it": "auto condivisa", "en": "car sharing" },
+    { "it": "gas di scarico", "en": "exhaust fumes" },
+    { "it": "traffico", "en": "traffic" },
+    { "it": "pedone", "en": "pedestrian" }
+  ],
+  "timbro": { "simbolo": "bicicletta" }
+}
