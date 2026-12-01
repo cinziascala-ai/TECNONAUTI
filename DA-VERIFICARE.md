@@ -631,10 +631,67 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 - [ ] **Esperimento**: CO₂ per km: auto a benzina 170 g (per l'auto intera), auto elettrica 0,17 kWh/km con 250 g di CO₂ per kWh di elettricità italiana, autobus 70 g e treno 30 g a persona; costi: benzina 0,12 €/km, elettricità 0,30 €/kWh, autobus 0,10 €/km e treno 0,08 €/km a persona; velocità e attese indicative; obiettivo di movimento di 150 minuti a settimana per tutta la famiglia. Valori indicativi da controllare.
 - [ ] Trasporti «circa un quarto» delle emissioni di gas serra in Europa; rendimento del motore elettrico circa 90% e del motore a benzina 25-30%; autonomia 300-500 km; auto ferma «circa il 95% del tempo»; autobus pieno pari a «40-50 automobili»; il Lingotto inaugurato negli anni Venti con la pista sul tetto.
 
+## Settime nuove tappe della classe prima
+
+- [ ] **Guide**: Mastro Vettor, Simone e Valentina sono inventati. **Costumi**: «rinascimento» per Venezia (1560), «contemporaneo-laboratorio» per le altre due.
+- [ ] **Mescolare i colori**: le luci e gli inchiostri sono ideali (ciano, magenta e giallo «puri»); con colori reali il nero di tre inchiostri è un marrone scurissimo e i colori ottenuti sono meno brillanti.
+- [ ] **Dalla pelle al cuoio**: le sei fasi sono semplificate (mancano per esempio decalcinazione, macerazione, piclaggio, pressatura, rasatura e riconcia). La scelta della concia per i prodotti è indicativa: esistono anche suole e cinture al cromo e cuoi a concia mista.
+- [ ] **Il materiale giusto**: i punteggi da 1 a 5 (resistenza, rigidità, isolamento, costo) sono inventati; le densità sono indicative (acciaio 7,9; alluminio 2,7; titanio 4,5; fibra di carbonio 1,6; polipropilene 0,9; bambù 0,7; nitinol 6,5; aerogel circa 0,1 g/cm³). L'aerogel è considerato «non riciclabile» per semplicità.
+
+### Il colore e i pigmenti – Venezia
+
+- [ ] Le botteghe dei **vendecolori** nella Venezia del Cinquecento; il blu oltremare dal lapislazzuli dell'Afghanistan «prezioso quasi come l'oro» e pagato a parte nei contratti; Newton e il prisma nel Seicento; la cocciniglia con la sigla E120; i coni dell'occhio sensibili a rosso, verde e blu.
+
+### Il cuoio e la concia – Santa Croce sull'Arno
+
+- [ ] La tradizione conciaria di Santa Croce e del distretto toscano; la concia al cromo «nata nell'Ottocento» e oggi la più diffusa; tannini da castagno, quebracho e mimosa; durata della concia vegetale (settimane) e al cromo (circa un giorno); le scarpe di Ötzi con suola di pelle d'orso e tomaia di pelle di cervo; i distretti conciari in Toscana, Veneto e Campania; i materiali alternativi dagli scarti di mela e uva.
+
+### I materiali del futuro – Trento
+
+- [ ] Il grafene isolato a Manchester nel **2004** con il nastro adesivo e il Nobel per la fisica del **2010**; l'aerogel usato da una sonda per catturare la polvere di una cometa e per isolare i rover su Marte; l'aerogel «95-99% d'aria»; un capello largo «circa 80 000 nanometri»; il nitinol per stent e apparecchi per i denti; i materiali piezoelettrici nell'accendino del fornello.
+
+## Settime nuove tappe della classe seconda
+
+- [ ] **Guide**: Rocco, Carmela e il maestro Fiorenzo sono inventati. **Costumi**: «contemporaneo-laboratorio» per Gallipoli e Pioppi, «ottocento» per Bergamo (1890).
+- [ ] **Al frantoio**: il modello è inventato ma plausibile. Resa = 12% + 2,5% per ogni mese di maturazione + 0,25% per ogni grado di gramolatura sopra i 20 °C; acidità di partenza 0,2% che sale con la maturazione, con l'attesa (+0,25% dopo un giorno, +1,2% dopo tre giorni) e sopra i 27 °C; polifenoli da 600 mg/kg che scendono con la maturazione, l'attesa e la temperatura. Limiti reali: extravergine fino a 0,8% di acidità, vergine fino al 2%, «estratto a freddo» fino a 27 °C.
+- [ ] **La giornata a tavola**: i nutrienti dei piatti sono indicativi; i criteri (1800-2400 kcal, carboidrati 45-60%, grassi 20-35%, almeno 5 porzioni di frutta e verdura, al massimo un cibo confezionato o da fast food, colazione almeno il 10% delle calorie) sono semplificati e vanno adattati all'età e al movimento. Le proteine non sono controllate.
+- [ ] **Dove cade l'ombra?**: le cinque prove sono esatte dal punto di vista geometrico (vista di fronte, terreno piano); la tolleranza è di 0,3 quadretti.
+
+### L'olio d'oliva – Gallipoli
+
+- [ ] Olivi della Puglia e della Sardegna con «più di mille anni»; resa tra 12 e 20 kg di olio per 100 kg di olive; gramolatura «circa mezz'ora»; i **frantoi ipogei** di Gallipoli e l'olio lampante esportato per l'illuminazione delle città europee tra Seicento e Ottocento; le anfore d'olio come premio ad Atene; il **Monte Testaccio** fatto di cocci di anfore da olio; la Puglia prima regione produttrice; la densità dell'olio circa 0,92 kg/L.
+
+### L'alimentazione equilibrata – Pioppi
+
+- [ ] **Ancel Keys** a Pioppi a partire dagli anni Sessanta e il museo della dieta mediterranea nel paese; il riconoscimento **UNESCO del 2010**; il fabbisogno «intorno alle 2000 kcal» a 12-13 anni; 5 porzioni di frutta e verdura; l'etimologia di *díaita*; «mezz'ora di cammino» per un sacchetto di patatine; i legumi con «quasi tante proteine quanto la carne»; un'ora di attività fisica al giorno per i ragazzi.
+
+### Ombre e chiaroscuro – Bergamo
+
+- [ ] Le scuole serali e domenicali di disegno per artigiani nell'Ottocento (la scuola della tappa è immaginata); Eratostene e la misura della Terra con le ombre; la terminologia «ombra propria», «ombra portata», «linea di separazione d'ombra», «controluce»; Caravaggio.
+
+## Settime nuove tappe della classe terza
+
+- [ ] **Guide**: Salvatore, Beatrice ed Elisa sono inventati. **Costumi**: «contemporaneo-laboratorio» per tutti.
+- [ ] **La bolletta di casa**: consumi in un anno indicativi. Frigorifero vecchio 450 kWh, classe E 220, classe A 110; 10 lampadine per 3 ore al giorno (60 W, 42 W, 8 W); lavatrice 4 lavaggi alla settimana da 2,0 / 1,0 / 0,6 / 0,4 kWh (90, 60, 40, 30 °C); lavastoviglie 5 lavaggi alla settimana da 1,5 kWh (intensivo) o 0,9 kWh (eco); standby 10 W tutto l'anno; scaldabagno elettrico 1700 kWh, a pompa di calore 570 kWh. Prezzi di acquisto inventati (frigorifero 450 e 750 €, alogene 30 €, LED 50 €, ciabatta 15 €, pompa di calore 1500 €). Energia a 0,30 €/kWh e 250 g di CO₂ per kWh.
+- [ ] **Il sole anche di sera**: giornata di sole di primavera con circa 4,5 kWh prodotti per ogni kW di pannelli; consumi della casa circa 9,8 kWh al giorno; rendimento della batteria circa 90% andata e ritorno; prezzi inventati (1500 € per kW di pannelli, 600 € per kWh di batteria).
+- [ ] **Difenditi in rete**: il tempo per indovinare la password è una stima molto semplificata (10 miliardi di tentativi al secondo, penalità inventate per parole comuni, sequenze e anni); le frasi di parole vere sono in realtà più facili da indovinare di quanto indica il calcolo. I messaggi sono inventati, con indirizzi .example che non esistono.
+
+### Risparmiare energia – Palermo
+
+- [ ] Potenza impegnata di **3 kW** in molte case; le voci della bolletta (materia energia, trasporto e gestione del contatore, oneri di sistema, imposte); le fasce orarie; l'etichetta energetica da A a G; i LED che consumano «circa l'85-90% in meno»; la pompa di calore che consuma «circa un terzo»; il coperchio che fa risparmiare «fino a un terzo»; il frigorifero vecchio che consuma «quattro volte» uno nuovo; l'obiettivo 7 dell'Agenda 2030.
+
+### Batterie e accumulo dell'energia – Presenzano
+
+- [ ] La centrale di pompaggio di **Presenzano** «tra le più potenti d'Italia» con «diverse centinaia di metri di dislivello»; rendimento del pompaggio 70-80%; l'accumulatore al piombo dell'Ottocento; batterie di casa da 5 a 15 kWh e di auto elettriche da 40 a 100 kWh; il Nobel per la chimica del **2019** alle batterie agli ioni di litio; i Paesi da cui si estrae il litio; le comunità energetiche.
+
+### Sicurezza in rete – Cagliari
+
+- [ ] Il consenso dei genitori sotto i **14 anni** per i servizi online in Italia; la **legge 71 del 2017** sul cyberbullismo e la richiesta di cancellazione da parte di chi ha più di 14 anni; le password più usate al mondo («123456», «password»); il primo programma che si copiava in rete nel **1971**; Bletchley Park, Alan Turing ed Enigma.
+
 ## Mappa
 
 - [ ] I contorni dei continenti della mappa disegnata dall'app sono **semplificati a mano**: sono adatti a localizzare le tappe, non a studiare la geografia. Sostituiteli con la vostra `mappa-mondo.png` quando sarà pronta.
-- [ ] Coordinate delle tappe: Murano 45,46 N 12,35 E; Alessandria 31,20 N 29,92 E; Parigi 48,86 N 2,35 E; Como 45,81 N 9,09 E; Fabriano 43,34 N 12,90 E; Arsenale di Venezia 45,44 N 12,35 E; Populonia 42,99 N 10,49 E; Alhambra 37,18 N 3,59 O; Chiaravalle 45,42 N 9,24 E; Massy 48,73 N 2,27 E; Politecnico di Milano 45,48 N 9,23 E; Pantheon 41,90 N 12,48 E; Pisa 43,72 N 10,40 E; Larderello 43,24 N 10,88 E; Villa Griffone 44,43 N 11,25 E; Cambridge 52,20 N 0,11 E; Norimberga 49,45 N 11,08 E; Como 45,81 N 9,09 E; Faenza 44,29 N 11,88 E; Ravenna (San Vitale) 44,42 N 12,20 E; Osservatorio di Parigi 48,84 N 2,34 E; Foggia 41,46 N 15,54 E; Pompei 40,75 N 14,49 E; Perga 36,96 N 30,85 E; Villa La Rotonda 45,53 N 11,56 E; Cortemaggiore 45,00 N 9,93 E; Ivrea 45,47 N 7,88 E; Firenze 43,77 N 11,26 E; Genova 44,41 N 8,95 E; Battistero di Firenze 43,77 N 11,25 E; Campidoglio 41,89 N 12,48 E; Corte Vecchia di Milano 45,46 N 9,19 E; Prato 43,88 N 11,10 E; Capannori 43,84 N 10,57 E; Acquedotto Claudio 41,86 N 12,56 E; Pienza 43,08 N 11,68 E; Rialto 45,44 N 12,34 E; Siracusa 37,06 N 15,29 E; Trezzo sull'Adda 45,61 N 9,52 E; via Panisperna 41,90 N 12,49 E; CNR di Pisa 43,72 N 10,42 E; Massa Lombarda 44,45 N 11,82 E; Milano (fabbrica di gomma) 45,48 N 9,20 E; Bolzano 46,50 N 11,35 E; Lumezzane 45,65 N 10,26 E; Scuola centrale dei Vigili del fuoco (Roma) 41,85 N 12,57 E; Sansepolcro 43,57 N 12,14 E; Wallops Island 37,84 N 75,49 O; Milano (studio di design) 45,47 N 9,18 E; Val Senales (Ötzi) 46,77 N 10,84 E; Parma 44,80 N 10,33 E; Messina 38,19 N 15,55 E; Santa Radegonda (Milano) 45,47 N 9,19 E; Entracque 44,24 N 7,40 E; Saline di Trapani 37,99 N 12,50 E; Priolo Gargallo 37,14 N 15,20 E; Brescia 45,52 N 10,21 E; Ivrea (coding) 45,46 N 7,89 E; Torino (IA) 45,06 N 7,66 E; Carrara 44,10 N 10,13 E; Parma (stamperia) 44,80 N 10,33 E; Anagni 41,74 N 13,16 E; Altamura 40,83 N 16,55 E; Bibbiano 44,66 N 10,47 E; Mazara del Vallo 37,65 N 12,59 E; Firenze (IGM) 43,78 N 11,26 E; Torino (Lingotto) 45,03 N 7,67 E.
+- [ ] Coordinate delle tappe: Murano 45,46 N 12,35 E; Alessandria 31,20 N 29,92 E; Parigi 48,86 N 2,35 E; Como 45,81 N 9,09 E; Fabriano 43,34 N 12,90 E; Arsenale di Venezia 45,44 N 12,35 E; Populonia 42,99 N 10,49 E; Alhambra 37,18 N 3,59 O; Chiaravalle 45,42 N 9,24 E; Massy 48,73 N 2,27 E; Politecnico di Milano 45,48 N 9,23 E; Pantheon 41,90 N 12,48 E; Pisa 43,72 N 10,40 E; Larderello 43,24 N 10,88 E; Villa Griffone 44,43 N 11,25 E; Cambridge 52,20 N 0,11 E; Norimberga 49,45 N 11,08 E; Como 45,81 N 9,09 E; Faenza 44,29 N 11,88 E; Ravenna (San Vitale) 44,42 N 12,20 E; Osservatorio di Parigi 48,84 N 2,34 E; Foggia 41,46 N 15,54 E; Pompei 40,75 N 14,49 E; Perga 36,96 N 30,85 E; Villa La Rotonda 45,53 N 11,56 E; Cortemaggiore 45,00 N 9,93 E; Ivrea 45,47 N 7,88 E; Firenze 43,77 N 11,26 E; Genova 44,41 N 8,95 E; Battistero di Firenze 43,77 N 11,25 E; Campidoglio 41,89 N 12,48 E; Corte Vecchia di Milano 45,46 N 9,19 E; Prato 43,88 N 11,10 E; Capannori 43,84 N 10,57 E; Acquedotto Claudio 41,86 N 12,56 E; Pienza 43,08 N 11,68 E; Rialto 45,44 N 12,34 E; Siracusa 37,06 N 15,29 E; Trezzo sull'Adda 45,61 N 9,52 E; via Panisperna 41,90 N 12,49 E; CNR di Pisa 43,72 N 10,42 E; Massa Lombarda 44,45 N 11,82 E; Milano (fabbrica di gomma) 45,48 N 9,20 E; Bolzano 46,50 N 11,35 E; Lumezzane 45,65 N 10,26 E; Scuola centrale dei Vigili del fuoco (Roma) 41,85 N 12,57 E; Sansepolcro 43,57 N 12,14 E; Wallops Island 37,84 N 75,49 O; Milano (studio di design) 45,47 N 9,18 E; Val Senales (Ötzi) 46,77 N 10,84 E; Parma 44,80 N 10,33 E; Messina 38,19 N 15,55 E; Santa Radegonda (Milano) 45,47 N 9,19 E; Entracque 44,24 N 7,40 E; Saline di Trapani 37,99 N 12,50 E; Priolo Gargallo 37,14 N 15,20 E; Brescia 45,52 N 10,21 E; Ivrea (coding) 45,46 N 7,89 E; Torino (IA) 45,06 N 7,66 E; Carrara 44,10 N 10,13 E; Parma (stamperia) 44,80 N 10,33 E; Anagni 41,74 N 13,16 E; Altamura 40,83 N 16,55 E; Bibbiano 44,66 N 10,47 E; Mazara del Vallo 37,65 N 12,59 E; Firenze (IGM) 43,78 N 11,26 E; Torino (Lingotto) 45,03 N 7,67 E; Venezia (vendecolori) 45,44 N 12,33 E; Santa Croce sull'Arno 43,71 N 10,78 E; Trento 46,07 N 11,12 E; Gallipoli 40,06 N 17,99 E; Pioppi 40,17 N 15,09 E; Bergamo 45,70 N 9,66 E; Palermo 38,12 N 13,36 E; Presenzano 41,38 N 14,08 E; Cagliari 39,22 N 9,12 E.
 
 ## Fase 2 – grafica
 
