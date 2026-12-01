@@ -79,7 +79,7 @@
 
   // Esperimenti e giochi. "ruolo": "esperimento" oppure "gioco".
   // Tipi disponibili: smista, memory, laboratorio-materiali, circuito-elettrico,
-  // costruzione-geometrica, solido-3d, assonometria, sviluppo-solido, simmetria, scala, sezione-solido, pianta, prospettiva, ponte, quotatura, leva, stampa-3d, reazione-nucleare, motore-termico, cruciverba, collega, crucipuzzle, indovina, casa-energia, viste-solido (vedi la guida COME-AGGIUNGERE-CONTENUTI.md)
+  // costruzione-geometrica, solido-3d, assonometria, sviluppo-solido, simmetria, scala, sezione-solido, pianta, prospettiva, ponte, quotatura, leva, stampa-3d, reazione-nucleare, motore-termico, cruciverba, collega, crucipuzzle, indovina, casa-energia, viste-solido, progetto-design (vedi la guida COME-AGGIUNGERE-CONTENUTI.md)
   "attivita": [
     {
       "tipo": "smista",

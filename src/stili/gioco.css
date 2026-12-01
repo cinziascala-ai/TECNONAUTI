@@ -489,3 +489,17 @@ html[data-stile] .scheda .tenue { color: #574639; }
 .viste-tavole figure { margin: 0; }
 .foglio-viste { width: 100%; display: block; border-radius: 10px; }
 .foglio-viste-iso { width: 100%; max-width: 14rem; display: block; margin-top: 0.5rem; }
+
+/* progetta un oggetto */
+.progetto-design { display: grid; gap: 0.7rem; }
+.design-banco { display: grid; grid-template-columns: minmax(0, 1fr) minmax(14rem, 1fr); gap: 1rem; align-items: start; }
+@media (max-width: 700px) { .design-banco { grid-template-columns: minmax(0, 1fr); } }
+.foglio-design { width: 100%; display: block; border-radius: 10px; max-height: 46vh; }
+.design-scelte { display: grid; gap: 0.5rem; }
+.design-valutazione { display: grid; gap: 0.4rem; }
+.design-barra { display: grid; grid-template-columns: 8rem 1fr 2.5rem; gap: 0.6rem; align-items: center; }
+.barra-fondo { position: relative; height: 0.9rem; border-radius: 999px; background: #ece7dc; border: 1px solid var(--bordo); }
+.barra-piena { position: absolute; inset: 0 auto 0 0; border-radius: 999px; background: #5f9f58; transition: width 0.3s; }
+.barra-piena.sotto { background: #e0903e; }
+.barra-minimo { position: absolute; top: -4px; bottom: -4px; width: 3px; margin-left: -1.5px; background: #3b2f2a; }
+.avviso-testo { color: #a8432f; }

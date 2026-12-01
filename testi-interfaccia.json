@@ -760,6 +760,92 @@
       "giusto": "Esatto! Le viste coincidono.",
       "risolte": "Sfide risolte: {n} di {tot}. Ne servono almeno tre.",
       "spiegaLibero": "Le linee spesse sono gli spigoli in vista, quelle tratteggiate gli spigoli nascosti dietro altre parti del solido."
+    },
+    "design": {
+      "descrizione": "Il disegno della lampada da scrivania, che cambia con le scelte del progetto.",
+      "incarichi": "I clienti",
+      "clienti": {
+        "bambino": {
+          "nome": "La cameretta",
+          "brief": "Incarico 1: una lampada da scrivania per la cameretta di un bambino di 6 anni. Deve essere sicurissima (sicurezza 5), abbastanza ecologica (almeno 3) e costare al massimo 40 €."
+        },
+        "architetto": {
+          "nome": "Lo studio dell'architetta",
+          "brief": "Incarico 2: una lampada per un'architetta che disegna tutto il giorno. Deve essere comodissima da usare e da regolare (ergonomia 5), sicura (almeno 3) e costare al massimo 70 €."
+        },
+        "riuso": {
+          "nome": "Il negozio verde",
+          "brief": "Incarico 3: una lampada per un negozio di oggetti ecologici. Deve essere il più sostenibile possibile (sostenibilità 5), sicura (almeno 3) e costare al massimo 30 €."
+        }
+      },
+      "scelte": {
+        "materiale": {
+          "nome": "Materiale della struttura",
+          "opzioni": {
+            "legno": "Legno",
+            "alluminio": "Alluminio",
+            "plasticaRiciclata": "Plastica riciclata",
+            "acciaioCromato": "Acciaio cromato"
+          }
+        },
+        "base": {
+          "nome": "Base",
+          "opzioni": {
+            "leggera": "Piccola e leggera",
+            "pesante": "Larga e pesante",
+            "morsetto": "Con morsetto al tavolo"
+          }
+        },
+        "luce": {
+          "nome": "Fonte di luce",
+          "opzioni": {
+            "incandescenza": "Lampadina a incandescenza",
+            "alogena": "Lampadina alogena",
+            "led": "LED"
+          }
+        },
+        "braccio": {
+          "nome": "Braccio",
+          "opzioni": {
+            "fisso": "Fisso",
+            "snodato": "Snodato e orientabile"
+          }
+        },
+        "paralume": {
+          "nome": "Paralume",
+          "opzioni": {
+            "metallo": "Metallo",
+            "tessuto": "Tessuto",
+            "plasticaOpaca": "Plastica opaca"
+          }
+        },
+        "interruttore": {
+          "nome": "Interruttore",
+          "opzioni": {
+            "cavo": "Sul cavo, acceso e spento",
+            "dimmer": "Manopola per regolare la luce"
+          }
+        },
+        "forma": {
+          "nome": "Forma",
+          "opzioni": {
+            "spigoli": "Squadrata, con spigoli vivi",
+            "arrotondata": "Con angoli arrotondati"
+          }
+        }
+      },
+      "criteri": {
+        "sicurezza": "Sicurezza",
+        "ergonomia": "Ergonomia",
+        "sostenibilita": "Sostenibilità"
+      },
+      "minimo": "Minimo richiesto: {n}",
+      "costo": "Costo di produzione: {c} € (massimo {max} €).",
+      "troppoCaro": "troppo caro",
+      "consegna": "Consegna il progetto",
+      "approvato": "Progetto approvato! Il cliente è soddisfatto.",
+      "nonVa": "Il cliente non è convinto: {motivi}. Cambia qualche scelta e riprova.",
+      "consegnati": "Progetti approvati: {n} di {tot}."
     }
   },
   "quiz": {

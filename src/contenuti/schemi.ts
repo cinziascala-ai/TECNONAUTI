@@ -435,7 +435,9 @@ const indovina = z
 const casaEnergia = z.object({ tipo: z.literal('casa-energia'), ...baseAttivita }).strict();
 const visteSolido = z.object({ tipo: z.literal('viste-solido'), ...baseAttivita, sfide: z.boolean().default(true) }).strict();
 
-const unioneAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido, assonometria, sviluppo, simmetria, scala, sezioneSolido, pianta, prospettiva, ponte, quotatura, leva, stampa3d, reazioneNucleare, motoreTermico, cruciverba, collega, crucipuzzle, indovina, casaEnergia, visteSolido], {
+const progettoDesign = z.object({ tipo: z.literal('progetto-design'), ...baseAttivita }).strict();
+
+const unioneAttivita = z.discriminatedUnion('tipo', [smista, memory, laboratorio, circuito, costruzione, solido, assonometria, sviluppo, simmetria, scala, sezioneSolido, pianta, prospettiva, ponte, quotatura, leva, stampa3d, reazioneNucleare, motoreTermico, cruciverba, collega, crucipuzzle, indovina, casaEnergia, visteSolido, progettoDesign], {
   errorMap: (issue, ctx) =>
     issue.code === 'invalid_union_discriminator'
       ? { message: `"tipo" non valido. Tipi possibili: ${issue.options.join(', ')}` }

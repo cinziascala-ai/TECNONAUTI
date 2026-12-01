@@ -210,6 +210,7 @@ Ogni attività è un componente riutilizzabile: **cambiando solo il testo nel fi
 | `indovina` | `parole`: da 3 a 10 voci `{ "parola": "...", "definizione": "..." }`; `errori` permessi per parola, da 3 a 10 (se manca, 6) | indovinare la parola lettera per lettera dalla definizione; a ogni parola indovinata parte un razzo |
 | `casa-energia` | nessun campo in più | «migliora la casa»: interventi di isolamento, impianti e rinnovabili, con consumi, bolletta e classe energetica (si completa arrivando in classe B) |
 | `viste-solido` | `sfide`: `true` o `false` (se manca, `true`) | solido a blocchetti con le tre proiezioni ortogonali (P.V., P.L., P.O.) e gli spigoli nascosti; nelle sfide si ricostruisce il solido dalle viste |
+| `progetto-design` | nessun campo in più | «progetta un oggetto»: una lampada da scrivania per tre clienti, con sicurezza, ergonomia, sostenibilità e costo |
 
 Colori per `smista`: `verde`, `blu`, `giallo`, `grigio`, `marrone`, `rosso`, `bianco`, `viola`, `arancione`, `azzurro`.
 
