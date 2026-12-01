@@ -1,0 +1,67 @@
+// Prova finale: Energia dai rifiuti
+{
+  "titolo": "Prova finale: energia dai rifiuti",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine la gerarchia dei rifiuti, dalla scelta migliore alla peggiore.",
+      "elementi": ["Prevenire", "Riutilizzare", "Riciclare", "Recuperare energia", "Discarica"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quali rifiuti dovrebbero arrivare al termovalorizzatore?",
+      "opzioni": ["Tutti i rifiuti, senza separarli", "Solo quelli che non si possono riciclare", "Solo il vetro", "Solo l'umido"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Riciclare un materiale fa risparmiare più energia di quanta se ne ottiene bruciandolo.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cos'è il teleriscaldamento?",
+      "opzioni": ["Una stufa elettrica", "Acqua calda portata nelle case con tubi sotto le strade", "Un forno per i rifiuti", "Un telecomando per la caldaia"],
+      "corretta": 1
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Quando un impianto produce insieme elettricità e calore si parla di [[cogenerazione]]; dai rifiuti organici i batteri producono il [[biogas]].",
+      "banca": true,
+      "distrattori": ["fotosintesi", "carbone"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa resta dopo aver bruciato i rifiuti?",
+      "opzioni": ["Niente", "Le ceneri, circa un quinto del peso", "Acqua pulita", "Sale"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "I fumi del termovalorizzatore escono dal camino senza alcun trattamento.",
+      "corretta": false,
+      "spiegazione": "Passano in una serie di filtri e vengono controllati di continuo."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Se aumenta la raccolta differenziata, al termovalorizzatore arrivano:",
+      "opzioni": ["più rifiuti", "meno rifiuti", "gli stessi rifiuti", "solo rifiuti di vetro"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Di che cosa è fatto soprattutto il biogas?",
+      "opzioni": ["Ossigeno", "Metano", "Elio", "Vapore acqueo"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "A che temperatura bruciano i rifiuti nel forno di un termovalorizzatore?",
+      "opzioni": ["Circa 100 °C", "Più di 850 °C", "Circa 37 °C", "Sotto zero"],
+      "corretta": 1
+    }
+  ]
+}
