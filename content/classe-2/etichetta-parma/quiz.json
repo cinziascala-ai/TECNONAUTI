@@ -1,0 +1,71 @@
+// Prova finale: Leggere l'etichetta
+{
+  "titolo": "Prova finale: leggere l'etichetta",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "In che ordine sono scritti gli ingredienti?",
+      "opzioni": ["In ordine alfabetico", "Dal più abbondante al meno abbondante", "A caso", "Dal più costoso al meno costoso"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Gli allergeni devono essere scritti in modo che si notino, per esempio in grassetto.",
+      "corretta": true
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni scritta al suo significato.",
+      "coppie": [
+        { "sinistra": "Da consumarsi entro", "destra": "Data di scadenza: dopo non si mangia" },
+        { "sinistra": "Da consumarsi preferibilmente entro", "destra": "Dopo può perdere qualità, ma non è pericoloso" },
+        { "sinistra": "DOP", "destra": "Prodotto tutto in una zona precisa" },
+        { "sinistra": "E300", "destra": "Un additivo: la vitamina C" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Per confrontare gli zuccheri di due merendine, quali valori conviene guardare?",
+      "opzioni": ["Quelli per porzione", "Quelli per 100 g", "Il prezzo", "Il colore della confezione"],
+      "corretta": 1
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Se 100 g di cereali danno 400 kcal, una porzione di 30 g dà [[120]] kcal.",
+      "banca": true,
+      "distrattori": ["40", "400", "1200"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "A che cosa serve un conservante?",
+      "opzioni": ["A dare colore", "A far durare di più il cibo", "A rendere il cibo più dolce", "A diminuire le calorie"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Un pacco di pasta il giorno dopo il termine minimo di conservazione va buttato subito perché è pericoloso.",
+      "corretta": false,
+      "spiegazione": "Dopo il termine minimo di conservazione la pasta, se ben conservata, si può ancora mangiare: può solo perdere un po' di qualità."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di queste informazioni NON è obbligatoria sull'etichetta?",
+      "opzioni": ["Gli ingredienti", "Gli allergeni", "Una ricetta per cucinarlo", "La quantità netta"],
+      "corretta": 2
+    },
+    {
+      "tipo": "ordinamento",
+      "domanda": "Il primo ingrediente di una crema è lo zucchero, poi olio, nocciole e cacao. Metti in ordine gli ingredienti dal più abbondante.",
+      "elementi": ["Zucchero", "Olio", "Nocciole", "Cacao"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa garantisce il marchio biologico?",
+      "opzioni": ["Che il prodotto è economico", "Che è coltivato o allevato senza pesticidi e concimi chimici di sintesi", "Che non contiene zucchero", "Che è fatto in Italia"],
+      "corretta": 1
+    }
+  ]
+}

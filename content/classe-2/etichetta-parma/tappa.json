@@ -1,0 +1,83 @@
+// Tappa: Leggere l'etichetta – un supermercato di Parma, la città dell'Autorità europea per la sicurezza alimentare, oggi (classe seconda, teoria)
+{
+  "id": "etichetta-parma",
+  "titolo": "Leggere l'etichetta",
+  "sottotitolo": "Che cosa c'è davvero in quello che mangi",
+  "descrizione": "In un supermercato di Parma, la città dove ha sede l'Autorità europea per la sicurezza alimentare, impari a leggere le etichette: ingredienti, allergeni, valori nutrizionali, scadenze e marchi di qualità.",
+  "classe": 2,
+  "area": "teoria",
+  "ordine": 180,
+  "luogo": { "nome": "Un supermercato", "citta": "Parma", "paese": "Italia", "lat": 44.8015, "lon": 10.3279 },
+  "epoca": { "etichetta": "Oggi", "anno": 2025 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Chiara",
+    "ruolo": "Tecnologa alimentare",
+    "immagine": "guida-chiara.png",
+    "storico": false,
+    "aspetto": { "pelle": "#e9c2a0", "capelliForma": "lunghi", "capelliColore": "#3a2a20", "occhiali": "tondi" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Parma, un sabato pomeriggio. Nel reparto degli snack di un supermercato una ragazza gira e rigira tra le mani due confezioni di biscotti quasi uguali." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Chiara, tecnologa alimentare: controllo che i cibi siano sicuri e che le etichette dicano la verità. Qui a Parma c'è anche l'Autorità europea che si occupa della sicurezza degli alimenti." },
+      { "chi": "avatar", "testo": "Ma sulle etichette ci sono tantissimi numeri! Come si fa a capirci qualcosa?" },
+      { "chi": "guida", "testo": "È più facile di quanto sembra: basta sapere dove guardare. Ingredienti, allergeni, valori nutrizionali, data di scadenza. Vieni, mettiamo a confronto quattro prodotti e diventa un consumatore esperto!" },
+      { "chi": "narratore", "testo": "Esplora il supermercato: tocca i punti luminosi per scoprire i segreti delle etichette." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 26, "y": 50, "etichetta": "La confezione di biscotti", "sezione": "che-cosa-c-e-scritto-sull-etichetta" },
+    { "x": 50, "y": 40, "etichetta": "La tabella dei valori", "sezione": "la-dichiarazione-nutrizionale" },
+    { "x": 76, "y": 58, "etichetta": "Il banco frigo degli yogurt", "sezione": "scadenza-e-termine-minimo-di-conservazione" },
+    { "x": 64, "y": 24, "etichetta": "Il formaggio con il bollino", "sezione": "i-marchi-di-qualita" }
+  ],
+  "attivita": [
+    {
+      "tipo": "etichetta-alimentare",
+      "ruolo": "esperimento",
+      "titolo": "Confronta le etichette",
+      "consegna": "Ecco le etichette di quattro prodotti. Rispondi alle sei domande guardando gli ingredienti, gli allergeni, la tabella dei valori nutrizionali e le date. Ricorda: per confrontare due prodotti si guardano i valori per 100 g."
+    },
+    {
+      "tipo": "collega",
+      "ruolo": "gioco",
+      "titolo": "Collega le parole dell'etichetta",
+      "consegna": "Unisci ogni parola dell'etichetta al suo significato tracciando una linea.",
+      "coppie": [
+        { "sinistra": "Allergene", "destra": "Sostanza che in alcune persone provoca un'allergia, scritta in evidenza" },
+        { "sinistra": "Additivo", "destra": "Sostanza aggiunta per conservare, colorare o addensare, indicata con una E e un numero" },
+        { "sinistra": "Termine minimo di conservazione", "destra": "«Da consumarsi preferibilmente entro»" },
+        { "sinistra": "Data di scadenza", "destra": "«Da consumarsi entro»" },
+        { "sinistra": "Porzione", "destra": "La quantità che si mangia di solito in una volta" },
+        { "sinistra": "DOP", "destra": "Prodotto fatto tutto in una zona precisa, secondo regole tradizionali" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Gli **allergeni** che per legge vanno sempre evidenziati sono 14: tra questi il glutine, il latte, le uova, la frutta a guscio, le arachidi, la soia, il pesce, i crostacei e il sedano.",
+    "Le sigle con la **E** degli additivi sono uguali in tutta Europa: la E300, per esempio, è la vitamina C, usata come antiossidante.",
+    "Il **Parmigiano Reggiano** e il **Prosciutto di Parma** sono prodotti DOP: hanno un disciplinare con regole precise su dove e come si fanno."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "Carboidrati, grassi e proteine sono i **nutrienti** che danno energia; fibre, vitamine e sali minerali servono al corpo per funzionare bene." },
+    { "materia": "matematica", "testo": "Con una **proporzione** si passa dai valori per 100 g a quelli di una porzione: se 100 g danno 480 kcal, 30 g danno 480 × 30 ÷ 100 = 144 kcal." },
+    { "materia": "educazione-civica", "testo": "Le regole delle etichette sono uguali in tutta l'Unione europea: servono a proteggere la **salute** e il **diritto all'informazione** dei consumatori." },
+    { "materia": "educazione-fisica", "testo": "L'energia che mangiamo si misura in **kilocalorie**: un ragazzo della tua età ne usa circa 2000-2500 al giorno, di più se fa molto sport." },
+    { "materia": "inglese", "testo": "In inglese l'etichetta è la **label**, gli ingredienti gli **ingredients** e la data di scadenza la **expiry date**; «best before» è il termine minimo di conservazione." }
+  ],
+  "glossario": [
+    { "it": "etichetta", "en": "label" },
+    { "it": "ingrediente", "en": "ingredient" },
+    { "it": "allergene", "en": "allergen" },
+    { "it": "valori nutrizionali", "en": "nutrition facts" },
+    { "it": "zuccheri", "en": "sugars" },
+    { "it": "grassi", "en": "fat" },
+    { "it": "sale", "en": "salt" },
+    { "it": "data di scadenza", "en": "use-by date" },
+    { "it": "da consumarsi preferibilmente entro", "en": "best before" },
+    { "it": "additivo", "en": "additive" }
+  ],
+  "timbro": { "simbolo": "etichetta" }
+}
