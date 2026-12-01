@@ -1,0 +1,75 @@
+// Prova finale: I mestieri della tecnologia
+{
+  "titolo": "Prova finale: i mestieri della tecnologia",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni settore alle sue attività.",
+      "coppie": [
+        { "sinistra": "Primario", "destra": "Agricoltura, allevamento, pesca" },
+        { "sinistra": "Secondario", "destra": "Industria, artigianato, edilizia" },
+        { "sinistra": "Terziario", "destra": "Servizi: trasporti, sanità, informatica" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Chi progetta gli edifici e gli spazi in cui vivere?",
+      "opzioni": ["Il meccanico", "L'architetto", "Il programmatore", "L'allevatore"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Alcuni mestieri della tecnologia sono solo per i maschi.",
+      "corretta": false,
+      "spiegazione": "Ragazze e ragazzi possono fare gli stessi lavori: le competenze non dipendono dal genere."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "In quale settore lavora un programmatore di app?",
+      "opzioni": ["Primario", "Secondario", "Terziario", "In nessun settore"],
+      "corretta": 2
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "Le materie scientifiche e tecniche si chiamano anche [[STEM]]; dopo il diploma si può frequentare un [[ITS]] Academy.",
+      "banca": true,
+      "distrattori": ["UNI", "APE"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale di queste è una competenza utile in tutti i mestieri tecnici?",
+      "opzioni": ["Saper lavorare in gruppo", "Saper suonare il pianoforte", "Correre veloci", "Conoscere a memoria i fiumi d'Europa"],
+      "corretta": 0
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Anche nell'agricoltura di oggi si usano droni, sensori e satelliti.",
+      "corretta": true
+    },
+    {
+      "tipo": "abbinamento",
+      "domanda": "Abbina ogni mestiere a quello che fa.",
+      "coppie": [
+        { "sinistra": "Elettricista", "destra": "Installa e ripara gli impianti elettrici" },
+        { "sinistra": "Designer", "destra": "Progetta oggetti belli e comodi" },
+        { "sinistra": "Geometra", "destra": "Misura i terreni e segue i cantieri" },
+        { "sinistra": "Tecnico di laboratorio", "destra": "Fa analisi e prove" }
+      ]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale scuola prepara a lavori tecnici come la meccatronica o l'informatica, ma permette anche di andare all'università?",
+      "opzioni": ["L'istituto tecnico", "La scuola dell'infanzia", "Il conservatorio", "Nessuna"],
+      "corretta": 0
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Chi fu la prima donna a laurearsi in ingegneria in Italia, nel 1908?",
+      "opzioni": ["Marie Curie", "Emma Strada", "Samantha Cristoforetti", "Maria Montessori"],
+      "corretta": 1
+    }
+  ]
+}

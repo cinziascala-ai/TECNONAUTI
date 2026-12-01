@@ -1,0 +1,102 @@
+// Tappa: I mestieri della tecnologia – un salone dell'orientamento, oggi (classe prima, teoria)
+{
+  "id": "mestieri-tecnologia",
+  "titolo": "I mestieri della tecnologia",
+  "sottotitolo": "Chi progetta, costruisce e ripara il mondo",
+  "descrizione": "In un salone dell'orientamento incontri ragazze e ragazzi che fanno lavori tecnici: scopri che cosa fanno ingegneri, tecnici, artigiani, programmatori e designer, in quali settori lavorano e che cosa si studia per diventarlo.",
+  "classe": 1,
+  "area": "teoria",
+  "ordine": 170,
+  "luogo": { "nome": "Un salone dell'orientamento", "citta": "Verona", "paese": "Italia", "lat": 45.4384, "lon": 10.9916 },
+  "epoca": { "etichetta": "Oggi", "anno": 2025 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Giorgia",
+    "ruolo": "Ingegnera meccatronica",
+    "immagine": "guida-giorgia.png",
+    "storico": false,
+    "aspetto": { "pelle": "#b97e55", "capelliForma": "ricci", "capelliColore": "#1f1712" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Un grande padiglione pieno di stand colorati: robot che si muovono, stampanti 3D al lavoro, un'auto elettrica aperta, un banco con circuiti e saldatori. Centinaia di ragazzi girano curiosi." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Giorgia, faccio l'ingegnera meccatronica: progetto i bracci robotici che montano le automobili. Qui ci sono tanti lavori della tecnologia, e le persone che li fanno." },
+      { "chi": "avatar", "testo": "Io non so ancora che cosa voglio fare da grande…" },
+      { "chi": "guida", "testo": "È normalissimo! Intanto puoi scoprire che cosa ti piace: costruire con le mani, inventare, disegnare, programmare, aiutare le persone. Vieni, facciamo il giro degli stand." },
+      { "chi": "narratore", "testo": "Esplora il salone: tocca i punti luminosi per scoprire i mestieri della tecnologia." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 24, "y": 52, "etichetta": "Lo stand dei robot", "sezione": "i-mestieri-della-tecnologia" },
+    { "x": 50, "y": 40, "etichetta": "Il cartellone dei settori", "sezione": "i-settori-del-lavoro" },
+    { "x": 76, "y": 56, "etichetta": "Lo stand delle scuole", "sezione": "che-cosa-si-studia" },
+    { "x": 62, "y": 24, "etichetta": "La squadra di ricerca", "sezione": "le-competenze-che-servono" }
+  ],
+  "attivita": [
+    {
+      "tipo": "smista",
+      "ruolo": "gioco",
+      "titolo": "In quale settore lavora?",
+      "consegna": "Metti ogni lavoro nel settore dell'economia a cui appartiene.",
+      "categorie": [
+        { "id": "primario", "nome": "Settore primario", "colore": "verde", "descrizione": "agricoltura, allevamento, pesca, foreste, miniere" },
+        { "id": "secondario", "nome": "Settore secondario", "colore": "arancione", "descrizione": "industria, artigianato, edilizia, energia" },
+        { "id": "terziario", "nome": "Settore terziario", "colore": "blu", "descrizione": "servizi: trasporti, commercio, sanità, informatica, scuola" }
+      ],
+      "oggetti": [
+        { "nome": "Agronoma che progetta un'irrigazione a goccia", "icona": "🌱", "categoria": "primario" },
+        { "nome": "Allevatore che usa il robot per mungere", "icona": "🐄", "categoria": "primario" },
+        { "nome": "Tecnico forestale", "icona": "🌲", "categoria": "primario" },
+        { "nome": "Operaio specializzato alla linea di montaggio", "icona": "🏭", "categoria": "secondario" },
+        { "nome": "Elettricista che installa un impianto", "icona": "💡", "categoria": "secondario" },
+        { "nome": "Muratore e capocantiere", "icona": "🧱", "categoria": "secondario" },
+        { "nome": "Falegname", "icona": "🪚", "categoria": "secondario" },
+        { "nome": "Programmatrice di app", "icona": "💻", "categoria": "terziario" },
+        { "nome": "Tecnico di radiologia in ospedale", "icona": "🩻", "categoria": "terziario" },
+        { "nome": "Controllore del traffico aereo", "icona": "✈️", "categoria": "terziario" },
+        { "nome": "Insegnante di tecnologia", "icona": "📐", "categoria": "terziario" }
+      ]
+    },
+    {
+      "tipo": "indovina",
+      "ruolo": "gioco",
+      "titolo": "Indovina il mestiere",
+      "consegna": "Leggi che cosa fa e indovina il mestiere, una lettera alla volta. A ogni parola indovinata il razzo parte!",
+      "parole": [
+        { "parola": "ingegnere", "definizione": "Progetta macchine, edifici, impianti o circuiti usando la matematica e le scienze" },
+        { "parola": "architetto", "definizione": "Progetta edifici e spazi in cui vivere" },
+        { "parola": "elettricista", "definizione": "Installa e ripara gli impianti elettrici" },
+        { "parola": "programmatore", "definizione": "Scrive le istruzioni che fanno funzionare computer e app" },
+        { "parola": "designer", "definizione": "Progetta oggetti belli e comodi da usare" },
+        { "parola": "geometra", "definizione": "Misura i terreni, disegna e segue i cantieri" },
+        { "parola": "meccanico", "definizione": "Ripara motori e automobili" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "Molti dei lavori che farete da grandi **oggi non esistono ancora**: venti anni fa nessuno faceva il pilota di droni o lo sviluppatore di app.",
+    "La prima donna a laurearsi in ingegneria in Italia fu **Emma Strada**, nel **1908**, al Politecnico di Torino. Oggi le ingegnere sono decine di migliaia.",
+    "Gli **ITS Academy** sono scuole dopo il diploma che preparano tecnici superiori in due o tre anni, lavorando insieme alle aziende."
+  ],
+  "ponti": [
+    { "materia": "geografia", "testo": "I settori dell'economia cambiano nel tempo: cento anni fa in Italia la maggior parte delle persone lavorava nei campi; oggi la maggior parte lavora nei **servizi**." },
+    { "materia": "educazione-civica", "testo": "L'**articolo 1 della Costituzione** dice che l'Italia è una Repubblica democratica fondata sul lavoro; l'articolo 37 dice che la donna lavoratrice ha gli stessi diritti dell'uomo." },
+    { "materia": "matematica", "testo": "Quasi tutti i mestieri tecnici usano la matematica: misure, percentuali, proporzioni, grafici, programmi." },
+    { "materia": "italiano", "testo": "Per molti mestieri tecnici è importantissimo saper **spiegare** bene: scrivere una relazione, raccontare un progetto, dare istruzioni chiare." },
+    { "materia": "inglese", "testo": "In inglese il lavoro è il **job**, la carriera la **career** e l'orientamento la **career guidance**." }
+  ],
+  "glossario": [
+    { "it": "mestiere", "en": "job / trade" },
+    { "it": "professione", "en": "profession" },
+    { "it": "ingegnere", "en": "engineer" },
+    { "it": "tecnico", "en": "technician" },
+    { "it": "artigiano", "en": "craftsman / artisan" },
+    { "it": "programmatore", "en": "programmer / developer" },
+    { "it": "settore", "en": "sector" },
+    { "it": "competenza", "en": "skill" },
+    { "it": "orientamento", "en": "career guidance" },
+    { "it": "squadra di lavoro", "en": "team" }
+  ],
+  "timbro": { "simbolo": "casco" }
+}
