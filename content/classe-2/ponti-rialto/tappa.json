@@ -17,7 +17,7 @@
     "storico": true,
     "aspetto": { "pelle": "#e4b58f", "capelliForma": "corti", "capelliColore": "#d8d2c4", "barba": true, "taglio": "veste" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Venezia, 1588. Sul Canal Grande, accanto a un vecchio ponte di legno che scricchiola, centinaia di operai piantano pali nel fango e tagliano blocchi di pietra d'Istria." },

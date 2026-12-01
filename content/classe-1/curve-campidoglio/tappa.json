@@ -17,7 +17,7 @@
     "storico": true,
     "aspetto": { "pelle": "#d9a47c", "capelliForma": "ricci", "capelliColore": "#4a3a2e", "barba": true, "taglio": "veste" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Roma, intorno al 1538. In cima al colle del Campidoglio c'è una piazza disordinata, con palazzi storti e fango. Un uomo con la barba osserva il terreno e prende misure con una corda." },

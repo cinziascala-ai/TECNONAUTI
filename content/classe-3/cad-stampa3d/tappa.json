@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#d9a077", "capelliForma": "ricci", "capelliColore": "#2a1c14", "occhiali": "rettangolari" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Romagna, oggi. In un capannone in mezzo ai campi, un enorme braccio meccanico si muove avanti e indietro e deposita, strato dopo strato, una pasta di terra e paglia: sta costruendo i muri di una casa." },

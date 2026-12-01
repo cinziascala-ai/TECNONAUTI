@@ -17,7 +17,7 @@
     "storico": true,
     "aspetto": { "pelle": "#efc6a4", "capelliForma": "corti", "capelliColore": "#5a3a26" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Milano, 1954. In uno studio pieno di oggetti strani, lampade fatte con una calza elastica, sculture appese che girano con l'aria, libri da toccare, un uomo sorridente gioca con un pezzo di filo di ferro." },

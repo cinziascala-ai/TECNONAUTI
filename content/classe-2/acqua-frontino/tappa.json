@@ -17,7 +17,7 @@
     "storico": true,
     "aspetto": { "pelle": "#d9a47c", "capelliForma": "corti", "capelliColore": "#8c8c8c", "taglio": "veste" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Campagna romana, 97 dopo Cristo. Una fila di archi altissimi attraversa la pianura a perdita d'occhio. In cima, in un canale coperto, scorre l'acqua che viene dalle montagne." },

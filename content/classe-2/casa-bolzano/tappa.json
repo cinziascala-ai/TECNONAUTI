@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#efc6a4", "capelliForma": "raccolti", "capelliColore": "#c98d4a" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Bolzano, una mattina di gennaio. Fuori ci sono dieci gradi sotto zero. Una donna punta una strana macchina fotografica verso due case vicine: sullo schermo una è tutta rossa e gialla, l'altra quasi tutta blu." },

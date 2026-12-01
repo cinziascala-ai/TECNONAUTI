@@ -17,7 +17,7 @@
     "storico": true,
     "aspetto": { "pelle": "#e4b58f", "capelliForma": "lunghi", "capelliColore": "#7a5a3a", "barba": true, "taglio": "veste" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Milano, intorno al 1495. In una sala della Corte Vecchia, tra modelli di macchine e fogli pieni di disegni, un cesto è appeso a un filo di ferro. Da un imbuto cade sabbia, granello dopo granello, nel cesto." },

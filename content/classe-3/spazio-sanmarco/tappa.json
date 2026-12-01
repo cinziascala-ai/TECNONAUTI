@@ -17,7 +17,7 @@
     "storico": true,
     "aspetto": { "pelle": "#e9c2a0", "capelliForma": "corti", "capelliColore": "#7d756b", "occhiali": "rettangolari" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Wallops Island, Stati Uniti, 15 dicembre 1964. Sulla rampa c'è un razzo bianco e sottile. Nella sala di controllo un gruppo di tecnici italiani fissa gli strumenti: tre, due, uno…" },

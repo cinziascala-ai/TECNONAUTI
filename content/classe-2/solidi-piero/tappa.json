@@ -17,7 +17,7 @@
     "storico": true,
     "aspetto": { "pelle": "#e4b58f", "capelliForma": "corti", "capelliColore": "#9a9a9a", "taglio": "veste" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Sansepolcro, intorno al 1480. In una stanza silenziosa, un uomo anziano scrive un libro pieno di disegni: cubi, piramidi, solidi con tante facce, ognuno visto dall'alto e di fronte." },

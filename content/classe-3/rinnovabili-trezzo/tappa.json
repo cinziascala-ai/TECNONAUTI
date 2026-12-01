@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#efc6a4", "capelliForma": "corti", "capelliColore": "#3a2a20", "barba": true }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Trezzo sull'Adda, 1906. Sotto le rovine di un castello, l'acqua del fiume entra con un rombo in un grande edificio di pietra con le finestre ad arco. Dentro, enormi macchine girano senza sosta." },

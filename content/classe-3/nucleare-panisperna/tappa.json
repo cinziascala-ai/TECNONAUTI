@@ -17,7 +17,7 @@
     "storico": true,
     "aspetto": { "pelle": "#e9c2a0", "capelliForma": "corti", "capelliColore": "#2f2018" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Roma, ottobre 1934. In un vecchio palazzo in via Panisperna alcuni giovani fisici corrono lungo il corridoio con in mano dei piccoli cilindri d'argento: devono misurarli in fretta, prima che la radioattività svanisca." },

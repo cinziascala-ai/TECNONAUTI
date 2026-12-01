@@ -17,7 +17,7 @@
     "storico": true,
     "aspetto": { "pelle": "#e4b58f", "capelliForma": "corti", "capelliColore": "#5a3a26", "taglio": "veste" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Corsignano, in Val d'Orcia, 1459. Su una collina c'è un piccolo borgo medievale. Muratori e scalpellini lavorano attorno a una piazza nuova, mentre un uomo vestito di rosso guarda il progetto su un grande foglio." },

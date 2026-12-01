@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#d9a077", "capelliForma": "raccolti", "capelliColore": "#2a1c14" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Una mattina come tante, a scuola. All'improvviso suona una campanella lunga e continua. In corridoio c'è una donna con la divisa blu e il casco sotto il braccio." },

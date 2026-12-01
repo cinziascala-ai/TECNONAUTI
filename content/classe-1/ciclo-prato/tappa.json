@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#e9c2a0", "capelliForma": "caschetto", "capelliColore": "#3a2a20", "occhiali": "tondi" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Prato, oggi. In un grande capannone ci sono montagne di vecchi maglioni, divise per colore: rossi, blu, grigi, verdi. Il rumore delle macchine riempie l'aria." },

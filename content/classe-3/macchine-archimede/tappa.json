@@ -17,7 +17,7 @@
     "storico": true,
     "aspetto": { "pelle": "#d6a27a", "capelliForma": "ricci", "capelliColore": "#8c8c8c", "barba": true, "taglio": "veste" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Siracusa, intorno al 240 a.C. Sulla spiaggia del porto c'è una nave enorme, appena costruita: decine di uomini tirano le funi, ma lo scafo non si muove di un dito." },

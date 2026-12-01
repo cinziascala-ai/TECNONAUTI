@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#e4b58f", "capelliForma": "corti", "capelliColore": "#4a3a2e", "barba": true }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Lumezzane, in una valle stretta vicino a Brescia. Da ogni capannone arriva un rumore diverso: colpi di pressa, il ronzio dei torni, lo sfrigolio della saldatrice. Su un bancone luccicano file di rubinetti e di posate." },

@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#c98d62", "capelliForma": "corti", "capelliColore": "#2a1c14", "barba": true }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Capannori, vicino a Lucca. Davanti a una fila di grandi cassoni colorati arriva un'auto carica: un vecchio forno, una sedia rotta, scatoloni, bottiglie." },

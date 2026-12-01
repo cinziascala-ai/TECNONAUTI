@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#efc6a4", "capelliForma": "corti", "capelliColore": "#4a3a2e", "occhiali": "tondi" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Milano, 1921. In una grande sala piena di luce, decine di disegnatori lavorano chini sui tecnigrafi. Sul tavolo del capo c'è un pezzo di ferro tornito e un disegno pieno di cancellature." },
