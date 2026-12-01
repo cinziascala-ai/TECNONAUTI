@@ -17,7 +17,7 @@
     "storico": true,
     "aspetto": { "pelle": "#d9a077", "capelliForma": "ricci", "capelliColore": "#6b6b6b", "barba": true, "taglio": "veste" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Perga, nell'Asia Minore, circa duecento anni prima di Cristo. Nel cortile di una casa, su un tavolo di marmo, ci sono coni di legno tagliati in tanti modi diversi." },

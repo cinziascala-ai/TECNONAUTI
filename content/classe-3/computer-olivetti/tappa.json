@@ -17,7 +17,7 @@
     "storico": true,
     "aspetto": { "pelle": "#eebd9a", "capelliForma": "corti", "capelliColore": "#2f2018", "occhiali": "rettangolari" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Ivrea, vicino a Torino, 1965. Nei laboratori dell'Olivetti, tra edifici di vetro e giardini, un piccolo gruppo di ingegneri prepara una macchina che starà su una scrivania." },

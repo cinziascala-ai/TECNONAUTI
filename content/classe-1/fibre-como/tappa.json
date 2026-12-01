@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#eec19c", "capelliForma": "raccolti", "capelliColore": "#5a3a26", "taglio": "veste" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Como, metà dell'Ottocento. In un grande capannone vicino al lago decine di bacinelle d'acqua calda fumano: dentro galleggiano piccoli bozzoli bianchi." },

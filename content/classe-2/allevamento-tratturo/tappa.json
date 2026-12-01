@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#c98d62", "capelliForma": "ricci", "capelliColore": "#3a2a20", "barba": true, "taglio": "veste" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Autunno, metà del Quattrocento. Lungo un'immensa pista erbosa larga più di cento metri, migliaia di pecore scendono dai monti dell'Abruzzo verso le pianure della Puglia, guidate dai pastori e dai cani." },

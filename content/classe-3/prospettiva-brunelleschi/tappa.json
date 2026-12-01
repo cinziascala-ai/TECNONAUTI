@@ -17,7 +17,7 @@
     "storico": true,
     "aspetto": { "pelle": "#e9c2a0", "capelliForma": "rasati", "capelliColore": "#8c8c8c", "taglio": "veste" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Firenze, intorno al 1415. Davanti alla porta del Duomo un uomo tiene in mano una piccola tavola dipinta, con un forellino al centro, e uno specchio. Davanti a lui c'è il Battistero di San Giovanni." },

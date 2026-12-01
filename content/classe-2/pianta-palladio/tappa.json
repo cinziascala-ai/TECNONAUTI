@@ -17,7 +17,7 @@
     "storico": true,
     "aspetto": { "pelle": "#e4b58f", "capelliForma": "corti", "capelliColore": "#7d756b", "barba": true }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Vicenza, 1570. Su una collina sta nascendo una villa perfettamente simmetrica, con quattro facciate uguali. Nello studio dell'architetto, grandi fogli sono coperti di piante e di misure." },

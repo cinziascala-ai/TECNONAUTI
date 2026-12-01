@@ -17,7 +17,7 @@
     "storico": true,
     "aspetto": { "pelle": "#efc6a4", "capelliForma": "corti", "capelliColore": "#d8d2c4" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Parigi, giugno 1799. Due regoli di platino lucidissimi vengono portati agli Archivi della Repubblica: uno è lungo esattamente un metro, l'altro pesa esattamente un chilogrammo." },

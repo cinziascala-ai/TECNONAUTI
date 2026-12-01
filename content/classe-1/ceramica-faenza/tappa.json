@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#e4b58f", "capelliForma": "corti", "capelliColore": "#2f2018", "barba": true }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Faenza, in Romagna, alla fine del Quattrocento. Nelle botteghe lungo le strade i vasai fanno girare i torni, mentre i pittori decorano piatti bianchi con il blu, il giallo e il verde." },

@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#d6a27a", "capelliForma": "corti", "capelliColore": "#2a1c14", "taglio": "veste" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Pompei, estate del 79 d.C. In una via lastricata una fontana di pietra versa acqua fresca giorno e notte. Sotto i marciapiedi corrono tubi di piombo." },

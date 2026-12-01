@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#b97e55", "capelliForma": "raccolti", "capelliColore": "#1f1712", "occhiali": "rettangolari" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Genova, oggi. In un grande laboratorio sulle colline, un piccolo robot umanoide con il viso illuminato prova ad afferrare una pallina rossa. Accanto, un braccio meccanico monta dei pezzi senza fermarsi mai." },

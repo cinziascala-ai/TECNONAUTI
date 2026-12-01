@@ -17,7 +17,7 @@
     "storico": false,
     "aspetto": { "pelle": "#d6a27a", "capelliForma": "ricci", "capelliColore": "#2a1c14", "barba": true, "taglio": "veste" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Ravenna, verso la metà del VI secolo. Nella nuova basilica di San Vitale le pareti brillano d'oro, di verde e di blu: migliaia di tessere di vetro e di pietra formano figure, fiori e cornici." },

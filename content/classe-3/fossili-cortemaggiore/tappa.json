@@ -17,7 +17,7 @@
     "storico": true,
     "aspetto": { "pelle": "#eebd9a", "capelliForma": "corti", "capelliColore": "#3a2a20" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Cortemaggiore, nella pianura piacentina, giugno 1949. Accanto a una torre di trivellazione alta come un palazzo, gli operai guardano una fiamma enorme che esce da un tubo." },

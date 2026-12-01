@@ -17,7 +17,7 @@
     "storico": true,
     "aspetto": { "pelle": "#efc6a4", "capelliForma": "corti", "capelliColore": "#2f2018", "taglio": "veste" }
   },
-  "visibileStudenti": false,
+  "visibileStudenti": true,
   "arrivo": {
     "dialogo": [
       { "chi": "narratore", "testo": "Firenze, giugno 1853. All'Accademia dei Georgofili un sacerdote e un ingegnere consegnano un plico sigillato: dentro c'è la descrizione di un motore nuovo." },
