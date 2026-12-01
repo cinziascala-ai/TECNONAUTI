@@ -51,6 +51,7 @@ export default function Pasti({ onCompletata }: PropsAttivita<AttivitaDi<'pasti'
           );
         })}
       </div>
+      <p className={r.ok ? "riepilogo-fisso esito-ok" : "riepilogo-fisso"}>{fmt(K.riepilogo, { k: Math.round(r.kcal), n: Object.values(r.criteri).filter(Boolean).length, t: criteri.length })}</p>
       <div className="leggibile" aria-live="polite">
         <p><strong>{fmt(K.totale, { k: Math.round(r.kcal) })}</strong></p>
         <div className="pasti-quote" role="img" aria-label={fmt(K.quoteDescrizione, { c: Math.round(r.quote.carboidrati), p: Math.round(r.quote.proteine), g: Math.round(r.quote.grassi) })}>

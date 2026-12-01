@@ -49,6 +49,18 @@ function Parte({ modo, fatte, onRiuscita }: { modo: Modo; fatte: Set<string>; on
       <ul className="sfide-elenco">
         {sfide.map((s) => <li key={s.id} className={fatte.has(s.id) ? 'sfida-ok' : ''}>{fatte.has(s.id) ? '✓ ' : ''}{K.nomi[s.id as keyof typeof K.nomi]}</li>)}
       </ul>
+      <div className="colore-campioni" aria-live="polite">
+        <div>
+          <span className="colore-campione" style={{ background: esadecimale(colore) }} aria-hidden="true" />
+          <span className="piccolo">{K.tuo}</span>
+        </div>
+        {prossima && (
+          <div>
+            <span className="colore-campione" style={{ background: esadecimale(mescola(modo, prossima.terna)) }} aria-hidden="true" />
+            <span className="piccolo">{fmt(K.daOttenere, { c: K.nomi[prossima.id as keyof typeof K.nomi] })}</span>
+          </div>
+        )}
+      </div>
       <div className="colore-banco">
         <div className="colore-comandi">
           {[0, 1, 2].map((i) => (
@@ -63,18 +75,6 @@ function Parte({ modo, fatte, onRiuscita }: { modo: Modo; fatte: Set<string>; on
           ))}
         </div>
         <Cerchi modo={modo} terna={terna} />
-      </div>
-      <div className="colore-campioni" aria-live="polite">
-        <div>
-          <span className="colore-campione" style={{ background: esadecimale(colore) }} aria-hidden="true" />
-          <span className="piccolo">{K.tuo}</span>
-        </div>
-        {prossima && (
-          <div>
-            <span className="colore-campione" style={{ background: esadecimale(mescola(modo, prossima.terna)) }} aria-hidden="true" />
-            <span className="piccolo">{fmt(K.daOttenere, { c: K.nomi[prossima.id as keyof typeof K.nomi] })}</span>
-          </div>
-        )}
       </div>
       <p className={finite ? 'esito esito-ok' : 'esito'}>{finite ? K.finite[modo] : K.consigli[modo]}</p>
     </section>

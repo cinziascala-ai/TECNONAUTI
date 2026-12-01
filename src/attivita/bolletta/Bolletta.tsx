@@ -54,6 +54,7 @@ export default function Bolletta({ onCompletata }: PropsAttivita<AttivitaDi<'bol
           );
         })}
       </div>
+      <p className={fatte.size === 2 ? "riepilogo-fisso esito-ok" : "riepilogo-fisso"}>{fmt(K.riepilogo, { k: num(b.kwh), p: perc, n: fatte.size })}</p>
       <div className="leggibile" aria-live="polite">
         <p><strong>{fmt(K.totale, { k: num(b.kwh), i: num(KWH_INIZIALI), p: perc })}</strong></p>
         <div className="barra-fondo" role="img" aria-label={fmt(K.barra, { p: perc })}><span style={{ width: `${perc}%`, background: b.quota <= QUOTA_META ? '#2f7d4f' : '#c8502a' }} /></div>

@@ -1638,7 +1638,8 @@
         "colazione": "Non saltare la colazione: dopo la notte il corpo e il cervello hanno bisogno di energia."
       },
       "riuscita": "Ottimo! La tua giornata è equilibrata: energia giusta, nutrienti ben distribuiti, tanta frutta e verdura.",
-      "spiega": "Ogni grammo di carboidrati o di proteine dà circa 4 kcal, ogni grammo di grassi circa 9 kcal. I valori dei piatti sono indicativi: il fabbisogno cambia con l'età, il corpo e il movimento che si fa."
+      "spiega": "Ogni grammo di carboidrati o di proteine dà circa 4 kcal, ogni grammo di grassi circa 9 kcal. I valori dei piatti sono indicativi: il fabbisogno cambia con l'età, il corpo e il movimento che si fa.",
+      "riepilogo": "{k} kcal · criteri rispettati: {n} su {t}"
     },
     "ombre": {
       "prova": "Prova {n}",
@@ -1651,8 +1652,8 @@
       "sole": "sole",
       "lampada": "lampada",
       "disegno": "Vista di fronte: il terreno con un righello da 0 a 10 quadretti, un oggetto e una sorgente di luce. Tocca il terreno per segnare la fine dell'ombra.",
-      "comeSi": "Immagina il raggio di luce che sfiora la cima dell'oggetto e prosegue fino a terra.",
-      "sbagliato": "Non è lì: hai toccato a {x} quadretti.",
+      "comeSi": "Tocca il terreno per mettere il segno dove pensi che finisca l'ombra; spostalo con le frecce se serve, poi premi «Controlla».",
+      "sbagliato": "Non è lì: il segno è a {x} quadretti.",
       "suggerimento": "Traccia con il dito il raggio che parte dal {s}, sfiora la cima del {o} e scende fino a terra: lì finisce l'ombra.",
       "aiuto": "Segui il raggio tratteggiato: dove tocca il terreno finisce l'ombra.",
       "giusto": "Giusto! L'ombra finisce a {x} quadretti.",
@@ -1665,7 +1666,12 @@
       ],
       "avanti": "Prossima prova",
       "tutte": "Ottimo! Hai trovato tutte le ombre: con il sole i raggi sono paralleli, con la lampada partono da un punto.",
-      "spiega": "L'ombra propria è la parte dell'oggetto che non riceve luce; l'ombra portata è quella che l'oggetto proietta sul terreno. Per disegnarla si traccia il raggio di luce che passa per ogni spigolo dell'oggetto, fino a dove incontra il terreno."
+      "spiega": "L'ombra propria è la parte dell'oggetto che non riceve luce; l'ombra portata è quella che l'oggetto proietta sul terreno. Per disegnarla si traccia il raggio di luce che passa per ogni spigolo dell'oggetto, fino a dove incontra il terreno.",
+      "nessunSegno": "Tocca il terreno per mettere il segno.",
+      "segno": "Segno a {x} quadretti",
+      "sinistra": "Sposta il segno di mezzo quadretto a sinistra",
+      "destra": "Sposta il segno di mezzo quadretto a destra",
+      "controlla": "Controlla"
     },
     "bolletta": {
       "sfidaMeta": "Sfida 1: porta i consumi della casa al massimo al {q}% di quelli di partenza.",
@@ -1730,7 +1736,8 @@
       "barra": "Il consumo è il {p}% di quello di partenza.",
       "conti": "Bolletta: circa {e} € all'anno · CO₂: circa {c} kg · Spesa per gli acquisti: {s} € · Risparmio: {r} € all'anno.",
       "ripaga": "Gli acquisti si ripagano con il risparmio in circa {a} anni.",
-      "spiega": "Ogni kWh costa circa 0,30 € e, con l'elettricità prodotta in Italia, porta con sé circa 250 g di CO₂. Gli apparecchi che restano accesi a lungo, come il frigorifero, lo scaldabagno e le luci, sono quelli dove si risparmia di più. I numeri sono indicativi."
+      "spiega": "Ogni kWh costa circa 0,30 € e, con l'elettricità prodotta in Italia, porta con sé circa 250 g di CO₂. Gli apparecchi che restano accesi a lungo, come il frigorifero, lo scaldabagno e le luci, sono quelli dove si risparmia di più. I numeri sono indicativi.",
+      "riepilogo": "{k} kWh all'anno ({p}%) · sfide vinte: {n} su 2"
     },
     "accumulo": {
       "sfidaAutonomia": "Sfida 1: copri con l'energia del sole almeno l'{p}% dei consumi della giornata, spendendo al massimo {e} €.",

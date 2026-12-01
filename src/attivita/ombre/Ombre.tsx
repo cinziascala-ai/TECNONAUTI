@@ -20,7 +20,7 @@ function sorgente(p: Prova): [number, number] {
   return [x - k * Math.cos(a), h + k * Math.sin(a)];
 }
 
-function Scena({ prova, tocco, raggio, ombra, onTocco }: { prova: Prova; tocco: number | null; raggio: 'no' | 'aiuto' | 'giusto'; ombra: boolean; onTocco: (x: number) => void }) {
+function Scena({ prova, tocco, controllato, raggio, ombra, onTocco }: { prova: Prova; tocco: number | null; controllato: boolean; raggio: 'no' | 'aiuto' | 'giusto'; ombra: boolean; onTocco: (x: number) => void }) {
   const svg = useRef<SVGSVGElement>(null);
   const [sx, sy] = sorgente(prova);
   const fine = fineOmbra(prova);
@@ -30,7 +30,7 @@ function Scena({ prova, tocco, raggio, ombra, onTocco }: { prova: Prova; tocco: 
     const m = svg.current?.getScreenCTM();
     if (!m) return;
     const pt = new DOMPoint(e.clientX, e.clientY).matrixTransform(m.inverse());
-    onTocco(Math.round((pt.x / U) * 10) / 10);
+    onTocco(Math.min(10, Math.max(0, Math.round((pt.x / U) * 2) / 2)));
   };
   return (
     <svg ref={svg} viewBox={`${X0 * U} ${-ALTO * U} ${(X1 - X0) * U} ${(ALTO + 0.9) * U}`} className="foglio-ombre" role="img" aria-label={K.disegno} onPointerDown={tocca}>
@@ -40,7 +40,7 @@ function Scena({ prova, tocco, raggio, ombra, onTocco }: { prova: Prova; tocco: 
         <g key={i}>
           <line x1={X(i)} y1={Y(0)} x2={X(i)} y2={Y(ALTO)} stroke={prova.luce.tipo === 'sole' ? '#c9d9e6' : '#433d52'} strokeDasharray="2 4" />
           <line x1={X(i)} y1="0" x2={X(i)} y2="6" stroke="#3b2f2a" />
-          <text x={X(i)} y="22" fontSize="13" textAnchor="middle" fill="#3b2f2a">{i}</text>
+          <text x={X(i)} y="22" fontSize="15" fontWeight="700" textAnchor="middle" fill="#3b2f2a">{i}</text>
         </g>
       ))}
       <line x1={X0 * U} y1="0" x2={X1 * U} y2="0" stroke="#3b2f2a" strokeWidth="2" />
@@ -72,7 +72,7 @@ function Scena({ prova, tocco, raggio, ombra, onTocco }: { prova: Prova; tocco: 
         </g>
       )}
       {tocco !== null && (
-        <path d={`M${X(tocco)},0 l-8,-14 h16 z`} fill={giusta(prova, tocco) ? '#2f7d4f' : '#c8502a'} />
+        <path d={`M${X(tocco)},0 l-8,-14 h16 z`} fill={!controllato ? '#3f5fbf' : giusta(prova, tocco) ? '#2f7d4f' : '#c8502a'} />
       )}
     </svg>
   );
@@ -82,6 +82,7 @@ export default function Ombre({ onCompletata }: PropsAttivita<AttivitaDi<'ombre'
   const [indice, setIndice] = useState(0);
   const [tocco, setTocco] = useState<number | null>(null);
   const [errori, setErrori] = useState(0);
+  const [controllato, setControllato] = useState(false);
   const [risolta, setRisolta] = useState(false);
   const fatto = useRef(false);
   const prova = PROVE[indice];
@@ -93,10 +94,17 @@ export default function Ombre({ onCompletata }: PropsAttivita<AttivitaDi<'ombre'
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [risolta, ultima]);
-  const tocca = (x: number) => {
+  // il tocco mette il segno (a mezzo quadretto), le frecce lo spostano, «Controlla» verifica
+  const metti = (x: number) => {
     if (risolta) return;
     setTocco(x);
-    if (giusta(prova, x)) {
+    setControllato(false);
+  };
+  const sposta = (d: number) => metti(Math.min(10, Math.max(0, (tocco ?? 0) + d)));
+  const controlla = () => {
+    if (tocco === null || risolta) return;
+    setControllato(true);
+    if (giusta(prova, tocco)) {
       setRisolta(true);
       reagisci('gioia', 1000);
     } else setErrori((e) => e + 1);
@@ -105,6 +113,7 @@ export default function Ombre({ onCompletata }: PropsAttivita<AttivitaDi<'ombre'
     setIndice((i) => i + 1);
     setTocco(null);
     setErrori(0);
+    setControllato(false);
     setRisolta(false);
   };
   const oggetto = K.oggetti[prova.oggetto.tipo];
@@ -119,7 +128,15 @@ export default function Ombre({ onCompletata }: PropsAttivita<AttivitaDi<'ombre'
         {PROVE.map((_, i) => <li key={i} className={i < indice || (i === indice && risolta) ? 'sfida-ok' : ''}>{i < indice || (i === indice && risolta) ? '✓ ' : ''}{fmt(K.prova, { n: i + 1 })}</li>)}
       </ul>
       <p className="sfida-testo"><strong>{consegna}</strong></p>
-      <Scena prova={prova} tocco={tocco} raggio={risolta ? 'giusto' : errori >= 2 ? 'aiuto' : 'no'} ombra={risolta} onTocco={tocca} />
+      <Scena prova={prova} tocco={tocco} controllato={controllato} raggio={risolta ? 'giusto' : errori >= 2 ? 'aiuto' : 'no'} ombra={risolta} onTocco={metti} />
+      {!risolta && (
+        <div className="ombre-comandi">
+          <button type="button" className="pulsante" onClick={() => sposta(-0.5)} disabled={tocco === null} aria-label={K.sinistra}>◀</button>
+          <span aria-live="polite">{tocco === null ? K.nessunSegno : fmt(K.segno, { x: num(tocco) })}</span>
+          <button type="button" className="pulsante" onClick={() => sposta(0.5)} disabled={tocco === null} aria-label={K.destra}>▶</button>
+          <button type="button" className="pulsante pulsante-primario" onClick={controlla} disabled={tocco === null}>{K.controlla}</button>
+        </div>
+      )}
       <div className="leggibile" aria-live="polite">
         {risolta ? (
           <>
@@ -127,7 +144,7 @@ export default function Ombre({ onCompletata }: PropsAttivita<AttivitaDi<'ombre'
             {!ultima && <button type="button" className="pulsante pulsante-primario" onClick={avanti}>{K.avanti}</button>}
             {ultima && <p className="esito esito-ok">{K.tutte}</p>}
           </>
-        ) : tocco !== null ? (
+        ) : controllato && tocco !== null ? (
           <p className="esito">{fmt(K.sbagliato, { x: num(tocco) })} {errori >= 2 ? K.aiuto : fmt(K.suggerimento, { s: sorgenteNome, o: oggetto })}</p>
         ) : (
           <p className="tenue">{K.comeSi}</p>
