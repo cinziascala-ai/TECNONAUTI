@@ -580,10 +580,61 @@ Ho scritto i contenuti usando informazioni che ritengo corrette e adatte alla sc
 - [ ] **Turing** e il suo articolo del **1950**; nome «intelligenza artificiale» nato nel **1956** (convegno di Dartmouth); **AI Act** europeo approvato nel **2024**.
 - [ ] Il laboratorio di Torino è immaginato: non rappresenta un centro di ricerca reale. Gli esempi sui pregiudizi (riconoscimento dei volti, selezione del personale) sono semplificati: conviene parlarne in classe con delicatezza.
 
+## Seste nuove tappe della classe prima
+
+- [ ] **Costumi**: «rinascimento» per Michelangelo (1505) e per Cosma (1231: manca un costume medievale, è il più vicino); «settecento» per Bodoni (circa 1790). **Guide**: Michelangelo, Bodoni e Cosma (dei Cosmati) sono personaggi reali, con parole immaginate.
+- [ ] **Stampatello tecnico**: l'alfabeto dell'esperimento è disegnato su una griglia di 4 × 6 quadretti con le curve smussate a 45°: è una semplificazione didattica, non lo stampatello della norma sulla scrittura tecnica. Spessore del tratto «circa un decimo dell'altezza» e inclinazione di 15°: controllate con la norma che usate in classe.
+- [ ] **Tassellazioni**: i profili del modulo («punta», «gradino», «onda») e l'altezza delle sporgenze sono inventati.
+
+### Pietra e marmo – Carrara
+
+- [ ] Michelangelo a Carrara nel **1505** per il marmo della tomba di Giulio II; il blocco del David già cominciato e abbandonato da altri scultori; il marmo di Luni usato dai Romani; la lizzatura; il filo diamantato; la «marmettola»; il carbonato di calcio ricavato dagli scarti.
+- [ ] Classificazione delle rocce dell'esperimento (porfido e pomice magmatiche, travertino sedimentaria, ardesia e gneiss metamorfiche).
+
+### Lettering e caratteri – Parma
+
+- [ ] Bodoni (Saluzzo 1740 – Parma 1813) alla guida della stamperia ducale per più di quarant'anni; il **Manuale tipografico** pubblicato dalla moglie Margherita nel **1818**; la Bibbia di Gutenberg verso il **1455**; il punto tipografico «circa un terzo di millimetro»; le cassette alta e bassa (*upper case* e *lower case*).
+
+### Tassellazioni e moduli – Anagni
+
+- [ ] Pavimento della **cripta della cattedrale di Anagni** del **1231** e attribuzione al maestro **Cosma** (famiglia dei Cosmati); il riuso dei marmi antichi; lo «schiaffo di Anagni» del 1303; Escher che visse a lungo in Italia; l'esagono che a parità di area usa meno cera.
+
+## Seste nuove tappe della classe seconda
+
+- [ ] **Guide**: Nunzio, Ivano, Giusi e Irene sono inventati. **Costumi**: «contemporaneo-laboratorio» per tutti.
+- [ ] **Lievitazione**: il modello è semplificato (attività del lievito massima intorno ai 32 °C, morte sopra i 45 °C, raddoppio considerato tra 1,9 e 2,6 volte, crollo dell'impasto se lievita troppo); i litri di CO₂ sono indicativi.
+- [ ] **Trattamento del latte**: numeri inventati ma vicini alla realtà: 3 secondi a 72 °C per ogni «potenza di 10» di batteri eliminati (con z = 7 °C), 12,6 secondi a 121 °C per le spore (z = 10 °C); il «gusto conservato» è un indice inventato. Latte pastorizzato sicuro con 5 potenze di 10, sterile con 9 per le spore.
+- [ ] **Pesca sostenibile**: popolazione logistica con capacità 100 mila tonnellate, crescita 0,5 all'anno, crollo sotto le 10 mila tonnellate, 30% di scarti con la maglia stretta: valori di fantasia, non dati del Canale di Sicilia.
+- [ ] **Curve di livello**: il terreno, le quote e i sentieri sono inventati; la scala è di 4 km per unità della carta.
+
+### Il pane e i cereali – Altamura
+
+- [ ] Pane di Altamura **DOP dal 2003**, «primo pane in Europa»; semola rimacinata di grano duro delle Murge e lievito madre; i timbri di legno del forno pubblico; nomi delle farine 00, 0, 1, 2 e integrale; temperatura di cottura 200-250 °C.
+
+### Il latte e il formaggio – Parmigiano Reggiano
+
+- [ ] Latte di mucca con circa l'**87%** di acqua; pastorizzazione a **72 °C per 15 secondi**, UHT a circa **140 °C per pochi secondi**, sterilizzazione in bottiglia; per il Parmigiano Reggiano: latte crudo, cagliata cotta a circa 55 °C, circa tre settimane in salamoia, stagionatura di almeno 12 mesi, «più di 500 litri» per una forma di circa 40 kg; la battitura con il martelletto; le banche che accettano le forme in garanzia; Bibbiano come luogo della tappa.
+
+### Pesca e acquacoltura – Mazara del Vallo
+
+- [ ] Mazara del Vallo tra le maggiori flotte d'Italia; il gambero rosso pescato in profondità; secondo la FAO si mangia ormai più pesce allevato che pescato; il crollo dei merluzzi al largo del Canada negli anni Novanta; le informazioni obbligatorie sull'etichetta del pesce.
+
+### Carte e curve di livello – Firenze
+
+- [ ] Istituto Geografico Militare fondato a Firenze nel **1872**; quote riferite al mareografo di **Genova**; il laser dagli aerei (LiDAR).
+
+## Seste nuove tappe della classe terza
+
+### La mobilità sostenibile – Torino
+
+- [ ] **Guida**: Federica è inventata.
+- [ ] **Esperimento**: CO₂ per km: auto a benzina 170 g (per l'auto intera), auto elettrica 0,17 kWh/km con 250 g di CO₂ per kWh di elettricità italiana, autobus 70 g e treno 30 g a persona; costi: benzina 0,12 €/km, elettricità 0,30 €/kWh, autobus 0,10 €/km e treno 0,08 €/km a persona; velocità e attese indicative; obiettivo di movimento di 150 minuti a settimana per tutta la famiglia. Valori indicativi da controllare.
+- [ ] Trasporti «circa un quarto» delle emissioni di gas serra in Europa; rendimento del motore elettrico circa 90% e del motore a benzina 25-30%; autonomia 300-500 km; auto ferma «circa il 95% del tempo»; autobus pieno pari a «40-50 automobili»; il Lingotto inaugurato negli anni Venti con la pista sul tetto.
+
 ## Mappa
 
 - [ ] I contorni dei continenti della mappa disegnata dall'app sono **semplificati a mano**: sono adatti a localizzare le tappe, non a studiare la geografia. Sostituiteli con la vostra `mappa-mondo.png` quando sarà pronta.
-- [ ] Coordinate delle tappe: Murano 45,46 N 12,35 E; Alessandria 31,20 N 29,92 E; Parigi 48,86 N 2,35 E; Como 45,81 N 9,09 E; Fabriano 43,34 N 12,90 E; Arsenale di Venezia 45,44 N 12,35 E; Populonia 42,99 N 10,49 E; Alhambra 37,18 N 3,59 O; Chiaravalle 45,42 N 9,24 E; Massy 48,73 N 2,27 E; Politecnico di Milano 45,48 N 9,23 E; Pantheon 41,90 N 12,48 E; Pisa 43,72 N 10,40 E; Larderello 43,24 N 10,88 E; Villa Griffone 44,43 N 11,25 E; Cambridge 52,20 N 0,11 E; Norimberga 49,45 N 11,08 E; Como 45,81 N 9,09 E; Faenza 44,29 N 11,88 E; Ravenna (San Vitale) 44,42 N 12,20 E; Osservatorio di Parigi 48,84 N 2,34 E; Foggia 41,46 N 15,54 E; Pompei 40,75 N 14,49 E; Perga 36,96 N 30,85 E; Villa La Rotonda 45,53 N 11,56 E; Cortemaggiore 45,00 N 9,93 E; Ivrea 45,47 N 7,88 E; Firenze 43,77 N 11,26 E; Genova 44,41 N 8,95 E; Battistero di Firenze 43,77 N 11,25 E; Campidoglio 41,89 N 12,48 E; Corte Vecchia di Milano 45,46 N 9,19 E; Prato 43,88 N 11,10 E; Capannori 43,84 N 10,57 E; Acquedotto Claudio 41,86 N 12,56 E; Pienza 43,08 N 11,68 E; Rialto 45,44 N 12,34 E; Siracusa 37,06 N 15,29 E; Trezzo sull'Adda 45,61 N 9,52 E; via Panisperna 41,90 N 12,49 E; CNR di Pisa 43,72 N 10,42 E; Massa Lombarda 44,45 N 11,82 E; Milano (fabbrica di gomma) 45,48 N 9,20 E; Bolzano 46,50 N 11,35 E; Lumezzane 45,65 N 10,26 E; Scuola centrale dei Vigili del fuoco (Roma) 41,85 N 12,57 E; Sansepolcro 43,57 N 12,14 E; Wallops Island 37,84 N 75,49 O; Milano (studio di design) 45,47 N 9,18 E; Val Senales (Ötzi) 46,77 N 10,84 E; Parma 44,80 N 10,33 E; Messina 38,19 N 15,55 E; Santa Radegonda (Milano) 45,47 N 9,19 E; Entracque 44,24 N 7,40 E; Saline di Trapani 37,99 N 12,50 E; Priolo Gargallo 37,14 N 15,20 E; Brescia 45,52 N 10,21 E; Ivrea (coding) 45,46 N 7,89 E; Torino (IA) 45,06 N 7,66 E.
+- [ ] Coordinate delle tappe: Murano 45,46 N 12,35 E; Alessandria 31,20 N 29,92 E; Parigi 48,86 N 2,35 E; Como 45,81 N 9,09 E; Fabriano 43,34 N 12,90 E; Arsenale di Venezia 45,44 N 12,35 E; Populonia 42,99 N 10,49 E; Alhambra 37,18 N 3,59 O; Chiaravalle 45,42 N 9,24 E; Massy 48,73 N 2,27 E; Politecnico di Milano 45,48 N 9,23 E; Pantheon 41,90 N 12,48 E; Pisa 43,72 N 10,40 E; Larderello 43,24 N 10,88 E; Villa Griffone 44,43 N 11,25 E; Cambridge 52,20 N 0,11 E; Norimberga 49,45 N 11,08 E; Como 45,81 N 9,09 E; Faenza 44,29 N 11,88 E; Ravenna (San Vitale) 44,42 N 12,20 E; Osservatorio di Parigi 48,84 N 2,34 E; Foggia 41,46 N 15,54 E; Pompei 40,75 N 14,49 E; Perga 36,96 N 30,85 E; Villa La Rotonda 45,53 N 11,56 E; Cortemaggiore 45,00 N 9,93 E; Ivrea 45,47 N 7,88 E; Firenze 43,77 N 11,26 E; Genova 44,41 N 8,95 E; Battistero di Firenze 43,77 N 11,25 E; Campidoglio 41,89 N 12,48 E; Corte Vecchia di Milano 45,46 N 9,19 E; Prato 43,88 N 11,10 E; Capannori 43,84 N 10,57 E; Acquedotto Claudio 41,86 N 12,56 E; Pienza 43,08 N 11,68 E; Rialto 45,44 N 12,34 E; Siracusa 37,06 N 15,29 E; Trezzo sull'Adda 45,61 N 9,52 E; via Panisperna 41,90 N 12,49 E; CNR di Pisa 43,72 N 10,42 E; Massa Lombarda 44,45 N 11,82 E; Milano (fabbrica di gomma) 45,48 N 9,20 E; Bolzano 46,50 N 11,35 E; Lumezzane 45,65 N 10,26 E; Scuola centrale dei Vigili del fuoco (Roma) 41,85 N 12,57 E; Sansepolcro 43,57 N 12,14 E; Wallops Island 37,84 N 75,49 O; Milano (studio di design) 45,47 N 9,18 E; Val Senales (Ötzi) 46,77 N 10,84 E; Parma 44,80 N 10,33 E; Messina 38,19 N 15,55 E; Santa Radegonda (Milano) 45,47 N 9,19 E; Entracque 44,24 N 7,40 E; Saline di Trapani 37,99 N 12,50 E; Priolo Gargallo 37,14 N 15,20 E; Brescia 45,52 N 10,21 E; Ivrea (coding) 45,46 N 7,89 E; Torino (IA) 45,06 N 7,66 E; Carrara 44,10 N 10,13 E; Parma (stamperia) 44,80 N 10,33 E; Anagni 41,74 N 13,16 E; Altamura 40,83 N 16,55 E; Bibbiano 44,66 N 10,47 E; Mazara del Vallo 37,65 N 12,59 E; Firenze (IGM) 43,78 N 11,26 E; Torino (Lingotto) 45,03 N 7,67 E.
 
 ## Fase 2 – grafica
 
