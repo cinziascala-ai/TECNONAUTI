@@ -1,0 +1,86 @@
+// Tappa: La centrale idroelettrica – la centrale di Entracque nelle Alpi Marittime, oggi (classe terza, teoria)
+{
+  "id": "idroelettrica-entracque",
+  "titolo": "La centrale idroelettrica",
+  "sottotitolo": "L'energia dell'acqua che cade",
+  "descrizione": "Tra le dighe della Valle Gesso, in Piemonte, scopri come l'acqua che scende da un lago in quota fa girare le turbine, come si calcola la potenza di una centrale e come un impianto a pompaggio fa da grande batteria per la rete.",
+  "classe": 3,
+  "area": "teoria",
+  "ordine": 210,
+  "luogo": { "nome": "Centrale idroelettrica di Entracque", "citta": "Entracque", "paese": "Italia", "lat": 44.2406, "lon": 7.3986 },
+  "epoca": { "etichetta": "Oggi", "anno": 2025 },
+  "outfit": "contemporaneo-laboratorio",
+  "guida": {
+    "nome": "Elena",
+    "ruolo": "Tecnica di centrale",
+    "immagine": "guida-elena.png",
+    "storico": false,
+    "aspetto": { "pelle": "#e8b994", "capelliForma": "raccolti", "capelliColore": "#5a3a22" }
+  },
+  "visibileStudenti": false,
+  "arrivo": {
+    "dialogo": [
+      { "chi": "narratore", "testo": "Alpi Marittime, oggi. Tra le montagne della Valle Gesso un lago azzurro è chiuso da un'enorme diga di cemento. Sotto la montagna, in una caverna scavata nella roccia, ronzano le turbine." },
+      { "chi": "guida", "testo": "Ciao, {nome}! Sono Elena, tecnica della centrale di Entracque. Lassù c'è il lago del Chiotas: l'acqua scende in grandi tubi fino alle turbine, quaggiù, e le fa girare velocissime." },
+      { "chi": "avatar", "testo": "E poi l'acqua finisce nel fiume?" },
+      { "chi": "guida", "testo": "Finisce in un lago più in basso. Ma di notte, quando serve poca energia, la pompiamo di nuovo in alto! Così il lago diventa una specie di batteria gigante. Vieni a vedere." },
+      { "chi": "narratore", "testo": "Esplora la centrale: tocca i punti luminosi per scoprire come l'acqua diventa elettricità." }
+    ]
+  },
+  "esplorazione": [
+    { "x": 28, "y": 30, "etichetta": "La diga e il lago", "sezione": "come-funziona-una-centrale-idroelettrica" },
+    { "x": 46, "y": 52, "etichetta": "Le condotte forzate", "sezione": "la-potenza-dipende-da-salto-e-portata" },
+    { "x": 66, "y": 66, "etichetta": "Le turbine nella caverna", "sezione": "i-tipi-di-turbina" },
+    { "x": 82, "y": 44, "etichetta": "Il lago in basso", "sezione": "gli-impianti-a-pompaggio" }
+  ],
+  "attivita": [
+    {
+      "tipo": "centrale",
+      "ruolo": "esperimento",
+      "titolo": "La centrale idroelettrica",
+      "consegna": "Regola la portata dell'acqua e l'altezza del salto. Guarda come cambia la potenza della centrale e quante case può alimentare. Prova anche il pompaggio di notte. Poi prova la sfida.",
+      "centrale": "idroelettrica"
+    },
+    {
+      "tipo": "cruciverba",
+      "ruolo": "gioco",
+      "titolo": "Il cruciverba dell'acqua",
+      "consegna": "Leggi le definizioni e completa il cruciverba della centrale idroelettrica.",
+      "parole": [
+        { "parola": "diga", "definizione": "Sbarramento che trattiene l'acqua del lago" },
+        { "parola": "turbina", "definizione": "Ruota con le pale mossa dall'acqua" },
+        { "parola": "portata", "definizione": "Quanta acqua passa ogni secondo" },
+        { "parola": "salto", "definizione": "Il dislivello tra il lago e le turbine" },
+        { "parola": "pompaggio", "definizione": "Riportare l'acqua in alto di notte" },
+        { "parola": "condotta", "definizione": "Il grande tubo forzato che porta l'acqua giù" },
+        { "parola": "alternatore", "definizione": "Trasforma la rotazione in elettricità" },
+        { "parola": "pelton", "definizione": "Turbina a cucchiai per i salti molto alti" }
+      ]
+    }
+  ],
+  "curiosita": [
+    "La centrale di Entracque è **in caverna**: le turbine sono dentro la montagna, così il paesaggio della valle resta quasi intatto.",
+    "Nell'Ottocento l'Italia, povera di carbone, chiamava l'energia dell'acqua **carbone bianco**: le prime grandi centrali nacquero sulle Alpi per le fabbriche del Nord.",
+    "Il **9 ottobre 1963** una frana enorme cadde nel lago della diga del Vajont: l'onda superò la diga e distrusse Longarone. La diga resistette, ma il luogo era stato scelto male: da allora lo studio geologico delle valli è obbligatorio."
+  ],
+  "ponti": [
+    { "materia": "scienze", "testo": "L'acqua in alto ha **energia potenziale**: scendendo la trasforma in **energia cinetica**, che la turbina raccoglie. È il ciclo dell'acqua, mosso dal Sole, a riportarla in montagna." },
+    { "materia": "geografia", "testo": "Le centrali idroelettriche italiane sono soprattutto sulle **Alpi** e sugli **Appennini**, dove ci sono fiumi, laghi e grandi dislivelli." },
+    { "materia": "matematica", "testo": "La potenza è circa **P = 9,8 × Q × H × rendimento** (in kW, con Q in m³/s e H in metri): raddoppiando il salto o la portata la potenza raddoppia. È una **proporzionalità diretta**." },
+    { "materia": "storia", "testo": "Il disastro del **Vajont** (1963), con quasi 2000 vittime, è una delle pagine più tristi della storia d'Italia e insegna quanto conti la responsabilità di chi progetta." },
+    { "materia": "inglese", "testo": "In inglese la centrale idroelettrica è la **hydroelectric power plant**, la diga è la **dam** e l'impianto a pompaggio il **pumped storage**." }
+  ],
+  "glossario": [
+    { "it": "centrale idroelettrica", "en": "hydroelectric power plant" },
+    { "it": "diga", "en": "dam" },
+    { "it": "bacino", "en": "reservoir" },
+    { "it": "condotta forzata", "en": "penstock" },
+    { "it": "portata", "en": "flow rate" },
+    { "it": "salto", "en": "head" },
+    { "it": "turbina", "en": "turbine" },
+    { "it": "pompaggio", "en": "pumped storage" },
+    { "it": "energia potenziale", "en": "potential energy" },
+    { "it": "fonte rinnovabile", "en": "renewable source" }
+  ],
+  "timbro": { "simbolo": "diga" }
+}

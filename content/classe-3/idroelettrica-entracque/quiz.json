@@ -1,0 +1,67 @@
+// Prova finale: La centrale idroelettrica
+{
+  "titolo": "Prova finale: la centrale idroelettrica",
+  "soglia": 60,
+  "mescola": true,
+  "domande": [
+    {
+      "tipo": "ordinamento",
+      "domanda": "Metti in ordine le trasformazioni dell'energia in una centrale idroelettrica.",
+      "elementi": ["Energia potenziale dell'acqua nel bacino", "Energia cinetica dell'acqua nelle condotte", "Energia meccanica della turbina", "Energia elettrica dell'alternatore"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Da quali due grandezze dipende la potenza di una centrale idroelettrica?",
+      "opzioni": ["Dal colore e dalla temperatura dell'acqua", "Dal salto e dalla portata", "Dalla lunghezza della diga e dal vento", "Dal numero di pesci nel lago"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Se raddoppio il salto, a parità di portata, la potenza raddoppia.",
+      "corretta": true
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Quale turbina si usa per i salti molto alti e le portate piccole?",
+      "opzioni": ["Kaplan", "Pelton", "A vapore", "Eolica"],
+      "corretta": 1
+    },
+    {
+      "tipo": "completamento",
+      "domanda": "Completa la frase.",
+      "testo": "L'acqua scende dal bacino alle turbine dentro le [[condotte forzate]]; la quantità d'acqua che passa ogni secondo si chiama [[portata]].",
+      "banca": true,
+      "distrattori": ["tensione", "ciminiere"]
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Che cosa fa di notte una centrale a pompaggio?",
+      "opzioni": ["Si spegne del tutto", "Riporta l'acqua nel lago in alto usando l'energia in eccesso", "Brucia gas", "Svuota il lago nel fiume"],
+      "corretta": 1
+    },
+    {
+      "tipo": "vero-falso",
+      "domanda": "Una centrale idroelettrica emette molta CO₂ mentre funziona.",
+      "corretta": false,
+      "spiegazione": "Mentre funziona non brucia nulla e non emette CO₂."
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Qual è uno svantaggio delle grandi dighe?",
+      "opzioni": ["Producono fumo nero", "Allagano valli e cambiano la vita dei fiumi", "Funzionano solo di notte", "Hanno un rendimento bassissimo"],
+      "corretta": 1
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Circa quale rendimento hanno le centrali idroelettriche?",
+      "opzioni": ["10%", "40%", "90%", "200%"],
+      "corretta": 2
+    },
+    {
+      "tipo": "scelta-multipla",
+      "domanda": "Dove si trovano le turbine della centrale di Entracque?",
+      "opzioni": ["Su una nave", "In una caverna dentro la montagna", "Sul tetto della diga", "In mezzo al mare"],
+      "corretta": 1
+    }
+  ]
+}
