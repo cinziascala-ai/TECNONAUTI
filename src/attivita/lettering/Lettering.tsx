@@ -13,7 +13,7 @@ const Q = 44; // pixel per quadretto
 const M = 26; // margine
 
 function Griglia({ disegno, scelto, modello, onTocca }: { disegno: Tratto[]; scelto: Punto | null; modello: string | null; onTocca: (p: Punto) => void }) {
-  const W = LARGHEZZA * Q + 2 * M, H = ALTEZZA * Q + 2 * M;
+  const W = LARGHEZZA * Q + 2 * M, H = ALTEZZA * Q + 2 * M + 40; // spazio in basso per i pulsanti dello zoom
   const f = (p: Punto) => [M + p[0] * Q, M + p[1] * Q];
   const tocca = (e: PointerEvent<SVGSVGElement>) => {
     const svg = e.currentTarget;

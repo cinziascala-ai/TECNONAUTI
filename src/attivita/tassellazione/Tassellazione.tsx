@@ -81,7 +81,7 @@ export default function Tassellazione({ onCompletata }: PropsAttivita<AttivitaDi
       <div className="tassella-banco">
         <ZoomPan><Vertice lati={pol.lati} /></ZoomPan>
         <div className="leggibile">
-          <p>{fmt(K.angolo, { p: K.nomi[scelto], a: Math.round(info.angolo * 10) / 10 })}</p>
+          <p>{fmt(K.angolo, { p: K.nomi[scelto].toLowerCase(), a: Math.round(info.angolo * 10) / 10 })}</p>
           <p>{fmt(K.quanti, { n: info.quanti, s: Math.round(info.quanti * info.angolo * 10) / 10 })} {info.resto > 0 ? fmt(K.resto, { r: info.resto }) : K.chiuso}</p>
           <div className="riga">
             <button type="button" className="pulsante" aria-pressed={risposta === true} onClick={() => rispondi(true)}>{K.copre}</button>

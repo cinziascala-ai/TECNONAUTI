@@ -1141,7 +1141,7 @@
       "cancella": "Cancella tutto",
       "aiuto": "Mostra il modello in trasparenza",
       "giusta": "Perfetta! La lettera è uguale al modello.",
-      "sbagliata": "Non ancora: mancano {m} pezzi di tratto e {p} sono in più. Confronta con il modello qui sopra.",
+      "sbagliata": "Non ancora. Pezzi di tratto che mancano: {m}; pezzi in più: {p}. Confronta con il modello qui sopra.",
       "regole": "Regole del nostro stampatello: tutte le lettere sono alte 6 quadretti e larghe 4; la traversa di E, F, H e A sta a metà altezza; le curve diventano smussi a 45°.",
       "nome": "Scrivi il tuo nome in stampatello tecnico",
       "segnaposto": "Il tuo nome",
